@@ -12,8 +12,16 @@ Style guide: `docs/translation-style/zh-hans.md` (identical in both repos).
   `untranslatedKeys`.
 - AU: all UI strings (except testimonials) + support, privacy, terms.
 - NZ: all UI strings (except testimonials) + support, privacy, terms.
+- Rebased on origin/main 2026-10-19: translated the new `consent` namespace and the rewritten privacy page
+  (new analytics section, 19 October 2026 date) on both sites; removed the stale shifted paragraph.
+- AU guides done (19/50): alcohol-coffee-drink-prices, sleeping-in-car, camping-rules-nsw, camping-rules-victoria, eating-out-2026, camping-rules-wa, camping-rules-sa, dump-points, public-transport-2026, domestic-flights-2026, camping-rules-qld, grocery-2026, camping-rules-act, camping-rules-tasmania, camping-rules-nt, is-free-camping-legal, caravan-park-vs-holiday-park, camping-without-phone-signal, campfires.
+- NZ guides done (14/43): grocery-2026, doc-huts, doc-campsite-rules, campervan-road-rules, speed-limits, fuel-cost-2026, public-transport-2026, towing-caravan, travel-cost-2026, biosecurity, eating-out-2026, road-signs, council-camping-rules, sandflies.
+- Working files (outside the repo): /tmp/zhhans (batches bNN, values vNN, brief.md for translators,
+  tools/lint.py, tools/complete.py, tools/apply.sh, tools/regions.json).
 
 ## Next (guides, interleaved, by GSC impressions)
+- In flight: AU b05 (best-time, road-rules-state-differences, camping-fees-2026), NZ b05 (domestic-flights-2026,
+  wof-registration, accommodation-costs-2026). Staged: AU b06, NZ b06.
 - AU order: /tmp/zhhans/au/order.json (alcohol-coffee-drink-prices, sleeping-in-car, camping-rules-nsw,
   camping-rules-victoria, eating-out-2026, camping-rules-wa, camping-rules-sa, dump-points,
   public-transport-2026, domestic-flights-2026, …).
@@ -44,3 +52,12 @@ Style guide: `docs/translation-style/zh-hans.md` (identical in both repos).
    想要参观, Pins 针脚/掉针, All saved 全部保存, Look Around 环顾四周, Showers 阵雨, Dump station 垃圾站/转储点,
    No caravans 没有商队, Works out of range 工作超出范围, Offline maps 离线地图 (false claim). The website
    uses the natural terms from the style guide.
+7. **English source issues found while translating** (translated faithfully unless noted):
+   - AU dump points: FAQ 1 says emptying at a public toilet is illegal; section 8 allows cassette-ready public toilets.
+   - AU public transport: FAQ says all four cities have tap-on caps and several accept contactless; section 4 says Melbourne mostly does not.
+   - AU grocery: two different solo weekly figures (A$80 to A$140 in section 2, $100 to $170 in section 6).
+   - AU Queensland: sections 7.2/7.3 sit under the dingo heading and repeat section 3.2.
+   - NZ grocery: still names "Countdown" (now Woolworths NZ); FAQ "how much is a week of groceries" gives no figure.
+   - NZ huts: "Huts are not staffed", yet serviced and Great Walk huts have wardens in season.
+   - NZ road signs: FAQ 2 says "the large arrow is your direction", contradicting section 4. The Chinese follows section 4 (correct rule) instead of repeating the error.
+   - NZ public transport FAQ 2 and AU WA sections 7.2/7.3 near-duplicates; several "How much…" FAQs give no figure.
