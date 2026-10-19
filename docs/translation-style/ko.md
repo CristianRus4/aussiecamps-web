@@ -152,7 +152,7 @@ Korean has established Hangul exonyms for Australian and New Zealand places. Use
 
 ## 4. Conventions
 
-- **Spacing (띄어쓰기).** Follow 한글 맞춤법. Dependent nouns are spaced: `할 수 있어요`, `갈 때`, `머문 적`, `3박 4일`, `10km 정도`. Units after Arabic numerals attach: `3일`, `2박`, `10km`, `5시간`, `20분`, `90km/h`. Spaced loanword compounds follow the English word break: `홀리데이 파크`, `캐러밴 파크`, `덤프 스테이션`, `레스트 에어리어`, `그레이트 워크`. Single established words are joined: `로드트립`, `워킹홀리데이`, `캠핑카`, `국립공원`, `캠핑장`.
+- **Spacing (띄어쓰기).** Follow 한글 맞춤법. Dependent nouns are spaced: `할 수 있어요`, `갈 때`, `머문 적`, `3박 4일`, `10km 정도`. Korean counters attach to Arabic numerals: `3일`, `2박`, `5시간`, `20분`, `7곳`. Metric unit symbols keep the spacing the English uses (SI style): `100 km/h`, `300 km`, `20 L`; where the English writes them closed up (`10km`), keep that. Spaced loanword compounds follow the English word break: `홀리데이 파크`, `캐러밴 파크`, `덤프 스테이션`, `레스트 에어리어`, `그레이트 워크`. Single established words are joined: `로드트립`, `워킹홀리데이`, `캠핑카`, `국립공원`, `캠핑장`.
 - **Particles after Latin brands and codes** attach directly and follow the final sound as read aloud: `AussieCamps를`, `KiwiCamping을`, `DOC에서`, `NPWS의`, `AUD로`, `iPhone에서`, `App Store에서`.
 - **Numbers.** Keep every figure exactly as the English has it, with comma thousands separators: `74,000곳 이상`, `1,393곳`. Do not convert to 만 units (`7만 4천`) because parity checks compare digits. Decimals use a point: `2.08`.
 - **Currency.** Prices stay in AUD/NZD and keep the English format: `$45`, `A$80`, `NZ$110`, `AUD`. Korean readers of AU/NZ blogs are used to `$45`. Word order changes around them: `1박에 $45`, `1인 기준 $15`. Never convert to won.

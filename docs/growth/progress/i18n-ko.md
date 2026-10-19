@@ -11,6 +11,8 @@ Thread: i18n-ko. Language: Korean (`ko`, engine locale `ko`). Branches: `i18n/a-
 ## Done
 - Style guide written (both repos).
 - UI (220 strings, testimonials excluded) and support/privacy/terms: AU and NZ applied.
+- AU guides (9): caravan-park-vs-holiday-park, alcohol-coffee-drink-prices-australia, sleeping-in-car-australia, camping-rules-new-south-wales, public-transport-costs-australia-2026, eating-out-australia-prices-2026, camping-rules-western-australia, dump-points-australia-guide, camping-rules-victoria.
+- NZ guides (6): doc-campsite-rules, new-zealand-biosecurity-camping-gear, campervan-road-rules-new-zealand, speed-limits-new-zealand-visitors, new-zealand-travel-cost-2026, new-zealand-road-trip-fuel-cost-2026.
 
 ## In progress / next
 - Guides in order of GSC impressions (pages-3m.tsv), interleaving both sites.
