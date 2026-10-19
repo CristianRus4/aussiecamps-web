@@ -20,6 +20,21 @@
       "glossary": { "Australia": { "de": "Australien", "es": "Australia", "fr": "Australie", "it": "Australia", "nl": "Australië", "pt": "Austrália" } },
       "varieties": { "pt": "pt-PT" },
       "register": { "de": "informal", "es": "informal", "fr": "formal", "it": "informal", "nl": "informal", "pt": "informal" }
+    },
+    {
+      "id": "aussiecamps-website-zh-Hans",
+      "adapter": "web-json",
+      "sourceLocale": "en",
+      "locales": ["zh-Hans"],
+      "source": "../lib/translations/en.json",
+      "targets": [
+        { "locale": "zh-Hans", "path": "../lib/translations/zh-hans.json" }
+      ],
+      "protectedTerms": ["AussieCamps", "AussieCamping", "AUD"],
+      "untranslatedKeys": ["ui.review*", "ui.reviewsEyebrow", "ui.reviewsTitle"],
+      "glossary": { "dump point": { "zh-Hans": "排污站" }, "rest area": { "zh-Hans": "休息区" }, "holiday park": { "zh-Hans": "假日公园" }, "caravan park": { "zh-Hans": "房车营地" }, "New Zealand": { "zh-Hans": "新西兰" } },
+      "register": { "zh-Hans": "informal" },
+      "styleGuide": { "zh-Hans": "Follow docs/translation-style/zh-hans.md: write as a seasoned mainland Chinese self-drive guide writer, address the reader as 你, short topic-first clauses, full-width punctuation, “ ” quotes, no em dashes or 破折号, Simplified characters only, never claim an offline map." }
     }
   ]
 }
