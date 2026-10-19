@@ -11,13 +11,13 @@ Thread: i18n-ko. Language: Korean (`ko`, engine locale `ko`). Branches: `i18n/a-
 ## Done
 - Style guide written (both repos).
 - UI (220 strings, testimonials excluded) and support/privacy/terms: AU and NZ applied.
-- AU guides (13): best-time-camping-australia, australian-road-signs-visitors-guide, towing-caravan-australia-road-rules, camping-rules-northern-territory, caravan-park-vs-holiday-park, alcohol-coffee-drink-prices-australia, sleeping-in-car-australia, camping-rules-new-south-wales, public-transport-costs-australia-2026, eating-out-australia-prices-2026, camping-rules-western-australia, dump-points-australia-guide, camping-rules-victoria.
+- AU guides (19): camping-rules-south-australia, camping-rules-act, camping-rules-queensland, domestic-flight-costs-australia-2026, how-to-plan-trip-aussiecamps, how-to-use-aussiecamps-filters, best-time-camping-australia, australian-road-signs-visitors-guide, towing-caravan-australia-road-rules, camping-rules-northern-territory, caravan-park-vs-holiday-park, alcohol-coffee-drink-prices-australia, sleeping-in-car-australia, camping-rules-new-south-wales, public-transport-costs-australia-2026, eating-out-australia-prices-2026, camping-rules-western-australia, dump-points-australia-guide, camping-rules-victoria.
 - consent namespace and the rewritten privacy page (new Website analytics section) re-synced after rebasing on main (2026-10-19).
 - NZ guides (14): eating-out-new-zealand-prices-2026, beer-wine-coffee-prices-new-zealand, towing-caravan-new-zealand, wof-registration-campervan-new-zealand, new-zealand-grocery-prices-2026, doc-huts-new-zealand-guide, public-transport-costs-new-zealand-2026, new-zealand-road-signs-visitors, doc-campsite-rules, new-zealand-biosecurity-camping-gear, campervan-road-rules-new-zealand, speed-limits-new-zealand-visitors, new-zealand-travel-cost-2026, new-zealand-road-trip-fuel-cost-2026.
 
 ## In progress / next
 - Guides in order of GSC impressions (pages-3m.tsv), interleaving both sites.
-  - AU in progress: australia-grocery-prices-2026, interstate-biosecurity-road-trip, campervan-road-trip-budget-australia, accommodation-costs-australia-2026, camping-rules-south-australia, domestic-flight-costs-australia-2026, camping-rules-act, camping-rules-queensland.
+  - AU in progress: australia-grocery-prices-2026, interstate-biosecurity-road-trip, campervan-road-trip-budget-australia, accommodation-costs-australia-2026 (written, in self-review).
   - NZ in progress: dogs-camping-new-zealand, domestic-flight-costs-new-zealand-2026, cook-strait-ferry-campervan-guide, kauri-dieback-camping-travel, accommodation-costs-new-zealand-2026, overseas-driver-licence-new-zealand, sandflies-new-zealand-camping, volcanic-safety-new-zealand-travel.
 - Later: road trips, K legacy pages, consent/article/tools namespaces after foundation merges.
 
