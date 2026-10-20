@@ -14,8 +14,11 @@ Packets: `translation-engine packet --config docs/translation.config.json --loca
 ## Done
 - AussieCamps COMPLETE: the five listicles in de, sv, da, nb applied, native-reviewed (opus), stamped. All four locales are 80/80 guides.
 
+## Done (KiwiCamping, branch i18n/k-nordic-gap)
+- sv ea3b23e, da 8c22365, de f257194: the six listicles each (de also one doc-campsite-rules unit), native-reviewed, stamped. de 89/89, da 89/89, sv 89/89.
+
 ## Next
-- KiwiCamping: six listicles + 1 unit in de, six in da, sv, nb (drafting de, da, sv; nb queued), then review, apply, stamp, commit.
+- KiwiCamping nb: six listicles (drafting), then review, apply, stamp, commit, hand off.
 
 ## Blockers / notes
 - none
