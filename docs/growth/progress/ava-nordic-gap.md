@@ -16,11 +16,12 @@ Packets: `translation-engine packet --config docs/translation.config.json --loca
 2. KiwiCamping: de (GSC order first), then da, sv, nb; listicles in publish order inside each.
 
 ## Done
-- AussieCamps de, da, sv: the five listicles applied, reviewed (opus) and stamped (de ad00174, sv 23901c8, da 64c3a59). de, da, sv are now 80/80 guides on AussieCamps.
+- AussieCamps COMPLETE: all gap guides applied, native-reviewed (opus), stamped; de, da, sv, nb are each 80/80 guides.
+  - listicles (5 guides) in de ad00174, sv 23901c8, da 64c3a59, nb 8b501bf
+  - nb: 8 road-trip loops (c2e65ca), 6 how-to/camping guides (6438a39)
 
 ## Next
-- AussieCamps nb: 5 listicles (drafting), 8 road trips, 6 how-to guides (drafting), then review and apply.
-- Then KiwiCamping de (GSC order), da, sv, nb.
+- KiwiCamping (worktree kiwicamping-web/ava-nordic-gap): batches de b1..b7, da b1..b5, sv b1..b5, nb b1..b5 are cut in /tmp/ava-ng/k/batches (GSC order, then listicles by publish date, then the rest). Drafting de b1, b2 first.
 
 ## Blockers / notes
 - none
