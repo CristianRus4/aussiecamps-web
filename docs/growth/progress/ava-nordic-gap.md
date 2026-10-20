@@ -16,10 +16,11 @@ Packets: `translation-engine packet --config docs/translation.config.json --loca
 2. KiwiCamping: de (GSC order first), then da, sv, nb; listicles in publish order inside each.
 
 ## Done
-- (nothing applied yet)
+- AussieCamps de, da, sv: the five listicles applied, reviewed (opus) and stamped (de ad00174, sv 23901c8, da 64c3a59). de, da, sv are now 80/80 guides on AussieCamps.
 
 ## Next
-- A1: de/da/sv listicles (AussieCamps).
+- AussieCamps nb: 5 listicles (drafting), 8 road trips, 6 how-to guides (drafting), then review and apply.
+- Then KiwiCamping de (GSC order), da, sv, nb.
 
 ## Blockers / notes
 - none
