@@ -38,6 +38,8 @@ M1 merged into main (941350e line, 2026-10-19).
 - [x] 15 Number parity + product-name parity in audit-content (complete units only)
 - [x] 16 URL baseline test + ranking-URL freeze (audit + test)
 - [x] 17 docs/PARITY.md
+- [x] Addendum 2: lib/redirects.ts (empty map), stubs written by the exporter, checked by seo:audit and tests; shared with K (PARITY.md)
+- [x] Price-date test made date-agnostic for A-content's October price refresh
 
 ## Blockers / notes for the orchestrator
 - Orchestrator addendum handled: da, sv, nb, cs, pl as drafts with `reviews: false` (skeleton files created; translation threads keep theirs on rebase).

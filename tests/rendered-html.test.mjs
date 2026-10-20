@@ -98,7 +98,8 @@ test("renders dated multi-currency price tables", async () => {
   assert.equal(response.status, 200);
   const html = await response.text();
   assert.match(html, /Price table in 10 currencies/);
-  assert.match(html.replace(/<!-- -->/g, ""), /Prices checked 12 August 2026/);
+  // Dated, in words, whatever the date: a price refresh must not need a test change.
+  assert.match(html.replace(/<!-- -->/g, ""), /Prices checked \d{1,2} [A-Z][a-z]+ 20\d\d/);
   for (const currency of ["AUD", "NZD", "USD", "GBP", "EUR", "CNY", "INR", "SGD", "JPY", "KRW"]) assert.match(html, new RegExp(`>${currency}<`));
   assert.match(html, /Reserve Bank of Australia exchange rates/);
 });
@@ -426,7 +427,8 @@ test("no locale list is hardcoded outside the registry", async () => {
 test("the route manifest and the export are the same set of pages", async () => {
   const { exportRoutes } = await import("../lib/routes.ts");
   const manifest = new Set(exportRoutes().map((route) => route.path));
-  const exported = new Set((await exportedPages()).map((page) => page.route).filter((route) => !["/404.html", "/download/"].includes(route)));
+  const { redirects } = await import("../lib/redirects.ts");
+  const exported = new Set((await exportedPages()).map((page) => page.route).filter((route) => !["/404.html", "/download/"].includes(route) && !redirects[route]));
   for (const path of manifest) if (!/\.(xml|txt)$/.test(path)) assert.ok(exported.has(path), `${path} is in the manifest but was not exported`);
   for (const path of exported) assert.ok(manifest.has(path), `${path} was exported but is not in the manifest`);
   for (const path of ["/robots.txt", "/sitemap.xml", "/llms.txt", "/sitemaps/en.xml"]) await readFile(new URL(`../pages-dist${path}`, import.meta.url));
@@ -531,4 +533,21 @@ test("translation stamps find strings whose English changed", async () => {
   } finally {
     stamps.useTranslationsDirectory(new URL("../lib/translations", import.meta.url).pathname);
   }
+});
+
+test("moved pages get a noindex refresh stub, and bad redirect maps are refused", async () => {
+  const { redirectProblems, redirectStub } = await import("../lib/redirects.ts");
+  const routes = new Map([["/guides/new/", true], ["/de/guides/draft/", false], ["/guides/live/", true]]);
+  const check = (map) => redirectProblems(map, { isRoute: (path) => routes.has(path), isIndexable: (path) => routes.get(path) === true });
+  assert.deepEqual(check({ "/guides/old/": "/guides/new/" }), []);
+  assert.equal(check({ "/guides/old": "/guides/new/" }).length, 1, "paths end in / or .html");
+  assert.equal(check({ "/guides/live/": "/guides/new/" }).length, 1, "a published page cannot also redirect");
+  assert.equal(check({ "/guides/old/": "/de/guides/draft/" }).length, 1, "the target must be indexable");
+  assert.equal(check({ "/a/": "/b/", "/b/": "/guides/new/" }).length, 2, "no chains (and /b/ is not a page)");
+  const stub = redirectStub("/guides/new/", "de");
+  assert.match(stub, /<html lang="de">/);
+  assert.match(stub, /<meta name="robots" content="noindex, follow">/);
+  assert.match(stub, /<meta http-equiv="refresh" content="0; url=https:\/\/aussiecamps\.app\/guides\/new\/">/);
+  assert.match(stub, /<link rel="canonical" href="https:\/\/aussiecamps\.app\/guides\/new\/">/);
+  assert.doesNotMatch(stub, /<script/);
 });

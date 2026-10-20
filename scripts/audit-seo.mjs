@@ -21,6 +21,7 @@ import { resolve } from "node:path";
 import { SITE_URL } from "../lib/site.ts";
 import { exportRoutes } from "../lib/routes.ts";
 import { englishLocale, htmlLang, locales } from "../lib/locales.ts";
+import { redirects } from "../lib/redirects.ts";
 
 const root = resolve(import.meta.dirname, "..");
 const dist = resolve(root, "pages-dist");
@@ -83,6 +84,18 @@ for (const route of exportRoutes()) {
   if (!page) { fail(`${route.path}: in the route manifest but not exported`); continue; }
   if (page.indexable !== route.indexable) fail(`${route.path}: manifest says indexable=${route.indexable}, the page says robots "${page.robots}" with canonical ${page.canonical}`);
   if (page.lang !== htmlLang(route.locale)) fail(`${route.path}: <html lang="${page.lang}"> does not match ${route.locale}`);
+}
+
+// Moved pages: a noindex stub whose canonical and refresh both name an indexable page.
+for (const [from, to] of Object.entries(redirects)) {
+  const page = pages.get(`${SITE_URL}${from}`);
+  const target = `${SITE_URL}${to}`;
+  if (!page) { fail(`redirect ${from}: no stub was exported`); continue; }
+  if (!page.robots.startsWith("noindex")) fail(`redirect ${from}: the stub must be noindex`);
+  if (page.canonical !== target) fail(`redirect ${from}: canonical is ${page.canonical}, expected ${target}`);
+  const refresh = readFileSync(resolve(dist, page.name), "utf8").match(/<meta http-equiv="refresh" content="0; url=([^"]+)">/)?.[1];
+  if (refresh !== target) fail(`redirect ${from}: refreshes to ${refresh}, expected ${target}`);
+  if (!pages.get(target)?.indexable) fail(`redirect ${from}: ${to} is not an indexable exported page`);
 }
 
 // The sitemaps list exactly the indexable pages.

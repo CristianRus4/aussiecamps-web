@@ -5,7 +5,8 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 import { APP_STORE_URL } from "../lib/site.ts";
 import { appStoreUrl } from "../lib/app-store.ts";
 import { exportRoutes } from "../lib/routes.ts";
-import { htmlLang } from "../lib/locales.ts";
+import { englishLocale, htmlLang, routedLocaleForSegment } from "../lib/locales.ts";
+import { redirectProblems, redirectStub, redirects } from "../lib/redirects.ts";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const output = resolve(root, "pages-dist");
@@ -66,6 +67,18 @@ for (const route of textRoutes) {
   const target = targetFor(route.path);
   await mkdir(dirname(target), { recursive: true });
   await writeFile(target, await response.text());
+}
+
+// Moved pages (lib/redirects.ts): a noindex meta-refresh stub with a canonical at each old path,
+// written after every real page and never over one. Not in the manifest, so never in a sitemap.
+const pagePaths = new Map(routes.filter((route) => route.kind !== "crawler").map((route) => [route.path, route]));
+const redirectIssues = redirectProblems(redirects, { isRoute: (path) => pagePaths.has(path), isIndexable: (path) => pagePaths.get(path)?.indexable === true });
+assert.deepEqual(redirectIssues, [], `lib/redirects.ts is invalid:\n- ${redirectIssues.join("\n- ")}`);
+for (const [from, to] of Object.entries(redirects)) {
+  const locale = routedLocaleForSegment(from.split("/")[1]);
+  const target = targetFor(from);
+  await mkdir(dirname(target), { recursive: true });
+  await writeFile(target, redirectStub(to, locale ? htmlLang(locale) : englishLocale.htmlLang).replace(/href="\//g, `href="${basePath}/`));
 }
 
 for (const name of await readdir(resolve(output, "assets"))) {
@@ -137,4 +150,4 @@ for (const [route, html] of exportedHtml) {
   }
 }
 
-console.log(`Exported ${htmlRoutes.length} HTML pages and ${textRoutes.length} crawler files for ${basePath}.`);
+console.log(`Exported ${htmlRoutes.length} HTML pages, ${textRoutes.length} crawler files and ${Object.keys(redirects).length} redirect stubs for ${basePath}.`);
