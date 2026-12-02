@@ -18,7 +18,9 @@ const tsx = resolve(root, "node_modules/.bin/tsx");
 const PUBLISH_AT = "2031-05-01";
 const SLUG = "scheduled-fixture-guide";
 // The fixture shares every place, the region and the category of this guide, so it tops its related list.
-const HOST = "tasmania-camping-loop";
+// The host must have no curated `related` list: curated picks come first (lib/related.ts), which is why
+// tasmania-camping-loop stopped working as the host once it got one on 16 Nov 2026.
+const HOST = "nullarbor-crossing-camping-guide";
 
 const host = getArticle(HOST);
 const fixture = JSON.stringify({

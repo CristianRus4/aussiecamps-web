@@ -187,6 +187,7 @@ export const uiStrings = {
   explore: "Explore", help: "Help", getApp: "Get the app", travelGuides: "Travel guides",
   footerText: "Find 74,000+ Australian places offline, save the ones that matter and build complete road trips with routes, distance, dates, notes and to-dos.",
   footerLine: "Made for the long way around Australia.",
+  otherApps: "Other apps",
 
   rulesSafety: "Rules & safety", roadTrips: "Road trips", campingGuides: "Camping guides", tripPlanning: "Trip planning", costsBudget: "Costs & budget", appGuides: "App guides",
 
