@@ -10,7 +10,7 @@ All 28-day figures. Sources:
 
 ## Starting point
 
-Set on 6 Dec 2026 from the last full reading, the 2 Dec check (`weekly/2026-12-02.md`). Search Console 3 to 30 Nov, App Store 3 to 30 Nov. The 6 Dec run could not reach the Mac, so it had no newer numbers.
+Set on 6 Dec 2026 from the last full reading, the 2 Dec check (`weekly/2026-12-02.md`). Search Console 3 to 30 Nov, App Store 3 to 30 Nov.
 
 | Measure | Starting point | 30-day target (5 Jan 2027) | 90-day target (6 Mar 2027) |
 |---|---|---|---|
@@ -31,4 +31,4 @@ How the targets were set:
 | Check | Window | Indexed | Clicks | Impressions | Web installs | Clicks per install | Sitemap URLs | Notes |
 |---|---|---|---|---|---|---|---|---|
 | 2026-12-02 (start) | 3 to 30 Nov | 10,800 | 2,400 | 258,000 | 41 | 59 | 10,926 (18 Nov) | Read in the 2 Dec check. |
-| 2026-12-06 | not read | not read | not read | not read | not read | not read | 13,803 | Mac not reachable (Remote Control not allowed). Cloud checks only: all 400 sampled sitemap URLs and 897 internal links load. |
+| 2026-12-06 | GSC 7 Nov to 4 Dec; App Store 8 Nov to 5 Dec | 10,900 | 2,907 | 313,920 | 49 | 59 | 13,803 | Clicks +21% and impressions +22% on the start. Web installs 11, 7, 15 and 16 a week. App Store search downloads jumped from about 3 to 22 a day from 27 Nov (not web). Read on 7 Dec through the Mac. |

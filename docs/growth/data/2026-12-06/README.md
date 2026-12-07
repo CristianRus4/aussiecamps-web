@@ -1,6 +1,8 @@
-# AussieCamps data, 2026-12-06 (cloud only)
+# AussieCamps data, 2026-12-06
 
-The Mac was not reachable on 6 Dec. The read-only Remote Control session for Search Console, GA4, Bing Webmaster Tools and `asc` was asked for but not allowed. So this folder has no Search Console, GA4, Bing or App Store numbers. Everything below was read from the cloud on 6 Dec 2026 (19:40 to 19:50 UTC, 7 Dec NZ time).
+Two parts:
+- **Mac, read 7 Dec (NZ), read only:** Search Console and GA4 through Cristian's signed-in browser, and App Store downloads with `asc`. See `search-console-28d.md`, `ga4-28d.md`, `app-store/` and `installs-per-page.md`. Bing Webmaster Tools was not read because the browser is not signed in to it.
+- **Cloud, read 6 Dec, 19:40 to 19:50 UTC:** sitemap, broken links, page speed and rivals, below.
 
 ## Sitemap
 - https://aussiecamps.app/sitemap.xml is an index of 29 locale sitemaps with **13,803 URLs** (10,926 on 18 Nov).
