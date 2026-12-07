@@ -22,6 +22,9 @@ import { localizedHref } from "@/lib/routes";
 type LinkTarget = { pattern: RegExp; slug: string };
 
 const targets: LinkTarget[] = [
+  // App comparison guides: a distinctive phrase, first, so a paragraph that also names a dump point or a state still links the comparison.
+  { pattern: /\broad trip (?:planner |planning )?apps?\b|\btrip (?:planner|planning) apps?\b|\broute planner apps?\b/i, slug: "best-road-trip-planner-apps-australia" },
+  { pattern: /\bbest camping apps?\b|\bcomparison of camping apps\b/i, slug: "best-camping-app-australia" },
   // WikiCamps switcher guides with distinctive phrases: first, so "free camps" or "no signal" in the same paragraph does not take the link.
   { pattern: /\bfree camps missing from WikiCamps\b/i, slug: "free-camps-missing-wikicamps" },
   { pattern: /\bwhether WikiCamps works offline\b/i, slug: "does-wikicamps-work-offline" },
@@ -67,7 +70,7 @@ const targets: LinkTarget[] = [
   { pattern: /\bpublic transport\b/i, slug: "public-transport-costs-australia-2026" },
   { pattern: /\bdomestic flights?\b/i, slug: "domestic-flight-costs-australia-2026" },
   { pattern: /\bGreyhound\b|\blong-distance (?:bus|train)\b|\bIndian Pacific\b|\bGhan\b/i, slug: "bus-train-costs-australia-2026" },
-  { pattern: /\bcamping apps?\b/i, slug: "best-camping-app-australia" },
+  { pattern: /\bcamping apps?\b|\bapps? (?:for|to find) (?:campsites|campgrounds|free camps)\b/i, slug: "best-camping-app-australia" },
   // WikiCamps switcher guides: specific phrases, ahead of the generic WikiCamps link.
   { pattern: /\bWikiCamps vs AussieCamps\b/, slug: "wikicamps-vs-aussiecamps" },
   { pattern: /\bWikiCamps price\b/, slug: "is-wikicamps-free" },

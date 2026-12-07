@@ -566,7 +566,7 @@ export const introCtaStrings = {
   "public-transport-costs-australia-2026": "If you are heading beyond the city, the <a>AussieCamps app</a> maps campgrounds, caravan parks and backpacker hostels across Australia, with fees and opening hours on every place.",
   "melbourne-to-adelaide-coastal-route": "To make the route your own, save the campgrounds as stops in the <a>AussieCamps app</a>, which keeps them in order with the distance of every leg and the weather at each stop.",
   "driving-in-australia-road-rules-visitors": "To keep each driving day short while you adjust, the <a>AussieCamps app</a> plans your trip stop by stop with the distance of every leg, and maps the rest areas along the way.",
-  "best-camping-app-australia": "To try it yourself, <a>get AussieCamps for iPhone</a> and search campgrounds, caravan parks, rest areas and dump points with filters, then plan the trip stop by stop.",
+  "best-camping-app-australia": "To try it yourself, <a>get AussieCamps for iPhone</a>: it is free to download, asks for no account and opens straight to a map of campgrounds, rest areas and dump points.",
   "camping-rules-tasmania": "In the <a>AussieCamps app</a> each of those places opens with its fees, conditions and current alerts, and filters narrow the map to free camping areas.",
   "overseas-driver-licence-australia-state-guide": "Once you are cleared to drive, the <a>AussieCamps app</a> helps plan the road trip itself, with campgrounds and rest areas on one map and the distance of every leg between your stops.",
   "camping-rules-western-australia": "In the <a>AussieCamps app</a> each one shows its fees, conditions and current alerts, and rest areas are mapped too for the long gaps between towns.",
@@ -586,7 +586,7 @@ export const introCtaStrings = {
   "wikicamps-login-account": "If you would rather have no login at all, <a>get AussieCamps for iPhone</a>: no account, no email code, and your saved places sync through your own iCloud.",
   "share-camping-trip-aussiecamps": "To plan as a pair, the <a>AussieCamps app</a> lets you both edit the same trip live through iCloud, with no account to set up.",
   "free-camps-missing-wikicamps": "To find free stops from official sources, the <a>AussieCamps app</a> maps free rest areas, water points, dump points and toilets with one Free filter.",
-  "best-road-trip-planner-apps-australia": "In the <a>AussieCamps app</a> you save campgrounds as stops, drag them into order and see the distance, date and weather for each one.",
+  "best-road-trip-planner-apps-australia": "In the <a>AussieCamps app</a> you save campgrounds as stops, drag them into order and see the drive time, date and weather for each one, with no account to set up.",
   "campfires-camping-australia": "Before you light one, the <a>AussieCamps app</a> shows each campground's conditions, current alerts and weather, so you can check the site and the day together.",
 } satisfies Record<string, string>;
 export type IntroCtaSlug = keyof typeof introCtaStrings;
