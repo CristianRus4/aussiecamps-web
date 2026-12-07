@@ -14,6 +14,7 @@ import { guideIntroCta, splitIntroCta } from "../lib/intro-cta.ts";
 import { guidePitch, pitchLinkSlugs } from "../lib/guide-pitch.ts";
 import { guidePitchStrings } from "../lib/source-strings.ts";
 import { retiredHubRedirects } from "../lib/hubs/retired.ts";
+import { SITEMAP_OFF_LOCALES, sitemapLocales } from "../lib/routes/crawlers.ts";
 
 /** Live locales, from lib/locales.json: the only list of languages anywhere in the code. */
 const locales = liveLocales;
@@ -94,7 +95,8 @@ test("publishes crawler surfaces", async () => {
   // /sitemap.xml is an index of one sitemap per language.
   const index = await sitemap.text();
   assert.match(index, /<sitemapindex/);
-  for (const name of ["en", ...locales]) assert.match(index, new RegExp(`<loc>https://aussiecamps\\.app/sitemaps/${name}\\.xml</loc>`));
+  for (const name of ["en", "places", ...sitemapLocales()]) assert.match(index, new RegExp(`<loc>https://aussiecamps\\.app/sitemaps/${name}\\.xml</loc>`));
+  for (const name of SITEMAP_OFF_LOCALES) assert.doesNotMatch(index, new RegExp(`/sitemaps/${name}\\.xml<`), `${name} is left out of the sitemaps`);
   assert.match(await (await fetchPage("/sitemaps/en.xml")).text(), /perth-to-broome-road-trip/);
   const brief = await llms.text();
   assert.match(brief, /^# (KiwiCamping|AussieCamps)/);
@@ -201,11 +203,12 @@ test("never serves a half-translated guide", async () => {
 test("a published locale translates the whole interface", async () => {
   // A locale goes live only when every UI string is done, so a live locale must not leak English
   // chrome, and one that is not live must stay noindex and out of the sitemap.
-  const sitemap = (await Promise.all(["en", ...locales].map(async (name) => (await fetchPage(`/sitemaps/${name}.xml`)).text()))).join("\n");
+  const sitemap = (await Promise.all(["en", ...sitemapLocales()].map(async (name) => (await fetchPage(`/sitemaps/${name}.xml`)).text()))).join("\n");
   const englishStrings = ["Download app", "Road trip tools", "Made for plans"];
   for (const locale of locales) {
     const published = isTranslated(locale);
-    assert.equal(sitemap.includes(`/${locale}/guides`), published, `${locale} sitemap presence must match its translation state`);
+    // A language left out of the sitemaps (lib/routes/crawlers.ts) is never listed, translated or not.
+    assert.equal(sitemap.includes(`/${locale}/guides`), published && !SITEMAP_OFF_LOCALES.includes(locale), `${locale} sitemap presence must match its translation state`);
     const html = await (await fetchPage(`/${locale}`)).text();
     assert.match(html, published ? /name="robots" content="index/ : /name="robots" content="noindex/, `${locale} robots meta must match its translation state`);
     if (published) for (const phrase of englishStrings) assert.ok(!html.includes(phrase), `${locale} leaked English chrome: ${phrase}`);
@@ -561,7 +564,7 @@ test("a localised guide carries its language, its own date and localised breadcr
   const { translationDate } = await import("../lib/article-dates.ts");
   const { formatArticleDate } = await import("../lib/article-dates.ts");
   const slug = "australia-grocery-prices-2026";
-  const locale = locales.find((code) => isArticleTranslated(code, slug));
+  const locale = sitemapLocales().find((code) => isArticleTranslated(code, slug));
   assert.ok(locale, "some live locale translates the grocery guide");
   const url = `https://aussiecamps.app/${locale}/guides/${slug}/`;
   const page = (await exportedPages()).find((item) => item.route === `/${locale}/guides/${slug}/`);

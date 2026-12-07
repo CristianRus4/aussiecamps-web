@@ -34,12 +34,32 @@ Crawl stats (90 days): 37.7k requests, about 400 a day, 160 ms average response,
 4. **Translated guides show five place cards** for the guide's state, like the English guides. Each language shows a different five of the thirty nearest, so the 28 editions together link many place pages instead of the same five. The translated guides are what Google crawls most, so this is the fastest path from a crawled page to the place pages. Heading from the translated hub strings ("Camping in {state}"); the button links the translated state hub where it is indexable.
 5. **Sitemap:** the English place directory moved from /sitemaps/en.xml to its own /sitemaps/places.xml (same URLs). Submitted in Search Console so the Pages report can be filtered to place pages.
 
-## Not changed (owner's call)
+6. **Eight languages left out of the sitemaps** (owner's go-ahead, 7 Dec): the eight with the fewest impressions. Their pages stay live, indexable and linked (language switcher, hreflang); they are just not submitted. The sitemaps go from 13,803 to about 11,000 URLs. `SITEMAP_OFF_LOCALES` in lib/routes/crawlers.ts.
 
-- The 8,708 translated guides stay in the sitemap. They take 73% of the crawl, and 600 of them sit in the two not-indexed reasons. Dropping the languages with almost no impressions from the sitemap would free crawl for the place pages, but it is a product decision.
+| Language | Clicks | Impressions | | Language | Clicks | Impressions |
+|---|---|---|---|---|---|---|
+| de | 354 | 19,800 | | id | 33 | 2,840 |
+| zh-hant | 253 | 8,540 | | vi | 59 | 2,600 |
+| ja | 250 | 8,320 | | nb | 26 | 2,530 |
+| nl | 80 | 6,120 | | th | 48 | 2,390 |
+| fr | 77 | 5,850 | | cs | 54 | 2,140 |
+| it | 76 | 5,550 | | fi | 43 | 2,080 |
+| sv | 64 | 5,210 | | pt-br | 23 | 1,880 |
+| es | 49 | 4,660 | | **tr (out)** | 17 | 1,320 |
+| pl | 61 | 4,140 | | **pt (out)** | 21 | 1,230 |
+| da | 68 | 4,000 | | **el (out)** | 24 | 1,170 |
+| es-419 | 27 | 3,780 | | **he (out)** | 16 | 1,090 |
+| zh-hans | 72 | 3,780 | | **hu (out)** | 12 | 867 |
+| ko | 65 | 3,340 | | **sk (out)** | 21 | 861 |
+| | | | | **ms (out)** | 9 | 641 |
+| | | | | **sl (out)** | 12 | 432 |
+
+Search Console, 8 Nov to 5 Dec (28 days), pages under /<language>/. The eight left out had 132 clicks together, under 5% of the site's.
+
+## Not changed
 - /places/ is 915 KB (a 267 KB map attribute with every point, plus the same data again in the page's scripts) and the state pages are about 480 KB. Lighter pages crawl faster.
 - Indexing requests stay with the owner's daily routine.
 
 ## Check
 
-At the 13 Dec weekly check: Pages report filtered to /sitemaps/places.xml (indexed against 3,803), and the two not-indexed reasons by kind again.
+At the 13 Dec weekly check: Pages report filtered to /sitemaps/places.xml (indexed against 3,803), and the two not-indexed reasons by kind again. Watch the eight languages' clicks: if one falls by a third, put it back.

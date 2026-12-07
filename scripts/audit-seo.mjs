@@ -9,7 +9,8 @@
  *   canonical and lists exactly the same set back;
  * - a noindexed page lists no alternates, and is never listed as one;
  * - every canonical on this site ends in / or .html, and an indexable page is its own canonical;
- * - the sitemaps list exactly the indexable exported pages, plus the Worker's indexable pages
+ * - the sitemaps list exactly the indexable exported pages, plus the Worker's indexable pages, less the
+ *   languages left out of the sitemaps (SITEMAP_OFF_LOCALES in lib/routes/crawlers.ts)
  *   (lib/place-directory.ts), which are not in the export; with WORKER_DIST (or worker-dist) present, each of
  *   those is there, indexable and self-canonical, and every other page there is noindex;
  * - every page's robots meta agrees with the route manifest's `indexable`;
@@ -26,6 +27,7 @@ import { resolve } from "node:path";
 import { SITE_URL } from "../lib/site.ts";
 import { exportRoutes } from "../lib/routes.ts";
 import { workerSitemapRoutes } from "../lib/routes/places.ts";
+import { SITEMAP_OFF_LOCALES } from "../lib/routes/crawlers.ts";
 import { englishLocale, htmlLang, locales } from "../lib/locales.ts";
 import { smartBannerContent } from "../lib/app-store.ts";
 
@@ -110,7 +112,9 @@ for (const sitemap of locs(index)) {
 const indexable = new Set([...pages.values()].filter((page) => page.indexable).map((page) => page.url));
 const workerUrls = new Set(workerSitemapRoutes().map((route) => `${SITE_URL}${route.path}`));
 for (const url of listed) if (!indexable.has(url) && !workerUrls.has(url)) fail(`sitemap lists ${url}, which is not an indexable exported page`);
-for (const url of [...indexable, ...workerUrls]) if (!listed.has(url)) fail(`${url} is indexable but missing from the sitemaps`);
+const offSitemap = (url) => SITEMAP_OFF_LOCALES.some((code) => url.startsWith(`${SITE_URL}/${code}/`));
+for (const url of listed) if (offSitemap(url)) fail(`${url} is in a language left out of the sitemaps, but listed`);
+for (const url of [...indexable, ...workerUrls]) if (!listed.has(url) && !offSitemap(url)) fail(`${url} is indexable but missing from the sitemaps`);
 for (const url of workerUrls) if (pages.has(url)) fail(`${url} is a Worker page but is also in the Pages export`);
 
 // The Worker's pages, when rendered (npm run places:worker): the indexable ones as the sitemap says, the rest noindex.
