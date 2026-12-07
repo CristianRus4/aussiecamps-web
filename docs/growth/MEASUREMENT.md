@@ -20,7 +20,7 @@
   - Event-scoped custom dimensions: `placement` (CTA placement), `site_locale` (Site locale), `page_kind` (Page kind), `guide_slug` (Guide slug), `guide_category` (Guide category), `campaign_token` (App Store campaign token), `tool` (Calculator). Values fill in 24 to 48 hours after creation; before that they read "(not set)".
   - Google signals off; event and user data retention 14 months.
   - Exploration "Download clicks by page and placement": rows Page path and screen class plus CTA placement, columns Site locale, value Event count, filter event name exactly `app_store_click`.
-  - **Still open:** mark `app_store_click` as a key event once it appears under Admin, Events, Recent events (it fired in Realtime on 2026-10-21; the list lags up to 24 hours). Do not create a custom event as a workaround.
+  - `app_store_click` is marked as a key event (confirmed in the 6 Dec 2026 weekly check, where it is the only key event).
 - **Social links:** `social_open` (parameters `platform` ig, tt or fb, `action` overlay) fires when the open-in-browser overlay shows. Redirects to the App Store leave before GA4 loads, so App Store Connect Campaigns (`w_ig_en`, `w_tt_en`, `w_fb_en`) is the source of truth for social downloads. See docs/growth/social-links.md.
 
 ## App Store campaign links
