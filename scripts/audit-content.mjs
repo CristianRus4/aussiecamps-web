@@ -58,6 +58,24 @@ for (const [slug, text] of Object.entries(introCtaStrings)) {
   assert.ok(splitIntroCta(text), `introCta.${slug} must hold exactly one <a>…</a> and no other markup`);
 }
 
+/**
+ * A guide's own app box (lib/guide-pitch.ts). Every key is a published guide with three or more links
+ * to published guides, and the copy is plain text with exactly three points. A translation holds a
+ * guide's whole entry or none of it (an incomplete one falls back to the generic box, which hides the
+ * gap), and no markup.
+ */
+const { guidePitchStrings, pitchUiStrings } = await import("../lib/source-strings.ts");
+const { guidePitchLinks, pitchLinkSlugs, isCompletePitchCopy, isCompletePitchUi } = await import("../lib/guide-pitch.ts");
+assert.ok(isCompletePitchUi(pitchUiStrings), "pitchUi must fill every label");
+for (const [slug, copy] of Object.entries(guidePitchStrings)) {
+  assert.ok(articles.some((article) => article.slug === slug), `guidePitch.${slug} is not a published guide`);
+  assert.ok(isCompletePitchCopy(copy), `guidePitch.${slug} needs a title, a text and exactly three points`);
+  assert.doesNotMatch(JSON.stringify(copy), /[<>]/, `guidePitch.${slug} must be plain text`);
+  assert.ok(slug in guidePitchLinks, `guidePitch.${slug} has no links in lib/guide-pitch.ts`);
+  assert.equal(pitchLinkSlugs(slug).length, guidePitchLinks[slug].length, `guidePitch.${slug} links a guide that is missing or not published: ${guidePitchLinks[slug].join(", ")}`);
+}
+for (const slug of Object.keys(guidePitchLinks)) assert.ok(slug in guidePitchStrings, `lib/guide-pitch.ts links a box for ${slug}, which has no copy`);
+
 // Price tables are dated in ISO form and rendered in each reader's own date format.
 for (const article of articles) if (article.priceTable) assert.match(article.priceTable.asOf, /^\d{4}-\d{2}-\d{2}$/, `${article.slug}: priceTable.asOf must be YYYY-MM-DD`);
 
@@ -132,6 +150,16 @@ for (const locale of localeCodes) {
   for (const [slug, text] of Object.entries(file.introCta ?? {})) {
     assert.ok(slug in introCtaStrings, `${locale} translates introCta.${slug}, which has no English sentence`);
     assert.ok(!text.trim() || splitIntroCta(text), `${locale} introCta.${slug} must hold exactly one <a>…</a> and no other markup`);
+  }
+  if (file.guidePitch || file.pitchUi) {
+    assert.ok(isCompletePitchUi(file.pitchUi), `${locale} translates guidePitch, so pitchUi needs every label`);
+    for (const [slug, copy] of Object.entries(file.guidePitch ?? {})) {
+      assert.ok(slug in guidePitchStrings, `${locale} translates guidePitch.${slug}, which has no English box`);
+      assert.ok(isCompletePitchCopy(copy), `${locale} guidePitch.${slug} needs a title, a text and exactly three points`);
+      assert.doesNotMatch(JSON.stringify(copy), /[<>]/, `${locale} guidePitch.${slug} must be plain text`);
+      const english = guidePitchStrings[slug];
+      if (brandCount(copy.text) < brandCount(english.text)) assert.fail(`${locale} guidePitch.${slug} drops the product name`);
+    }
   }
   for (const slug of Object.keys(file.articles)) {
     assert.ok(slugs.includes(slug), `${locale} translates ${slug}, which is not an article on this site`);

@@ -1,4 +1,4 @@
-import { answerCtaStrings, consentStrings, introCtaStrings, staticPages, summerStrings, toolStrings, uiStrings } from "@/lib/source-strings";
+import { answerCtaStrings, consentStrings, guidePitchStrings, introCtaStrings, pitchUiStrings, staticPages, summerStrings, toolStrings, uiStrings } from "@/lib/source-strings";
 import { translatableArticles } from "@/lib/localized";
 import { markGuideLinks } from "@/lib/internal-links";
 import type { Article } from "@/lib/site";
@@ -35,6 +35,11 @@ export function translationSource() {
     // The app sentence at the end of a guide's first paragraph (lib/intro-cta.ts). Optional per
     // locale; keep the <a>…</a> around the linked words.
     introCta: introCtaStrings,
+    // The app box inside the first section of the guides that rank but rarely lead to installs
+    // (lib/guide-pitch.ts). Optional per locale: translate pitchUi and a guide's whole entry, title, text
+    // and exactly three points, or leave both out. No markup.
+    pitchUi: pitchUiStrings,
+    guidePitch: guidePitchStrings,
     // `id` is a fixed anchor, not copy, so translators never see it.
     pages: Object.fromEntries(Object.entries(staticPages).map(([kind, page]) => [kind, { ...page, sections: page.sections.map((section) => ({ heading: section.heading, paragraphs: section.paragraphs })) }])),
     articles: Object.fromEntries(translatableArticles.map((article) => [article.slug, forTranslation(article)])),

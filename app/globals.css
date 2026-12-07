@@ -340,6 +340,22 @@ em { color: inherit; font: inherit; font-style: normal; }
 .article-mid-cta { margin: 30px 0 6px; padding: 20px 24px; border-radius: 6px; background: var(--deep); color: white; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
 .article-mid-cta .eyebrow { color: #abc17a; }
 .article-mid-cta-title { margin-top: 4px; font-size: 21px; font-weight: 650; letter-spacing: -0.01em; line-height: 1.2; }
+/* A guide's own app box (components/guide-pitch.tsx): the mid box's colours, with a sentence, three
+   points and the links that lead on to the pages readers install from. */
+.guide-pitch { --store-button-bg: #f2f3ef; --store-button-fg: #10140e; --store-button-hover: #a6bd68; margin: 30px 0 6px; border-radius: 6px; background: var(--deep); color: white; overflow: hidden; }
+.guide-pitch-main { padding: 22px 24px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.guide-pitch .eyebrow { color: #abc17a; }
+.guide-pitch-title { margin-top: 4px; font-size: 22px; font-weight: 650; letter-spacing: -0.01em; line-height: 1.2; }
+.guide-pitch-text { margin-top: 8px; color: #c9d1c4; font-size: 15px; line-height: 1.5; }
+.guide-pitch-points { margin: 12px 0 0; padding: 0; list-style: none; display: grid; gap: 6px; font-size: 14px; font-weight: 600; }
+.guide-pitch-points li { display: flex; align-items: flex-start; gap: 8px; }
+.guide-pitch-points svg { flex: none; width: 16px; height: 16px; margin-top: 2px; color: #a6bd68; }
+.guide-pitch .store-qr { width: 220px; }
+.guide-pitch-next { padding: 14px 24px 16px; border-top: 1px solid rgba(255,255,255,.12); background: rgba(0,0,0,.14); font-size: 14px; }
+.guide-pitch-next strong { display: block; margin-bottom: 6px; color: #abc17a; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; }
+.guide-pitch-next ul { margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 6px 18px; }
+.article-body .guide-pitch-next a { color: white; text-decoration: underline; text-decoration-color: rgba(255,255,255,.35); text-underline-offset: 3px; }
+.article-body .guide-pitch-next a:hover { text-decoration-color: #a6bd68; }
 /* The download QR code: on a desktop, hovering the store button grows it upward into the code, its
    label kept along the bottom edge, as on getleft.app. Square like every button here. */
 .qr-morph { display: none; }
@@ -558,6 +574,9 @@ em { color: inherit; font: inherit; font-style: normal; }
   .article-end-cta { align-items: flex-start; flex-direction: column; }
   .article-end-cta .download-card, .article-end-cta .store-button, .article-end-cta .store-qr, .article-mid-cta .store-qr { width: 100%; }
   .article-mid-cta { align-items: stretch; flex-direction: column; }
+  .guide-pitch-main { align-items: stretch; flex-direction: column; gap: 18px; }
+  .guide-pitch .store-qr { width: 100%; }
+  .guide-pitch-next ul { flex-direction: column; }
   .related-section { padding: 70px 18px; }
   .support-shell { padding: 55px 18px 85px; }
   .contact-panel { grid-template-columns: 1fr; padding: 28px; }
@@ -625,7 +644,7 @@ em { color: inherit; font: inherit; font-style: normal; }
   .article-intro { color: #dce1d8; }
   .article-tips, .place-chips span { background: #252b22; }
   .editorial-opening blockquote { color: #eef1ea; }
-  .article-side-card, .article-end-cta, .article-mid-cta, .contact-panel { background: #0d130b; }
+  .article-side-card, .article-end-cta, .article-mid-cta, .guide-pitch, .contact-panel { background: #0d130b; }
   .related-section { background: #171a16; }
   .footer { background: #090d08; }
   .legal-lede { color: #d4d9cf; }

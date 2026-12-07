@@ -4,7 +4,7 @@ import { qrSvg } from "@/lib/qr";
 import { OPEN_ON_IPHONE_LABEL } from "@/lib/open-app";
 import { OpenAppLabel } from "@/components/open-app-label";
 
-type Placement = Extract<CtaPlacement, "card" | "listicle" | "place" | "hub" | "trip" | "shared">;
+type Placement = Extract<CtaPlacement, "card" | "listicle" | "pitch" | "place" | "hub" | "trip" | "shared">;
 /**
  * `openApp` (a page's app link, lib/open-app.ts) turns the store button into "Open in app" ("Open on
  * iPhone" on a desktop), and its QR code then encodes `qr`, the page's own URL, so a phone opens that page

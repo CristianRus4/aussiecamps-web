@@ -590,3 +590,103 @@ export const introCtaStrings = {
   "campfires-camping-australia": "Before you light one, the <a>AussieCamps app</a> shows each campground's conditions, current alerts and weather, so you can check the site and the day together.",
 } satisfies Record<string, string>;
 export type IntroCtaSlug = keyof typeof introCtaStrings;
+
+/**
+ * The `pitchUi` and `guidePitch` namespaces: the app box inside the first section of the guides that
+ * bring search clicks but few App Store clicks (cigarette, drink, fuel and other cost and rules
+ * guides). Each guide's box sells the app from that guide's own topic: a title, one or two sentences
+ * and three short points, then links to the guides and place pages that do lead to installs
+ * (lib/guide-pitch.ts picks the links; their labels are the target guides' own titles). It replaces the
+ * generic box in that spot (placement `pitch`, `ct=w_pitch_<locale>`). Like `introCta` it is optional
+ * per locale and never gates a guide: a translated guide whose box is not translated yet keeps the
+ * generic box. Keep `points` at exactly three, and never promise free booking of paid stays.
+ */
+export const pitchUiStrings = {
+  eyebrow: "AussieCamps for iPhone",
+  readNext: "Read next",
+  places: "Browse campgrounds and rest areas by state",
+};
+export type GuidePitchCopy = { title: string; text: string; points: readonly [string, string, string] };
+export const guidePitchStrings = {
+  "cigarette-prices-australia": {
+    title: "Save on the nights instead",
+    text: "At $40 to $60 a pack, smokes eat into a travel budget fast. AussieCamps maps free campgrounds and rest areas across Australia, and filters every place by cost.",
+    points: ["Filter places by Free or Paid", "Free camps and rest areas on one map", "No account and no ads"],
+  },
+  "smoking-vaping-rules-australia": {
+    title: "Check the camp before you light up",
+    text: "Fire rules change from park to park. AussieCamps shows each campground's facilities and rules as the park agency publishes them, with a filter for sites that allow campfires.",
+    points: ["Filter by campfires, toilets and water", "Rules and fees from the park agency", "Place details work with no signal"],
+  },
+  "where-to-buy-cigarettes-vapes-australia": {
+    title: "Plan the restock before the remote stretch",
+    text: "Out bush, the roadhouse is often the only shop. Build the trip in AussieCamps to see the distance and drive time of every leg, so you know the last big town before a remote run.",
+    points: ["Distance and drive time for every leg", "Notes and a to-do list on each stop", "Campgrounds and rest areas on one map"],
+  },
+  "alcohol-coffee-drink-prices-australia": {
+    title: "Cheap drinks at camp, and a cheap camp too",
+    text: "Drinks taken back to camp are the best value, and the camp itself can cost little or nothing. AussieCamps maps free and paid campgrounds across Australia, with fees and facilities on every place.",
+    points: ["Filter places by Free or Paid", "Filters for toilets, showers and water", "No account and no ads"],
+  },
+  "australia-grocery-prices-2026": {
+    title: "Self-cater from a camp with water and power",
+    text: "Cooking your own food works best when the camp has what you need. AussieCamps filters campgrounds by drinking water, toilets, showers and power, and by cost, so a free site with water is one search.",
+    points: ["Filters for water, power and showers", "Free or Paid on every place", "A to-do list for the next shop"],
+  },
+  "petrol-diesel-prices-australia-2026": {
+    title: "Know every leg before you fill up",
+    text: "With fuel this dear, every detour costs money. AussieCamps adds up the driving distance and time between your stops, so you can see the long legs and plan where to fill.",
+    points: ["Distance and drive time for every leg", "Rest areas and campgrounds along the route", "Save refuel towns as stops"],
+  },
+  "national-park-passes-australia-2026-27": {
+    title: "Count your park nights before you buy a pass",
+    text: "AussieCamps lists national park campgrounds with the fees and rules the park agency publishes. Save the parks to a trip to count the days before you pay for a pass, or filter for free sites.",
+    points: ["Park campgrounds with fees and rules", "Filters for Free, dogs allowed and 4WD", "Dates on every stop of your trip"],
+  },
+  "australia-biosecurity-camping-gear": {
+    title: "Through the airport? Find the first camp",
+    text: "AussieCamps lists campgrounds, rest areas and drinking water around each arrival city, plus holiday parks and motels you can book in the app for a first night with a shower.",
+    points: ["Campgrounds near each arrival city", "Book a first night in the app", "No account to set up"],
+  },
+  "drink-driving-limits-australia-visitors": {
+    title: "Sleep near the pub, drive tomorrow",
+    text: "The easiest way to keep drinking and driving apart is to stay where you eat. AussieCamps finds campgrounds and holiday parks close to towns, wineries and pubs, and shows how long tomorrow's leg takes.",
+    points: ["Campgrounds and holiday parks near towns", "Holiday parks and motels you can book in the app", "Drive time for tomorrow's leg"],
+  },
+  "australia-travel-cost-2026": {
+    title: "Price every night before you go",
+    text: "Where you sleep is one of the biggest costs of a trip. AussieCamps shows the reported fees of campgrounds, caravan parks and free camps across Australia, and plans the route stop by stop.",
+    points: ["Reported fees before you arrive", "Filter places by Free or Paid", "Plan the trip stop by stop"],
+  },
+  "mosquitoes-march-flies-camping-australia": {
+    title: "Pick a breezier camp",
+    text: "AussieCamps shows a 7-day forecast on every place page, so you can see a still, humid night coming, and filters for water, toilets and showers find a camp where you can close up early.",
+    points: ["A 7-day forecast on each place", "Filters for water, toilets and showers", "Place details work with no signal"],
+  },
+  "school-holidays-australia-2027": {
+    title: "Booked out? Find the next camp",
+    text: "When your first choice is full for the holidays, AussieCamps shows campgrounds, rest areas and holiday parks on one map, so the next valley or town is a quick look away.",
+    points: ["Campgrounds and holiday parks on one map", "Save the alternatives to your trip", "Holiday parks you can book in the app"],
+  },
+  "is-camping-in-australia-dangerous": {
+    title: "Shorter days, known stops",
+    text: "Most risks shrink when you know where the next stop is. AussieCamps puts campgrounds, rest areas and drinking water on one map, with the drive time of each leg and the forecast for each stop.",
+    points: ["Rest areas and water on one map", "Drive time for every leg", "A forecast for each stop on your dates"],
+  },
+  "hit-a-kangaroo-what-to-do-australia": {
+    title: "Reach camp before dusk",
+    text: "Kangaroos are most active at dawn and dusk. Build the day in AussieCamps as ordered stops to see the distance and drive time of every leg, with rest areas and campgrounds to stop at before dark.",
+    points: ["Drive time for every leg", "Rest areas and campgrounds along the way", "No account and no ads"],
+  },
+  "toll-roads-australia-hire-car-campervan": {
+    title: "Sleep outside the city",
+    text: "AussieCamps shows campgrounds, holiday parks and rest areas around Sydney, Melbourne and Brisbane, so you can stay out of town and plan the one day you cross it.",
+    points: ["Camps around Sydney, Melbourne and Brisbane", "Distance and drive time for every leg", "Holiday parks you can book in the app"],
+  },
+  "eating-out-australia-prices-2026": {
+    title: "Cook at camp and spend less on the camp too",
+    text: "Cooking your own meals saves the most, and a cheaper camp saves more. AussieCamps filters campgrounds by cost and facilities, so a free site with drinking water and toilets is one search.",
+    points: ["Filter places by Free or Paid", "Filters for water, toilets and showers", "Reported fees before you arrive"],
+  },
+} satisfies Record<string, GuidePitchCopy>;
+export type GuidePitchSlug = keyof typeof guidePitchStrings;

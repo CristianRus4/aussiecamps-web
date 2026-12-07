@@ -6,11 +6,13 @@ import { Footer } from "@/components/footer";
 import { GuideEndCta, GuideMidCta, GuideSideCard, midAfter } from "@/components/guide-cta";
 import { IntroCta } from "@/components/intro-cta";
 import { guideIntroCta } from "@/lib/intro-cta";
+import { GuidePitchBox } from "@/components/guide-pitch";
+import { guidePitch, pitchLinkSlugs, PITCH_PLACES_PATH } from "@/lib/guide-pitch";
 import { uiStrings } from "@/lib/source-strings";
 import { ArticleCard } from "@/components/article-card";
 import { CoverImage, GuideFigure } from "@/components/site-image";
 import { SectionTable } from "@/components/article-table";
-import { SITE_URL, sitePath, type Article } from "@/lib/site";
+import { SITE_URL, articles, sitePath, type Article } from "@/lib/site";
 import { relatedGuides } from "@/lib/related";
 import { guidePlaces } from "@/lib/place-guides";
 import { placeStatePath } from "@/lib/places";
@@ -30,6 +32,8 @@ export function GuideArticle({ item }: { item: Article }) {
   const dates = articleDates(item.slug);
   const placement = item.listicle ? "listicle" : "card";
   const introCta = guideIntroCta(item.slug, "en", true);
+  const pitch = guidePitch(item.slug, "en", true);
+  const pitchLinks = pitchLinkSlugs(item.slug).map((slug) => ({ href: sitePath(`/guides/${slug}`), label: articles.find((article) => article.slug === slug)!.title }));
 
   return <>
     <Header />
@@ -72,7 +76,7 @@ export function GuideArticle({ item }: { item: Article }) {
               {/* The only HTML here is the anchor linkProse inserted; the prose itself is escaped. */}
               {linkProse(part.body, item.slug).map((paragraph, position) => <Fragment key={part.body[position]}>
                 <p dangerouslySetInnerHTML={{ __html: paragraph }} />
-                {index === 0 && position === midAfter(part.body.length) && <GuideMidCta locale="en" placement={placement} label={uiStrings.download} eyebrow={uiStrings.heroKicker} title={uiStrings.processTitle} />}
+                {index === 0 && position === midAfter(part.body.length) && (pitch ? <GuidePitchBox pitch={pitch} locale="en" label={uiStrings.download} links={pitchLinks} places={sitePath(PITCH_PLACES_PATH)} /> : <GuideMidCta locale="en" placement={placement} label={uiStrings.download} eyebrow={uiStrings.heroKicker} title={uiStrings.processTitle} />)}
               </Fragment>)}
               {part.figure && <GuideFigure src={part.figure.src} alt={part.figure.alt} />}
               {part.table && <SectionTable table={part.table} />}
@@ -100,7 +104,7 @@ export function GuideArticle({ item }: { item: Article }) {
             <GuideEndCta locale="en" placement={placement} label={uiStrings.download} eyebrow={uiStrings.takeRoad} title={uiStrings.savePlanTitle} text={uiStrings.savePlanText} />
           </div>
           <aside>
-            <GuideSideCard locale="en" placement={placement} label={uiStrings.download} eyebrow={uiStrings.downloadEyebrow} title={uiStrings.downloadTitle} />
+            <GuideSideCard locale="en" placement={placement} label={uiStrings.download} eyebrow={uiStrings.downloadEyebrow} title={pitch?.copy.title ?? uiStrings.downloadTitle} />
             <nav className="on-this-page" aria-label="Page contents"><strong>On this page</strong>{item.sections.map((part) => <span key={part.heading}>{part.heading}</span>)}</nav>
           </aside>
         </div>

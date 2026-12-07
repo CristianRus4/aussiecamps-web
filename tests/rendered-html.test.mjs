@@ -11,6 +11,8 @@ import { allArticles, articles, categories, isScheduled } from "../lib/site.ts";
 import { liveLocales, localeCodes, localeEntry } from "../lib/locales.ts";
 import { introCtaStrings } from "../lib/source-strings.ts";
 import { guideIntroCta, splitIntroCta } from "../lib/intro-cta.ts";
+import { guidePitch, pitchLinkSlugs } from "../lib/guide-pitch.ts";
+import { guidePitchStrings } from "../lib/source-strings.ts";
 import { retiredHubRedirects } from "../lib/hubs/retired.ts";
 
 /** Live locales, from lib/locales.json: the only list of languages anywhere in the code. */
@@ -306,6 +308,32 @@ test("the top guides end their first paragraph with the app sentence and its int
   assert.equal(english, Object.keys(introCtaStrings).length, "every English guide with a sentence shows it");
 });
 
+test("the low-install guides carry their own app box, in their own language, with links to the pages that convert", async () => {
+  const unescapeText = (value) => value.replace(/&#x27;|&#39;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+  let english = 0;
+  let translated = 0;
+  for (const { name, html, route, locale } of await exportedPages()) {
+    const slug = route.match(/^\/(?:[a-z0-9-]+\/)?guides\/([^/]+)\/$/)?.[1];
+    if (!slug || !(slug in guidePitchStrings)) continue;
+    const boxes = html.match(/<div class="guide-pitch">/g) ?? [];
+    const expected = guidePitch(slug, locale, locale !== "en" && isArticleTranslated(locale, slug));
+    if (!expected) { assert.equal(boxes.length, 0, `${name} shows an app box with no copy for its language`); continue; }
+    assert.equal(boxes.length, 1, `${name} has ${boxes.length} app boxes`);
+    assert.doesNotMatch(html, /<div class="article-mid-cta">/, `${name} shows the generic box as well as its own`);
+    const box = html.slice(html.indexOf('<div class="guide-pitch">'));
+    assert.ok(unescapeText(box).includes(expected.copy.title), `${name} app box title`);
+    assert.equal((box.match(/data-cta="pitch"/g) ?? []).length, 1, `${name} app box store button`);
+    const next = box.match(/<nav class="guide-pitch-next"[\s\S]*?<\/nav>/)?.[0] ?? "";
+    const hrefs = [...next.matchAll(/href="([^"]+)"/g)].map((match) => match[1]);
+    assert.equal(hrefs.length, pitchLinkSlugs(slug).length + 1, `${name} app box links`);
+    for (const target of pitchLinkSlugs(slug)) assert.ok(hrefs.some((href) => href.endsWith(`/guides/${target}/`)), `${name} app box links ${target}`);
+    assert.ok(hrefs.some((href) => href.endsWith("/places/")), `${name} app box links the place directory`);
+    if (locale === "en") english += 1; else translated += 1;
+  }
+  assert.equal(english, Object.keys(guidePitchStrings).length, "every English guide with a box shows it");
+  assert.ok(translated > 0, "no translated guide shows its app box");
+});
+
 test("the app schema keeps a clean install URL", async () => {
   for (const { name, html } of await exportedPages()) {
     for (const [, json] of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
@@ -328,7 +356,7 @@ test("each page has one Smart App Banner with its own campaign, and a place page
   }
 });
 
-test("every guide, in every language, has the side box and the dark end box with the QR code on hover, and one standard box inside the text", async () => {
+test("every guide, in every language, has the side box and the dark end box with the QR code on hover, and one box inside the text (its own app box or the standard one)", async () => {
   let guides = 0;
   for (const { name, html } of await exportedPages()) {
     if (!/data-page-kind="guide"/.test(html)) continue;
@@ -338,7 +366,7 @@ test("every guide, in every language, has the side box and the dark end box with
     assert.equal((html.match(/<path id="guide-qr"/g) ?? []).length, 1, `${name} draws the QR code once`);
     assert.match(html, /<use href="#guide-qr"/, `${name} end box reuses the QR code`);
     assert.doesNotMatch(html, /class="answer-cta"/, `${name} has no white download box inside the text`);
-    assert.equal((html.match(/class="article-mid-cta"/g) ?? []).length, 1, `${name} has one download box inside the text`);
+    assert.equal((html.match(/class="(?:article-mid-cta|guide-pitch)"/g) ?? []).length, 1, `${name} has one download box inside the text`);
   }
   assert.ok(guides > 1000, `expected guides in every language, found ${guides}`);
 });
