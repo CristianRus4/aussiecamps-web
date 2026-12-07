@@ -53,3 +53,8 @@ function decrypt(plainPath, encryptedPath, label) {
 
 decrypt(plainPath, encryptedPath, "Place data");
 decrypt(resolve(repo, "lib/data/place-stubs.json"), resolve(repo, "lib/data/place-stubs.json.enc"), "Small place pages");
+
+// lib/place-points.ts imports lib/data/place-points.json, which scripts/build-place-directory.ts writes from
+// the plain data. Until it runs (or with no data at all) an empty file keeps the import valid.
+const pointsPath = resolve(repo, "lib/data/place-points.json");
+if (!existsSync(pointsPath)) writeFileSync(pointsPath, `${JSON.stringify({ dumpPoints: [], water: [] })}\n`);

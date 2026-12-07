@@ -10,6 +10,7 @@ import { uiStrings } from "@/lib/source-strings";
 import { mapLabel, feeLabel, isCampingType, nearbyPlaces, parkHubPath, photoUrl, placePath, placesPath, placeStatePath, stateHubPath, typeLabel, type Place } from "@/lib/places";
 import { placeQuestions, placeSummary } from "@/lib/places-copy";
 import { placeGuides, rulesGuideFor } from "@/lib/place-guides";
+import { isDumpPoint, kmText, nearbyDumpPoints } from "@/lib/place-points";
 import { LinkList } from "@/components/places/listing";
 import { appStoreUrl } from "@/lib/app-store";
 import { appLink, openAppScript } from "@/lib/open-app";
@@ -49,6 +50,7 @@ export function PlacePage({ place }: { place: Place }) {
   const url = `${SITE_URL}${placePath(place)}`;
   const openApp = appLink(placePath(place));
   const nearby = nearbyPlaces(place);
+  const dumpPoints = nearbyDumpPoints(place);
   const parkHub = parkHubPath(place);
   const stateHub = stateHubPath({ slug: place.stateSlug });
   const fee = feeLabel(place.fee);
@@ -136,6 +138,7 @@ export function PlacePage({ place }: { place: Place }) {
                   <span><strong>{other.name}</strong><small>{typeLabel(other).one} · {km < 1 ? "under 1" : Math.round(km)} km</small></span>
                 </Link></li>)}</ul>
               </section>}
+              {dumpPoints.length > 0 && <LinkList title={isDumpPoint(place) ? "Other dump points nearby" : "Dump points nearby"} links={dumpPoints.map((point) => ({ href: point.href!, label: `${point.name}${point.locality && !point.name.includes(point.locality) ? `, ${point.locality}` : ""} · ${kmText(point.km)}` }))} />}
               <LinkList title={`Guides for ${place.stateName}`} links={guides.map((guide) => ({ href: sitePath(`/guides/${guide.slug}`), label: guide.title }))} />
               {questions.length > 0 && <section className="pl-faq">
                 <h2>Questions about {place.name}</h2>

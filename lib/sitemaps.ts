@@ -1,6 +1,6 @@
 import { SITE_URL } from "@/lib/site";
 import { exportRoutes } from "@/lib/routes";
-import { sitemapNames } from "@/lib/routes/crawlers";
+import { PLACES_SITEMAP, sitemapNames } from "@/lib/routes/crawlers";
 import { workerSitemapRoutes } from "@/lib/routes/places";
 import { localeEntry } from "@/lib/locales";
 
@@ -11,14 +11,19 @@ import { localeEntry } from "@/lib/locales";
  * (an unfinished translation, a thin hub) is never submitted. A guide's lastmod is the day its own
  * text last changed, and for a translation the day the translation last changed, both from git
  * history (scripts/build-article-dates.mjs). Search Console can then report coverage per language.
- * The English file also lists the Worker's indexable pages (lib/place-directory.ts), which are not routes.
+ * The English place directory (the place pages, the state pages and the Worker's indexable pages of
+ * lib/place-directory.ts, which are not routes) has its own file, places.xml.
  */
 const xml = (body: string) => new Response(`<?xml version="1.0" encoding="UTF-8"?>\n${body}\n`, { headers: { "content-type": "application/xml; charset=utf-8", "cache-control": "public, max-age=3600" } });
 
 const segmentOf = (locale: string) => (locale === "en" ? "en" : localeEntry(locale as Parameters<typeof localeEntry>[0]).segment);
 
+const isPlaceDirectory = (route: { kind: string; locale: string }) => route.locale === "en" && (route.kind === "place" || route.kind === "places");
+
 function entries(name: string) {
-  return [...exportRoutes(), ...(name === "en" ? workerSitemapRoutes() : [])].filter((route) => route.indexable && route.kind !== "crawler" && segmentOf(route.locale) === name);
+  const indexable = (route: ReturnType<typeof exportRoutes>[number]) => route.indexable && route.kind !== "crawler";
+  if (name === PLACES_SITEMAP) return [...exportRoutes(), ...workerSitemapRoutes()].filter((route) => indexable(route) && isPlaceDirectory(route));
+  return exportRoutes().filter((route) => indexable(route) && !isPlaceDirectory(route) && segmentOf(route.locale) === name);
 }
 
 export function sitemapIndex(): Response {

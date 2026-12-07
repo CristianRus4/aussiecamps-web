@@ -99,9 +99,9 @@ const byPhotos = (list: Place[]) => [...list].sort((a, b) => b.photoCount - a.ph
  * Five places for a guide clearly about one state, best-photographed first: those it names or that lie
  * within 30 km of them, then within 100 km, then the nearest others (or the state's best-photographed
  * when it is about the whole state and names none). A guide about more than one
- * state, or all of Australia, gets none.
+ * state, or all of Australia, gets none. `edition` picks which five (see below).
  */
-export function guidePlaces(article: Article): { state: PlaceState; places: Place[] } | undefined {
+export function guidePlaces(article: Article, edition = 0): { state: PlaceState; places: Place[] } | undefined {
   const states = guideStates(article);
   if (states.length !== 1) return undefined;
   const state = placeStates.find((candidate) => candidate.code === states[0]);
@@ -115,5 +115,9 @@ export function guidePlaces(article: Article): { state: PlaceState; places: Plac
   // Two pages can share a name (one place listed twice by its sources); a row shows each name once.
   const names = new Set<string>();
   const picks = [...within(30), ...within(100), ...rest].filter((place) => !names.has(place.name) && names.add(place.name));
-  return { state, places: picks.slice(0, 5) };
+  // Each translated edition shows the next five of the nearest thirty, so the guide's languages between
+  // them point at many of the nearby place pages instead of all at the same five. English is edition 0.
+  const pool = picks.slice(0, 30);
+  const start = pool.length > 5 ? (edition * 5) % pool.length : 0;
+  return { state, places: [...pool.slice(start), ...pool.slice(0, start)].slice(0, 5) };
 }

@@ -1,4 +1,5 @@
-import { feeLabel, nearbyPlaces, typeLabel, type Place } from "@/lib/places";
+import { feeLabel, isCampingType, nearbyPlaces, typeLabel, type Place } from "@/lib/places";
+import { isDumpPoint, kmText, nearbyDumpPoints, nearestWater, type NearbyPoint } from "@/lib/place-points";
 
 /**
  * The words a place page writes from the app's facts: the summary under the photos, the questions and
@@ -8,6 +9,11 @@ import { feeLabel, nearbyPlaces, typeLabel, type Place } from "@/lib/places";
 const lower = (value: string) => value.charAt(0).toLowerCase() + value.slice(1);
 const list = (items: string[]) => items.length <= 1 ? items.join("") : `${items.slice(0, -1).join(", ")} and ${items.at(-1)}`;
 const article = (word: string) => (/^[aeiou]/i.test(word) ? "an" : "a");
+/** The type in running text: "campground", "dump point" (the app's own names are title case: "Dump Point"). */
+const typeWord = (place: Place) => isCampingType(place.type) ? lower(typeLabel(place).one) : typeLabel(place).one.toLowerCase();
+/** The facilities that say more than the type: a dump point's "Dump Point" is not one. */
+export const facilitiesOf = (place: Place) => place.amenities.filter((amenity) => amenity.toLowerCase() !== typeLabel(place).one.toLowerCase());
+const pointPhrase = (point: NearbyPoint) => `${point.name}${point.locality && !point.name.includes(point.locality) ? ` in ${point.locality}` : ""} (${kmText(point.km)})`;
 
 const roads = { sealed: "a sealed road", unsealed: "an unsealed road", mixed: "sealed and unsealed roads" } as const;
 const vehicles = { "2wd": "2WD vehicles", "4wd": "4WD vehicles", "high-clearance-4wd": "high-clearance 4WDs", "walk-in": "walkers only" } as const;
@@ -20,16 +26,26 @@ export function wherePhrase(place: Place) {
 }
 
 export function placeSummary(place: Place): string[] {
-  const type = lower(typeLabel(place).one);
+  const type = typeWord(place);
   const sentences = [`${place.name} is ${article(type)} ${type} in ${wherePhrase(place)}.`];
   if (place.stars) sentences.push(`It is rated ${place.stars} stars.`);
-  if (place.amenities.length) sentences.push(`Its facilities include ${list(place.amenities.slice(0, 3).map(lower))}${place.amenityCount > 3 ? `, ${place.amenityCount} in all` : ""}.`);
+  const facilities = facilitiesOf(place);
+  const counted = place.amenityCount - (place.amenities.length - facilities.length);
+  if (facilities.length) sentences.push(`Its facilities include ${list(facilities.slice(0, 3).map(lower))}${counted > 3 ? `, ${counted} in all` : ""}.`);
   if (place.activities.length) sentences.push(`Things to do here include ${list(place.activities.slice(0, 3).map(lower))}.`);
   if (place.road || place.vehicle) sentences.push(`${place.road ? `It is reached by ${roads[place.road]}` : "Access suits"}${place.vehicle ? `${place.road ? " suited to " : " "}${vehicles[place.vehicle]}` : ""}${place.weather ? ` ${weathers[place.weather]}` : ""}.`);
   if (place.maxVehicleLength) sentences.push(`Vehicles up to ${place.maxVehicleLength} m long fit.`);
   if (place.pets === 1) sentences.push("Dogs are allowed.");
   if (place.pets === 0) sentences.push("Dogs are not allowed.");
   if (place.bookingRequired) sentences.push("Sites must be booked ahead.");
+  if (isDumpPoint(place)) {
+    // A dump point's own page says where the next ones are and where to refill with water: what someone
+    // emptying a cassette or a tank wants to know next.
+    const next = nearbyDumpPoints(place, 2);
+    if (next.length) sentences.push(`The ${next.length === 1 ? "next dump point" : "next dump points"} in AussieCamps ${next.length === 1 ? "is" : "are"} ${list(next.map(pointPhrase))}.`);
+    const water = nearestWater(place);
+    if (water) sentences.push(`The nearest water filling point is ${pointPhrase(water)}.`);
+  }
   const nearest = nearbyPlaces(place, 1)[0];
   if (nearest) sentences.push(`The nearest other place in AussieCamps is ${nearest.place.name}, ${nearest.km < 1 ? "under 1" : Math.round(nearest.km)} km away.`);
   return sentences;
@@ -51,7 +67,16 @@ export function placeQuestions(place: Place): PlaceQuestion[] {
       : place.vehicle === "walk-in" ? `No. ${place.name} is walk-in only.` : `No. You need ${place.vehicle === "high-clearance-4wd" ? "a high-clearance 4WD" : "a 4WD"} to reach ${place.name}.`;
     questions.push({ question: `Can you get to ${place.name} in a 2WD?`, answer });
   }
-  if (place.amenities.length) questions.push({ question: `What facilities does ${place.name} have?`, answer: `${list(place.amenities.slice(0, 5))}${place.amenityCount > 5 ? `, and ${place.amenityCount - 5} more listed in AussieCamps` : ""}.` });
+  const facilities = facilitiesOf(place);
+  const counted = place.amenityCount - (place.amenities.length - facilities.length);
+  if (facilities.length) questions.push({ question: `What facilities does ${place.name} have?`, answer: `${list(facilities.slice(0, 5))}${counted > 5 ? `, and ${counted - 5} more listed in AussieCamps` : ""}.` });
+  if (isDumpPoint(place)) {
+    const water = nearestWater(place);
+    if (water) questions.push({ question: `Where can I fill up with water near ${place.name}?`, answer: `The nearest water filling point in AussieCamps is ${pointPhrase(water)}. Check that the tap is drinking water before you fill your tank.` });
+  } else {
+    const dump = nearbyDumpPoints(place, 1)[0];
+    if (dump && isCampingType(place.type)) questions.push({ question: `Where is the nearest dump point to ${place.name}?`, answer: `The nearest dump point in AussieCamps is ${pointPhrase(dump)}.` });
+  }
   return questions;
 }
 

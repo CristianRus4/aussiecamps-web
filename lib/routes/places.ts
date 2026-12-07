@@ -1,4 +1,13 @@
 import type { ExportRoute } from "@/lib/routes";
+
+/**
+ * The last day the place page template changed what every place page says (7 Dec 2026: the nearby dump
+ * points, and the next dump points and nearest water on a dump point page). A page's lastmod is this or its
+ * data's export day, whichever is later, so search engines see that the pages changed. Move it only when
+ * the words or links of every place page change, never for styling.
+ */
+const PLACE_TEMPLATE_CHANGED = "2026-12-07";
+const latest = (date: string | null | undefined) => (date && date > PLACE_TEMPLATE_CHANGED ? date : PLACE_TEMPLATE_CHANGED);
 import { directoryAsOf, directoryStates, indexedWorkerPaths, listingPaths, placePath, places, placesAsOf, placesPath, placeStatePath, placeStates } from "@/lib/places";
 
 /**
@@ -9,7 +18,7 @@ import { directoryAsOf, directoryStates, indexedWorkerPaths, listingPaths, place
  */
 export function placeRoutes(): ExportRoute[] {
   if (places.length === 0) return [];
-  const lastmod = placesAsOf ?? undefined;
+  const lastmod = latest(placesAsOf);
   return [
     { path: placesPath(), locale: "en", kind: "places", indexable: true, pageKey: "places", lastmod },
     ...directoryStates.map((state) => ({ path: placeStatePath(state), locale: "en" as const, kind: "places" as const, indexable: placeStates.includes(state), pageKey: `places:${state.slug}`, lastmod })),
@@ -23,5 +32,5 @@ export function placeRoutes(): ExportRoute[] {
  */
 export function workerSitemapRoutes(): ExportRoute[] {
   if (places.length === 0) return [];
-  return indexedWorkerPaths.map((path) => ({ path, locale: "en" as const, kind: listingPaths.includes(path) ? "places" as const : "place" as const, indexable: true, pageKey: `worker:${path}`, lastmod: directoryAsOf ?? undefined }));
+  return indexedWorkerPaths.map((path) => ({ path, locale: "en" as const, kind: listingPaths.includes(path) ? "places" as const : "place" as const, indexable: true, pageKey: `worker:${path}`, lastmod: latest(directoryAsOf) }));
 }

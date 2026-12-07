@@ -45,4 +45,18 @@ if (extra.places.length === 0) {
   const text = `${JSON.stringify(data, null, 1)}\n`;
   if (!existsSync(out) || readFileSync(out, "utf8") !== text) writeFileSync(out, text);
   console.log(`place directory: ${data.states.reduce((sum, state) => sum + state.listings.length, 0)} listings in ${data.states.length} states, ${data.indexed.length} indexable Worker pages.`);
+
+  // lib/data/place-points.json (lib/place-points.ts): the indexable dump points and the open water filling
+  // points, with what a place page needs to name and link the nearest ones. Built from the plain data, so it
+  // is not committed either (.gitignore).
+  const located = (place: Row) => Number.isFinite(place.lat) && Number.isFinite(place.lng);
+  const round = (value: number) => Math.round(value * 10000) / 10000;
+  const points = {
+    dumpPoints: indexedPlaces.filter((place) => place.type === "public_dump_point" && located(place))
+      .map((place) => [`/places/${place.stateSlug}/${place.slug}/`, place.name, place.locality, round(place.lat), round(place.lng)]),
+    water: extra.places.filter((place) => place.type === "water_facility" && isListed(place) && !place.closed && located(place))
+      .map((place) => [place.name, place.locality, round(place.lat), round(place.lng)]),
+  };
+  writeFileSync(resolve(repo, "lib/data/place-points.json"), `${JSON.stringify(points)}\n`);
+  console.log(`place points: ${points.dumpPoints.length} indexable dump points, ${points.water.length} water filling points.`);
 }

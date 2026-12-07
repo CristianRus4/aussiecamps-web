@@ -164,7 +164,7 @@ the translated hubs too, as the footer does).
 - **Search engines:** only dump points are on. A dump point listing is indexable when it has at least one
   indexable place; a dump point page is indexable when it has a name, a locality, coordinates, at least one
   facility other than "Dump Point" or a fee, and is not closed (`hasEnoughFacts`): 1,352 of 1,393, and 7 state listings (the ACT's one dump point falls short). Those 1,359
-  pages are in the English sitemap (lib/sitemaps.ts) and get the place's structured data; they are not sent to
+  pages are in the place directory's sitemap, /sitemaps/places.xml (lib/sitemaps.ts), and get the place's structured data; they are not sent to
   IndexNow. Everything else stays noindex and out of the sitemaps.
 - **Build:** `npm run prebuild` runs scripts/build-place-directory.ts, which writes the committed
   lib/data/place-directory.json (each state's listings and the indexable Worker paths: public URLs only) and
