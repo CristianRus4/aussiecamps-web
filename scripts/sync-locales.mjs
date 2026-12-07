@@ -24,7 +24,7 @@ const root = resolve(import.meta.dirname, "..");
 const check = process.argv.includes("--check");
 const registry = JSON.parse(readFileSync(resolve(root, "lib/locales.json"), "utf8"));
 
-const fields = ["code", "segment", "label", "htmlLang", "hreflang", "og", "intl", "engine", "script", "status", "reviews"];
+const fields = ["code", "segment", "label", "htmlLang", "hreflang", "og", "intl", "engine", "script", "status", "reviews", "sitemap"];
 const problems = [];
 const seen = new Set();
 for (const entry of registry) {
@@ -37,6 +37,7 @@ for (const entry of registry) {
   if (!["latin", "cjk"].includes(entry.script)) problems.push(`${entry.code}: script must be latin or cjk`);
   if (!["live", "draft"].includes(entry.status)) problems.push(`${entry.code}: status must be live or draft`);
   if (typeof entry.reviews !== "boolean") problems.push(`${entry.code}: reviews must be true or false`);
+  if (typeof entry.sitemap !== "boolean") problems.push(`${entry.code}: sitemap must be true or false`);
   if (!/^[a-z]{2}_[A-Z]{2}$/.test(entry.og)) problems.push(`${entry.code}: og must look like de_DE`);
   for (const key of [`code:${entry.code}`, `segment:${entry.segment}`]) {
     if (seen.has(key)) problems.push(`duplicate ${key}`);

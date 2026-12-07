@@ -34,7 +34,7 @@ Crawl stats (90 days): 37.7k requests, about 400 a day, 160 ms average response,
 4. **Translated guides show five place cards** for the guide's state, like the English guides. Each language shows a different five of the thirty nearest, so the 28 editions together link many place pages instead of the same five. The translated guides are what Google crawls most, so this is the fastest path from a crawled page to the place pages. Heading from the translated hub strings ("Camping in {state}"); the button links the translated state hub where it is indexable.
 5. **Sitemap:** the English place directory moved from /sitemaps/en.xml to its own /sitemaps/places.xml (same URLs). Submitted in Search Console so the Pages report can be filtered to place pages.
 
-6. **Eight languages left out of the sitemaps** (owner's go-ahead, 7 Dec): the eight with the fewest impressions. Their pages stay live, indexable and linked (language switcher, hreflang); they are just not submitted. The sitemaps go from 13,803 to about 11,000 URLs. `SITEMAP_OFF_LOCALES` in lib/routes/crawlers.ts.
+6. **Eight languages left out of the sitemaps** (owner's go-ahead, 7 Dec): the eight with the fewest impressions. Their pages stay live, indexable and linked (language switcher, hreflang); they are just not submitted. The sitemaps go from 13,803 to about 11,000 URLs. `"sitemap": false` in lib/locales.json (read by lib/routes/crawlers.ts).
 
 | Language | Clicks | Impressions | | Language | Clicks | Impressions |
 |---|---|---|---|---|---|---|

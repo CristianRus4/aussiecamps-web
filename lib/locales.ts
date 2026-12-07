@@ -13,6 +13,8 @@ import { localeCodes, type LocaleCode } from "./translations/index";
  *   is not a field: `textDirection` derives it from the language.
  * - `status`: `live` locales are built, exported, listed in the sitemap, hreflang and language
  *   switcher. `draft` locales are none of those; set LOCALES_PREVIEW=1 to render them in dev.
+ * - `sitemap`: whether a live locale's pages are listed in the sitemaps. `false` leaves them out to spend
+ *   Google's crawl elsewhere; the pages stay live, indexable and linked by hreflang (lib/routes/crawlers.ts).
  * - `reviews`: whether the home page shows the traveller testimonials. Testimonials are never
  *   translated into a new language, so a locale without them neither shows nor translates them.
  *
@@ -33,6 +35,7 @@ export type LocaleEntry = {
   script: LocaleScript;
   status: LocaleStatus;
   reviews: boolean;
+  sitemap: boolean;
 };
 
 export { localeCodes, type LocaleCode };

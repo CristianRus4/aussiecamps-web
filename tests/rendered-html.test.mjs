@@ -217,7 +217,7 @@ test("a published locale translates the whole interface", async () => {
     // A guide is indexable once its translation is complete and the locale is live (docs/TRANSLATIONS.md).
     const translatedGuide = isArticleTranslated(locale, "australia-grocery-prices-2026") && published;
     assert.match(guide, translatedGuide ? /name="robots" content="index, follow/ : /name="robots" content="noindex, follow"/, `${locale} guide robots must match its translation state`);
-    assert.equal(sitemap.includes(`/${locale}/guides/australia-grocery-prices-2026/`), translatedGuide, `${locale} guide sitemap presence must match its translation state`);
+    assert.equal(sitemap.includes(`/${locale}/guides/australia-grocery-prices-2026/`), translatedGuide && !SITEMAP_OFF_LOCALES.includes(locale), `${locale} guide sitemap presence must match its translation state`);
   }
 });
 
