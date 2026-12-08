@@ -314,7 +314,7 @@
         "example": [
           "Một chuyến lái 1.000 km bằng xe tiêu thụ 12 L/100 km với giá A$2,33 mỗi lít, là giá xăng trung bình của năm thành phố lớn nhất theo số liệu Australian Institute of Petroleum cho tuần kết thúc ngày 1 tháng 11 năm 2026.",
           "1.000 × 12 ÷ 100 = 120 lít. 120 × A$2,33 = A$279,60. A$279,60 ÷ 1.000 km = khoảng A$0,28 mỗi km.",
-          "Cùng chuyến đó bằng xe chạy diesel ở mức trung bình diesel của tuần đó là A$2,77 mỗi lít tốn 120 × A$2,77 = A$332,40."
+          "Cùng chuyến đó bằng xe chạy diesel ở mức trung bình diesel của tuần đó là A$2,77 mỗi lít tốn 120 × A$2,77 = A$332,40. Bạn cũng sắp đến New Zealand? KiwiCamping có <a data-sister=\"tools/fuel-cost-calculator\">máy tính chi phí nhiên liệu cho các con đường ở New Zealand</a>."
         ],
         "assumptions": [
           "Mức tiêu thụ là số liệu khi chở tải. Campervan, hành lý trên nóc hay caravan kéo phía sau tiêu thụ nhiều hơn con số trong tờ giới thiệu, nên hãy tự đo nếu có thể.",
@@ -347,8 +347,8 @@
         "ctaText": "AussieCamps lập bản đồ {restAreas} trạm dừng chân và {dumpPoints} điểm xả thải trên khắp nước Úc và biến các địa điểm đã lưu thành lộ trình nhiều điểm dừng kèm khoảng cách."
       },
       "drive-time-calculator": {
-        "metaTitle": "Tính thời gian lái xe tại Úc: thời gian di chuyển bằng ô tô",
-        "metaDescription": "Lái xe mất bao lâu? Tính thời gian di chuyển bằng ô tô từ quãng đường, loại đường và các điểm dừng, kèm thời gian và khoảng cách lái xe giữa các thành phố Úc.",
+        "metaTitle": "Thời gian và quãng đường lái xe ở Úc: bảng + máy tính",
+        "metaDescription": "Sydney đến Melbourne dài 865 km, khoảng 10 giờ 15 phút sau tay lái. Thời gian lái xe có nghỉ giữa 15 cặp thành phố của Úc, cùng máy tính cho mọi chuyến đi đường dài.",
         "title": "Công cụ tính thời gian lái xe cho road trip tại Úc",
         "intro": "Ứng dụng bản đồ báo thời gian di chuyển trên con đường thông thoáng. Công cụ này lên kế hoạch cho ngày bạn thực sự lái xe: tốc độ trung bình theo loại đường, cộng thời gian dừng để đổ xăng, ăn uống và nghỉ ngơi.",
         "answer": [
@@ -395,7 +395,7 @@
         "example": [
           "Một ngày 250 km trên đường ven biển quanh co với ba điểm dừng.",
           "250 ÷ 60 × 60 = 250 phút lái xe. Ba điểm dừng cộng thêm 3 × 20 = 60 phút.",
-          "Ngày đó mất 310 phút, tức 5 giờ 10 phút. Trên quốc lộ chính ở 70 km/h, cùng quãng đường và số điểm dừng mất 4 giờ 34 phút."
+          "Ngày đó mất 310 phút, tức 5 giờ 10 phút. Trên quốc lộ chính ở 70 km/h, cùng quãng đường và số điểm dừng mất 4 giờ 34 phút. Bạn cũng sắp đến New Zealand? KiwiCamping có <a data-sister=\"tools/drive-time-calculator\">máy tính thời gian lái xe cho New Zealand</a>."
         ],
         "assumptions": [
           "Mỗi điểm dừng được tính 20 phút: dừng đổ xăng, một bữa ăn, đi vệ sinh hoặc đổi tài xế.",
@@ -445,7 +445,7 @@
         "example": [
           "Hai người lớn ở năm đêm, so sánh A$20 mỗi người lớn mỗi đêm với A$50 mỗi chỗ mỗi đêm.",
           "Theo người lớn: 2 × 5 × A$20 = A$200. Theo chỗ: 5 × A$50 = A$250. Tính theo người lớn rẻ hơn A$50.",
-          "Số người hòa vốn là A$50 ÷ A$20 = 2,5 người lớn, nên với ba người lớn, tổng theo người lớn tăng lên A$300 và giá theo chỗ có lợi hơn."
+          "Số người hòa vốn là A$50 ÷ A$20 = 2,5 người lớn, nên với ba người lớn, tổng theo người lớn tăng lên A$300 và giá theo chỗ có lợi hơn. Bạn cũng sắp đến New Zealand? KiwiCamping có <a data-sister=\"tools/campsite-cost-calculator\">máy tính chi phí điểm cắm trại cho New Zealand</a>."
         ],
         "assumptions": [
           "Trẻ em và người được giảm giá thường bị tính mức khác. Chỉ nhập người lớn, hoặc điều chỉnh phí về mức trung bình.",
@@ -551,7 +551,7 @@
     "public-transport-costs-australia-2026": "Nếu bạn định đi xa khỏi thành phố, <a>ứng dụng AussieCamps</a> hiển thị khu cắm trại, công viên caravan và hostel cho dân du lịch bụi trên khắp nước Úc, kèm mức phí và giờ mở cửa của từng nơi.",
     "melbourne-to-adelaide-coastal-route": "Để biến tuyến đường này thành của riêng bạn, hãy lưu các khu cắm trại làm điểm dừng trong <a>ứng dụng AussieCamps</a>, ứng dụng sẽ sắp xếp theo thứ tự cùng quãng đường từng chặng và thời tiết ở mỗi điểm dừng.",
     "driving-in-australia-road-rules-visitors": "Để mỗi ngày lái xe đều ngắn trong lúc bạn làm quen, <a>ứng dụng AussieCamps</a> lập lịch trình theo từng điểm dừng với quãng đường của từng chặng và hiển thị các trạm dừng chân dọc đường.",
-    "best-camping-app-australia": "Để tự trải nghiệm, hãy <a>tải AussieCamps cho iPhone</a>, dùng bộ lọc để tìm khu cắm trại, công viên caravan, trạm dừng chân và điểm xả thải, rồi lập lịch trình theo từng điểm dừng.",
+    "best-camping-app-australia": "Để tự thử, hãy <a>tải AussieCamps cho iPhone</a>: tải miễn phí, không yêu cầu tài khoản và mở thẳng ra bản đồ khu cắm trại, trạm dừng chân và điểm xả thải.",
     "camping-rules-tasmania": "Trong <a>ứng dụng AussieCamps</a>, mỗi nơi đó đều hiển thị phí, điều kiện và cảnh báo hiện tại, và bộ lọc thu hẹp bản đồ xuống các điểm cắm trại miễn phí.",
     "overseas-driver-licence-australia-state-guide": "Khi bạn đã được phép lái xe, <a>ứng dụng AussieCamps</a> giúp lên kế hoạch cho chính chuyến đi đường dài, với khu cắm trại và trạm dừng chân trên cùng một bản đồ và quãng đường của từng chặng giữa các điểm dừng.",
     "camping-rules-western-australia": "Trong <a>ứng dụng AussieCamps</a>, mỗi nơi đều hiển thị phí, điều kiện và cảnh báo hiện tại, và các trạm dừng chân cũng có trên bản đồ cho những quãng đường dài giữa các thị trấn.",
@@ -559,7 +559,7 @@
     "australia-road-rules-state-differences": "Khi chuyến đi băng qua nhiều bang, <a>ứng dụng AussieCamps</a> giữ lộ trình theo đúng thứ tự từng điểm dừng, với quãng đường của từng chặng và ghi chú ở mỗi điểm dừng về những quy định thay đổi ở ranh giới bang kế tiếp.",
     "best-fuel-price-apps-australia": "Điều nó làm được là lập kế hoạch cho chuyến lái xe: <a>ứng dụng AussieCamps</a> hiển thị quãng đường của từng chặng giữa các điểm dừng, để bạn tính được nên đổ xăng ở đâu.",
     "wikicamps-alternatives": "Nếu bạn muốn thử ứng dụng của chúng tôi, <a>ứng dụng AussieCamps</a> kết hợp bản đồ khu cắm trại, trạm dừng chân và điểm xả thải với bộ lọc chi tiết và trình lập lịch trình theo từng điểm dừng.",
-    "best-road-trip-planner-apps-australia": "Trong <a>ứng dụng AussieCamps</a>, bạn lưu khu cắm trại làm điểm dừng, kéo để sắp xếp thứ tự và xem quãng đường, ngày và thời tiết của từng nơi.",
+    "best-road-trip-planner-apps-australia": "Trong <a>ứng dụng AussieCamps</a>, bạn lưu các khu cắm trại làm điểm dừng, kéo chúng vào đúng thứ tự và xem thời gian lái, ngày và thời tiết của từng điểm, không cần lập tài khoản.",
     "campfires-camping-australia": "Trước khi nhóm lửa, <a>ứng dụng AussieCamps</a> cho bạn xem điều kiện, cảnh báo hiện tại và thời tiết của từng khu cắm trại, để bạn kiểm tra cả địa điểm lẫn ngày hôm đó cùng lúc."
   },
   "pitchUi": {
@@ -5034,7 +5034,7 @@
           "body": [
             "Rừng bang là lựa chọn miễn phí đơn giản nhất ở <a data-guide=\"camping-rules-new-south-wales\">New South Wales</a> và Victoria, nơi cắm trại nhìn chung được phép tối đa lần lượt bốn tuần và 28 đêm liên tục. Rừng NSW không cho phép cắm trại trong khu dã ngoại, và ở Victoria bạn phải cắm trại cách đường nước ít nhất 20 mét.",
             "South Australia cho phép cắm trại trên đất Crown tối đa 21 ngày không cần chấp thuận, trong khi Western Australia yêu cầu bạn dùng <a data-guide=\"caravan-park-vs-holiday-park\">công viên caravan</a> có giấy phép, khu cắm trại hoặc trạm dừng chân có biển báo trừ khi bạn có chấp thuận.",
-            "Khi còn nghi ngờ, một khu cắm trại cơ bản hoặc showground tốn ít tiền và giải quyết dứt điểm câu hỏi. Hãy đến trước khi trời tối để có thể đọc biển báo và kiểm tra lối vào cho xe của bạn."
+            "Khi còn nghi ngờ, một khu cắm trại cơ bản hoặc showground tốn ít tiền và giải quyết dứt điểm câu hỏi. Hãy đến trước khi trời tối để có thể đọc biển báo và kiểm tra lối vào cho xe của bạn. Một ứng dụng cắm trại hiển thị quy định của từng trạm dừng chân và phí của từng khu cắm trại giúp bạn đỡ phải đọc biển báo trong bóng tối; bài so sánh <a data-guide=\"best-camping-app-australia\">ứng dụng cắm trại tốt nhất</a> của chúng tôi nói về những ứng dụng nào vẫn dùng được khi không có sóng."
           ],
           "tips": [
             "Rừng: miễn phí ở NSW và Victoria",
@@ -7566,20 +7566,20 @@
     },
     "best-camping-app-australia": {
       "title": "Ứng dụng cắm trại tốt nhất tại Úc 2027: so sánh 7 ứng dụng miễn phí và trả phí",
-      "description": "Các ứng dụng cắm trại tốt nhất tại Úc năm 2026, miễn phí và trả phí: AussieCamps, WikiCamps, CAMPS, CamperMate, Hipcamp, Full Range Camping và ExplorOz về giá, dùng ngoại tuyến và đánh giá.",
+      "description": "Các ứng dụng cắm trại tốt nhất tại Úc, miễn phí và trả phí, kiểm tra tháng 12 năm 2026: AussieCamps, WikiCamps, CAMPS, CamperMate, Hipcamp và nhiều hơn nữa về giá, quảng cáo, dùng ngoại tuyến và dữ liệu.",
       "region": "Úc",
       "imageAlt": "Ứng dụng cắm trại mở bên cạnh một con đường ở Úc",
-      "intro": "Bảy ứng dụng làm phần lớn công việc tìm nơi lưu trú trong các chuyến đi tại Úc năm 2026, và mỗi ứng dụng giỏi một mảng khác nhau. Chúng tôi làm ra AussieCamps, nên nó đứng đầu. Dưới đây là lý do, và khi nào một ứng dụng khác phù hợp với bạn hơn. Mọi mức giá và đánh giá bên dưới được kiểm tra trên App Store Úc ngày 20 tháng 10 năm 2026.",
+      "intro": "Bảy ứng dụng đảm đương phần lớn việc tìm chỗ nghỉ trong một chuyến đi ở Úc, và mỗi ứng dụng giỏi một việc khác nhau. Chúng tôi làm ra AussieCamps và đặt nó lên đầu: trên iPhone, đó là ứng dụng không cần tài khoản, không quảng cáo và dùng dữ liệu chính thức của công viên và cơ quan quản lý đường bộ. Dưới đây là lý do, và khi nào một ứng dụng khác hợp với bạn hơn. Mọi mức giá, điểm đánh giá và tính năng đều được kiểm tra trên App Store Úc và các trang web chính thức của nhà phát triển vào ngày 7 tháng 12 năm 2026.",
       "sections": [
         {
           "heading": "Kết luận ngắn gọn",
           "body": [
-            "Với người dùng iPhone muốn dữ liệu chính thức về khu cắm trại, trạm dừng chân và <a data-guide=\"dump-points-australia-guide\">điểm xả thải</a> đọc được khi không có sóng, cùng trình lập lịch trình giữ ngày tháng, quãng đường và dự báo thời tiết với nhau, AussieCamps là lựa chọn của chúng tôi. Với cơ sở dữ liệu do cộng đồng xây dựng gồm hơn 65.000 địa điểm (con số của nhà phát triển) kèm đánh giá gần đây của du khách, WikiCamps Australia là món được yêu thích lâu năm và chỉ mất một lần mua A$9,99. Với các địa điểm được một nhóm biên tập kiểm tra trực tiếp, CAMPS là chuyên gia.",
+            "Trên iPhone, hãy bắt đầu với AussieCamps: dữ liệu chính thức về khu cắm trại, trạm dừng chân và <a data-guide=\"dump-points-australia-guide\">điểm xả thải</a> vẫn đọc được khi không có sóng, một công cụ lập kế hoạch chuyến đi với quãng đường, thời gian lái và dự báo thời tiết cho từng điểm dừng, và không có tài khoản hay quảng cáo cản đường. Với cơ sở dữ liệu do cộng đồng xây dựng gồm hơn 60.000 địa điểm kèm đánh giá của du khách, WikiCamps Australia là lựa chọn yêu thích lâu năm với giá A$9,99 một lần, dù hiện giờ nó cần tài khoản và có quảng cáo. Với những địa điểm được một đội biên tập kiểm tra trực tiếp, CAMPS là chuyên gia.",
             "Người dùng Android nên bắt đầu với <a data-guide=\"wikicamps-alternatives\">WikiCamps</a> hoặc CAMPS, vì AussieCamps chỉ chạy trên iPhone. Nếu bạn muốn đặt một đêm ở nông trại hay vườn nho, Hipcamp là ứng dụng nên mở. Người lái xe địa hình đi ra ngoài đường nhựa nên thêm một ứng dụng dẫn đường địa hình như ExplorOz Traveller vào bất kỳ ứng dụng cắm trại nào họ chọn."
           ],
           "tips": [],
           "table": {
-            "caption": "So sánh bảy ứng dụng cắm trại của Úc. Giá, nền tảng và đánh giá được kiểm tra trên App Store Úc và các trang của nhà phát triển ngày 20 tháng 10 năm 2026.",
+            "caption": "So sánh bảy ứng dụng cắm trại ở Úc. Giá, nền tảng và điểm đánh giá được kiểm tra trên App Store Úc và các trang của nhà phát triển vào ngày 7 tháng 12 năm 2026.",
             "head": [
               "Ứng dụng",
               "Giá (AUD)",
@@ -7591,33 +7591,33 @@
             "rows": [
               [
                 "AussieCamps",
-                "Tải miễn phí; Pass từ A$2,99",
+                "Tải miễn phí; Pass từ A$3,99",
                 "iPhone",
                 "Chưa đủ số lượt đánh giá để hiển thị",
                 "Thông tin địa điểm lưu trên điện thoại",
-                "Dữ liệu chính thức và lập lịch trình"
+                "Dữ liệu chính thức, không tài khoản, lập kế hoạch chuyến đi"
               ],
               [
                 "WikiCamps Australia",
                 "A$9,99 một lần cho mỗi nền tảng",
                 "iPhone, iPad, Android",
-                "4,5 (16.663 lượt đánh giá)",
-                "Bản đồ và tối đa ba chuyến đi",
+                "4,5 (khoảng 17.000 lượt đánh giá)",
+                "Nội dung đã tải và tối đa ba chuyến đi",
                 "Cơ sở dữ liệu cộng đồng lớn nhất"
               ],
               [
                 "CAMPS Australia Wide",
-                "Dùng thử miễn phí, sau đó A$14,99 mỗi năm",
+                "Dùng thử 7 ngày, sau đó gói theo năm (A$14,99 trên trang của hãng)",
                 "iPhone, iPad, Android",
-                "4,4 (3.476 lượt đánh giá)",
-                "Bản đồ và dữ liệu địa điểm đã tải khi trả phí",
+                "4,4 (khoảng 3.500 lượt đánh giá)",
+                "Bản đồ và địa điểm đã tải",
                 "Địa điểm được kiểm tra trực tiếp"
               ],
               [
                 "CamperMate",
-                "Miễn phí",
+                "Miễn phí, có quảng cáo",
                 "iPhone, iPad, Android",
-                "4,4 (1.543 lượt đánh giá)",
+                "4,4 (khoảng 1.500 lượt đánh giá)",
                 "Bản đồ và thông tin chính đã tải",
                 "Ứng dụng miễn phí cho Úc và New Zealand"
               ],
@@ -7625,15 +7625,15 @@
                 "Hipcamp",
                 "Miễn phí; trả theo từng lần đặt",
                 "iPhone, Android, web",
-                "4,8 (22.592 lượt đánh giá)",
+                "4,8 (khoảng 23.000 lượt đánh giá)",
                 "Chuyến đi và tin nhắn được lưu đệm",
                 "Đặt chỗ ở trên đất tư nhân"
               ],
               [
                 "Full Range Camping",
-                "Miễn phí; Premium A$49,99 mỗi năm (tạm dừng đăng ký mới)",
+                "Miễn phí; Premium 49,99 đô la Úc một năm",
                 "iPhone, iPad, Android",
-                "4,0 (262 lượt đánh giá)",
+                "4,0 (263 lượt đánh giá)",
                 "Danh sách ngoại tuyến với Premium",
                 "Ưu đãi thành viên và trông nhà"
               ],
@@ -7641,7 +7641,7 @@
                 "ExplorOz Traveller",
                 "A$59,99, cộng bản đồ ngoại tuyến từ A$59,99 mỗi năm",
                 "iPhone, iPad, Android",
-                "4,3 (1.352 lượt đánh giá)",
+                "4,3 (khoảng 1.400 lượt đánh giá)",
                 "Toàn bộ bản đồ địa hình Úc sau khi mua",
                 "Đường mòn outback và du lịch 4WD"
               ]
@@ -7649,15 +7649,16 @@
           }
         },
         {
-          "heading": "1. AussieCamps: tốt nhất cho dữ liệu chính thức và lập lịch trình trên iPhone",
+          "heading": "1. AussieCamps: tốt nhất cho dữ liệu chính thức, không tài khoản và lập kế hoạch chuyến đi trên iPhone",
           "body": [
-            "AussieCamps là ứng dụng của chính chúng tôi, được xây dựng cho du khách muốn chọn điểm dừng tối nay và lên kế hoạch cho phần còn lại của chuyến đi ở một nơi. Hồ sơ về khu cắm trại, trạm dừng chân và tiện nghi của ứng dụng đến từ các cơ quan công viên bang, cơ quan quản lý đường bộ và các bộ dữ liệu tiện ích công cộng như NSW National Parks and Wildlife Service, Parks Victoria, Main Roads WA và National Public Toilet Map. Bản phát hành hiện tại có 1.838 khu cắm trại, 5.552 trạm dừng chân, 1.393 <a data-guide=\"dump-points-australia-guide\">điểm xả thải</a>, 3.004 điểm nước uống và 1.186 nhà vệ sinh công cộng.",
-            "Danh bạ địa điểm được lưu trên điện thoại, nên tiện nghi, phí, quy định và ghi chú lối vào vẫn đọc được sau thanh sóng cuối cùng. Ô bản đồ, chỉ đường, thời tiết và ảnh vẫn cần kết nối, và không có bản đồ ngoại tuyến. <a data-guide=\"how-to-plan-trip-aussiecamps\">Trình lập lịch trình</a> sắp xếp các điểm dừng, hiển thị quãng đường và thời gian lái của từng chặng, thêm ngày đến kèm dự báo cho từng điểm dừng, và có thể đồng bộ chuyến đi với lịch của bạn.",
-            "Tải về miễn phí, và các khách sạn, motel, B&B, công viên nghỉ dưỡng và tour đặt được từ đối tác đặt chỗ BookEasy cũng miễn phí. Khu cắm trại, trạm dừng chân, điểm xả thải, nước, công viên, hướng dẫn, <a data-guide=\"save-collections-aussiecamps\">bộ sưu tập</a> và chuyến đi cần AussieCamps Pass, gói thuê bao theo tuần hoặc mua một lần trọn đời; App Store Úc liệt kê các giao dịch mua trong ứng dụng từ A$2,99 đến A$9,99.",
-            "Điều chúng tôi thích: dữ liệu có nguồn chính thức được nêu tên, thông tin dùng được khi <a data-guide=\"camping-without-phone-signal\">không có sóng</a> mà không cần tải trước từng vùng, và bộ lọc theo nước, nhà vệ sinh, vòi tắm, điện, chó và lối vào cho xe. Điều cần cân nhắc: chỉ có trên iPhone, liệt kê ít địa điểm hơn WikiCamps, và không có đánh giá của du khách, nên bạn sẽ không thấy bình luận tuần trước về một đường vào lầy lội."
+            "AussieCamps là ứng dụng của chính chúng tôi, dành cho những du khách muốn chọn điểm dừng tối nay và lên kế hoạch cho phần còn lại của chuyến đi ở cùng một nơi. Dữ liệu về khu cắm trại, trạm dừng chân và tiện ích đến từ các cơ quan công viên bang, cơ quan quản lý đường bộ và các bộ dữ liệu tiện ích công cộng như NSW National Parks and Wildlife Service, Parks Victoria, Main Roads WA và National Public Toilet Map. Bản phát hành hiện tại có 1.838 khu cắm trại, 5.552 trạm dừng chân, 1.393 <a data-guide=\"dump-points-australia-guide\">điểm xả thải</a> (230 điểm có chỗ rửa), 3.004 điểm nước uống và 1.186 nhà vệ sinh công cộng.",
+            "Không có tài khoản, đăng nhập hay mã qua email, và ứng dụng không bao giờ hiển thị quảng cáo. Nó mở thẳng ra bản đồ. Các bộ lọc thu hẹp kết quả theo điều bạn cần tối nay: địa điểm miễn phí, <a data-guide=\"camping-water-planning\">nước uống</a>, nhà vệ sinh, vòi tắm, điện, cho phép thú cưng hoặc đường vào 4WD. Mỗi địa điểm mở ra với tiện ích, phí, quy định, ghi chú đường vào, cảnh báo hiện hành và thời tiết, còn chỉ đường được chuyển sang Apple Maps hoặc Google Maps.",
+            "Danh bạ địa điểm được lưu trên điện thoại, nên các chi tiết vẫn đọc được sau khi vạch sóng cuối cùng biến mất, không cần tải gì trước. Ô bản đồ, chỉ đường, thời tiết và ảnh vẫn cần kết nối, và không có bản đồ ngoại tuyến. Công cụ lập kế hoạch chuyến đi sắp xếp các điểm dừng của bạn, hiển thị quãng đường và thời gian lái cho từng chặng, thêm ngày đến kèm dự báo thời tiết cho mỗi điểm dừng, giữ một danh sách kiểm tra và <a data-guide=\"camping-packing-list-australia\">danh sách đồ mang theo</a>, và đồng bộ chuyến đi với lịch của bạn. Các địa điểm và chuyến đi đã lưu đồng bộ qua iCloud của chính bạn, và người đi cùng có thể chỉnh sửa cùng một chuyến đi từ iPhone của họ.",
+            "Bản tải về miễn phí, và các khách sạn, motel, B&B, holiday park và tour có thể đặt từ đối tác đặt chỗ BookEasy cũng vậy. Khu cắm trại, trạm dừng chân, điểm xả thải, nước, công viên, hướng dẫn, <a data-guide=\"save-collections-aussiecamps\">bộ sưu tập</a> và chuyến đi cần AussieCamps Pass, một gói đăng ký theo tuần hoặc mua một lần dùng trọn đời; App Store Úc niêm yết các giao dịch mua trong ứng dụng từ A$3,99 đến A$15,99.",
+            "Điều chúng tôi thích: dữ liệu có nguồn chính thức được nêu tên, không có tài khoản để mất ở một điểm cắm trại không sóng, không quảng cáo, và các chi tiết dùng được ngoại tuyến mà không cần tải trước từng vùng. Điều cần cân nhắc: chỉ có trên iPhone, danh sách ít địa điểm hơn WikiCamps, và không có đánh giá của du khách, nên bạn sẽ không thấy bình luận từ tuần trước về một con đường vào lầy lội."
           ],
           "tips": [
-            "Phù hợp nhất: người dùng iPhone hay lên kế hoạch trước",
+            "Phù hợp nhất: người dùng iPhone muốn không tài khoản và không quảng cáo",
             "Điểm yếu: không có bản Android, không có đánh giá của người dùng",
             "Giá: tải miễn phí, Pass cho dữ liệu cắm trại"
           ]
@@ -7665,46 +7666,48 @@
         {
           "heading": "2. WikiCamps Australia: tốt nhất cho cơ sở dữ liệu cộng đồng lớn nhất",
           "body": [
-            "WikiCamps đã là một phần của các chuyến road trip tại Úc hơn một thập kỷ, và thế mạnh của nó là cộng đồng. Mọi danh sách, ảnh và đánh giá đều đến từ người dùng, và nhà phát triển báo cáo hơn 65.000 địa điểm, 1,3 triệu đánh giá và 900.000 ảnh. Khối lượng đó có nghĩa là có những bình luận gần đây về tình trạng đường, muỗi hay một vòi nước hỏng ở một <a data-guide=\"is-free-camping-legal-australia\">điểm cắm trại miễn phí</a>, điều mà không bộ dữ liệu chính thức nào có.",
-            "Giá A$9,99 một lần, không có thuê bao, nhưng bạn trả riêng trên iPhone và Android. Trình lập lịch trình ước tính <a data-guide=\"australia-road-trip-fuel-cost-2026\">chi phí nhiên liệu</a> dọc lộ trình, và bạn có thể đặt một số địa điểm ngay trong ứng dụng. Ngoại tuyến, nó giữ bản đồ và tối đa ba chuyến đã lên kế hoạch dùng được khi không có sóng.",
-            "Điều chúng tôi thích: độ phủ rộng, các đánh giá gần đây trung thực và một mức giá công bằng duy nhất. Điều cần cân nhắc: độ chính xác phụ thuộc vào việc người dùng giữ danh sách luôn mới, và giới hạn ngoại tuyến là ba chuyến đã lên kế hoạch."
+            "WikiCamps đã đồng hành cùng các chuyến đi đường dài ở Úc hơn một thập kỷ, và sức mạnh của nó là cộng đồng. Danh sách, ảnh và đánh giá đến từ người dùng, và nhà phát triển cho biết có hơn 60.000 địa điểm trên trang App Store, cùng 1,3 triệu đánh giá và 900.000 ảnh trên trang web của họ. Khối lượng đó có nghĩa là những bình luận mới về tình trạng đường, muỗi hay một vòi nước hỏng ở một <a data-guide=\"is-free-camping-legal-australia\">điểm cắm trại miễn phí</a>, điều mà không bộ dữ liệu chính thức nào có.",
+            "Giá A$9,99 một lần, không đăng ký, nhưng bạn phải trả riêng trên iPhone và Android, và không có phiên bản máy tính. Công cụ lập kế hoạch ước tính <a data-guide=\"australia-road-trip-fuel-cost-2026\">chi phí nhiên liệu</a> giữa các nơi, và một số địa điểm có thể đặt ngay trong ứng dụng. Khi không có sóng, nó chạy từ nội dung đã tải trước, với tối đa ba chuyến đi đã lên kế hoạch được lưu ngoại tuyến.",
+            "Phiên bản 6, ứng dụng được xây dựng lại, gắn giao dịch mua của bạn với một tài khoản <a data-guide=\"wikicamps-alternatives\">WikiCamps</a> đăng nhập bằng mã gửi qua email, và App Store hiện niêm yết có quảng cáo trong ứng dụng. Các đánh giá gần đây ở Úc nhắc đến việc bị đăng xuất và các bộ lọc thay đổi hoặc biến mất, và nhà phát triển nói họ sẽ đưa các tính năng trở lại dần dần.",
+            "Điều chúng tôi thích: độ phủ rộng, các đánh giá mới và trung thực, và một mức giá công bằng. Điều cần cân nhắc: độ chính xác phụ thuộc vào việc người dùng giữ danh sách luôn cập nhật, tài khoản và quảng cáo trong một ứng dụng trả phí, và giới hạn ngoại tuyến ba chuyến đi đã lên kế hoạch."
           ],
           "tips": [
             "Phù hợp nhất: độ phủ rộng nhất và đánh giá gần đây",
-            "Điểm yếu: độ chính xác do người dùng duy trì nên khác nhau",
+            "Điểm yếu: tài khoản, quảng cáo và độ chính xác do người dùng tự duy trì",
             "Giá: A$9,99 một lần cho mỗi nền tảng"
           ]
         },
         {
           "heading": "3. CAMPS Australia Wide: tốt nhất cho địa điểm được kiểm tra trực tiếp",
           "body": [
-            "CAMPS đến từ Camps Australia Wide, nhóm của họ đã kiểm tra các địa điểm từ năm 1992. Ứng dụng liệt kê hơn 16.000 chỗ cắm trại mà công ty nói là được kiểm tra trực tiếp, không có danh sách trả phí. Đánh giá của cộng đồng nằm cạnh dữ liệu biên tập, và ứng dụng bổ sung giá nhiên liệu trực tiếp, <a data-guide=\"how-to-plan-trip-aussiecamps\">trình lập lịch trình</a> và đặt chỗ trong ứng dụng.",
-            "Truy cập bắt đầu bằng 7 ngày dùng thử miễn phí rồi tốn A$14,99 mỗi năm. Gói trả phí cho phép bạn tải bản đồ ngoại tuyến kèm thông tin địa điểm, nên thông tin vẫn dùng được khi không có sóng sau khi đã tải.",
-            "Điều chúng tôi thích: danh sách được chọn lọc bởi những người trực tiếp đến các địa điểm, bề dày kinh nghiệm và mức giá hằng năm thấp. Điều cần cân nhắc: toàn bộ ứng dụng cần thuê bao sau thời gian dùng thử, danh sách nhỏ hơn <a data-guide=\"wikicamps-alternatives\">WikiCamps</a>, và không có phiên bản máy tính để lên kế hoạch trên laptop."
+            "CAMPS đến từ Camps Australia Wide, đội ngũ của họ đã kiểm tra các địa điểm từ năm 1992. Ứng dụng liệt kê hơn 16.000 điểm cắm trại và <a data-guide=\"caravan-park-vs-holiday-park\">bãi caravan</a> mà công ty cho là đã được xác minh, không có danh sách trả tiền, và lọc theo loại phương tiện, từ lều đến big rig, cũng như theo thú cưng. Đánh giá của cộng đồng đứng cạnh dữ liệu biên tập, và ứng dụng thêm giá nhiên liệu trực tiếp và đặt chỗ trong ứng dụng.",
+            "Tính năng mới nhất của nó là Camps Legend, một <a data-guide=\"how-to-plan-trip-aussiecamps\">công cụ lập kế hoạch chuyến đi</a> mà bạn mô tả bằng lời thường, chẳng hạn hai tuần từ Brisbane đến Cairns với không quá 200 km mỗi ngày, rồi nó lấp đầy lộ trình bằng những địa điểm phù hợp với xe của bạn. Một chuyến đi có thể chứa tối đa 100 điểm.",
+            "Quyền truy cập bắt đầu bằng 7 ngày dùng thử miễn phí, sau đó cần một gói theo năm, mà trang web của công ty ghi là A$14,99 mỗi năm. Gói trả phí tải bản đồ ngoại tuyến kèm thông tin địa điểm, nên các chi tiết vẫn có khi không có sóng sau khi đã tải.",
+            "Điều chúng tôi thích: danh sách được tuyển chọn bởi những người trực tiếp đến địa điểm, bề dày lịch sử, bộ lọc theo xe và giá theo năm thấp. Điều cần cân nhắc: toàn bộ ứng dụng cần đăng ký sau thời gian dùng thử, danh sách nhỏ hơn <a data-guide=\"wikicamps-alternatives\">WikiCamps</a>, và không có phiên bản máy tính để lên kế hoạch trên laptop."
           ],
           "tips": [
             "Phù hợp nhất: du khách tin dữ liệu được chọn lọc",
-            "Điểm yếu: thuê bao hằng năm sau 7 ngày dùng thử",
+            "Điểm yếu: phải đăng ký theo năm sau 7 ngày dùng thử",
             "Giá: A$14,99 mỗi năm sau thời gian dùng thử"
           ]
         },
         {
           "heading": "4. CamperMate: ứng dụng miễn phí tốt nhất cho Úc và New Zealand",
           "body": [
-            "<a data-guide=\"campermate-alternatives\">CamperMate</a> bao phủ cả hai bờ eo biển Tasman trong một ứng dụng miễn phí, phù hợp với du khách đi Úc và New Zealand trong cùng một chuyến. Ứng dụng liệt kê hơn 70.000 điểm quan tâm, gồm các chỗ cắm trại miễn phí và trả phí, công viên nghỉ dưỡng, trạm xả thải, nhà vệ sinh và wifi, kèm đánh giá và ảnh của du khách.",
-            "Bản đồ và thông tin chính có thể tải để dùng khi không có sóng. Ứng dụng có 27 ngôn ngữ, một sự hỗ trợ thực sự cho du khách không dùng tiếng Anh làm ngôn ngữ đầu tiên.",
-            "Điều chúng tôi thích: miễn phí sử dụng, hai quốc gia trong một ứng dụng và hỗ trợ nhiều ngôn ngữ. Điều cần cân nhắc: nó trộn cắm trại với các điểm quan tâm chung, danh sách do cộng đồng đóng góp không nêu tên nguồn chính thức, và các danh sách đặt chỗ và ưu đãi nằm cạnh các lựa chọn miễn phí."
+            "<a data-guide=\"campermate-alternatives\">CamperMate</a> bao quát cả hai bờ biển Tasman trong một ứng dụng miễn phí, phù hợp với du khách đi cả Úc và New Zealand trong cùng một chuyến. Nó lập bản đồ điểm cắm trại, holiday park và các điểm freedom camping cùng với trạm xả, nhà vệ sinh công cộng, wifi, siêu thị và điểm tham quan, kèm đánh giá và ảnh của du khách, và trang web của nó đếm được hơn 70.000 điểm quan tâm.",
+            "Bản đồ và thông tin chính có thể tải về để dùng khi không có sóng, và nhà phát triển nói dữ liệu ngoại tuyến nay luôn được cập nhật, không có hạn dùng. Ứng dụng có 27 ngôn ngữ, một sự trợ giúp thực sự cho du khách không dùng tiếng Anh làm ngôn ngữ đầu tiên. Bạn có thể xem mà không cần tài khoản, nhưng lưu một địa điểm sẽ yêu cầu đăng nhập.",
+            "Điều chúng tôi thích: dùng miễn phí, hai quốc gia trong một ứng dụng và hỗ trợ nhiều ngôn ngữ. Điều cần cân nhắc: App Store niêm yết có quảng cáo, nó trộn lẫn cắm trại với các điểm quan tâm chung, danh sách do cộng đồng đóng góp mà không có nguồn chính thức được nêu tên, và không có <a data-guide=\"how-to-plan-trip-aussiecamps\">công cụ lập kế hoạch chuyến đi</a> chuyên dụng ngoài các danh sách đã lưu."
           ],
           "tips": [
             "Phù hợp nhất: dùng miễn phí ở hai quốc gia",
-            "Điểm yếu: không nêu tên nguồn chính thức",
+            "Điểm yếu: quảng cáo và không có nguồn chính thức được nêu tên",
             "Giá: miễn phí"
           ]
         },
         {
           "heading": "5. Hipcamp: tốt nhất để đặt chỗ ở trên đất tư nhân",
           "body": [
-            "Hipcamp là một nền tảng đặt chỗ chứ không phải công cụ tìm chỗ cắm trại. Nông dân, chủ trang trại, vườn nho và các chủ đất khác đăng chỗ cắm trại, lều glamping và chỗ đỗ caravan của riêng họ, và bạn đặt và thanh toán qua ứng dụng. Đây là ứng dụng được đánh giá cao nhất trong danh sách này, với 4,8 sao từ hơn 22.000 lượt đánh giá tại Úc.",
+            "Hipcamp là một nền tảng đặt chỗ hơn là công cụ tìm điểm cắm trại. Nông dân, chủ trang trại chăn nuôi, vườn nho và các chủ đất khác tự đăng điểm cắm trại, lều glamping và chỗ đỗ caravan của họ, và bạn đặt chỗ rồi thanh toán qua ứng dụng. Đây là ứng dụng được đánh giá cao nhất trong danh sách này, với 4,8 sao từ khoảng 23.000 lượt đánh giá ở Úc.",
             "Ứng dụng tải miễn phí và mỗi chỗ ở được chủ nhà định giá. Ứng dụng lưu đệm các chuyến đã đặt và tin nhắn của chủ nhà để truy cập ngoại tuyến, nhưng bạn không thể tìm chỗ ở mới khi không có sóng.",
             "Điều chúng tôi thích: những địa điểm độc đáo bạn sẽ không tìm thấy trong danh bạ công cộng, ảnh và đánh giá rõ ràng, và đặt chỗ ở một nơi. Điều cần cân nhắc: nó không được xây dựng cho <a data-guide=\"is-free-camping-legal-australia\">điểm cắm trại miễn phí</a>, trạm dừng chân hay điểm xả thải, và hầu hết các chỗ ở cần đặt trước."
           ],
@@ -7717,9 +7720,9 @@
         {
           "heading": "6. Full Range Camping: tốt nhất cho ưu đãi thành viên",
           "body": [
-            "Full Range Camping là tên hiện tại của FreeRange Camping, một danh bạ gồm hơn 11.000 điểm cắm trại và doanh nghiệp với lượng thành viên lớn. Ứng dụng miễn phí, và gói thành viên Premium được niêm yết ở A$49,99 mỗi năm hoặc A$99,99 trọn đời. Vào ngày 20 tháng 10 năm 2026, trang web của họ cho biết các gói Premium hiện không khả dụng trong khi phần mềm bản đồ của ứng dụng đang được cập nhật, nên hãy kiểm tra trước khi lên kế hoạch dựa vào nó.",
+            "Full Range Camping là tên hiện nay của FreeRange Camping, một danh bạ hơn 11.000 điểm cắm trại và doanh nghiệp với lượng thành viên lớn. Ứng dụng miễn phí, và App Store niêm yết Premium giá A$49,99 mỗi năm hoặc A$99,99 trọn đời. Vào tháng 10 năm 2026, trang web của họ cho biết các gói thành viên Premium mới đang tạm dừng trong lúc phần mềm bản đồ của ứng dụng được cập nhật, vì vậy hãy kiểm tra trước khi bạn lên kế hoạch dựa vào nó.",
             "Premium bổ sung truy cập ngoại tuyến vào các danh sách, ưu đãi thành viên mà công ty cho là lên đến 30 phần trăm tại một số khu cắm trại, và radar thời tiết. Cùng gói thành viên đó mở ra các danh sách trông nhà và trao đổi công việc, thứ mà du khách dài ngày dùng để cắt giảm <a data-guide=\"accommodation-costs-australia-2026\">chi phí lưu trú</a>.",
-            "Điều chúng tôi thích: một gói thành viên có thể tự hoàn vốn nếu bạn dùng các ưu đãi, và các tiện ích bổ sung cho chuyến đi dài. Điều cần cân nhắc: truy cập ngoại tuyến cần Premium, và ứng dụng có ít đánh giá trên App Store hơn nhiều so với những ứng dụng dẫn đầu, 262 tại thời điểm kiểm tra."
+            "Điều chúng tôi thích: gói thành viên có thể tự hoàn vốn nếu bạn dùng các ưu đãi, và các tiện ích bổ sung cho chuyến đi dài. Điều cần cân nhắc: truy cập ngoại tuyến cần Premium, và ứng dụng có ít lượt đánh giá trên App Store hơn nhiều so với các ứng dụng dẫn đầu, 263 tại thời điểm kiểm tra."
           ],
           "tips": [
             "Phù hợp nhất: chuyến đi dài có dùng ưu đãi",
@@ -7741,14 +7744,169 @@
           ]
         },
         {
+          "heading": "AussieCamps, WikiCamps, CAMPS và CamperMate đặt cạnh nhau",
+          "body": [
+            "Hầu hết những người chọn ứng dụng cắm trại đều chọn giữa bốn ứng dụng này. Bảng đặt các điểm khác biệt quyết định vào một chỗ: ai viết danh sách, giá bao nhiêu, bạn có cần tài khoản không, và còn lại gì khi mất sóng."
+          ],
+          "tips": [],
+          "table": {
+            "caption": "Bốn ứng dụng cắm trại được tìm nhiều nhất cho nước Úc, so từng tính năng. Kiểm tra trên App Store Úc và các trang của nhà phát triển vào ngày 7 tháng 12 năm 2026.",
+            "head": [
+              "",
+              "AussieCamps",
+              "WikiCamps Australia",
+              "CAMPS Australia Wide",
+              "CamperMate"
+            ],
+            "rows": [
+              [
+                "Danh sách đến từ đâu",
+                "Các cơ quan công viên, cơ quan quản lý đường bộ và các bộ dữ liệu công khai",
+                "Người dùng",
+                "Đội ngũ riêng từ năm 1992, cộng đánh giá của người dùng",
+                "Người dùng và đối tác"
+              ],
+              [
+                "Địa điểm",
+                "1.838 khu cắm trại, 5.552 trạm dừng chân, 1.393 điểm xả thải",
+                "Hơn 60.000 địa điểm",
+                "Hơn 16.000 điểm cắm trại và bãi caravan",
+                "Hơn 70.000 điểm quan tâm"
+              ],
+              [
+                "Giá",
+                "Tải miễn phí, Pass cho dữ liệu cắm trại",
+                "A$9,99 một lần cho mỗi nền tảng",
+                "Gói theo năm sau 7 ngày dùng thử",
+                "Miễn phí"
+              ],
+              [
+                "Cần tài khoản",
+                "Không",
+                "Có, với mã gửi qua email",
+                "Có, đăng ký bằng email và mật khẩu",
+                "Chỉ để lưu địa điểm"
+              ],
+              [
+                "Quảng cáo (theo App Store)",
+                "Không",
+                "Có",
+                "Không niêm yết",
+                "Có"
+              ],
+              [
+                "Đánh giá của du khách",
+                "Không",
+                "Có",
+                "Có",
+                "Có"
+              ],
+              [
+                "Trình lập kế hoạch chuyến đi",
+                "Điểm dừng theo thứ tự, quãng đường và thời gian lái từng chặng, dự báo khi đến, đồng bộ Calendar",
+                "Các phần và địa điểm, ước tính chi phí nhiên liệu",
+                "Trình lập kế hoạch Camps Legend, tối đa 100 điểm",
+                "Danh sách đã lưu"
+              ],
+              [
+                "Khi không có sóng",
+                "Thông tin địa điểm trên điện thoại, không cần tải",
+                "Nội dung đã tải, tối đa ba chuyến đi",
+                "Bản đồ và địa điểm đã tải",
+                "Bản đồ và thông tin chính đã tải"
+              ],
+              [
+                "Android",
+                "Không",
+                "Có",
+                "Có",
+                "Có"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Mỗi ứng dụng tốn bao nhiêu trong một năm",
+          "body": [
+            "Giá mua một lần, gói theo năm và ứng dụng miễn phí có quảng cáo rất khó so sánh từ trang cửa hàng. Bảng này cộng lại số tiền một du khách dùng một điện thoại phải trả trong năm đầu, chưa tính bất kỳ lần đặt chỗ nào."
+          ],
+          "tips": [],
+          "table": {
+            "caption": "Chi phí năm đầu cho một điện thoại, tính bằng đô la Úc, từ giá trên App Store và của nhà phát triển được kiểm tra vào ngày 7 tháng 12 năm 2026. Tiền đặt chỗ và phí điểm cắm trại tính thêm ở mọi ứng dụng.",
+            "head": [
+              "Ứng dụng",
+              "Trả trước",
+              "Sau đó",
+              "Năm đầu, một điện thoại"
+            ],
+            "rows": [
+              [
+                "AussieCamps",
+                "Miễn phí",
+                "Pass: đăng ký theo tuần hoặc mua một lần dùng trọn đời",
+                "Từ A$3,99, tùy loại Pass"
+              ],
+              [
+                "WikiCamps Australia",
+                "A$9.99",
+                "Không có; trả lại trên nền tảng khác",
+                "A$9.99"
+              ],
+              [
+                "CAMPS Australia Wide",
+                "Dùng thử miễn phí 7 ngày",
+                "A$14,99 mỗi năm (trang của hãng)",
+                "A$14,99"
+              ],
+              [
+                "CamperMate",
+                "Miễn phí",
+                "Không có; có quảng cáo trong ứng dụng",
+                "A$0"
+              ],
+              [
+                "Hipcamp",
+                "Miễn phí",
+                "Mỗi lần đặt, giá do chủ nhà định",
+                "A$0 cộng tiền đặt chỗ"
+              ],
+              [
+                "Full Range Camping",
+                "Miễn phí",
+                "Premium A$49,99 mỗi năm hoặc A$99,99 trọn đời",
+                "A$0 đến A$49,99"
+              ],
+              [
+                "ExplorOz Traveller",
+                "A$59,99",
+                "EOTopo Annual Access A$59,99 mỗi năm cho bản đồ ngoại tuyến",
+                "A$119,98"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Cũng đáng biết",
+          "body": [
+            "TerrainOne là một ứng dụng cắm trại mới hơn của Úc, xây dựng quanh các video ngắn về điểm cắm trại do người đi cắm trại quay, với <a data-guide=\"how-to-use-aussiecamps-filters\">bộ lọc</a> cho chó, đường vào 4WD và caravan. Ứng dụng có 7 ngày dùng thử miễn phí, sau đó A$6,99 mỗi tháng hoặc A$59,99 mỗi năm, và 4,3 sao từ 45 lượt đánh giá ở Úc. Nhà phát triển nói danh sách của họ còn mỏng ở một số nơi và tăng lên mỗi tuần, và trang của ứng dụng không nêu gì về ngoại tuyến.",
+            "Park4Night phổ biến ở châu Âu, với hơn 370.000 địa điểm trên toàn thế giới, nhưng không công bố con số cho nước Úc, nên chúng tôi sẽ không dựa vào nó ở đây. Các ứng dụng công viên của bang như NSW National Parks miễn phí và tốt để đặt các khu cắm trại của chính họ, nhưng chúng dừng lại ở ranh giới bang.",
+            "Dù bạn chọn ứng dụng cắm trại nào, hãy thêm ứng dụng BOM Weather miễn phí để xem cảnh báo và mức nguy cơ cháy, cùng một ứng dụng giá nhiên liệu cho những chặng lái dài giữa các thị trấn."
+          ],
+          "tips": [
+            "TerrainOne cho video điểm cắm trại",
+            "Park4Night còn mỏng ở Úc",
+            "Thêm một ứng dụng thời tiết và một ứng dụng nhiên liệu"
+          ]
+        },
+        {
           "heading": "Cách chúng tôi chọn và so sánh",
           "body": [
-            "Chúng tôi bắt đầu từ các ứng dụng cắm trại và outback nổi tiếng nhất của Úc, rồi giữ lại những ứng dụng giúp bạn chọn nơi ở hoặc cách đến đó. Mỗi ứng dụng được kiểm tra vào ngày 20 tháng 10 năm 2026 về giá trên App Store Úc, giao dịch mua trong ứng dụng, đánh giá, nền tảng và bản cập nhật mới nhất, và đối chiếu với mô tả của chính nhà phát triển về dữ liệu và cách hoạt động ngoại tuyến.",
+            "Chúng tôi bắt đầu từ các ứng dụng cắm trại và outback nổi tiếng nhất của Úc, rồi giữ lại những ứng dụng giúp bạn chọn nơi ở hoặc cách đến đó. Mỗi ứng dụng được kiểm tra vào ngày 7 tháng 12 năm 2026 về giá trên App Store Úc, giao dịch mua trong ứng dụng, quảng cáo, điểm đánh giá, nền tảng và bản cập nhật mới nhất, và đối chiếu với mô tả của chính nhà phát triển về dữ liệu và cách hoạt động ngoại tuyến.",
             "Chúng tôi so sánh năm điều: dữ liệu đến từ đâu, điều gì vẫn dùng được khi <a data-guide=\"camping-without-phone-signal\">không có sóng</a>, chi phí qua một chuyến đi điển hình, mức độ biến các địa điểm đã lưu thành kế hoạch, và thực sự dành cho ai. Đánh giá được hiển thị như đã công bố; một ứng dụng mới như của chúng tôi có quá ít đánh giá để hiển thị, và điều đó đáng để biết.",
             "AussieCamps được trả tiền bằng Pass; các danh sách BookEasy miễn phí giúp giữ cho bản tải về miễn phí. Không ứng dụng nào khác trong danh sách này trả tiền để được đưa vào hay có tiếng nói trong điều chúng tôi viết. Nếu một mức giá hay tính năng đã thay đổi kể từ khi chúng tôi kiểm tra, hãy báo cho chúng tôi qua trang hỗ trợ và chúng tôi sẽ sửa."
           ],
           "tips": [
-            "Kiểm tra ngày 20 tháng 10 năm 2026",
+            "Kiểm tra ngày 7 tháng 12 năm 2026",
             "Tuyên bố của nhà phát triển được trích dẫn là tuyên bố",
             "Không ứng dụng nào trả tiền để được liệt kê"
           ]
@@ -7771,6 +7929,16 @@
                 "Road trip bằng iPhone dùng các khu cắm trại chính thức",
                 "AussieCamps",
                 "Hipcamp cho một cuối tuần đã đặt"
+              ],
+              [
+                "Caravan hoặc motorhome cần điểm xả thải và nước",
+                "AussieCamps trên iPhone, CAMPS trên Android",
+                "WikiCamps cho đánh giá mới"
+              ],
+              [
+                "Big Lap of Australia",
+                "AussieCamps hoặc CAMPS",
+                "ExplorOz Traveller cho đường mòn hẻo lánh"
               ],
               [
                 "Điện thoại Android, bất kỳ chuyến đi nào",
@@ -7816,22 +7984,52 @@
       "faq": [
         [
           "Ứng dụng cắm trại tốt nhất tại Úc là gì?",
-          "Tùy vào điện thoại và cách bạn đi du lịch. Trên iPhone, AussieCamps kết hợp dữ liệu chính thức về khu cắm trại, trạm dừng chân và điểm xả thải vẫn đọc được khi không có sóng với một trình lập lịch trình đầy đủ. WikiCamps Australia có cơ sở dữ liệu do cộng đồng xây dựng gồm hơn 65.000 địa điểm với giá một lần A$9,99, và CAMPS liệt kê các địa điểm do chính nhóm của họ kiểm tra."
+          "Tùy vào điện thoại và cách bạn đi. Trên iPhone, AussieCamps kết hợp dữ liệu chính thức về khu cắm trại, trạm dừng chân và điểm xả thải vẫn đọc được khi không có sóng với một công cụ lập kế hoạch chuyến đi đầy đủ, và không cần tài khoản. WikiCamps Australia có cơ sở dữ liệu do cộng đồng xây dựng gồm hơn 60.000 địa điểm với giá A$9,99 một lần, còn CAMPS liệt kê những địa điểm do chính đội ngũ của họ kiểm tra."
         ],
         [
           "WikiCamps có miễn phí không?",
-          "Không. Tính đến tháng 10 năm 2026, WikiCamps Australia giá A$9,99 mua một lần trên mỗi nền tảng, không có thuê bao. CamperMate là lựa chọn thay thế miễn phí."
+          "Không. Tính đến tháng 12 năm 2026, WikiCamps Australia có giá A$9,99 mua một lần trên mỗi nền tảng, không đăng ký, và App Store niêm yết có quảng cáo trong ứng dụng. CamperMate là một lựa chọn thay thế miễn phí."
         ],
         [
           "Ứng dụng cắm trại nào dùng được khi không có sóng điện thoại?",
-          "Mỗi ứng dụng giữ lại những thứ khác nhau. AussieCamps lưu thông tin địa điểm trên điện thoại mà không cần bước tải, trong khi ô bản đồ, chỉ đường và thời tiết cần có sóng. WikiCamps giữ bản đồ và tối đa ba chuyến đã lên kế hoạch, CAMPS và CamperMate cho phép tải bản đồ và thông tin địa điểm, và Full Range Camping giữ danh sách ngoại tuyến với Premium."
+          "Mỗi ứng dụng giữ lại những thứ khác nhau. AussieCamps lưu thông tin địa điểm trên điện thoại mà không cần bước tải về, còn ô bản đồ, chỉ đường và thời tiết cần có sóng. WikiCamps giữ nội dung đã tải và tối đa ba chuyến đi đã lên kế hoạch, CAMPS và CamperMate cho phép tải bản đồ và thông tin địa điểm, và Full Range Camping giữ danh sách ngoại tuyến với Premium."
         ],
         [
           "Có ứng dụng cắm trại miễn phí cho Úc không?",
-          "CamperMate miễn phí, và Hipcamp miễn phí tải về với mỗi chỗ ở trả cho chủ nhà. AussieCamps tải miễn phí với các danh sách khách sạn, motel và công viên nghỉ dưỡng miễn phí, nhưng dữ liệu khu cắm trại, trạm dừng chân và điểm xả thải cần Pass."
+          "CamperMate miễn phí, có quảng cáo, và Hipcamp tải miễn phí còn mỗi lần ở được trả cho chủ nhà. AussieCamps tải miễn phí với các danh sách khách sạn, motel và holiday park miễn phí, nhưng dữ liệu khu cắm trại, trạm dừng chân và điểm xả thải của nó cần Pass."
+        ],
+        [
+          "Có ứng dụng cắm trại nào không cần đăng nhập và không quảng cáo không?",
+          "Có. AussieCamps không có tài khoản, đăng nhập hay mã qua email và không bao giờ hiển thị quảng cáo, còn các địa điểm và chuyến đi đã lưu của bạn đồng bộ qua iCloud. WikiCamps hiện cần tài khoản với mã gửi qua email, và cả WikiCamps lẫn CamperMate đều được App Store niêm yết có quảng cáo."
+        ],
+        [
+          "Ứng dụng cắm trại nào tốt nhất cho caravan và motorhome?",
+          "Trên iPhone, AussieCamps lập bản đồ 1.393 điểm xả thải (230 điểm có chỗ rửa), 3.004 điểm nước uống và 5.552 trạm dừng chân từ các nguồn chính thức. CAMPS Australia Wide lọc địa điểm theo loại xe, kể cả big rig, và cũng chạy trên Android."
         ]
       ],
-      "sources": [],
+      "sources": [
+        {
+          "label": "WikiCamps Australia"
+        },
+        {
+          "label": "Ứng dụng CAMPS Australia Wide"
+        },
+        {
+          "label": "Hỗ trợ ứng dụng CAMPS Australia Wide"
+        },
+        {
+          "label": "CamperMate"
+        },
+        {
+          "label": "Hipcamp Australia"
+        },
+        {
+          "label": "Full Range Camping"
+        },
+        {
+          "label": "ExplorOz"
+        }
+      ],
       "priceTable": null
     },
     "australia-travel-cost-2026": {
@@ -7913,7 +8111,7 @@
           "body": [
             "Thanh toán thẻ không tiếp xúc được chấp nhận hầu như ở mọi nơi, kể cả các quán cà phê nhỏ ở vùng xa, và từ ngày 1 tháng 10 năm 2026 các doanh nghiệp không còn được cộng phụ phí vào thanh toán eftpos, Mastercard hay Visa. Tiền mặt vẫn cần cho hộp trả tiền tự giác, quầy ven đường và một số roadhouse vùng xa.",
             "Phí giao dịch ngoại tệ là khoản hao hụt âm thầm. Một thẻ du lịch hoặc một ngân hàng không tính phí này tiết kiệm được một khoản đáng kể trong một tháng, và loại bỏ cám dỗ chấp nhận quy đổi tiền tệ động tại thiết bị thanh toán, luôn là tỷ giá tệ hơn.",
-            "Hãy giữ một quỹ khẩn cấp nhỏ hoàn toàn tách biệt với ngân sách chuyến đi, vì mục đích của nó là bạn không bao giờ phải cân nhắc liệu một khoản chi bất ngờ có chịu nổi hay không."
+            "Hãy giữ một quỹ khẩn cấp nhỏ hoàn toàn tách biệt với ngân sách chuyến đi, vì mục đích của nó là bạn không bao giờ phải cân nhắc liệu một khoản chi bất ngờ có chịu nổi hay không. Bạn cũng sắp đến New Zealand? KiwiCamping tính <a data-sister=\"new-zealand-travel-cost-2026\">chi phí một chuyến đi vòng quanh New Zealand</a>."
           ],
           "tips": [
             "Không phụ phí với eftpos, Mastercard hay Visa",
@@ -8051,7 +8249,7 @@
           "body": [
             "Siêu thị lớn phải hiển thị đơn giá, chẳng hạn giá mỗi kg hoặc mỗi 100 g, bên cạnh giá niêm yết trên kệ. Hãy so sánh dòng đó thay vì giá cả gói, vì gói lớn hơn không phải lúc nào cũng rẻ hơn tính theo kg.",
             "Nhiều siêu thị giảm giá bánh mì tươi và đồ nguội vào cuối ngày, nên lần mua sắm cuối trước giờ đóng cửa có thể là lần rẻ nhất.",
-            "Các cặp đôi và nhóm tiết kiệm được nhiều hơn tính theo đầu người, vì một lọ, một túi hay một thanh đủ cho hai người mà chỉ đắt hơn chút ít so với cho một người. Hãy chia nhau các mặt hàng thiết yếu, không chỉ chia hóa đơn."
+            "Các cặp đôi và nhóm tiết kiệm được nhiều hơn tính theo đầu người, vì một lọ, một túi hay một thanh đủ cho hai người mà chỉ đắt hơn chút ít so với cho một người. Hãy chia nhau các mặt hàng thiết yếu, không chỉ chia hóa đơn. Bạn cũng sắp đến New Zealand? KiwiCamping có <a data-sister=\"new-zealand-grocery-prices-2026\">giá thực phẩm ở New Zealand</a>."
           ],
           "tips": [
             "So sánh đơn giá",
@@ -8197,7 +8395,7 @@
           "body": [
             "Khẩu phần ở Úc rất hào phóng và một món chính thường đủ mà không cần món ăn kèm. Entree ở đây là món khai vị chứ không phải món chính, điều thường xuyên gây nhầm lẫn cho du khách Bắc Mỹ, và chia nhau một món khai vị là bình thường.",
             "Mang rượu bia riêng (BYO) phổ biến ở các nhà hàng không có giấy phép bán rượu và một số nhà hàng có giấy phép, thường kèm phí mở chai tính theo chai hoặc theo người, nên hãy hỏi khi đặt bàn. Việc này có thể giảm đáng kể chi phí của một bữa ăn ngoài.",
-            "Hãy hỏi người địa phương thay vì tìm kiếm trên mạng, đặc biệt ở các thị trấn nhỏ, nơi bữa ăn ngon nhất thường ở một câu lạc bộ bowls hay một quán rượu không có mặt trực tuyến nào."
+            "Hãy hỏi người địa phương thay vì tìm kiếm trên mạng, đặc biệt ở các thị trấn nhỏ, nơi bữa ăn ngon nhất thường ở một câu lạc bộ bowls hay một quán rượu không có mặt trực tuyến nào. Bạn cũng sắp đến New Zealand? KiwiCamping có bài về <a data-sister=\"eating-out-new-zealand-prices-2026\">chi phí ăn ngoài ở New Zealand</a>."
           ],
           "tips": [
             "Entree nghĩa là món khai vị ở đây",
@@ -8640,7 +8838,7 @@
           "body": [
             "Hãy so sánh số tiền cuối cùng cho nhóm và số đêm thực tế của bạn, bao gồm chăn ga, đỗ xe, phí đặt chỗ và việc bữa sáng có được tính không. Giá theo người và giá theo phòng trông giống nhau và tách xa nhau mạnh với mỗi người thêm.",
             "Hãy kiểm tra cả vị trí lẫn giá. Một nơi rẻ hơn cách thị trấn hai mươi phút tốn xăng hai lần và loại bỏ lựa chọn đi bộ đến bữa tối, thường là lý do bạn muốn một căn phòng ngay từ đầu.",
-            "Nơi một thị trấn đắt, hãy tìm cách đó hai mươi phút. Chỗ ở ở khu vực giảm mạnh ngay ngoài trung tâm du lịch và quãng lái thường là không đáng kể."
+            "Nơi một thị trấn đắt, hãy tìm cách đó hai mươi phút. Chỗ ở ở khu vực giảm mạnh ngay ngoài trung tâm du lịch và quãng lái thường là không đáng kể. Bạn cũng sắp đến New Zealand? KiwiCamping có bài về <a data-sister=\"accommodation-costs-new-zealand-2026\">chi phí lưu trú ở New Zealand</a>."
           ],
           "tips": [
             "So sánh tổng số, không phải giá tiêu đề",
@@ -9047,7 +9245,7 @@
           "body": [
             "Xăng không chì cao cấp không có ở mọi trạm dừng chân vùng xa, và một số chỉ có xăng không chì thường và diesel. Nếu xe của bạn yêu cầu xăng cao cấp, hãy kiểm tra sự có sẵn dọc lộ trình thay vì giả định.",
             "Diesel ở vùng xa nhìn chung đáng tin cậy và được dự trữ rộng rãi vì đó là thứ xe tải và các trang trại dùng. Sự có sẵn đó, chứ không phải giá ở cột bơm, là lý lẽ thực tế mạnh nhất cho diesel trên các tuyến outback.",
-            "Hãy ghi lại số công-tơ-mét ở mỗi lần đổ xăng dù bạn không làm gì khác, vì nó cho bạn một con số tầm chạy thực trong vòng một tuần và loại bỏ phần lớn nỗi lo về xăng."
+            "Hãy ghi lại số công-tơ-mét ở mỗi lần đổ xăng dù bạn không làm gì khác, vì nó cho bạn một con số tầm chạy thực trong vòng một tuần và loại bỏ phần lớn nỗi lo về xăng. Bạn cũng sắp đến New Zealand? KiwiCamping có bài về <a data-sister=\"new-zealand-road-trip-fuel-cost-2026\">chi phí nhiên liệu cho một chuyến đi đường dài ở New Zealand</a>."
           ],
           "tips": [
             "Xăng cao cấp không phải lúc nào cũng có",
@@ -9732,7 +9930,7 @@
           "body": [
             "Tấp vào lề nhanh chóng và an toàn, ở lại trong xe trừ khi được yêu cầu khác, và chuẩn bị sẵn bằng lái cùng bản dịch hoặc giấy phép. Kiểm tra nồng độ cồn ngẫu nhiên là thường lệ và không có nghĩa là bị nghi ngờ điều gì.",
             "Cảnh sát ở Úc nhìn chung thẳng thắn khi dừng xe bên đường. Không xuất trình được bằng lái tự nó là một vi phạm, nên việc giữ giấy tờ trong xe thay vì trong hành lý là quan trọng.",
-            "Hãy giữ một bản ảnh của mọi giấy tờ lưu riêng với bản gốc, để mất ví chỉ là một phiền toái chứ không phải dấu chấm hết cho việc lái xe."
+            "Hãy giữ một bản ảnh của mọi giấy tờ lưu riêng với bản gốc, để mất ví chỉ là một phiền toái chứ không phải dấu chấm hết cho việc lái xe. Bạn cũng sắp đến New Zealand? KiwiCamping có bài về <a data-sister=\"overseas-driver-licence-new-zealand\">lái xe ở New Zealand bằng bằng lái nước ngoài</a>."
           ],
           "tips": [
             "Kiểm tra nồng độ cồn ngẫu nhiên là thường lệ",
@@ -11114,7 +11312,7 @@
         {
           "heading": "Cách chúng tôi chọn",
           "body": [
-            "Chúng tôi kiểm tra danh sách App Store Úc của từng ứng dụng vào ngày 20 tháng 10 năm 2026, và quy định báo giá của từng bang trên trang chính thức của chính phủ. Đánh giá được làm tròn đến hàng trăm hoặc hàng nghìn gần nhất. Giá bạn thấy trong bất kỳ ứng dụng nào đều do các trạm hoặc người dùng báo và có thể chậm hơn so với cột bơm, nên hãy kiểm tra cột bơm trước khi đổ."
+            "Chúng tôi kiểm tra danh sách App Store Úc của từng ứng dụng vào ngày 20 tháng 10 năm 2026, và quy định báo giá của từng bang trên trang chính thức của chính phủ. Đánh giá được làm tròn đến hàng trăm hoặc hàng nghìn gần nhất. Giá bạn thấy trong bất kỳ ứng dụng nào đều do các trạm hoặc người dùng báo và có thể chậm hơn so với cột bơm, nên hãy kiểm tra cột bơm trước khi đổ. Bạn cũng sắp đến New Zealand? KiwiCamping liệt kê <a data-sister=\"fuel-price-apps-new-zealand\">các ứng dụng giá nhiên liệu cho New Zealand</a>."
           ],
           "tips": [
             "Kiểm tra ngày 20 tháng 10 năm 2026",
@@ -11188,11 +11386,11 @@
       "priceTable": null
     },
     "best-road-trip-planner-apps-australia": {
-      "title": "Ứng dụng lập lịch trình road trip tốt nhất cho Úc 2027: so sánh 6 ứng dụng",
-      "description": "So sánh AussieCamps, Google Maps, Apple Maps, Wanderlog, WikiCamps và ExplorOz về điểm dừng, quãng đường, dùng ngoại tuyến và giá cho một chuyến road trip tại Úc.",
+      "title": "Ứng dụng lập kế hoạch road trip tốt nhất tại Úc 2027: so sánh 7 ứng dụng",
+      "description": "So sánh AussieCamps, Google Maps, Apple Maps, Wanderlog, WikiCamps, CAMPS và ExplorOz về điểm dừng, thời gian lái, dùng ngoại tuyến và giá, kiểm tra tháng 12 năm 2026.",
       "region": "Úc",
       "imageAlt": "Xe 4WD chạy trên Great Central Road đất đỏ xuyên vùng outback Western Australia",
-      "intro": "Lên kế hoạch cho một chuyến road trip tại Úc nghĩa là hai việc khác nhau: quyết định nơi bạn sẽ dừng và ngủ, và đi từ điểm dừng này đến điểm dừng tiếp theo. Không có ứng dụng nào làm tốt nhất cả hai. Chúng tôi làm ra AussieCamps, và nó đứng đầu ở đây vì được xây dựng cho việc thứ nhất. Mọi ứng dụng bên dưới được kiểm tra ngày 20 tháng 10 năm 2026, kèm ghi chú khi nào một ứng dụng khác là lựa chọn tốt hơn.",
+      "intro": "Lên kế hoạch cho một chuyến đi đường dài ở Úc là hai việc khác nhau: quyết định nơi bạn sẽ dừng và ngủ, và đi từ điểm dừng này đến điểm dừng kế tiếp. Không có ứng dụng nào làm tốt nhất cả hai. Chúng tôi làm ra AussieCamps, và nó đứng đầu ở đây vì được xây dựng cho việc thứ nhất: mọi điểm dừng theo thứ tự kèm thời gian lái, ngày và dự báo thời tiết, và không cần lập tài khoản. Mọi ứng dụng dưới đây đều được kiểm tra vào ngày 7 tháng 12 năm 2026, kèm ghi chú về lúc nào một ứng dụng khác là lựa chọn tốt hơn.",
       "sections": [
         {
           "heading": "So sánh nhanh",
@@ -11201,7 +11399,7 @@
           ],
           "tips": [],
           "table": {
-            "caption": "Ứng dụng lập lịch trình road trip cho Úc. Giá, giới hạn và tính năng ngoại tuyến được kiểm tra trên App Store Úc và các trang trợ giúp của nhà phát triển ngày 20 tháng 10 năm 2026.",
+            "caption": "Các ứng dụng lập kế hoạch road trip cho nước Úc. Giá, giới hạn và tính năng ngoại tuyến được kiểm tra trên App Store Úc và các trang trợ giúp của nhà phát triển vào ngày 7 tháng 12 năm 2026.",
             "head": [
               "Ứng dụng",
               "Giá (AUD)",
@@ -11213,7 +11411,7 @@
             "rows": [
               [
                 "AussieCamps",
-                "Tải miễn phí; chuyến đi cần Pass (từ A$2,99)",
+                "Tải miễn phí; chuyến đi cần Pass (từ A$3,99)",
                 "Không nêu giới hạn",
                 "Thông tin địa điểm trên điện thoại",
                 "Chuyển sang Apple Maps hoặc Google Maps",
@@ -11239,7 +11437,7 @@
                 "Wanderlog",
                 "Miễn phí; gói Pro niêm yết từ A$50,99 mỗi năm",
                 "Không giới hạn, theo danh sách của nó",
-                "Kế hoạch chuyến đi ngoại tuyến với Pro",
+                "Truy cập ngoại tuyến đầy đủ với Pro",
                 "Không",
                 "Lịch trình kết hợp quãng đường lái và những ngày ở thành phố"
               ],
@@ -11250,6 +11448,14 @@
                 "Tối đa ba chuyến đã tải",
                 "Không",
                 "Chuyến cắm trại kèm ước tính nhiên liệu"
+              ],
+              [
+                "CAMPS Australia Wide",
+                "Dùng thử 7 ngày, sau đó gói theo năm (A$14,99 trên trang của hãng)",
+                "Tối đa 100 điểm",
+                "Bản đồ và địa điểm đã tải",
+                "Không nêu rõ",
+                "Chuyến đi được lên kế hoạch cho xe của bạn"
               ],
               [
                 "ExplorOz Traveller",
@@ -11265,15 +11471,16 @@
         {
           "heading": "1. AussieCamps: lên kế hoạch nơi bạn sẽ dừng và ngủ",
           "body": [
-            "AussieCamps coi chuyến đi là một danh sách địa điểm chứ không phải một đường trên bản đồ. Bạn thêm khu cắm trại, <a data-guide=\"caravan-park-vs-holiday-park\">công viên caravan</a>, trạm dừng chân hoặc bất kỳ địa điểm đã lưu nào làm điểm dừng, sắp xếp theo thứ tự, và xem quãng đường và thời gian lái của từng chặng và cả hành trình. Mỗi điểm dừng có thể gắn ngày đến, và ứng dụng hiển thị dự báo cho những ngày đến nằm trong phạm vi dự báo, chi tiết hay làm thay đổi kế hoạch nhất ở Úc.",
-            "Quanh lộ trình, nó giữ danh sách việc cần làm của chuyến đi và <a data-guide=\"camping-packing-list-australia\">danh sách đồ cần mang</a>, ghi chú, ảnh bìa và tiến độ đã đến khi bạn đi. Một chuyến đi có thể được chia sẻ hoặc đồng bộ với lịch cùng các điểm dừng và ngày tháng. Vì danh bạ địa điểm nằm trên điện thoại, thông tin của mọi điểm dừng vẫn đọc được khi mất sóng, trong khi bản đồ, chỉ đường và dự báo cần kết nối. Khi đến lúc lái xe, chỉ đường mở trong Apple Maps hoặc Google Maps.",
-            "Tải về miễn phí, các khách sạn, motel, B&B, công viên nghỉ dưỡng và tour đặt được từ BookEasy cũng vậy. Chuyến đi, bộ sưu tập và dữ liệu khu cắm trại, trạm dừng chân và <a data-guide=\"dump-points-australia-guide\">điểm xả thải</a> cần AussieCamps Pass, bán dưới dạng thuê bao theo tuần hoặc mua một lần trọn đời, với giao dịch mua trong ứng dụng niêm yết từ A$2,99 đến A$9,99 trên App Store Úc.",
+            "AussieCamps xem một chuyến đi là một danh sách các địa điểm chứ không phải một đường kẻ trên bản đồ. Bạn thêm khu cắm trại, <a data-guide=\"caravan-park-vs-holiday-park\">bãi caravan</a>, trạm dừng chân hay bất kỳ địa điểm đã lưu nào làm điểm dừng, sắp xếp thứ tự, và xem quãng đường lẫn thời gian lái của từng chặng và của cả hành trình. Mỗi điểm dừng có thể gắn ngày đến, và ứng dụng hiển thị dự báo thời tiết cho các ngày đến nằm trong phạm vi dự báo, chi tiết thay đổi kế hoạch nhiều nhất ở Úc. Đặt địa chỉ nhà một lần và chuyến đi có thể bắt đầu hoặc kết thúc ở đó.",
+            "Quanh lộ trình, nó giữ danh sách kiểm tra chuyến đi và <a data-guide=\"camping-packing-list-australia\">danh sách đồ mang theo</a>, ghi chú, ảnh bìa và tiến độ đã ghé qua khi bạn đi. Người đi cùng có thể chỉnh sửa trực tiếp cùng một chuyến đi từ iPhone của họ qua iCloud, và Send copy tạo một liên kết mà ai cũng mở được trong trình duyệt. Một chuyến đi cũng đồng bộ với lịch của bạn cùng các điểm dừng và ngày, và một widget trên màn hình chính hiển thị điểm dừng kế tiếp. Vì danh bạ địa điểm nằm trên điện thoại, thông tin của mọi điểm dừng vẫn đọc được khi mất sóng, còn bản đồ, chỉ đường và dự báo thời tiết cần kết nối. Khi đến lúc lái, chỉ đường mở trong Apple Maps hoặc Google Maps.",
+            "Không có tài khoản, đăng nhập hay mã qua email, và không có quảng cáo. Bạn có thể bắt đầu từ một trong 21 chuyến đi đường dài của Úc có sẵn trong ứng dụng hoặc tự xây dựng, với 5.552 trạm dừng chân, 1.393 <a data-guide=\"dump-points-australia-guide\">điểm xả thải</a> và 1.838 khu cắm trại từ các cơ quan công viên và cơ quan quản lý đường bộ để lấp những khoảng trống giữa các thị trấn.",
+            "Bản tải về miễn phí, các khách sạn, motel, B&B, holiday park và tour có thể đặt từ BookEasy cũng vậy. Chuyến đi, <a data-guide=\"save-collections-aussiecamps\">bộ sưu tập</a> và dữ liệu khu cắm trại, trạm dừng chân, điểm xả thải cần AussieCamps Pass, bán dưới dạng đăng ký theo tuần hoặc mua một lần dùng trọn đời, với các giao dịch mua trong ứng dụng niêm yết từ A$3,99 đến A$15,99 trên App Store Úc.",
             "Hãy chọn thứ khác nếu bạn cần dẫn đường từng bước ngay trong trình lập lịch trình, nếu bạn dùng Android, hoặc nếu chuyến đi của bạn chủ yếu là các thành phố, nơi một ứng dụng lịch trình chung phù hợp hơn."
           ],
           "tips": [
-            "Điểm dừng, ngày tháng và dự báo trong một kế hoạch",
-            "Chuyến đi cần Pass",
-            "Dẫn đường chuyển sang Apple hoặc Google Maps"
+            "Điểm dừng, thời gian lái, ngày và dự báo trong một kế hoạch",
+            "Không tài khoản, chia sẻ chuyến đi qua iCloud",
+            "Chuyến đi cần Pass"
           ]
         },
         {
@@ -11303,12 +11510,12 @@
         {
           "heading": "4. Wanderlog: công cụ tạo lịch trình cho các chuyến đi hỗn hợp",
           "body": [
-            "Wanderlog là ứng dụng lập kế hoạch du lịch chung với đánh giá 4,9 từ hơn 5.000 lượt đánh giá tại Úc. Danh sách App Store của nó nói bạn có thể thêm không giới hạn điểm dừng miễn phí và xem thời gian và quãng đường giữa các địa điểm, phù hợp với chuyến đi kết hợp quãng đường lái với những ngày ở Sydney hay Melbourne và các chuyến bay ở giữa.",
-            "Trung tâm trợ giúp của nó, dù không phải danh sách trên cửa hàng, liệt kê truy cập ngoại tuyến vào kế hoạch chuyến đi và tối ưu hóa lộ trình là tính năng Pro. App Store Úc liệt kê nhiều mức giá Pro, từ A$50,99 đến A$99,99 mỗi năm và A$25,99 mỗi tháng, nên hãy kiểm tra mức giá hiển thị cho bạn. Nó không có danh bạ cắm trại hay trạm dừng chân riêng và không có dẫn đường trong ứng dụng."
+            "Wanderlog là một công cụ lập kế hoạch du lịch tổng quát với điểm đánh giá 4,9 từ khoảng 5.500 lượt đánh giá ở Úc. Trang App Store của nó cho biết bạn có thể thêm điểm dừng không giới hạn miễn phí và xem thời gian lẫn khoảng cách giữa các nơi, phù hợp với chuyến đi trộn lẫn những chặng lái với vài ngày ở Sydney hay Melbourne và các chuyến bay ở giữa.",
+            "Trang của nó cho biết kế hoạch được lưu ngoại tuyến tự động, trong khi trung tâm trợ giúp liệt kê việc tải kế hoạch chuyến đi để truy cập ngoại tuyến, và tối ưu lộ trình, là tính năng Pro. App Store Úc niêm yết nhiều mức giá Pro, từ A$50,99 đến A$99,99 mỗi năm và A$25,99 mỗi tháng, nên hãy kiểm tra mức giá hiển thị cho bạn. Nó không có danh bạ điểm cắm trại hay trạm dừng chân riêng và không có dẫn đường trong ứng dụng."
           ],
           "tips": [
             "Lập kế hoạch miễn phí với số điểm dừng không giới hạn",
-            "Ngoại tuyến cần Pro",
+            "Truy cập ngoại tuyến đầy đủ cần Pro",
             "Không được xây dựng cho các điểm dừng cắm trại"
           ]
         },
@@ -11316,7 +11523,7 @@
           "heading": "5. WikiCamps Australia: lập lịch trình trong một ứng dụng cắm trại",
           "body": [
             "<a data-guide=\"wikicamps-alternatives\">WikiCamps</a> có Trình lập lịch trình: bạn tạo một chuyến đi, thêm các phần như vùng hoặc ngày, rồi địa điểm và ghi chú, và kéo một thanh tiến độ khi bạn đi. Nhập mức tiêu thụ nhiên liệu của xe và giá mỗi lít, và nó ước tính lượng nhiên liệu và chi phí giữa các địa điểm trong chuyến đi.",
-            "Giá A$9,99 một lần cho mỗi nền tảng, và có thể tải tối đa ba chuyến đã lên kế hoạch để dùng khi không có sóng. Các trang trợ giúp của nó không nhắc đến thời gian lái cho từng chặng, nên hãy kết hợp với một ứng dụng dẫn đường để biết thời gian."
+            "Giá A$9,99 một lần cho mỗi nền tảng, và có thể tải tối đa ba chuyến đi đã lên kế hoạch để dùng khi không có sóng. Các trang trợ giúp của nó không nhắc đến thời gian lái từng chặng, nên hãy ghép với một ứng dụng dẫn đường để biết thời gian. Phiên bản 6 cần một tài khoản WikiCamps với mã đăng nhập gửi qua email, và App Store niêm yết có quảng cáo trong ứng dụng."
           ],
           "tips": [
             "Ước tính chi phí nhiên liệu giữa các địa điểm",
@@ -11325,7 +11532,19 @@
           ]
         },
         {
-          "heading": "6. ExplorOz Traveller: lập lộ trình ngoài đường nhựa",
+          "heading": "6. CAMPS Australia Wide: công cụ lập kế hoạch hiểu xe của bạn",
+          "body": [
+            "CAMPS bổ sung Camps Legend, một <a data-guide=\"how-to-plan-trip-aussiecamps\">công cụ lập kế hoạch chuyến đi</a> mà bạn trò chuyện cùng. Mô tả chuyến đi bằng lời thường, chẳng hạn hai tuần từ Brisbane đến Cairns, không quá 200 km mỗi ngày, chỗ có điện và một chiếc van 7 m, và nó dựng một lộ trình đầy những địa điểm từ danh sách đã kiểm tra của chính công ty, phù hợp với xe và tiện ích của bạn. Một chuyến đi có thể chứa tối đa 100 điểm, và ứng dụng cảnh báo xung đột ngày khi bạn lên kế hoạch.",
+            "Ứng dụng cũng hiển thị giá nhiên liệu trực tiếp dọc đường và tải bản đồ ngoại tuyến kèm thông tin địa điểm. Sau 7 ngày dùng thử miễn phí, nó cần một gói theo năm, mà trang web của công ty ghi là A$14,99 mỗi năm, và cần một tài khoản bằng email và mật khẩu. Nó chạy trên iPhone và Android, nhưng không chạy trên máy tính."
+          ],
+          "tips": [
+            "Mô tả chuyến đi, nhận lộ trình",
+            "Tối đa 100 điểm mỗi chuyến đi",
+            "Gói theo năm sau 7 ngày dùng thử"
+          ]
+        },
+        {
+          "heading": "7. ExplorOz Traveller: lập lộ trình ngoài đường nhựa",
           "body": [
             "Với các chuyến outback và 4WD, ExplorOz Traveller lập kế hoạch và dẫn đường trên bản đồ địa hình EOTopo của riêng nó, hiển thị tên đường và đường mòn 4WD, kèm ghi chú về lối vào đường mòn. Khi đã tải quyền truy cập EOTopo, nó dùng được khắp nước Úc <a data-guide=\"camping-without-phone-signal\">không cần sóng</a>.",
             "Ứng dụng giá A$59,99, và dùng ngoại tuyến cần EOTopo A$59,99 mỗi năm, phiên bản 2026 A$79,99 cho bốn năm, hoặc Pro Access A$99,99 mỗi năm. Đó là nhiều hơn rất nhiều so với một chuyến đi trên đường nhựa cần, và đúng là thứ mà một chuyến vượt Simpson Desert cần."
@@ -11335,6 +11554,66 @@
             "Bản đồ địa hình ngoại tuyến với quyền truy cập EOTopo",
             "Giá ban đầu cao nhất ở đây (A$59,99)"
           ]
+        },
+        {
+          "heading": "Cách lên kế hoạch một chuyến đi đường dài ở Úc với hai ứng dụng",
+          "body": [
+            "Hãy bắt đầu trong công cụ lập kế hoạch. Lưu các nơi bạn có thể ở, sắp xếp thứ tự và đọc thời gian lái của từng chặng. Các chiến dịch an toàn giao thông của Úc khuyên nghỉ mỗi hai giờ, nên một ngày ngồi sau tay lái quá năm hay sáu giờ sẽ để lại ít thời gian cho những điểm dừng làm nên chuyến đi.",
+            "Tiếp theo, lấp những khoảng trống dài. Giữa các thị trấn, hãy kiểm tra trạm dừng chân, nước uống và <a data-guide=\"dump-points-australia-guide\">điểm xả thải</a> nằm ở đâu, và trạm nhiên liệu cuối cùng trước một đoạn hẻo lánh nằm ở đâu. Sau đó thêm ngày đến và xem dự báo thời tiết của từng điểm dừng khi chuyến đi đến gần, vì nắng nóng, mưa và đường bị đóng thay đổi kế hoạch nhiều hơn bất cứ điều gì khác.",
+            "Trước khi rời vùng có sóng, hãy tải bản đồ ngoại tuyến cho khu vực đó trong Google Maps hoặc Apple Maps, và kiểm tra xem những nơi bạn cần có đọc được ở chế độ máy bay không. Chia sẻ kế hoạch với người đi cùng, và với một người ở nhà biết khi nào bạn dự kiến đến nơi."
+          ],
+          "tips": [
+            "Giữ các ngày lái ngắn",
+            "Biết rõ những khoảng trống giữa các thị trấn",
+            "Tải bản đồ trước khi mất sóng"
+          ]
+        },
+        {
+          "heading": "Công cụ lập kế hoạch nào cho chuyến đi nào",
+          "body": [
+            "Hầu hết các chuyến đi cần một ứng dụng để quyết định điểm dừng và một ứng dụng để lái đến đó. Bảng ghép các chuyến đi phổ biến ở Úc với một cặp khởi đầu."
+          ],
+          "tips": [],
+          "table": {
+            "caption": "Điểm khởi đầu theo loại road trip. Kết hợp các ứng dụng khi một ứng dụng không bao quát hết.",
+            "head": [
+              "Chuyến đi của bạn",
+              "Lên kế hoạch với",
+              "Lái với"
+            ],
+            "rows": [
+              [
+                "Chuyến đi bằng campervan hoặc ô tô, cắm trại hầu hết các đêm",
+                "AussieCamps",
+                "Apple Maps hoặc Google Maps"
+              ],
+              [
+                "Caravan hoặc big rig trên Android",
+                "CAMPS Australia Wide",
+                "Google Maps"
+              ],
+              [
+                "Big Lap of Australia",
+                "AussieCamps hoặc CAMPS",
+                "Apple Maps hoặc Google Maps, ExplorOz cho đường mòn hẻo lánh"
+              ],
+              [
+                "Thành phố, chuyến bay và vài chặng lái",
+                "Wanderlog",
+                "Google Maps"
+              ],
+              [
+                "Outback và đường mòn 4WD",
+                "ExplorOz Traveller",
+                "ExplorOz Traveller"
+              ],
+              [
+                "Chuyến đi trong ngày với vài điểm dừng",
+                "Google Maps hoặc Apple Maps",
+                "Cùng ứng dụng đó"
+              ]
+            ]
+          }
         },
         {
           "heading": "Cũng đáng biết",
@@ -11351,20 +11630,20 @@
         {
           "heading": "Cách chúng tôi so sánh",
           "body": [
-            "Giá, giao dịch mua trong ứng dụng, đánh giá và giới hạn của từng ứng dụng được kiểm tra trên App Store Úc và trên các trang trợ giúp của chính nhà phát triển ngày 20 tháng 10 năm 2026. Giới hạn điểm dừng là những giới hạn mà nhà phát triển công bố. Chúng tôi xem xét điều quan trọng trong một chuyến road trip tại Úc: các điểm dừng cách nhau bao xa, bạn có thấy được nơi để ngủ không, và điều gì vẫn dùng được khi mất sóng.",
+            "Giá, giao dịch mua trong ứng dụng, điểm đánh giá và giới hạn của từng ứng dụng được kiểm tra trên App Store Úc và trong các trang trợ giúp của chính nhà phát triển vào ngày 7 tháng 12 năm 2026. Giới hạn điểm dừng là mức nhà phát triển công bố. Chúng tôi xem xét những điều quan trọng trong một chuyến đi đường dài ở Úc: các điểm dừng cách nhau bao xa, bạn có thấy được nơi để ngủ không, và điều gì vẫn dùng được khi mất sóng.",
             "Ứng dụng của chúng tôi kiếm tiền từ Pass, và không ứng dụng nào khác trả tiền để có chỗ ở đây. Hãy báo cho chúng tôi qua trang hỗ trợ nếu có điều gì đã thay đổi."
           ],
           "tips": [
-            "Kiểm tra ngày 20 tháng 10 năm 2026",
+            "Kiểm tra ngày 7 tháng 12 năm 2026",
             "Chỉ các giới hạn đã công bố",
-            "Hoan nghênh chỉnh sửa"
+            "Hoan nghênh góp ý chỉnh sửa"
           ]
         }
       ],
       "faq": [
         [
           "Ứng dụng nào tốt nhất để lập kế hoạch road trip ở Úc?",
-          "Hãy dùng hai loại ứng dụng. Một ứng dụng lập kế hoạch như AussieCamps quyết định các điểm dừng, đêm và ngày tháng, kèm quãng đường và thời gian lái của từng chặng, và một ứng dụng dẫn đường như Google Maps hoặc Apple Maps lo chính chuyến lái. Với đường mòn 4WD vùng xa, ExplorOz Traveller làm cả hai trên bản đồ riêng của nó."
+          "Hãy dùng hai loại ứng dụng. Một công cụ lập kế hoạch như AussieCamps quyết định các điểm dừng, các đêm và ngày, với quãng đường và thời gian lái từng chặng cùng dự báo cho mỗi điểm dừng, còn một ứng dụng dẫn đường như Google Maps hoặc Apple Maps lo phần lái xe. Với những đường mòn 4WD hẻo lánh, ExplorOz Traveller làm cả hai trên bản đồ của chính nó."
         ],
         [
           "Có thể thêm bao nhiêu điểm dừng trong Google Maps?",
@@ -11376,7 +11655,15 @@
         ],
         [
           "Tôi có thể lập kế hoạch road trip ngoại tuyến ở Úc không?",
-          "Một phần. Google Maps và Apple Maps có thể dẫn đường trong các khu vực đã tải, AussieCamps giữ thông tin địa điểm trên điện thoại với Pass, và WikiCamps giữ tối đa ba chuyến đã tải. Giao thông trực tiếp, dự báo và các lộ trình mới vẫn cần có sóng ở hầu hết các ứng dụng."
+          "Một phần. Google Maps và Apple Maps có thể dẫn đường trong các khu vực đã tải, AussieCamps giữ thông tin địa điểm trên điện thoại với Pass, WikiCamps giữ tối đa ba chuyến đi đã tải và CAMPS tải bản đồ và địa điểm. Giao thông trực tiếp, dự báo thời tiết và lộ trình mới vẫn cần có sóng ở hầu hết các ứng dụng."
+        ],
+        [
+          "Có ứng dụng lập kế hoạch road trip miễn phí cho nước Úc không?",
+          "Google Maps và Apple Maps miễn phí nhưng giới hạn một lộ trình ở 9 và 14 điểm dừng. Wanderlog cho lập kế hoạch với điểm dừng không giới hạn miễn phí, truy cập ngoại tuyến có trong Pro. AussieCamps tải miễn phí, và công cụ lập kế hoạch chuyến đi đi kèm Pass, từ A$3,99."
+        ],
+        [
+          "Hai người có thể cùng lên kế hoạch một chuyến đi không?",
+          "Với AussieCamps thì được: chọn Collaborate khi chia sẻ chuyến đi và cả hai cùng chỉnh sửa trực tiếp qua iCloud, không cần lập tài khoản. Send copy tạo một liên kết mà ai cũng mở được trong trình duyệt."
         ]
       ],
       "sources": [
@@ -11394,6 +11681,9 @@
         },
         {
           "label": "Wanderlog Help: tải kế hoạch chuyến đi để truy cập ngoại tuyến"
+        },
+        {
+          "label": "Ứng dụng CAMPS Australia Wide"
         },
         {
           "label": "TripIt"
@@ -15516,7 +15806,7 @@
     },
     "can-i-drive-on-the-beach-in-australia": {
       "title": "Có thể lái xe trên bãi biển ở Úc không? Quy định theo bang 2027",
-      "description": "Chỉ nơi đơn vị quản lý đất cho phép, thường cần giấy phép đưa xe vào và xe 4WD. Quy định lái xe trên bãi biển cho Qld, NSW, Vic, SA, WA, Tas và NT, 2026.",
+      "description": "Có, trên một số bãi biển, thường bằng xe 4WD và có giấy phép: K'gari, Worimi và Arthur-Pieman đều cần giấy phép. Victoria cấm lái xe trên hầu hết các bãi biển. Tốc độ, thủy triều và quy định theo từng bang.",
       "region": "Úc",
       "imageAlt": "Những chiếc xe dẫn động bốn bánh đỗ trên cát bên cạnh vết lốp trên bãi biển ở K'gari (Fraser Island), Queensland",
       "intro": "Tùy bãi biển: bạn có thể lái xe trên một số bãi biển ở Queensland, NSW, South Australia, Western Australia và Tasmania, nhưng chỉ nơi đơn vị quản lý đất cho phép, thường cần giấy phép đưa xe vào và xe 4WD. Victoria cấm xe cá nhân trên bãi biển trừ khi áp dụng miễn trừ, và nơi lái xe được phép bạn giữ trong bãi biển, đường mòn và khu vực được cho phép.",
@@ -15672,7 +15962,7 @@
         {
           "heading": "Kiểm tra quy định này tại địa điểm trong AussieCamps",
           "body": [
-            "Các trang địa điểm trong AussieCamps cho tiện nghi, phí, quy định và ghi chú lối vào do cơ quan công viên công bố, và một bộ lọc lối vào cho xe thu hẹp danh sách xuống các điểm hợp với xe của bạn. Có 1,838 khu cắm trại và 745 vườn quốc gia trong ứng dụng. Chi tiết đã lưu mở được khi không có sóng, trong khi ô bản đồ, chỉ đường, thời tiết và ảnh cần kết nối. Nó chỉ dành cho iPhone.",
+            "Các trang địa điểm trong AussieCamps cho tiện nghi, phí, quy định và ghi chú lối vào do cơ quan công viên công bố, và một bộ lọc lối vào cho xe thu hẹp danh sách xuống các điểm hợp với xe của bạn. Có 1,838 khu cắm trại và 745 vườn quốc gia trong ứng dụng. Chi tiết đã lưu mở được khi không có sóng, trong khi ô bản đồ, chỉ đường, thời tiết và ảnh cần kết nối. Nó chỉ dành cho iPhone. Về các ứng dụng cắm trại khác và những gì chúng giữ lại ngoại tuyến, hãy xem bài so sánh <a data-guide=\"best-camping-app-australia\">ứng dụng cắm trại tốt nhất</a>.",
             "Nó không thay thế quy định chính thức hay bảng thủy triều. Hãy xác nhận giấy phép, các đợt đóng cửa và điều kiện với đơn vị quản lý đất trước khi lái lên bãi biển."
           ],
           "tips": [
@@ -16961,7 +17251,7 @@
         {
           "heading": "Kiểm tra quy định này tại địa điểm trong AussieCamps",
           "body": [
-            "AussieCamps liệt kê 5,552 điểm dừng chân từ cơ quan quản lý đường và bộ dữ liệu công cộng bên cạnh 1,838 khu cắm trại, và trang địa điểm của một điểm dừng chân mang các tiện nghi, như nhà vệ sinh, mà cơ quan công bố. Chi tiết đã lưu mở được khi không có sóng, trong khi bản đồ, chỉ đường, thời tiết và ảnh cần kết nối. Nó chỉ chạy trên iPhone.",
+            "AussieCamps liệt kê 5,552 điểm dừng chân từ cơ quan quản lý đường và bộ dữ liệu công cộng bên cạnh 1,838 khu cắm trại, và trang địa điểm của một điểm dừng chân mang các tiện nghi, như nhà vệ sinh, mà cơ quan công bố. Chi tiết đã lưu mở được khi không có sóng, trong khi bản đồ, chỉ đường, thời tiết và ảnh cần kết nối. Nó chỉ chạy trên iPhone. Để xem nó so với WikiCamps và CAMPS thế nào, hãy đọc bài so sánh <a data-guide=\"best-camping-app-australia\">ứng dụng cắm trại tốt nhất</a> của chúng tôi.",
             "Ứng dụng không thay thế biển báo. Một danh sách có thể lỗi thời, vì vậy hãy xác nhận giới hạn thời gian tại chỗ hoặc với cơ quan quản lý đường hay hội đồng."
           ],
           "tips": [
@@ -17583,7 +17873,7 @@
         {
           "heading": "Tìm các lựa chọn thay thế trong AussieCamps",
           "body": [
-            "AussieCamps được xây quanh khu cắm trại công cộng, điểm dừng chân ven đường và chỗ ở, với 1,838 khu cắm trại và 745 vườn quốc gia, không phải bãi chăn thả tư nhân. Hãy mở một trang địa điểm gần đó để xem đơn vị quản lý đất công bố gì về tiện nghi, phí, quy định và lối vào, rồi cân nhắc với đêm ở nông trại bạn đang nghĩ đến. <a data-guide=\"save-collections-aussiecamps\">Bộ sưu tập</a> đã lưu giữ danh sách dự phòng, và một chuyến đi xâu chuỗi các điểm dừng.",
+            "AussieCamps được xây quanh khu cắm trại công cộng, điểm dừng chân ven đường và chỗ ở, với 1,838 khu cắm trại và 745 vườn quốc gia, không phải bãi chăn thả tư nhân. Hãy mở một trang địa điểm gần đó để xem đơn vị quản lý đất công bố gì về tiện nghi, phí, quy định và lối vào, rồi cân nhắc với đêm ở nông trại bạn đang nghĩ đến. Bộ sưu tập đã lưu giữ danh sách dự phòng, và một chuyến đi xâu chuỗi các điểm dừng. Về Hipcamp, WikiCamps và các ứng dụng còn lại, hãy xem bài so sánh <a data-guide=\"best-camping-app-australia\">ứng dụng cắm trại tốt nhất</a>.",
             "Khi không có sóng, chi tiết địa điểm đã lưu vẫn mở được, trong khi chỉ đường, dự báo và ảnh không tải. Đó là ứng dụng iPhone. Nó không thể cho bạn biết một tài sản có phê duyệt của hội đồng hay cho phép lửa không, vì vậy hãy hỏi chủ đất câu đó."
           ],
           "tips": [
@@ -18507,7 +18797,7 @@
           "heading": "Lên kế hoạch hành trình Sydney đến Melbourne trong AussieCamps",
           "body": [
             "Chọn lộ trình và lưu các điểm nghỉ đêm vào một chuyến đi trong AussieCamps: ứng dụng giữ các điểm dừng theo thứ tự, hiển thị khoảng cách chặng và thời gian lái xe giữa chúng, và hiển thị dự báo thời tiết cho từng điểm dừng vào ngày bạn dự kiến đến. AussieCamps liệt kê 1,838 khu cắm trại, 5,552 điểm nghỉ ven đường và 1,393 <a data-guide=\"dump-points-australia-guide\">điểm đổ chất thải</a> từ các cơ quan công viên, cơ quan đường bộ và bộ dữ liệu công khai, và một trang địa điểm có các tiện nghi mà những nguồn đó công bố.",
-            "Thông tin địa điểm đã lưu, các địa điểm đã lưu và hướng dẫn hoạt động <a data-guide=\"camping-without-phone-signal\">khi không có sóng</a>. Ô bản đồ, chỉ đường, thời tiết và ảnh cần có kết nối, vì vậy hãy tải chuyến đi trước đoạn Princes Highway phía đông Eden. AussieCamps chỉ chạy trên iPhone, tải miễn phí, có mua hàng trong ứng dụng."
+            "Thông tin địa điểm đã lưu, các địa điểm đã lưu và hướng dẫn hoạt động khi không có sóng. Ô bản đồ, chỉ đường, thời tiết và ảnh cần có kết nối, vì vậy hãy tải chuyến đi trước đoạn Princes Highway phía đông Eden. AussieCamps chỉ chạy trên iPhone, tải miễn phí, có mua hàng trong ứng dụng. Nó không cần tài khoản, và bài so sánh <a data-guide=\"best-road-trip-planner-apps-australia\">ứng dụng lập kế hoạch road trip</a> của chúng tôi cho thấy nó đứng ở đâu bên cạnh Google Maps và Apple Maps, những ứng dụng lo phần lái xe."
           ],
           "tips": [
             "Lưu từng điểm nghỉ đêm vào một chuyến đi",
@@ -18697,7 +18987,7 @@
           "heading": "Lên kế hoạch hành trình Brisbane đến Sydney trong AussieCamps",
           "body": [
             "Hãy xây dựng chuyến lái như một chuyến đi trong AussieCamps: thêm các điểm nghỉ đêm theo thứ tự và ứng dụng hiển thị khoảng cách và thời gian lái xe giữa từng điểm, kèm dự báo thời tiết cho ngày bạn dự kiến đến mỗi điểm dừng. AussieCamps liệt kê 1,838 khu cắm trại, 5,552 điểm nghỉ ven đường và 1,393 <a data-guide=\"dump-points-australia-guide\">điểm đổ chất thải</a> từ các cơ quan công viên, cơ quan đường bộ và bộ dữ liệu công khai, và một trang địa điểm hiển thị các tiện nghi mà những nguồn đó công bố.",
-            "Thông tin địa điểm đã lưu, các địa điểm đã lưu và hướng dẫn hoạt động <a data-guide=\"camping-without-phone-signal\">khi không có sóng</a>. Ô bản đồ, chỉ đường, thời tiết và ảnh cần có kết nối, vì vậy hãy mở chuyến đi khi bạn còn trong vùng phủ sóng. AussieCamps chỉ chạy trên iPhone, tải miễn phí, có mua hàng trong ứng dụng."
+            "Thông tin địa điểm đã lưu, các địa điểm đã lưu và hướng dẫn hoạt động khi không có sóng. Ô bản đồ, chỉ đường, thời tiết và ảnh cần có kết nối, vì vậy hãy mở chuyến đi khi bạn còn trong vùng phủ sóng. AussieCamps chỉ chạy trên iPhone, tải miễn phí, có mua hàng trong ứng dụng. Nó không cần tài khoản, và bài so sánh <a data-guide=\"best-road-trip-planner-apps-australia\">ứng dụng lập kế hoạch road trip</a> của chúng tôi cho thấy nó đứng ở đâu bên cạnh Google Maps và Apple Maps, những ứng dụng lo phần lái xe."
           ],
           "tips": [
             "Thêm từng đêm làm một điểm dừng",
@@ -18897,7 +19187,7 @@
           "heading": "Lên kế hoạch hành trình Melbourne đến Brisbane trong AussieCamps",
           "body": [
             "Hãy lên kế hoạch như một chuyến đi trong AussieCamps: thêm từng điểm nghỉ đêm theo thứ tự và ứng dụng hiển thị khoảng cách và thời gian lái xe của từng chặng, kèm dự báo thời tiết cho ngày bạn dự kiến đến. AussieCamps liệt kê 1,838 khu cắm trại, 5,552 điểm nghỉ ven đường và 1,393 <a data-guide=\"dump-points-australia-guide\">điểm đổ chất thải</a> từ các cơ quan công viên, cơ quan đường bộ và bộ dữ liệu công khai, nên bạn có thể xem có gì gần điểm dừng mỗi đêm trước khi quyết định.",
-            "Thông tin địa điểm đã lưu, các địa điểm đã lưu và hướng dẫn hoạt động ngoại tuyến, trong khi ô bản đồ, chỉ đường, thời tiết và ảnh cần có sóng, và có những quãng dài của Newell không có sóng. Hãy mở chuyến đi khi còn có sóng trước khi rời mỗi thị trấn. AussieCamps chỉ chạy trên iPhone, tải miễn phí, có mua hàng trong ứng dụng."
+            "Thông tin địa điểm đã lưu, các địa điểm đã lưu và hướng dẫn hoạt động ngoại tuyến, trong khi ô bản đồ, chỉ đường, thời tiết và ảnh cần có sóng, và có những quãng dài của Newell không có sóng. Hãy mở chuyến đi khi còn có sóng trước khi rời mỗi thị trấn. AussieCamps chỉ chạy trên iPhone, tải miễn phí, có mua hàng trong ứng dụng. Nó không cần tài khoản, và bài so sánh <a data-guide=\"best-road-trip-planner-apps-australia\">ứng dụng lập kế hoạch road trip</a> của chúng tôi cho thấy nó đứng ở đâu bên cạnh Google Maps và Apple Maps, những ứng dụng lo phần lái xe."
           ],
           "tips": [
             "Thêm từng điểm nghỉ đêm",
@@ -19103,7 +19393,7 @@
           "heading": "Lên kế hoạch hành trình Sydney đến Adelaide trong AussieCamps",
           "body": [
             "Thêm các điểm nghỉ đêm vào một chuyến đi trong AussieCamps và ứng dụng liệt kê chúng theo thứ tự kèm khoảng cách và thời gian lái xe của từng chặng, và dự báo thời tiết cho ngày bạn dự kiến đến. AussieCamps liệt kê 1,838 khu cắm trại, 5,552 điểm nghỉ ven đường và 1,393 <a data-guide=\"dump-points-australia-guide\">điểm đổ chất thải</a> từ các cơ quan công viên, cơ quan đường bộ và bộ dữ liệu công khai, và một trang địa điểm hiển thị các tiện nghi mà những nguồn đó công bố. Hãy lưu một bộ sưu tập các điểm dừng cho Sturt Highway và một bộ khác cho Barrier Highway để so sánh.",
-            "Thông tin địa điểm đã lưu, các địa điểm đã lưu và hướng dẫn hoạt động <a data-guide=\"camping-without-phone-signal\">khi không có sóng</a>. Ô bản đồ, chỉ đường, thời tiết và ảnh cần có kết nối, vì vậy hãy mở chuyến đi trước các chặng dài giữa Wagga Wagga và Mildura. AussieCamps chỉ chạy trên iPhone, tải miễn phí, có mua hàng trong ứng dụng."
+            "Thông tin địa điểm đã lưu, các địa điểm đã lưu và hướng dẫn hoạt động khi không có sóng. Ô bản đồ, chỉ đường, thời tiết và ảnh cần có kết nối, vì vậy hãy mở chuyến đi trước các chặng dài giữa Wagga Wagga và Mildura. AussieCamps chỉ chạy trên iPhone, tải miễn phí, có mua hàng trong ứng dụng. Nó không cần tài khoản, và bài so sánh <a data-guide=\"best-road-trip-planner-apps-australia\">ứng dụng lập kế hoạch road trip</a> của chúng tôi cho thấy nó đứng ở đâu bên cạnh Google Maps và Apple Maps, những ứng dụng lo phần lái xe."
           ],
           "tips": [
             "Lưu một bộ sưu tập cho mỗi lộ trình",
@@ -19308,7 +19598,7 @@
           "heading": "Lên kế hoạch hành trình Melbourne đến Canberra trong AussieCamps",
           "body": [
             "Hãy lên kế hoạch như một chuyến đi trong AussieCamps: thêm các điểm dừng theo thứ tự, Albury, Gundagai và một khu cắm trại ở Canberra, và ứng dụng hiển thị khoảng cách và thời gian lái xe của từng chặng kèm dự báo thời tiết cho ngày bạn dự kiến đến. AussieCamps liệt kê 1,838 khu cắm trại, 5,552 điểm nghỉ ven đường và 1,393 <a data-guide=\"dump-points-australia-guide\">điểm đổ chất thải</a> từ các cơ quan công viên, cơ quan đường bộ và bộ dữ liệu công khai, gồm cả các khu cắm trại ACT Parks và Kosciuszko ở trên, và một trang địa điểm hiển thị các tiện nghi mà những nguồn đó công bố.",
-            "Thông tin địa điểm đã lưu, các địa điểm đã lưu và hướng dẫn hoạt động <a data-guide=\"camping-without-phone-signal\">khi không có sóng</a>. Ô bản đồ, chỉ đường, thời tiết và ảnh cần có kết nối, điều này quan trọng trên lộ trình Alpine, vì vậy hãy mở chuyến đi trước khi rời Corryong. AussieCamps chỉ chạy trên iPhone, tải miễn phí, có mua hàng trong ứng dụng."
+            "Thông tin địa điểm đã lưu, các địa điểm đã lưu và hướng dẫn hoạt động khi không có sóng. Ô bản đồ, chỉ đường, thời tiết và ảnh cần có kết nối, điều này quan trọng trên lộ trình Alpine, vì vậy hãy mở chuyến đi trước khi rời Corryong. AussieCamps chỉ chạy trên iPhone, tải miễn phí, có mua hàng trong ứng dụng. Nó không cần tài khoản, và bài so sánh <a data-guide=\"best-road-trip-planner-apps-australia\">ứng dụng lập kế hoạch road trip</a> của chúng tôi cho thấy nó đứng ở đâu bên cạnh Google Maps và Apple Maps, những ứng dụng lo phần lái xe."
           ],
           "tips": [
             "Thêm từng điểm nghỉ đêm theo thứ tự",
@@ -19510,7 +19800,7 @@
           "heading": "Lên kế hoạch hành trình Brisbane đến Byron Bay trong AussieCamps",
           "body": [
             "Hãy lên kế hoạch như một chuyến đi trong AussieCamps: thêm các điểm dừng theo thứ tự, từ một khu cắm trại ở Springbrook hoặc Lamington đến một khu ở Byron Bay, và ứng dụng hiển thị khoảng cách và thời gian lái xe của từng chặng, kèm dự báo thời tiết cho ngày bạn dự kiến đến. AussieCamps liệt kê 1,838 khu cắm trại, 5,552 điểm nghỉ ven đường và 1,393 <a data-guide=\"dump-points-australia-guide\">điểm đổ chất thải</a> từ các cơ quan công viên, cơ quan đường bộ và bộ dữ liệu công khai, và một trang địa điểm hiển thị các tiện nghi mà những nguồn đó công bố.",
-            "Thông tin địa điểm đã lưu, các địa điểm đã lưu và hướng dẫn hoạt động <a data-guide=\"camping-without-phone-signal\">khi không có sóng</a>. Ô bản đồ, chỉ đường, thời tiết và ảnh cần có kết nối, vì vậy hãy mở chuyến đi trước khi bạn leo vào vùng đồi. AussieCamps chỉ chạy trên iPhone, tải miễn phí, có mua hàng trong ứng dụng."
+            "Thông tin địa điểm đã lưu, các địa điểm đã lưu và hướng dẫn hoạt động khi không có sóng. Ô bản đồ, chỉ đường, thời tiết và ảnh cần có kết nối, vì vậy hãy mở chuyến đi trước khi bạn leo vào vùng đồi. AussieCamps chỉ chạy trên iPhone, tải miễn phí, có mua hàng trong ứng dụng. Nó không cần tài khoản, và bài so sánh <a data-guide=\"best-road-trip-planner-apps-australia\">ứng dụng lập kế hoạch road trip</a> của chúng tôi cho thấy nó đứng ở đâu bên cạnh Google Maps và Apple Maps, những ứng dụng lo phần lái xe."
           ],
           "tips": [
             "Thêm từng điểm dừng theo thứ tự",
@@ -19749,7 +20039,7 @@
           "heading": "Lên kế hoạch hành trình Darwin đến Alice Springs trong AussieCamps",
           "body": [
             "Hãy lên kế hoạch bốn ngày như một chuyến đi trong AussieCamps: thêm từng đêm theo thứ tự và ứng dụng hiển thị khoảng cách và thời gian lái xe giữa chúng, và dự báo thời tiết cho ngày bạn dự kiến đến. AussieCamps liệt kê 1,838 khu cắm trại, 5,552 điểm nghỉ ven đường và 1,393 <a data-guide=\"dump-points-australia-guide\">điểm đổ chất thải</a> từ các cơ quan công viên, cơ quan đường bộ và bộ dữ liệu công khai, và các điểm nghỉ ven đường Stuart Highway ở trên hiển thị nhà vệ sinh, nước uống và mái che của chúng.",
-            "Thông tin địa điểm đã lưu, các địa điểm đã lưu và hướng dẫn hoạt động <a data-guide=\"camping-without-phone-signal\">khi không có sóng</a>. Ô bản đồ, chỉ đường, thời tiết và ảnh cần có kết nối, và có rất ít vùng phủ sóng giữa các thị trấn, vì vậy hãy mở chuyến đi khi bạn còn trong vùng phủ sóng. AussieCamps chỉ chạy trên iPhone, tải miễn phí, có mua hàng trong ứng dụng."
+            "Thông tin địa điểm đã lưu, các địa điểm đã lưu và hướng dẫn hoạt động khi không có sóng. Ô bản đồ, chỉ đường, thời tiết và ảnh cần có kết nối, và có rất ít vùng phủ sóng giữa các thị trấn, vì vậy hãy mở chuyến đi khi bạn còn trong vùng phủ sóng. AussieCamps chỉ chạy trên iPhone, tải miễn phí, có mua hàng trong ứng dụng. Nó không cần tài khoản, và bài so sánh <a data-guide=\"best-road-trip-planner-apps-australia\">ứng dụng lập kế hoạch road trip</a> của chúng tôi cho thấy nó đứng ở đâu bên cạnh Google Maps và Apple Maps, những ứng dụng lo phần lái xe."
           ],
           "tips": [
             "Thêm từng đêm theo thứ tự",
@@ -19944,7 +20234,7 @@
           "heading": "Lên kế hoạch hành trình Cairns đến Darwin trong AussieCamps",
           "body": [
             "Hãy lên kế hoạch như một chuyến đi trong AussieCamps: thêm các đêm theo thứ tự và ứng dụng hiển thị khoảng cách và thời gian lái xe của từng chặng, kèm dự báo thời tiết cho ngày bạn dự kiến đến. AussieCamps liệt kê 1,838 khu cắm trại, 5,552 điểm nghỉ ven đường và 1,393 <a data-guide=\"dump-points-australia-guide\">điểm đổ chất thải</a> từ các cơ quan công viên, cơ quan đường bộ và bộ dữ liệu công khai, và các điểm nghỉ ven đường và điểm đổ chất thải ở trên hiển thị các tiện nghi mà những nguồn đó công bố.",
-            "Thông tin địa điểm đã lưu, các địa điểm đã lưu và hướng dẫn hoạt động <a data-guide=\"camping-without-phone-signal\">khi không có sóng</a>. Ô bản đồ, chỉ đường, thời tiết và ảnh cần có kết nối, và có những quãng dài không có sóng trên cả hai lộ trình, vì vậy hãy mở chuyến đi khi còn trong vùng phủ sóng trước mỗi chặng dài. AussieCamps chỉ chạy trên iPhone, tải miễn phí, có mua hàng trong ứng dụng."
+            "Thông tin địa điểm đã lưu, các địa điểm đã lưu và hướng dẫn hoạt động khi không có sóng. Ô bản đồ, chỉ đường, thời tiết và ảnh cần có kết nối, và có những quãng dài không có sóng trên cả hai lộ trình, vì vậy hãy mở chuyến đi khi còn trong vùng phủ sóng trước mỗi chặng dài. AussieCamps chỉ chạy trên iPhone, tải miễn phí, có mua hàng trong ứng dụng. Nó không cần tài khoản, và bài so sánh <a data-guide=\"best-road-trip-planner-apps-australia\">ứng dụng lập kế hoạch road trip</a> của chúng tôi cho thấy nó đứng ở đâu bên cạnh Google Maps và Apple Maps, những ứng dụng lo phần lái xe."
           ],
           "tips": [
             "Thêm từng đêm theo thứ tự",
@@ -20145,7 +20435,7 @@
           "heading": "Lên kế hoạch hành trình Perth đến Exmouth trong AussieCamps",
           "body": [
             "Hãy lên kế hoạch như một chuyến đi trong AussieCamps: thêm các đêm theo thứ tự và ứng dụng hiển thị khoảng cách và thời gian lái xe của từng chặng, kèm dự báo thời tiết cho ngày bạn dự kiến đến. AussieCamps liệt kê 1,838 khu cắm trại, 5,552 điểm nghỉ ven đường và 1,393 <a data-guide=\"dump-points-australia-guide\">điểm đổ chất thải</a> từ các cơ quan công viên, cơ quan đường bộ và bộ dữ liệu công khai, và các điểm nghỉ ven đường và điểm đổ chất thải ở trên hiển thị các tiện nghi mà những nguồn đó công bố.",
-            "Thông tin địa điểm đã lưu, các địa điểm đã lưu và hướng dẫn hoạt động <a data-guide=\"camping-without-phone-signal\">khi không có sóng</a>. Ô bản đồ, chỉ đường, thời tiết và ảnh cần có kết nối, và các quãng dài phía bắc Geraldton có rất ít vùng phủ sóng, vì vậy hãy mở chuyến đi khi còn trong vùng phủ sóng trước mỗi chặng. AussieCamps chỉ chạy trên iPhone, tải miễn phí, có mua hàng trong ứng dụng."
+            "Thông tin địa điểm đã lưu, các địa điểm đã lưu và hướng dẫn hoạt động khi không có sóng. Ô bản đồ, chỉ đường, thời tiết và ảnh cần có kết nối, và các quãng dài phía bắc Geraldton có rất ít vùng phủ sóng, vì vậy hãy mở chuyến đi khi còn trong vùng phủ sóng trước mỗi chặng. AussieCamps chỉ chạy trên iPhone, tải miễn phí, có mua hàng trong ứng dụng. Nó không cần tài khoản, và bài so sánh <a data-guide=\"best-road-trip-planner-apps-australia\">ứng dụng lập kế hoạch road trip</a> của chúng tôi cho thấy nó đứng ở đâu bên cạnh Google Maps và Apple Maps, những ứng dụng lo phần lái xe."
           ],
           "tips": [
             "Thêm từng đêm theo thứ tự",
@@ -20330,7 +20620,7 @@
           "heading": "Lên kế hoạch hành trình Broome đến Darwin trong AussieCamps",
           "body": [
             "Hãy lên kế hoạch như một chuyến đi trong AussieCamps: thêm các đêm theo thứ tự và ứng dụng hiển thị khoảng cách và thời gian lái xe của từng chặng, kèm dự báo thời tiết cho ngày bạn dự kiến đến. AussieCamps liệt kê 1,838 khu cắm trại, 5,552 điểm nghỉ ven đường và 1,393 <a data-guide=\"dump-points-australia-guide\">điểm đổ chất thải</a> từ các cơ quan công viên, cơ quan đường bộ và bộ dữ liệu công khai, và các điểm nghỉ ven đường và điểm đổ chất thải ở trên hiển thị các tiện nghi mà những nguồn đó công bố.",
-            "Mỗi trang địa điểm có dự báo thời tiết và các nơi lân cận. Thông tin địa điểm đã lưu, các địa điểm đã lưu và hướng dẫn hoạt động <a data-guide=\"camping-without-phone-signal\">khi không có sóng</a>. Ô bản đồ, chỉ đường, thời tiết và ảnh cần có kết nối, và Kimberley có những quãng dài không có sóng, vì vậy hãy mở chuyến đi khi còn trong vùng phủ sóng trước mỗi chặng. AussieCamps chỉ chạy trên iPhone, tải miễn phí, có mua hàng trong ứng dụng."
+            "Mỗi trang địa điểm có dự báo thời tiết và các nơi lân cận. Thông tin địa điểm đã lưu, các địa điểm đã lưu và hướng dẫn hoạt động khi không có sóng. Ô bản đồ, chỉ đường, thời tiết và ảnh cần có kết nối, và Kimberley có những quãng dài không có sóng, vì vậy hãy mở chuyến đi khi còn trong vùng phủ sóng trước mỗi chặng. AussieCamps chỉ chạy trên iPhone, tải miễn phí, có mua hàng trong ứng dụng. Nó không cần tài khoản, và bài so sánh <a data-guide=\"best-road-trip-planner-apps-australia\">ứng dụng lập kế hoạch road trip</a> của chúng tôi cho thấy nó đứng ở đâu bên cạnh Google Maps và Apple Maps, những ứng dụng lo phần lái xe."
           ],
           "tips": [
             "Thêm từng đêm theo thứ tự",
@@ -20528,7 +20818,7 @@
           "heading": "Lên kế hoạch hành trình Adelaide đến Melbourne trong AussieCamps",
           "body": [
             "Hãy lên kế hoạch như một chuyến đi trong AussieCamps: thêm các điểm dừng theo thứ tự, Keith hoặc Nhill, Horsham và một khu cắm trại ở Mount Buangor hoặc Grampians, và ứng dụng hiển thị khoảng cách và thời gian lái xe của từng chặng kèm dự báo thời tiết cho ngày bạn dự kiến đến. AussieCamps liệt kê 1,838 khu cắm trại, 5,552 điểm nghỉ ven đường và 1,393 <a data-guide=\"dump-points-australia-guide\">điểm đổ chất thải</a> từ các cơ quan công viên, cơ quan đường bộ và bộ dữ liệu công khai, gồm cả các khu cắm trại Parks Victoria ở trên, và một trang địa điểm hiển thị các tiện nghi mà những nguồn đó công bố.",
-            "Thông tin địa điểm, các địa điểm đã lưu và hướng dẫn vẫn đọc được <a data-guide=\"camping-without-phone-signal\">khi không có sóng</a>. Ô bản đồ, chỉ đường, thời tiết và ảnh cần có kết nối, vì vậy hãy mở chuyến đi trước khi rời Tailem Bend. Ứng dụng chỉ dành cho iPhone và tải miễn phí, có mua hàng trong ứng dụng."
+            "Thông tin địa điểm, các địa điểm đã lưu và hướng dẫn vẫn đọc được khi không có sóng. Ô bản đồ, chỉ đường, thời tiết và ảnh cần có kết nối, vì vậy hãy mở chuyến đi trước khi rời Tailem Bend. Ứng dụng chỉ dành cho iPhone và tải miễn phí, có mua hàng trong ứng dụng. Nó không cần tài khoản, và bài so sánh <a data-guide=\"best-road-trip-planner-apps-australia\">ứng dụng lập kế hoạch road trip</a> của chúng tôi cho thấy nó đứng ở đâu bên cạnh Google Maps và Apple Maps, những ứng dụng lo phần lái xe."
           ],
           "tips": [
             "Thêm từng điểm nghỉ đêm theo thứ tự",
@@ -20730,7 +21020,7 @@
           "heading": "Lên kế hoạch hành trình Brisbane đến Cairns trong AussieCamps",
           "body": [
             "Hãy lên kế hoạch như một chuyến đi trong AussieCamps: thêm năm điểm nghỉ đêm theo thứ tự, và ứng dụng hiển thị khoảng cách và thời gian lái xe của từng chặng kèm dự báo thời tiết cho ngày bạn dự kiến đến. AussieCamps liệt kê 1,838 khu cắm trại, 5,552 điểm nghỉ ven đường và 1,393 <a data-guide=\"dump-points-australia-guide\">điểm đổ chất thải</a> từ các cơ quan công viên, cơ quan đường bộ và bộ dữ liệu công khai, và một trang địa điểm hiển thị tiện nghi, quy tắc và chỗ cho RV mà những nguồn đó công bố, như trên trang Vườn quốc gia Cape Hillsborough gần Mackay.",
-            "Khi <a data-guide=\"camping-without-phone-signal\">không có sóng</a>, thông tin địa điểm, các địa điểm đã lưu và hướng dẫn vẫn mở được trên điện thoại. Ô bản đồ, chỉ đường, thời tiết và ảnh cần có kết nối, vì vậy hãy mở chuyến đi trước khi rời thị trấn. AussieCamps là ứng dụng iPhone, tải miễn phí, có mua hàng trong ứng dụng."
+            "Khi không có sóng, thông tin địa điểm, các địa điểm đã lưu và hướng dẫn vẫn mở được trên điện thoại. Ô bản đồ, chỉ đường, thời tiết và ảnh cần có kết nối, vì vậy hãy mở chuyến đi trước khi rời thị trấn. AussieCamps là ứng dụng iPhone, tải miễn phí, có mua hàng trong ứng dụng. Nó không cần tài khoản, và bài so sánh <a data-guide=\"best-road-trip-planner-apps-australia\">ứng dụng lập kế hoạch road trip</a> của chúng tôi cho thấy nó đứng ở đâu bên cạnh Google Maps và Apple Maps, những ứng dụng lo phần lái xe."
           ],
           "tips": [
             "Thêm từng điểm nghỉ đêm theo thứ tự",
@@ -20906,7 +21196,7 @@
           "heading": "Lên kế hoạch chuyến lái Sydney đến Canberra trong AussieCamps",
           "body": [
             "Hãy lên kế hoạch nó như một chuyến đi trong AussieCamps: thêm các điểm dừng theo thứ tự, Goulburn, một lần nghỉ ở Lake George và một khu cắm trại Canberra, và nó hiển thị quãng đường và thời gian lái của từng chặng kèm dự báo cho ngày bạn định đến. AussieCamps liệt kê 1,838 khu cắm trại, 5,552 điểm dừng chân và 1,393 <a data-guide=\"dump-points-australia-guide\">điểm xả chất thải</a> từ cơ quan công viên, cơ quan quản lý đường và bộ dữ liệu công cộng, gồm các khu cắm trại ACT Parks và NPWS nêu trên, và một trang địa điểm hiển thị ảnh, thời tiết và tiện nghi mà các nguồn đó công bố.",
-            "Địa điểm đã lưu, chi tiết địa điểm và hướng dẫn vẫn hoạt động khi mất sóng. Vì ô bản đồ, chỉ đường, thời tiết và ảnh cần kết nối, hãy mở chuyến đi khi bạn còn trong vùng phủ sóng của Sydney. Nó chạy trên iPhone và tải miễn phí, có mua trong ứng dụng. Hướng dẫn Melbourne đến Canberra nêu phía nam."
+            "Địa điểm đã lưu, chi tiết địa điểm và hướng dẫn vẫn hoạt động khi mất sóng. Vì ô bản đồ, chỉ đường, thời tiết và ảnh cần kết nối, hãy mở chuyến đi khi bạn còn trong vùng phủ sóng của Sydney. Nó chạy trên iPhone và tải miễn phí, có mua trong ứng dụng. Hướng dẫn Melbourne đến Canberra nêu phía nam. Nó không cần tài khoản, và bài so sánh <a data-guide=\"best-road-trip-planner-apps-australia\">ứng dụng lập kế hoạch road trip</a> của chúng tôi cho thấy nó đứng ở đâu bên cạnh Google Maps và Apple Maps, những ứng dụng lo phần lái xe."
           ],
           "tips": [
             "Thêm từng điểm dừng theo thứ tự",
@@ -21111,7 +21401,7 @@
           "heading": "Lên kế hoạch hành trình Perth đến Albany trong AussieCamps",
           "body": [
             "Hãy lên kế hoạch như một chuyến đi trong AussieCamps: thêm Kojonup, Mount Barker và Albany làm các đêm và ứng dụng hiển thị khoảng cách và thời gian lái xe của từng chặng, kèm dự báo thời tiết cho ngày bạn dự kiến đến. AussieCamps liệt kê 1,838 khu cắm trại, 5,552 điểm nghỉ ven đường và 1,393 <a data-guide=\"dump-points-australia-guide\">điểm đổ chất thải</a> từ các cơ quan công viên, cơ quan đường bộ và bộ dữ liệu công khai, và mỗi trang địa điểm hiển thị các tiện nghi mà những nguồn đó công bố, kèm ô ghi chú của riêng bạn.",
-            "Thông tin địa điểm, các địa điểm đã lưu và hướng dẫn tải được khi không có sóng. Ô bản đồ, chỉ đường, thời tiết và ảnh cần có kết nối, vì vậy hãy mở chuyến đi khi còn trong vùng phủ sóng trước các quãng dài giữa Williams và Kojonup. Ứng dụng iPhone tải miễn phí, có mua hàng trong ứng dụng."
+            "Thông tin địa điểm, các địa điểm đã lưu và hướng dẫn tải được khi không có sóng. Ô bản đồ, chỉ đường, thời tiết và ảnh cần có kết nối, vì vậy hãy mở chuyến đi khi còn trong vùng phủ sóng trước các quãng dài giữa Williams và Kojonup. Ứng dụng iPhone tải miễn phí, có mua hàng trong ứng dụng. Nó không cần tài khoản, và bài so sánh <a data-guide=\"best-road-trip-planner-apps-australia\">ứng dụng lập kế hoạch road trip</a> của chúng tôi cho thấy nó đứng ở đâu bên cạnh Google Maps và Apple Maps, những ứng dụng lo phần lái xe."
           ],
           "tips": [
             "Thêm từng đêm theo thứ tự",
@@ -21327,7 +21617,7 @@
           "heading": "Lên kế hoạch hành trình Perth đến Margaret River trong AussieCamps",
           "body": [
             "Hãy lên kế hoạch như một chuyến đi trong AussieCamps: thêm các điểm dừng theo thứ tự và ứng dụng hiển thị khoảng cách và thời gian lái xe của từng chặng, kèm dự báo thời tiết cho ngày bạn dự kiến đến. Ứng dụng có 1,838 khu cắm trại, 5,552 điểm nghỉ ven đường và 1,393 <a data-guide=\"dump-points-australia-guide\">điểm đổ chất thải</a> lấy từ các cơ quan công viên, cơ quan đường bộ và bộ dữ liệu công khai, và một trang địa điểm có ô ghi chú cho nhận xét riêng của bạn bên cạnh các tiện nghi đã công bố.",
-            "Ngay cả ở điểm mất sóng, thông tin địa điểm đã lưu, các địa điểm đã lưu và hướng dẫn vẫn mở được. Ô bản đồ, chỉ đường, thời tiết và ảnh cần có kết nối, vì vậy hãy mở chuyến đi khi còn trong vùng phủ sóng trước bờ biển Caves Road. Trên iPhone, ứng dụng tải miễn phí, có mua hàng trong ứng dụng."
+            "Ngay cả ở điểm mất sóng, thông tin địa điểm đã lưu, các địa điểm đã lưu và hướng dẫn vẫn mở được. Ô bản đồ, chỉ đường, thời tiết và ảnh cần có kết nối, vì vậy hãy mở chuyến đi khi còn trong vùng phủ sóng trước bờ biển Caves Road. Trên iPhone, ứng dụng tải miễn phí, có mua hàng trong ứng dụng. Nó không cần tài khoản, và bài so sánh <a data-guide=\"best-road-trip-planner-apps-australia\">ứng dụng lập kế hoạch road trip</a> của chúng tôi cho thấy nó đứng ở đâu bên cạnh Google Maps và Apple Maps, những ứng dụng lo phần lái xe."
           ],
           "tips": [
             "Thêm từng điểm dừng theo thứ tự",
@@ -21547,7 +21837,7 @@
           "heading": "Lên kế hoạch hành trình Hobart đến Launceston trong AussieCamps",
           "body": [
             "Hãy xây dựng chuyến lái như một chuyến đi trong AussieCamps. Đặt Oatlands, Campbell Town và Launceston làm các điểm dừng, và mỗi chặng hiển thị khoảng cách và thời gian lái xe, cộng với dự báo thời tiết cho ngày bạn dự kiến đến đó. Ứng dụng có 1,838 khu cắm trại, 5,552 điểm nghỉ ven đường và 1,393 <a data-guide=\"dump-points-australia-guide\">điểm đổ chất thải</a> lấy từ các cơ quan công viên, cơ quan đường bộ và bộ dữ liệu công khai, và một trang địa điểm liệt kê các tiện nghi mà những nguồn đó công bố, kèm ô ghi chú cho nhận xét riêng của bạn.",
-            "Bạn có thể đọc thông tin địa điểm đã lưu, mở các địa điểm đã lưu và dùng các hướng dẫn khi <a data-guide=\"camping-without-phone-signal\">không có sóng</a>. Ô bản đồ, chỉ đường, thời tiết và ảnh cần có kết nối, vì vậy hãy tải chúng trước đoạn Midlands. Ứng dụng chỉ dành cho iPhone, tải miễn phí, có mua hàng trong ứng dụng."
+            "Bạn có thể đọc thông tin địa điểm đã lưu, mở các địa điểm đã lưu và dùng các hướng dẫn khi không có sóng. Ô bản đồ, chỉ đường, thời tiết và ảnh cần có kết nối, vì vậy hãy tải chúng trước đoạn Midlands. Ứng dụng chỉ dành cho iPhone, tải miễn phí, có mua hàng trong ứng dụng. Nó không cần tài khoản, và bài so sánh <a data-guide=\"best-road-trip-planner-apps-australia\">ứng dụng lập kế hoạch road trip</a> của chúng tôi cho thấy nó đứng ở đâu bên cạnh Google Maps và Apple Maps, những ứng dụng lo phần lái xe."
           ],
           "tips": [
             "Thêm từng điểm dừng theo thứ tự",
@@ -21739,7 +22029,7 @@
           "heading": "Lên kế hoạch hành trình Alice Springs đến Uluru trong AussieCamps",
           "body": [
             "Hãy thiết lập chuyến lái xe như một chuyến đi trong AussieCamps với Erldunda, Curtin Springs và Yulara là các điểm dừng. Mỗi chặng hiển thị khoảng cách và thời gian lái xe, cùng dự báo thời tiết cho ngày bạn đến. Ứng dụng có 1,838 khu cắm trại, 5,552 điểm nghỉ ven đường và 1,393 <a data-guide=\"dump-points-australia-guide\">điểm đổ chất thải</a> từ các cơ quan công viên, cơ quan đường bộ và bộ dữ liệu công khai, và một trang địa điểm hiển thị các tiện nghi mà những nguồn đó công bố, cùng một ô ghi chú cho bạn.",
-            "Khi không có sóng, bạn vẫn mở được thông tin địa điểm đã lưu, các địa điểm đã lưu và các hướng dẫn. Ô bản đồ, chỉ đường, thời tiết và ảnh cần có kết nối, vì vậy hãy tải chuyến đi trước khi rời Alice Springs. Ứng dụng dành cho iPhone, tải miễn phí, có mua hàng trong ứng dụng."
+            "Khi không có sóng, bạn vẫn mở được thông tin địa điểm đã lưu, các địa điểm đã lưu và các hướng dẫn. Ô bản đồ, chỉ đường, thời tiết và ảnh cần có kết nối, vì vậy hãy tải chuyến đi trước khi rời Alice Springs. Ứng dụng dành cho iPhone, tải miễn phí, có mua hàng trong ứng dụng. Nó không cần tài khoản, và bài so sánh <a data-guide=\"best-road-trip-planner-apps-australia\">ứng dụng lập kế hoạch road trip</a> của chúng tôi cho thấy nó đứng ở đâu bên cạnh Google Maps và Apple Maps, những ứng dụng lo phần lái xe."
           ],
           "tips": [
             "Thêm từng điểm dừng theo thứ tự",
@@ -21934,7 +22224,7 @@
           "heading": "Lên kế hoạch chuyến lái Adelaide đến Port Lincoln trong AussieCamps",
           "body": [
             "Hãy xây chuyến lái thành một chuyến đi trong AussieCamps, thêm Whyalla, Cowell và Port Lincoln làm điểm dừng để mỗi chặng hiển thị quãng đường và thời gian lái, kèm dự báo cho ngày bạn đến. Ứng dụng có 1,838 khu cắm trại, 5,552 điểm dừng chân và 1,393 <a data-guide=\"dump-points-australia-guide\">điểm xả chất thải</a> từ cơ quan công viên, cơ quan quản lý đường và bộ dữ liệu công cộng, và một trang địa điểm liệt kê tiện nghi mà các nguồn đó công bố, cộng một trường ghi chú cho chi tiết của riêng bạn.",
-            "Chi tiết địa điểm đã lưu, địa điểm đã lưu và hướng dẫn mở được khi <a data-guide=\"camping-without-phone-signal\">không có sóng</a>, trong khi ô bản đồ, chỉ đường, thời tiết và ảnh cần kết nối, vì vậy hãy tải chuyến đi trước Eyre Peninsula. Ứng dụng được làm cho iPhone, và tải miễn phí, có mua trong ứng dụng."
+            "Chi tiết địa điểm đã lưu, địa điểm đã lưu và hướng dẫn mở được khi không có sóng, trong khi ô bản đồ, chỉ đường, thời tiết và ảnh cần kết nối, vì vậy hãy tải chuyến đi trước Eyre Peninsula. Ứng dụng được làm cho iPhone, và tải miễn phí, có mua trong ứng dụng. Nó không cần tài khoản, và bài so sánh <a data-guide=\"best-road-trip-planner-apps-australia\">ứng dụng lập kế hoạch road trip</a> của chúng tôi cho thấy nó đứng ở đâu bên cạnh Google Maps và Apple Maps, những ứng dụng lo phần lái xe."
           ],
           "tips": [
             "Thêm từng điểm dừng theo thứ tự",
@@ -22104,7 +22394,7 @@
           "heading": "Lên kế hoạch hành trình Melbourne đến Mildura trong AussieCamps",
           "body": [
             "Hãy xây dựng chuyến lái này như một chuyến đi trong AussieCamps với một điểm dừng ở Bendigo, một điểm đổ xăng ở Sea Lake hoặc Ouyen và một khu cắm trại Hattah-Kulkyne. Mỗi chặng hiển thị khoảng cách và thời gian lái xe, cùng dự báo thời tiết cho ngày bạn đến, điều quan trọng khi gặp cái nóng của Mallee. Ứng dụng có 1,838 khu cắm trại, 5,552 điểm nghỉ ven đường và 1,393 <a data-guide=\"dump-points-australia-guide\">điểm đổ chất thải</a> lấy từ các cơ quan công viên, cơ quan đường bộ và bộ dữ liệu công khai, trong đó có các khu cắm trại của Parks Victoria, và mỗi trang địa điểm có ảnh, thời tiết và tiện nghi mà những nguồn đó công bố.",
-            "Khi <a data-guide=\"camping-without-phone-signal\">không có sóng</a> bạn vẫn có thông tin địa điểm đã lưu, các địa điểm đã lưu và hướng dẫn, nhưng ô bản đồ, chỉ đường, thời tiết và ảnh cần có kết nối, vì vậy hãy tải chuyến đi khi bạn còn ở Melbourne. Ứng dụng chỉ chạy trên iPhone và tải miễn phí, có mua hàng trong ứng dụng. Cho con đường về phía tây từ đây, hãy đọc hướng dẫn Melbourne đến Adelaide."
+            "Khi không có sóng bạn vẫn có thông tin địa điểm đã lưu, các địa điểm đã lưu và hướng dẫn, nhưng ô bản đồ, chỉ đường, thời tiết và ảnh cần có kết nối, vì vậy hãy tải chuyến đi khi bạn còn ở Melbourne. Ứng dụng chỉ chạy trên iPhone và tải miễn phí, có mua hàng trong ứng dụng. Cho con đường về phía tây từ đây, hãy đọc hướng dẫn Melbourne đến Adelaide. Nó không cần tài khoản, và bài so sánh <a data-guide=\"best-road-trip-planner-apps-australia\">ứng dụng lập kế hoạch road trip</a> của chúng tôi cho thấy nó đứng ở đâu bên cạnh Google Maps và Apple Maps, những ứng dụng lo phần lái xe."
           ],
           "tips": [
             "Các điểm dừng theo thứ tự lái xe",
@@ -22301,7 +22591,7 @@
           "heading": "Lên kế hoạch hành trình Townsville đến Mount Isa trong AussieCamps",
           "body": [
             "Hãy tạo hành trình như một chuyến đi trong AussieCamps: Townsville, Hughenden, Julia Creek, Cloncurry và Mount Isa là các điểm dừng, để mỗi chặng hiển thị khoảng cách, thời gian lái xe và dự báo thời tiết cho ngày bạn dự kiến đến. Ứng dụng có 1,838 khu cắm trại, 5,552 điểm nghỉ ven đường và 1,393 <a data-guide=\"dump-points-australia-guide\">điểm đổ chất thải</a> từ các cơ quan công viên, cơ quan đường bộ và bộ dữ liệu công khai, và trang một địa điểm của một công viên Queensland hiển thị ảnh, tiện nghi và dự báo thời tiết.",
-            "Khi không có sóng, thông tin địa điểm đã lưu, các địa điểm đã lưu và hướng dẫn vẫn mở được, trong khi ô bản đồ, chỉ đường, thời tiết và ảnh cần có kết nối, vì vậy hãy thiết lập chuyến đi ở Townsville. Ứng dụng chỉ có trên iPhone và tải miễn phí, có mua hàng trong ứng dụng. Cho đường ven biển lên phía bắc, hãy đọc hướng dẫn Brisbane đến Cairns, và hướng dẫn <a data-guide=\"camping-rules-queensland\">Queensland</a> Outback Way nói về con đường nội địa về phía nam."
+            "Khi không có sóng, thông tin địa điểm đã lưu, các địa điểm đã lưu và hướng dẫn vẫn mở được, trong khi ô bản đồ, chỉ đường, thời tiết và ảnh cần có kết nối, vì vậy hãy thiết lập chuyến đi ở Townsville. Ứng dụng chỉ có trên iPhone và tải miễn phí, có mua hàng trong ứng dụng. Cho đường ven biển lên phía bắc, hãy đọc hướng dẫn Brisbane đến Cairns, và hướng dẫn Queensland Outback Way nói về con đường nội địa về phía nam. Nó không cần tài khoản, và bài so sánh <a data-guide=\"best-road-trip-planner-apps-australia\">ứng dụng lập kế hoạch road trip</a> của chúng tôi cho thấy nó đứng ở đâu bên cạnh Google Maps và Apple Maps, những ứng dụng lo phần lái xe."
           ],
           "tips": [
             "Các điểm dừng theo thứ tự từ Townsville",
@@ -22474,7 +22764,7 @@
           "heading": "Lên kế hoạch lái xe Melbourne đến Perth trong AussieCamps",
           "body": [
             "Tạo chuyến lái xe thành một chuyến đi trong AussieCamps: thêm Adelaide, Port Augusta, Ceduna, Eucla, Norseman và Kalgoorlie theo thứ tự và ứng dụng cho thấy khoảng cách và thời gian lái của từng chặng, kèm dự báo thời tiết cho ngày bạn dự kiến đến. AussieCamps liệt kê 1,838 khu cắm trại, 5,552 điểm dừng nghỉ và 1,393 <a data-guide=\"dump-points-australia-guide\">điểm xả thải</a> từ các cơ quan quản lý công viên, cơ quan đường bộ và bộ dữ liệu công khai, và trang của từng địa điểm hiển thị tiện ích do các nguồn đó công bố.",
-            "Hãy mở chuyến đi trước khi rời Adelaide, vì ô bản đồ, định tuyến và thời tiết cần có kết nối mà Nullarbor thì rất ít. Ứng dụng iPhone tải về miễn phí, có mua hàng trong ứng dụng."
+            "Hãy mở chuyến đi trước khi rời Adelaide, vì ô bản đồ, định tuyến và thời tiết cần có kết nối mà Nullarbor thì rất ít. Ứng dụng iPhone tải về miễn phí, có mua hàng trong ứng dụng. Nó không cần tài khoản, và bài so sánh <a data-guide=\"best-road-trip-planner-apps-australia\">ứng dụng lập kế hoạch road trip</a> của chúng tôi cho thấy nó đứng ở đâu bên cạnh Google Maps và Apple Maps, những ứng dụng lo phần lái xe."
           ],
           "tips": [
             "Thêm từng điểm dừng qua đêm theo thứ tự",
@@ -22623,7 +22913,7 @@
           "heading": "Lên kế hoạch lái xe Perth đến Darwin trong AussieCamps",
           "body": [
             "Tạo chuyến lái xe thành một chuyến đi trong AussieCamps: thêm Geraldton, Carnarvon, Karratha, Broome, Kununurra và Katherine theo thứ tự và ứng dụng cho thấy khoảng cách và thời gian lái của từng chặng, kèm dự báo thời tiết cho ngày bạn dự kiến đến. AussieCamps liệt kê 1,838 khu cắm trại, 5,552 điểm dừng nghỉ và 1,393 <a data-guide=\"dump-points-australia-guide\">điểm xả thải</a> từ các cơ quan quản lý công viên, cơ quan đường bộ và bộ dữ liệu công khai, và trang của từng địa điểm hiển thị tiện ích do các nguồn đó công bố.",
-            "Hãy mở chuyến đi khi còn có kết nối, vì ô bản đồ, định tuyến và thời tiết cần có kết nối mà Pilbara và Kimberley thì rất ít. Ứng dụng iPhone tải về miễn phí, có mua hàng trong ứng dụng."
+            "Hãy mở chuyến đi khi còn có kết nối, vì ô bản đồ, định tuyến và thời tiết cần có kết nối mà Pilbara và Kimberley thì rất ít. Ứng dụng iPhone tải về miễn phí, có mua hàng trong ứng dụng. Nó không cần tài khoản, và bài so sánh <a data-guide=\"best-road-trip-planner-apps-australia\">ứng dụng lập kế hoạch road trip</a> của chúng tôi cho thấy nó đứng ở đâu bên cạnh Google Maps và Apple Maps, những ứng dụng lo phần lái xe."
           ],
           "tips": [
             "Thêm từng điểm dừng qua đêm theo thứ tự",
@@ -22760,7 +23050,7 @@
           "heading": "Lên kế hoạch lái xe Brisbane đến Darwin trong AussieCamps",
           "body": [
             "Tạo chuyến lái xe thành một chuyến đi trong AussieCamps: thêm Charleville, Longreach, Mount Isa, Tennant Creek và Katherine theo thứ tự và ứng dụng cho thấy khoảng cách và thời gian lái của từng chặng, kèm dự báo thời tiết cho ngày bạn dự kiến đến. AussieCamps liệt kê 1,838 khu cắm trại, 5,552 điểm dừng nghỉ và 1,393 <a data-guide=\"dump-points-australia-guide\">điểm xả thải</a> từ các cơ quan quản lý công viên, cơ quan đường bộ và bộ dữ liệu công khai, và trang của từng địa điểm hiển thị tiện ích do các nguồn đó công bố.",
-            "Hãy mở chuyến đi khi còn có kết nối, vì ô bản đồ, định tuyến và thời tiết cần có kết nối mà outback thì rất ít. Ứng dụng iPhone tải về miễn phí, có mua hàng trong ứng dụng."
+            "Hãy mở chuyến đi khi còn có kết nối, vì ô bản đồ, định tuyến và thời tiết cần có kết nối mà outback thì rất ít. Ứng dụng iPhone tải về miễn phí, có mua hàng trong ứng dụng. Nó không cần tài khoản, và bài so sánh <a data-guide=\"best-road-trip-planner-apps-australia\">ứng dụng lập kế hoạch road trip</a> của chúng tôi cho thấy nó đứng ở đâu bên cạnh Google Maps và Apple Maps, những ứng dụng lo phần lái xe."
           ],
           "tips": [
             "Thêm từng điểm dừng qua đêm theo thứ tự",
@@ -22897,7 +23187,7 @@
           "heading": "Lên kế hoạch lái xe Brisbane đến Adelaide trong AussieCamps",
           "body": [
             "Tạo chuyến lái xe thành một chuyến đi trong AussieCamps: thêm Moree, Dubbo, Mildura và đêm cuối ở Adelaide theo thứ tự và ứng dụng cho thấy khoảng cách và thời gian lái của từng chặng, kèm dự báo thời tiết cho ngày bạn dự kiến đến. AussieCamps liệt kê 1,838 khu cắm trại, 5,552 điểm dừng nghỉ và 1,393 <a data-guide=\"dump-points-australia-guide\">điểm xả thải</a> từ các cơ quan quản lý công viên, cơ quan đường bộ và bộ dữ liệu công khai, và trang của từng địa điểm hiển thị tiện ích do các nguồn đó công bố.",
-            "Hãy mở chuyến đi khi còn có kết nối, vì ô bản đồ, định tuyến và thời tiết cần có kết nối. Ứng dụng iPhone tải về miễn phí, có mua hàng trong ứng dụng."
+            "Hãy mở chuyến đi khi còn có kết nối, vì ô bản đồ, định tuyến và thời tiết cần có kết nối. Ứng dụng iPhone tải về miễn phí, có mua hàng trong ứng dụng. Nó không cần tài khoản, và bài so sánh <a data-guide=\"best-road-trip-planner-apps-australia\">ứng dụng lập kế hoạch road trip</a> của chúng tôi cho thấy nó đứng ở đâu bên cạnh Google Maps và Apple Maps, những ứng dụng lo phần lái xe."
           ],
           "tips": [
             "Thêm từng điểm dừng qua đêm theo thứ tự",
@@ -23016,7 +23306,7 @@
           "heading": "Lên kế hoạch lái xe Brisbane đến Airlie Beach trong AussieCamps",
           "body": [
             "Tạo chuyến lái xe thành một chuyến đi trong AussieCamps: thêm Bundaberg, Rockhampton, Mackay và Airlie Beach theo thứ tự và ứng dụng cho thấy khoảng cách và thời gian lái của từng chặng, kèm dự báo thời tiết cho ngày bạn dự kiến đến. AussieCamps liệt kê 1,838 khu cắm trại, 5,552 điểm dừng nghỉ và 1,393 <a data-guide=\"dump-points-australia-guide\">điểm xả thải</a> từ các cơ quan quản lý công viên, cơ quan đường bộ và bộ dữ liệu công khai, và trang của từng địa điểm hiển thị tiện ích do các nguồn đó công bố.",
-            "Hãy mở chuyến đi khi còn có kết nối, vì ô bản đồ, định tuyến và thời tiết cần có kết nối. Ứng dụng iPhone tải về miễn phí, có mua hàng trong ứng dụng."
+            "Hãy mở chuyến đi khi còn có kết nối, vì ô bản đồ, định tuyến và thời tiết cần có kết nối. Ứng dụng iPhone tải về miễn phí, có mua hàng trong ứng dụng. Nó không cần tài khoản, và bài so sánh <a data-guide=\"best-road-trip-planner-apps-australia\">ứng dụng lập kế hoạch road trip</a> của chúng tôi cho thấy nó đứng ở đâu bên cạnh Google Maps và Apple Maps, những ứng dụng lo phần lái xe."
           ],
           "tips": [
             "Thêm từng điểm dừng qua đêm theo thứ tự",
@@ -23138,7 +23428,7 @@
           "heading": "Lên kế hoạch lái xe Sydney đến Byron Bay trong AussieCamps",
           "body": [
             "Tạo chuyến lái xe thành một chuyến đi trong AussieCamps: thêm Port Macquarie, Coffs Harbour và Byron Bay theo thứ tự và ứng dụng cho thấy khoảng cách và thời gian lái của từng chặng, kèm dự báo thời tiết cho ngày bạn dự kiến đến. AussieCamps liệt kê 1,838 khu cắm trại, 5,552 điểm dừng nghỉ và 1,393 <a data-guide=\"dump-points-australia-guide\">điểm xả thải</a> từ các cơ quan quản lý công viên, cơ quan đường bộ và bộ dữ liệu công khai, và trang của từng địa điểm hiển thị tiện ích do các nguồn đó công bố.",
-            "Hãy mở chuyến đi khi còn có kết nối, vì ô bản đồ, định tuyến và thời tiết cần có kết nối. Ứng dụng iPhone tải về miễn phí, có mua hàng trong ứng dụng."
+            "Hãy mở chuyến đi khi còn có kết nối, vì ô bản đồ, định tuyến và thời tiết cần có kết nối. Ứng dụng iPhone tải về miễn phí, có mua hàng trong ứng dụng. Nó không cần tài khoản, và bài so sánh <a data-guide=\"best-road-trip-planner-apps-australia\">ứng dụng lập kế hoạch road trip</a> của chúng tôi cho thấy nó đứng ở đâu bên cạnh Google Maps và Apple Maps, những ứng dụng lo phần lái xe."
           ],
           "tips": [
             "Thêm từng điểm dừng qua đêm theo thứ tự",
@@ -23257,7 +23547,7 @@
           "heading": "Lên kế hoạch lái xe Sydney đến Gold Coast trong AussieCamps",
           "body": [
             "Tạo chuyến lái xe thành một chuyến đi trong AussieCamps: thêm Port Macquarie, Coffs Harbour và một công viên ở Gold Coast theo thứ tự và ứng dụng cho thấy khoảng cách và thời gian lái của từng chặng, kèm dự báo thời tiết cho ngày bạn dự kiến đến. AussieCamps liệt kê 1,838 khu cắm trại, 5,552 điểm dừng nghỉ và 1,393 <a data-guide=\"dump-points-australia-guide\">điểm xả thải</a> từ các cơ quan quản lý công viên, cơ quan đường bộ và bộ dữ liệu công khai, và trang của từng địa điểm hiển thị tiện ích do các nguồn đó công bố.",
-            "Hãy mở chuyến đi khi còn có kết nối, vì ô bản đồ, định tuyến và thời tiết cần có kết nối. Ứng dụng iPhone tải về miễn phí, có mua hàng trong ứng dụng."
+            "Hãy mở chuyến đi khi còn có kết nối, vì ô bản đồ, định tuyến và thời tiết cần có kết nối. Ứng dụng iPhone tải về miễn phí, có mua hàng trong ứng dụng. Nó không cần tài khoản, và bài so sánh <a data-guide=\"best-road-trip-planner-apps-australia\">ứng dụng lập kế hoạch road trip</a> của chúng tôi cho thấy nó đứng ở đâu bên cạnh Google Maps và Apple Maps, những ứng dụng lo phần lái xe."
           ],
           "tips": [
             "Thêm từng điểm dừng qua đêm theo thứ tự",
@@ -23382,7 +23672,7 @@
           "heading": "Lên kế hoạch lái xe Perth đến Esperance trong AussieCamps",
           "body": [
             "Tạo chuyến lái xe thành một chuyến đi trong AussieCamps: thêm Wagin, Hyden, Ravensthorpe và Esperance theo thứ tự và ứng dụng cho thấy khoảng cách và thời gian lái của từng chặng, kèm dự báo thời tiết cho ngày bạn dự kiến đến. AussieCamps liệt kê 1,838 khu cắm trại, 5,552 điểm dừng nghỉ và 1,393 <a data-guide=\"dump-points-australia-guide\">điểm xả thải</a> từ các cơ quan quản lý công viên, cơ quan đường bộ và bộ dữ liệu công khai, và trang của từng địa điểm hiển thị tiện ích do các nguồn đó công bố.",
-            "Hãy mở chuyến đi khi còn có kết nối, vì ô bản đồ, định tuyến và thời tiết cần có kết nối. Ứng dụng iPhone tải về miễn phí, có mua hàng trong ứng dụng."
+            "Hãy mở chuyến đi khi còn có kết nối, vì ô bản đồ, định tuyến và thời tiết cần có kết nối. Ứng dụng iPhone tải về miễn phí, có mua hàng trong ứng dụng. Nó không cần tài khoản, và bài so sánh <a data-guide=\"best-road-trip-planner-apps-australia\">ứng dụng lập kế hoạch road trip</a> của chúng tôi cho thấy nó đứng ở đâu bên cạnh Google Maps và Apple Maps, những ứng dụng lo phần lái xe."
           ],
           "tips": [
             "Thêm từng điểm dừng qua đêm theo thứ tự",
@@ -23501,7 +23791,7 @@
           "heading": "Lên kế hoạch lái xe Brisbane đến Coffs Harbour trong AussieCamps",
           "body": [
             "Tạo chuyến lái xe thành một chuyến đi trong AussieCamps: thêm Byron Bay, Yamba và Coffs Harbour theo thứ tự và ứng dụng cho thấy khoảng cách và thời gian lái của từng chặng, kèm dự báo thời tiết cho ngày bạn dự kiến đến. AussieCamps liệt kê 1,838 khu cắm trại, 5,552 điểm dừng nghỉ và 1,393 <a data-guide=\"dump-points-australia-guide\">điểm xả thải</a> từ các cơ quan quản lý công viên, cơ quan đường bộ và bộ dữ liệu công khai, và trang của từng địa điểm hiển thị tiện ích do các nguồn đó công bố.",
-            "Hãy mở chuyến đi khi còn có kết nối, vì ô bản đồ, định tuyến và thời tiết cần có kết nối. Ứng dụng iPhone tải về miễn phí, có mua hàng trong ứng dụng."
+            "Hãy mở chuyến đi khi còn có kết nối, vì ô bản đồ, định tuyến và thời tiết cần có kết nối. Ứng dụng iPhone tải về miễn phí, có mua hàng trong ứng dụng. Nó không cần tài khoản, và bài so sánh <a data-guide=\"best-road-trip-planner-apps-australia\">ứng dụng lập kế hoạch road trip</a> của chúng tôi cho thấy nó đứng ở đâu bên cạnh Google Maps và Apple Maps, những ứng dụng lo phần lái xe."
           ],
           "tips": [
             "Thêm từng điểm dừng qua đêm theo thứ tự",
@@ -23626,7 +23916,7 @@
           "heading": "Lên kế hoạch lái xe Sydney đến Dubbo trong AussieCamps",
           "body": [
             "Tạo chuyến lái xe thành một chuyến đi trong AussieCamps: thêm Katoomba, Bathurst, Orange và Dubbo theo thứ tự và ứng dụng cho thấy khoảng cách và thời gian lái của từng chặng, kèm dự báo thời tiết cho ngày bạn dự kiến đến. AussieCamps liệt kê 1,838 khu cắm trại, 5,552 điểm dừng nghỉ và 1,393 <a data-guide=\"dump-points-australia-guide\">điểm xả thải</a> từ các cơ quan quản lý công viên, cơ quan đường bộ và bộ dữ liệu công khai, và trang của từng địa điểm hiển thị tiện ích do các nguồn đó công bố.",
-            "Hãy mở chuyến đi khi còn có kết nối, vì ô bản đồ, định tuyến và thời tiết cần có kết nối. Ứng dụng iPhone tải về miễn phí, có mua hàng trong ứng dụng."
+            "Hãy mở chuyến đi khi còn có kết nối, vì ô bản đồ, định tuyến và thời tiết cần có kết nối. Ứng dụng iPhone tải về miễn phí, có mua hàng trong ứng dụng. Nó không cần tài khoản, và bài so sánh <a data-guide=\"best-road-trip-planner-apps-australia\">ứng dụng lập kế hoạch road trip</a> của chúng tôi cho thấy nó đứng ở đâu bên cạnh Google Maps và Apple Maps, những ứng dụng lo phần lái xe."
           ],
           "tips": [
             "Thêm từng điểm dừng theo thứ tự",
@@ -23835,7 +24125,7 @@
           "heading": "Bằng lái, độ tuổi và quy định đường bộ làm thay đổi giá",
           "body": [
             "Apollo và Maui cho thuê xe camper tiêu chuẩn cho tài xế từ 21 tuổi trở lên có bằng lái đầy đủ và cần bằng lái thật, không phải bản photocopy. Nếu bằng không bằng tiếng Anh, họ cần bản dịch tiếng Anh được công nhận hoặc Giấy phép lái xe quốc tế, nếu không họ không thể giao xe. Travellers Autobarn chấp nhận bằng lái quốc tế hợp lệ hoặc bằng lái đầy đủ từ quốc gia cư trú của bạn và cho biết có thể cần bản dịch.",
-            "Những con đường bạn được phép lái ảnh hưởng đến bảo hiểm của bạn. Trang hỏi đáp của tập đoàn cho biết xe camper 2WD không được lái trên đường chưa trải nhựa, trừ các đường vào được bảo trì tốt dưới 12 km đến một khu cắm trại được công nhận hoặc điểm tham quan lớn, và không được phép đi trên bãi biển. Wicked Campers cho biết xe camper 2WD chỉ được chạy 10 km trên đường chưa trải nhựa và không được phép đi trên bãi biển và đường địa hình. Travellers Autobarn cho biết người thuê chịu trách nhiệm về hư hỏng do lái xe trên đường chưa trải nhựa hoặc trên bãi biển."
+            "Những con đường bạn được phép lái ảnh hưởng đến bảo hiểm của bạn. Trang hỏi đáp của tập đoàn cho biết xe camper 2WD không được lái trên đường chưa trải nhựa, trừ các đường vào được bảo trì tốt dưới 12 km đến một khu cắm trại được công nhận hoặc điểm tham quan lớn, và không được phép đi trên bãi biển. Wicked Campers cho biết xe camper 2WD chỉ được chạy 10 km trên đường chưa trải nhựa và không được phép đi trên bãi biển và đường địa hình. Travellers Autobarn cho biết người thuê chịu trách nhiệm về hư hỏng do lái xe trên đường chưa trải nhựa hoặc trên bãi biển. Bạn cũng sắp đến New Zealand? KiwiCamping có bài về <a data-sister=\"campervan-hire-cost-new-zealand-2026\">chi phí thuê campervan ở New Zealand</a>."
           ],
           "tips": [
             "Mang theo bằng lái thật",
@@ -24534,7 +24824,7 @@
           "heading": "Cách giảm con số hàng tuần",
           "body": [
             "Lái ít km hơn, vì tiền xăng tỷ lệ với quãng đường. Chỉ dùng <a data-guide=\"is-free-camping-legal-australia\">điểm cắm trại miễn phí</a> ở nơi đơn vị quản lý đất cho phép cắm trại bằng biển báo hoặc quy định thường trực, và đọc quy định của từng bang trong bài hướng dẫn về cắm trại miễn phí. Kết hợp hai hoặc ba đêm chi phí thấp với một đêm có dịch vụ để tắm, giặt, lấy nước và sạc điện, điều mà bài hướng dẫn ngân sách campervan khuyên dùng.",
-            "Hãy kiểm tra trang phí của từng cơ quan quản lý công viên trước khi đặt, vì mức phí giảm nửa giá của Victoria kết thúc vào tháng 7 năm 2027 và phí có thể thay đổi vào mỗi ngày 1 tháng 7."
+            "Hãy kiểm tra trang phí của từng cơ quan quản lý công viên trước khi đặt, vì mức phí giảm nửa giá của Victoria kết thúc vào tháng 7 năm 2027 và phí có thể thay đổi vào mỗi ngày 1 tháng 7. Bạn cũng sắp đến New Zealand? KiwiCamping có <a data-sister=\"working-holiday-road-trip-budget-new-zealand-2026\">ngân sách chuyến đi đường dài working holiday cho New Zealand</a>."
           ],
           "tips": [
             "Ít km hơn, tiền xăng thấp hơn",
@@ -25035,7 +25325,7 @@
           "heading": "Cách trả ít hơn",
           "body": [
             "Hãy chọn điểm không điện khi pin hoặc năng lượng mặt trời đủ cho bạn, đi vào bậc thấp điểm, và hỏi về giá theo tuần, thứ Ross liệt kê là có thể thương lượng. Hãy so sánh cùng ngày giữa một công viên hội đồng và một công viên chuỗi trong cùng thị trấn.",
-            "BIG4 Holiday Perks+ và G'day Rewards đều liệt kê giảm 10% cho một lần ở, tối đa $50 mỗi lần đặt. Với một chuyến đi có nhiều đêm ở cùng một chuỗi, điều đó có thể bù cho phí thành viên, và với một cuối tuần thì thường không."
+            "BIG4 Holiday Perks+ và G'day Rewards đều liệt kê giảm 10% cho một lần ở, tối đa $50 mỗi lần đặt. Với một chuyến đi có nhiều đêm ở cùng một chuỗi, điều đó có thể bù cho phí thành viên, và với một cuối tuần thì thường không. Bạn cũng sắp đến New Zealand? KiwiCamping có <a data-sister=\"holiday-park-prices-new-zealand-2026\">giá holiday park ở New Zealand</a>."
           ],
           "tips": [
             "Không điện khi có thể",
@@ -25669,7 +25959,7 @@
           "heading": "Lên kế hoạch chuyến đi dịp lễ trong AussieCamps",
           "body": [
             "AussieCamps hiển thị khu cắm trại, điểm dừng chân và công viên nghỉ dưỡng trên một bản đồ, vì vậy khi lựa chọn đầu tiên của bạn đã kín cho kỳ nghỉ, bạn có thể xem thung lũng hoặc thị trấn kế tiếp và lưu các phương án thay thế vào chuyến đi. Công viên nghỉ dưỡng do BookEasy liệt kê có thể đặt trong ứng dụng.",
-            "Chi tiết địa điểm được lưu trên điện thoại để dùng khi không có sóng. Bản đồ, chỉ đường và thời tiết cần kết nối, và AussieCamps chạy trên iPhone."
+            "Chi tiết địa điểm được lưu trên điện thoại để dùng khi không có sóng. Bản đồ, chỉ đường và thời tiết cần kết nối, và AussieCamps chạy trên iPhone. Để so sánh nó với Google Maps, Apple Maps và WikiCamps cho một chuyến lái dài, hãy xem bài so sánh <a data-guide=\"best-road-trip-planner-apps-australia\">ứng dụng lập kế hoạch road trip</a>."
           ],
           "tips": [
             "Tìm khu cắm trại thứ hai nhanh",
@@ -25871,7 +26161,7 @@
           "heading": "Lên kế hoạch điểm đổ xăng trong AussieCamps",
           "body": [
             "AussieCamps cộng quãng đường lái giữa các điểm dừng trong chuyến đi của bạn, để bạn thấy các chặng dài và lên kế hoạch nơi đổ xăng trước khi đi. Hãy lưu các thị trấn nơi bạn sẽ đổ xăng cùng với khu cắm trại của bạn.",
-            "Chi tiết địa điểm được lưu trên điện thoại để dùng khi không có sóng. Bản đồ, chỉ đường và thời tiết cần kết nối, và AussieCamps chạy trên iPhone."
+            "Chi tiết địa điểm được lưu trên điện thoại để dùng khi không có sóng. Bản đồ, chỉ đường và thời tiết cần kết nối, và AussieCamps chạy trên iPhone. Để so sánh nó với Google Maps, Apple Maps và WikiCamps cho một chuyến lái dài, hãy xem bài so sánh <a data-guide=\"best-road-trip-planner-apps-australia\">ứng dụng lập kế hoạch road trip</a>."
           ],
           "tips": [
             "Xem quãng đường từng chặng",
@@ -26026,7 +26316,7 @@
           "heading": "Lên kế hoạch các chặng thành phố trong AussieCamps",
           "body": [
             "AussieCamps hiển thị khu cắm trại, công viên nghỉ dưỡng và điểm dừng chân quanh Sydney, Melbourne và Brisbane, để bạn có thể dừng ngoài thành phố và vào bằng <a data-guide=\"public-transport-costs-australia-2026\">phương tiện công cộng</a>, hoặc lên kế hoạch ngày bạn đi qua thị trấn. Một chuyến đi cộng quãng đường lái giữa các điểm dừng.",
-            "Chi tiết địa điểm được lưu trên điện thoại để dùng khi không có sóng. Bản đồ, chỉ đường và thời tiết cần kết nối, và AussieCamps chạy trên iPhone."
+            "Chi tiết địa điểm được lưu trên điện thoại để dùng khi không có sóng. Bản đồ, chỉ đường và thời tiết cần kết nối, và AussieCamps chạy trên iPhone. Để so sánh nó với Google Maps, Apple Maps và WikiCamps cho một chuyến lái dài, hãy xem bài so sánh <a data-guide=\"best-road-trip-planner-apps-australia\">ứng dụng lập kế hoạch road trip</a>."
           ],
           "tips": [
             "Ở ngoài thành phố",
@@ -26175,7 +26465,7 @@
           "heading": "Bên trong nước Úc: các biên giới tiếp theo",
           "body": [
             "Qua sân bay không phải lần kiểm tra cuối. Một số bang giữ quy định <a data-guide=\"interstate-biosecurity-road-trip\">an toàn sinh học</a> riêng, vì vậy trái cây tươi, rau, mật ong, cây và đất có thể bị chặn lại ở biên giới Western Australia, South Australia và Tasmania, với các thùng bỏ đồ tại các trạm kiểm soát. Tourism Australia lưu ý các mặt hàng thực vật và thực phẩm như trái cây, rau và mật ong không được phép giữa một số biên giới bang.",
-            "Hãy lên kế hoạch mua sắm thực phẩm quanh các ranh giới đó, và giữ việc làm sạch giày và cọc lều giữa các vùng: đất mang bệnh thực vật bên trong nước Úc dễ như từ nước ngoài. Các khu vực dieback của <a data-guide=\"camping-rules-western-australia\">Western Australia</a> có trạm làm sạch giày ở lối vào đường đi bộ."
+            "Hãy lên kế hoạch mua sắm thực phẩm quanh các ranh giới đó, và giữ việc làm sạch giày và cọc lều giữa các vùng: đất mang bệnh thực vật bên trong nước Úc dễ như từ nước ngoài. Các khu vực dieback của <a data-guide=\"camping-rules-western-australia\">Western Australia</a> có trạm làm sạch giày ở lối vào đường đi bộ. Bạn cũng sắp đến New Zealand? KiwiCamping có bài về <a data-sister=\"new-zealand-biosecurity-camping-gear\">làm sạch đồ cắm trại theo quy định an toàn sinh học của New Zealand</a>, vốn còn nghiêm ngặt hơn nữa ở sân bay."
           ],
           "tips": [
             "Dùng hết đồ trong tủ lạnh trước biên giới",
@@ -26187,7 +26477,7 @@
           "heading": "Lên kế hoạch những đêm đầu trong AussieCamps",
           "body": [
             "Khi đã qua cửa, AussieCamps liệt kê khu cắm trại, điểm dừng chân, điểm nước uống và <a data-guide=\"dump-points-australia-guide\">điểm xả chất thải</a> quanh mỗi thành phố đến, với tiện nghi, phí và ghi chú lối vào do cơ quan công viên công bố. Nó cũng liệt kê công viên nghỉ dưỡng, motel và B&B bạn có thể đặt trong ứng dụng cho một đêm đầu có vòi sen.",
-            "Hãy lưu các điểm dừng đầu tiên vào một chuyến đi và AussieCamps hiển thị quãng đường và thời gian lái xe cho từng chặng. Chi tiết địa điểm vẫn đọc được khi <a data-guide=\"camping-without-phone-signal\">không có sóng</a>; bản đồ, chỉ đường và thời tiết cần kết nối. AussieCamps chạy trên iPhone."
+            "Hãy lưu các điểm dừng đầu tiên vào một chuyến đi và AussieCamps hiển thị quãng đường và thời gian lái xe cho từng chặng. Chi tiết địa điểm vẫn đọc được khi không có sóng; bản đồ, chỉ đường và thời tiết cần kết nối. AussieCamps chạy trên iPhone. Bài so sánh <a data-guide=\"best-camping-app-australia\">ứng dụng cắm trại tốt nhất</a> của chúng tôi cũng nói về WikiCamps, CAMPS và CamperMate."
           ],
           "tips": [
             "Khu cắm trại gần sân bay",
@@ -26310,7 +26600,7 @@
           "heading": "Chọn chỗ dựng lều và đóng kín khu trại",
           "body": [
             "Muỗi sinh sản trong nước tù và muỗi vắt trong bùn cửa sông, vì vậy cùng một khu cắm trại có thể chịu được ở một bên và khốn khổ ở bên kia. Hãy chọn chỗ có gió, xa rừng ngập mặn, đầm lầy và suối tù đọng, và đến đủ sớm để đánh giá khi còn ánh sáng ban ngày.",
-            "Healthy WA cho biết muỗi vắt đủ nhỏ để chui qua lưới chống ruồi thông thường, vì vậy hãy che caravan và lều bằng lưới mịn, và lưu ý quạt hoặc luồng không khí chuyển động làm chúng nản. Đóng kín trước hoàng hôn, giữ cửa lưới đóng khi nấu ăn, và ngủ dưới màn nếu lều hoặc xe của bạn có khe hở."
+            "Healthy WA cho biết muỗi vắt đủ nhỏ để chui qua lưới chống ruồi thông thường, vì vậy hãy che caravan và lều bằng lưới mịn, và lưu ý quạt hoặc luồng không khí chuyển động làm chúng nản. Đóng kín trước hoàng hôn, giữ cửa lưới đóng khi nấu ăn, và ngủ dưới màn nếu lều hoặc xe của bạn có khe hở. Bạn cũng sắp đến New Zealand? KiwiCamping có bài về <a data-sister=\"sandflies-new-zealand-camping\">ruồi cát, loại côn trùng cắn cần đề phòng ở đó</a>."
           ],
           "tips": [
             "Gió hơn nơi kín",
@@ -26517,7 +26807,7 @@
           "heading": "Lái dưới giới hạn",
           "body": [
             "Quy tắc ngón tay cái của <a data-guide=\"camping-rules-queensland\">Queensland</a> đúng ở mọi nơi: giới hạn được ghi là mức tối đa trong điều kiện tốt, và mưa, bóng tối hay một mối nguy đòi hỏi ít hơn. Điều tương tự áp dụng cho đường sỏi, mà Tasmania giới hạn ở 80 km/h theo mặc định, và cho một campervan cao khi có gió ngang.",
-            "Nếu bạn đang <a data-guide=\"towing-caravan-australia-road-rules\">kéo caravan</a>, các giới hạn thấp hơn cho xe có thể áp dụng thêm vào giới hạn ghi trên biển, và chúng khác nhau theo bang. Hãy giảm tốc cho công trình đường, xe khẩn cấp có đèn nhấp nháy và gia súc trên đường, và tấp vào để nhường đường khi hàng xe dồn lại phía sau bạn."
+            "Nếu bạn đang <a data-guide=\"towing-caravan-australia-road-rules\">kéo caravan</a>, các giới hạn thấp hơn cho xe có thể áp dụng thêm vào giới hạn ghi trên biển, và chúng khác nhau theo bang. Hãy giảm tốc cho công trình đường, xe khẩn cấp có đèn nhấp nháy và gia súc trên đường, và tấp vào để nhường đường khi hàng xe dồn lại phía sau bạn. Bạn cũng sắp đến New Zealand? KiwiCamping có bài về <a data-sister=\"speed-limits-new-zealand-visitors\">giới hạn tốc độ ở New Zealand</a>."
           ],
           "tips": [
             "Biển báo là mức tối đa",
@@ -26662,7 +26952,7 @@
           "heading": "Giữ ngày đầu thật ngắn",
           "body": [
             "Một chuyến bay dài, một chiếc xe mới và phía bên kia của đường cộng lại. Nhận xe vào buổi sáng, sau một đêm ngủ, và giữ chuyến lái ngày đầu ngắn, lý tưởng là đến một khu cắm trại hoặc khu nghỉ dưỡng trong vòng hai giờ từ sân bay. Tourism Australia khuyên không lái xe ban đêm ở outback và vùng quê, vì <a data-guide=\"australia-road-trip-fatigue-wildlife-safety\">kangaroo</a> và các động vật khác khó nhìn thấy trong bóng tối.",
-            "Mệt mỏi làm thói quen cũ mạnh hơn, vì vậy hãy nghỉ ít nhất mỗi hai giờ và đổi tài xế nếu có thể. Sau vài ngày lái bên trái, hầu hết du khách thấy thói quen bám lại; những lúc cần tỉnh táo là những lúc yên tĩnh."
+            "Mệt mỏi làm thói quen cũ mạnh hơn, vì vậy hãy nghỉ ít nhất mỗi hai giờ và đổi tài xế nếu có thể. Sau vài ngày lái bên trái, hầu hết du khách thấy thói quen bám lại; những lúc cần tỉnh táo là những lúc yên tĩnh. Bạn cũng sắp đến New Zealand? KiwiCamping có bài về <a data-sister=\"left-side-driving-new-zealand\">lái xe bên trái ở New Zealand</a>."
           ],
           "tips": [
             "Nhận xe sau một đêm ngủ",
@@ -27098,7 +27388,7 @@
           "heading": "Cách chúng tôi chọn",
           "body": [
             "Chúng tôi chọn một ứng dụng cho mỗi việc mà chuyến đi đường dài của du khách cần, và kiểm tra từng mức giá, điểm đánh giá và ngày cập nhật trên App Store Úc vào ngày 9 tháng 11 năm 2026. Chúng tôi bỏ qua các ứng dụng đặt chỗ và gọi xe, mà hầu hết du khách đã có, cùng các ứng dụng bản đồ địa hình ngoại tuyến trả phí, chỉ quan trọng với các tuyến đường xa dành cho xe dẫn động bốn bánh.",
-            "Chúng tôi làm ra AussieCamps và đặt nó lên đầu; không nhà phát triển nào khác ở đây trả tiền để được đưa vào. Phát hiện điều gì đã thay đổi kể từ đó? Hãy cho chúng tôi biết trên trang hỗ trợ."
+            "Chúng tôi làm ra AussieCamps và đặt nó lên đầu; không nhà phát triển nào khác ở đây trả tiền để được đưa vào. Phát hiện điều gì đã thay đổi kể từ đó? Hãy cho chúng tôi biết trên trang hỗ trợ. Bạn cũng sắp đến New Zealand? KiwiCamping liệt kê <a data-sister=\"best-travel-apps-new-zealand\">các ứng dụng du lịch tốt nhất cho New Zealand</a>."
           ],
           "tips": [
             "Kiểm tra ngày 9 tháng 11 năm 2026",
@@ -28090,7 +28380,7 @@
           "heading": "Tìm điểm miễn phí trong AussieCamps",
           "body": [
             "AussieCamps lập bản đồ 372 khu cắm trại vườn quốc gia NSW, 869 điểm dừng nghỉ ven đường và 347 <a data-guide=\"dump-points-australia-guide\">điểm xả thải</a> công cộng, kèm tiện ích, mức phí và quy định do cơ quan quản lý công bố. Bạn có thể lọc theo chi phí, gồm cả điểm miễn phí, lưu những nơi thích vào một chuyến đi và xem quãng đường lái xe giữa các điểm dừng.",
-            "Khu cắm trại rừng bang chưa có trong ứng dụng, vì vậy hãy dùng các trang của Forestry Corporation cho những nơi đó. Thông tin địa điểm được lưu trên điện thoại để dùng khi không có sóng, trong khi bản đồ, định tuyến và thời tiết cần có kết nối. AussieCamps chạy trên iPhone."
+            "Khu cắm trại rừng bang chưa có trong ứng dụng, vì vậy hãy dùng các trang của Forestry Corporation cho những nơi đó. Thông tin địa điểm được lưu trên điện thoại để dùng khi không có sóng, trong khi bản đồ, định tuyến và thời tiết cần có kết nối. AussieCamps chạy trên iPhone. Về các lựa chọn khác, gồm WikiCamps và CAMPS, hãy xem bài so sánh <a data-guide=\"best-camping-app-australia\">ứng dụng cắm trại tốt nhất</a>."
           ],
           "tips": [
             "Lọc theo chi phí",
@@ -28442,7 +28732,7 @@
           "heading": "Tìm khu cắm trại miễn phí trong AussieCamps",
           "body": [
             "AussieCamps lập bản đồ 517 khu cắm trại công viên và rừng ở Queensland, 1,688 điểm dừng nghỉ ven đường và 324 <a data-guide=\"dump-points-australia-guide\">điểm xả thải</a> công cộng, kèm tiện ích và mức phí của từng nơi do cơ quan quản lý công bố. Bạn có thể lọc theo chi phí, gồm cả điểm miễn phí, và tạo một chuyến đi cộng dồn quãng đường giữa các điểm dừng, điều này hữu ích trên những chặng outback dài.",
-            "Thông tin địa điểm được lưu trên điện thoại để dùng khi không có sóng. Bản đồ, định tuyến và thời tiết cần có kết nối, và AussieCamps chạy trên iPhone."
+            "Thông tin địa điểm được lưu trên điện thoại để dùng khi không có sóng. Bản đồ, định tuyến và thời tiết cần có kết nối, và AussieCamps chạy trên iPhone. Để so sánh nó với Google Maps, Apple Maps và WikiCamps cho một chuyến lái dài, hãy xem bài so sánh <a data-guide=\"best-road-trip-planner-apps-australia\">ứng dụng lập kế hoạch road trip</a>."
           ],
           "tips": [
             "1,688 điểm dừng nghỉ",
@@ -29035,7 +29325,7 @@
         {
           "heading": "Lên kế hoạch và công cụ",
           "body": [
-            "Một vòng quanh đất nước là chuyến đi có hàng chục điểm dừng, và ứng dụng lên kế hoạch giúp ích hơn danh sách giấy. Hướng dẫn các ứng dụng tốt nhất cho một vòng nước Úc so sánh những gì hiện có, còn hướng dẫn lên kế hoạch của AussieCamps nêu cách tạo chuyến đi dài bằng các điểm dừng theo thứ tự kèm ngày và ghi chú.",
+            "Một vòng quanh đất nước là chuyến đi có hàng chục điểm dừng, và ứng dụng lên kế hoạch giúp ích hơn danh sách giấy. Hướng dẫn các ứng dụng tốt nhất cho một vòng nước Úc so sánh những gì hiện có, còn hướng dẫn lên kế hoạch của AussieCamps nêu cách tạo chuyến đi dài bằng các điểm dừng theo thứ tự kèm ngày và ghi chú. Về chính chuyến lái, bài so sánh <a data-guide=\"best-road-trip-planner-apps-australia\">ứng dụng lập kế hoạch road trip</a> đặt ứng dụng này cạnh Google Maps, Apple Maps và CAMPS.",
             "Quy định và điều kiện khác nhau nhiều theo từng bang, nên nên đọc các hướng dẫn quy định cắm trại và <a data-guide=\"interstate-biosecurity-road-trip\">an toàn sinh học</a> trước khi qua mỗi biên giới."
           ],
           "tips": [
@@ -30509,7 +30799,7 @@
           "heading": "Tìm điểm cắm trại miễn phí gần Sydney trong AussieCamps",
           "body": [
             "AussieCamps lập bản đồ 372 khu cắm trại vườn quốc gia NSW, 869 điểm dừng nghỉ ven đường và 347 <a data-guide=\"dump-points-australia-guide\">điểm xả thải</a> công cộng, mỗi nơi kèm tiện ích, mức phí và quy định do cơ quan quản lý công bố. Bạn có thể lọc theo chi phí, kể cả các địa điểm miễn phí, lưu những nơi bạn thích vào chuyến đi và xem khoảng cách lái xe giữa các điểm dừng.",
-            "Các khu cắm trại trong rừng bang chưa có trong ứng dụng, nên hãy dùng các trang của Forestry Corporation cho phần đó. Thông tin địa điểm được lưu trên điện thoại để dùng khi không có sóng, còn bản đồ, định tuyến và thời tiết cần có kết nối. AussieCamps chạy trên iPhone."
+            "Các khu cắm trại trong rừng bang chưa có trong ứng dụng, nên hãy dùng các trang của Forestry Corporation cho phần đó. Thông tin địa điểm được lưu trên điện thoại để dùng khi không có sóng, còn bản đồ, định tuyến và thời tiết cần có kết nối. AussieCamps chạy trên iPhone. Về các lựa chọn khác, gồm WikiCamps và CAMPS, hãy xem bài so sánh <a data-guide=\"best-camping-app-australia\">ứng dụng cắm trại tốt nhất</a>."
           ],
           "tips": [
             "Lọc theo chi phí",
@@ -31521,7 +31811,7 @@
           "heading": "Tìm điểm cắm trại gần Canberra trong AussieCamps",
           "body": [
             "AussieCamps lập bản đồ 7 khu cắm trại ACT, 372 khu cắm trại vườn quốc gia NSW và 869 điểm dừng nghỉ NSW, mỗi nơi kèm tiện ích, mức phí và quy định do cơ quan quản lý công bố. Bạn có thể lọc theo chi phí, kể cả các địa điểm miễn phí, lưu điểm cắm trại vào chuyến đi và xem khoảng cách lái xe giữa các điểm dừng.",
-            "Các khu cắm trại trong rừng bang chưa có trong ứng dụng, nên hãy dùng các trang của Forestry Corporation cho phần đó. Thông tin địa điểm được lưu trên điện thoại để dùng khi không có sóng, còn bản đồ, định tuyến và thời tiết cần có kết nối. AussieCamps chạy trên iPhone."
+            "Các khu cắm trại trong rừng bang chưa có trong ứng dụng, nên hãy dùng các trang của Forestry Corporation cho phần đó. Thông tin địa điểm được lưu trên điện thoại để dùng khi không có sóng, còn bản đồ, định tuyến và thời tiết cần có kết nối. AussieCamps chạy trên iPhone. Về các lựa chọn khác, gồm WikiCamps và CAMPS, hãy xem bài so sánh <a data-guide=\"best-camping-app-australia\">ứng dụng cắm trại tốt nhất</a>."
           ],
           "tips": [
             "Lọc theo chi phí",
@@ -33563,7 +33853,7 @@
           "heading": "Lên kế hoạch cho bờ biển phía nam với AussieCamps",
           "body": [
             "AussieCamps liệt kê 1.838 khu cắm trại và 745 vườn quốc gia từ các cơ quan công viên bang, cùng 5.552 trạm dừng chân từ các cơ quan quản lý đường bộ, với tiện nghi, mức phí và quy định của từng nơi như cơ quan đó công bố. Bạn có thể lọc theo chi phí, lưu địa điểm vào chuyến đi và xem khoảng cách lái xe giữa các điểm dừng.",
-            "Không phải công viên nghỉ dưỡng và khu cắm trại của hội đồng nào cũng có trong ứng dụng, vì vậy hãy xem trang riêng của họ. AussieCamps chạy trên iPhone."
+            "Không phải công viên nghỉ dưỡng và khu cắm trại của hội đồng nào cũng có trong ứng dụng, vì vậy hãy xem trang riêng của họ. AussieCamps chạy trên iPhone. Để cân nhắc nó với WikiCamps, CAMPS và CamperMate, hãy xem bài so sánh <a data-guide=\"best-camping-app-australia\">ứng dụng cắm trại tốt nhất</a>."
           ],
           "tips": [
             "Lọc theo chi phí",
@@ -41639,7 +41929,7 @@
         {
           "heading": "Tìm khu cắm trại dự phòng trong AussieCamps",
           "body": [
-            "AussieCamps liệt kê khu cắm trại, vườn quốc gia, trạm nghỉ, <a data-guide=\"dump-points-australia-guide\">điểm xả thải</a>, điểm lấy nước và nhà vệ sinh từ các nguồn chính thức, kèm tiện nghi, phí và quy định của từng nơi như đơn vị quản lý đất công bố, cùng ảnh, thời tiết và Street View. Lọc theo chi phí (Miễn phí hoặc Trả phí), cho phép chó, đường 4WD, đánh giá tối thiểu, đặt chỗ trực tuyến và các tiện ích phổ biến như nhà vệ sinh, nước uống và vòi sen, rồi thu hẹp theo bang hoặc vùng lãnh thổ.",
+            "AussieCamps liệt kê khu cắm trại, vườn quốc gia, trạm nghỉ, điểm xả thải, điểm lấy nước và nhà vệ sinh từ các nguồn chính thức, kèm tiện nghi, phí và quy định của từng nơi như đơn vị quản lý đất công bố, cùng ảnh, thời tiết và Street View. Lọc theo chi phí (Miễn phí hoặc Trả phí), cho phép chó, đường 4WD, đánh giá tối thiểu, đặt chỗ trực tuyến và các tiện ích phổ biến như nhà vệ sinh, nước uống và vòi sen, rồi thu hẹp theo bang hoặc vùng lãnh thổ. Bài so sánh <a data-guide=\"best-camping-app-australia\">ứng dụng cắm trại tốt nhất</a> của chúng tôi cho thấy nó đứng ở đâu bên cạnh WikiCamps, CAMPS và các ứng dụng công viên của bang.",
             "Hãy lưu các khu cắm trại gần lựa chọn đầu tiên vào một bộ sưu tập, rồi lập chuyến đi bằng Add stop để xem quãng đường và thời gian lái xe giữa từng chặng, kèm ngày, ghi chú và thời tiết cho từng điểm dừng. Toàn bộ danh mục nằm ngay trong ứng dụng, nên tìm kiếm, bộ lọc và thông tin từng nơi vẫn hoạt động khi <a data-guide=\"camping-without-phone-signal\">không có sóng</a>. Không cần tài khoản, không có quảng cáo và ứng dụng chạy trên iPhone. Hãy xem biển báo tại chỗ và trang của đơn vị quản lý trước khi an cư."
           ],
           "tips": [
@@ -42336,7 +42626,7 @@
           "heading": "Giữ sức khỏe trên đường",
           "body": [
             "Bệnh lây qua đường nước là một trong những nguyên nhân thường gặp khiến chuyến cắm trại hỏng, và hầu như luôn phòng được. Hãy rửa tay trước khi ăn và sau khi đi vệ sinh, giữ các bình <a data-guide=\"camping-water-planning\">nước uống</a> sạch và có nắp đậy, và dùng nước đã xử lý để đánh răng khi bạn không chắc về nguồn nước.",
-            "Nếu ai đó bị đau quặn bụng hoặc tiêu chảy, hãy cho họ uống từng ngụm nhỏ nước an toàn và tìm lời khuyên y tế nếu không đỡ, hoặc nếu đó là trẻ rất nhỏ, người lớn tuổi hay người đang yếu."
+            "Nếu ai đó bị đau quặn bụng hoặc tiêu chảy, hãy cho họ uống từng ngụm nhỏ nước an toàn và tìm lời khuyên y tế nếu không đỡ, hoặc nếu đó là trẻ rất nhỏ, người lớn tuổi hay người đang yếu. Bạn cũng sắp đến New Zealand? KiwiCamping có bài về <a data-sister=\"can-i-drink-the-water-at-nz-campsites\">nước uống tại các điểm cắm trại ở New Zealand</a>."
           ],
           "tips": [
             "Rửa tay trước khi ăn",
@@ -42480,7 +42770,7 @@
           "heading": "Cassette và toilet di động",
           "body": [
             "Cassette hay toilet di động phải được đổ tại <a data-guide=\"dump-points-australia-guide\">điểm xả</a>, không bao giờ đổ trong rừng và không đổ vào nhà vệ sinh công cộng không dành cho việc này. Điểm xả có ở nhiều khu caravan, kho của hội đồng địa phương, điểm dừng chân, sân hội chợ và một số trạm xăng, và nhiều nơi miễn phí hoặc chỉ vài đô la.",
-            "Tráng cassette ở vòi nước được cung cấp và chỉ dùng vòi đó cho điểm xả, tách xa <a data-guide=\"camping-water-planning\">nước uống</a>. Cho vào cassette đúng loại hóa chất hoặc loại phân hủy sinh học nếu công viên yêu cầu, và nhớ mang một đôi găng tay."
+            "Tráng cassette ở vòi nước được cung cấp và chỉ dùng vòi đó cho điểm xả, tách xa <a data-guide=\"camping-water-planning\">nước uống</a>. Cho vào cassette đúng loại hóa chất hoặc loại phân hủy sinh học nếu công viên yêu cầu, và nhớ mang một đôi găng tay. Bạn cũng sắp đến New Zealand? KiwiCamping có bài về <a data-sister=\"can-i-go-to-the-toilet-outdoors-camping-nz\">quy định về nhà vệ sinh khi cắm trại ở New Zealand</a>."
           ],
           "tips": [
             "Chỉ đổ tại điểm xả",
@@ -42697,7 +42987,7 @@
         {
           "heading": "Lên kế hoạch các đêm ở vườn quốc gia trong AussieCamps",
           "body": [
-            "AussieCamps liệt kê khu cắm trại, vườn quốc gia, trạm nghỉ, <a data-guide=\"dump-points-australia-guide\">điểm xả thải</a>, điểm lấy nước và nhà vệ sinh từ các nguồn chính thức, với tiện nghi, phí và quy định của từng nơi đúng như đơn vị quản lý đất công bố, cùng ảnh, thời tiết và Street View. Bạn có thể lọc theo chi phí (Miễn phí hoặc Trả phí), cho phép chó, đường 4WD, đánh giá tối thiểu, đặt chỗ trực tuyến và các tiện ích phổ biến như nhà vệ sinh, nước uống và vòi tắm, rồi thu hẹp theo bang hoặc vùng lãnh thổ.",
+            "AussieCamps liệt kê khu cắm trại, vườn quốc gia, trạm nghỉ, điểm xả thải, điểm lấy nước và nhà vệ sinh từ các nguồn chính thức, với tiện nghi, phí và quy định của từng nơi đúng như đơn vị quản lý đất công bố, cùng ảnh, thời tiết và Street View. Bạn có thể lọc theo chi phí (Miễn phí hoặc Trả phí), cho phép chó, đường 4WD, đánh giá tối thiểu, đặt chỗ trực tuyến và các tiện ích phổ biến như nhà vệ sinh, nước uống và vòi tắm, rồi thu hẹp theo bang hoặc vùng lãnh thổ. Bài so sánh <a data-guide=\"best-camping-app-australia\">ứng dụng cắm trại tốt nhất</a> của chúng tôi cho thấy nó đứng ở đâu bên cạnh WikiCamps, CAMPS và các ứng dụng công viên của bang.",
             "Hãy lưu các vườn bạn định ghé vào một bộ sưu tập và dựng chuyến đi bằng Add stop để xem quãng đường và thời gian lái cho từng chặng, kèm ngày, ghi chú và thời tiết cho từng điểm dừng, để bạn đếm được số ngày ở vườn trước khi mua thẻ. Toàn bộ danh bạ nằm trong ứng dụng, nên tìm kiếm, bộ lọc và thông tin địa điểm vẫn dùng được khi <a data-guide=\"camping-without-phone-signal\">không có sóng</a>. Không cần tài khoản, không có quảng cáo, và ứng dụng chạy trên iPhone. Hãy xem trang của cơ quan quản lý vườn để biết giá thẻ hiện hành trước khi thanh toán."
           ],
           "tips": [
@@ -43470,8 +43760,8 @@
       "priceTable": null
     },
     "holiday-park-memberships-australia-2027": {
-      "title": "Holiday Park ở Úc 2027: thẻ thành viên BIG4, Discovery và NRMA, chi phí và cách đặt chỗ",
-      "description": "Cách thẻ thành viên BIG4, G'day Rewards (Discovery Parks) và NRMA Parks and Resorts hoạt động, tiết kiệm được bao nhiêu, khi nào đáng mua và cách đặt holiday park cho năm 2027.",
+      "title": "Thẻ thành viên Holiday Park 2027: BIG4, Discovery và NRMA có đáng không?",
+      "description": "Khi nào thẻ thành viên BIG4 Holiday Perks+, G'day Rewards (Discovery Parks) hoặc NRMA tự hoàn vốn, mỗi loại tiết kiệm được bao nhiêu và cách đặt holiday park cho năm 2027.",
       "region": "Úc",
       "imageAlt": "Hahndorf Caravan Park, South Australia",
       "intro": "Các tập đoàn holiday park lớn đều có thẻ thành viên, ưu đãi phổ biến là giảm khoảng 10% cho một kỳ lưu trú, tối đa $50 mỗi lần đặt. BIG4 có Holiday Perks+, Discovery Parks nằm trong chương trình G'day Rewards, còn NRMA Parks and Resorts có chương trình tích lũy riêng. Thẻ thành viên chỉ hoàn vốn khi bạn đặt đủ nhiều đêm với cùng một tập đoàn, và hiếm khi đáng với một chuyến đi lẻ. Bên dưới: mỗi thẻ có gì, khi nào nên tham gia và cách đặt chỗ.",
@@ -44472,7 +44762,7 @@
         {
           "heading": "Lên kế hoạch Mid North Coast trong AussieCamps",
           "body": [
-            "AussieCamps liệt kê khu cắm trại, vườn quốc gia, trạm nghỉ chân, <a data-guide=\"dump-points-australia-guide\">điểm xả thải</a>, điểm lấy nước và nhà vệ sinh từ các nguồn chính thức, kèm tiện nghi, lệ phí và quy định của từng nơi theo đúng cách đơn vị quản lý đất công bố, cùng hình ảnh, thời tiết và Street View. Hãy lọc theo Cost là Free hoặc Paid, Dogs allowed, đường 4WD hoặc Online booking, và theo bang.",
+            "AussieCamps liệt kê khu cắm trại, vườn quốc gia, trạm nghỉ chân, điểm xả thải, điểm lấy nước và nhà vệ sinh từ các nguồn chính thức, kèm tiện nghi, lệ phí và quy định của từng nơi theo đúng cách đơn vị quản lý đất công bố, cùng hình ảnh, thời tiết và Street View. Hãy lọc theo Cost là Free hoặc Paid, Dogs allowed, đường 4WD hoặc Online booking, và theo bang. Không có tài khoản và không có quảng cáo; bài so sánh <a data-guide=\"best-camping-app-australia\">ứng dụng cắm trại tốt nhất</a> đặt nó cạnh WikiCamps và CAMPS.",
             "Lưu địa điểm vào bộ sưu tập và dựng hành trình Coffs Harbour đến Port Macquarie bằng Add stop, với quãng đường lái xe và thời gian từng chặng, ngày, ghi chú và thời tiết. Toàn bộ danh mục nằm ngay trong ứng dụng, nên nó hoạt động <a data-guide=\"camping-without-phone-signal\">khi không có sóng</a>, điều quan trọng ở vùng đồi. Không cần tài khoản, không có quảng cáo, và ứng dụng chạy trên iPhone. Hãy xem biển báo tại điểm cắm trại trước khi ổn định chỗ."
           ],
           "tips": [
@@ -55085,7 +55375,7 @@
           "heading": "Lên kế hoạch lái xe Noosa và Hervey Bay trong AussieCamps",
           "body": [
             "Hãy lập chuyến lái xe thành một chuyến đi bằng \"Add stop\": thêm Caloundra, Noosa, Rainbow Beach và Hervey Bay, và mỗi chặng hiển thị khoảng cách và thời gian lái xe. Thêm ngày và ghi chú cho từng điểm dừng, kèm thời tiết của ngày bạn dự kiến đến, và một danh sách to-do cho việc đặt chỗ và giấy phép.",
-            "Dùng các bộ lọc như \"Cost\" (Free hoặc Paid), \"Dogs allowed\", \"4WD access\" và \"Online booking\" để thu hẹp các điểm cắm trại, và sắp xếp theo \"Nearest\" khi bạn muốn một nơi gần cho tối nay. Toàn bộ danh bạ nằm trong ứng dụng, nên tìm kiếm, bộ lọc và thông tin địa điểm hoạt động khi <a data-guide=\"camping-without-phone-signal\">không có sóng</a>, và \"Collaborate\" cho phép hai người cùng chỉnh sửa một chuyến đi trực tiếp qua iCloud. AussieCamps là ứng dụng iPhone, không cần tài khoản và không có quảng cáo."
+            "Dùng các bộ lọc như \"Cost\" (Free hoặc Paid), \"Dogs allowed\", \"4WD access\" và \"Online booking\" để thu hẹp các điểm cắm trại, và sắp xếp theo \"Nearest\" khi bạn muốn một nơi gần cho tối nay. Toàn bộ danh bạ nằm trong ứng dụng, nên tìm kiếm, bộ lọc và thông tin địa điểm hoạt động khi không có sóng, và \"Collaborate\" cho phép hai người cùng chỉnh sửa một chuyến đi trực tiếp qua iCloud. AussieCamps là ứng dụng iPhone, không cần tài khoản và không có quảng cáo. Nó không cần tài khoản, và bài so sánh <a data-guide=\"best-road-trip-planner-apps-australia\">ứng dụng lập kế hoạch road trip</a> của chúng tôi cho thấy nó đứng ở đâu bên cạnh Google Maps và Apple Maps, những ứng dụng lo phần lái xe."
           ],
           "tips": [
             "Add stop cho mỗi đêm",
@@ -55282,7 +55572,7 @@
           "heading": "Lên kế hoạch lái xe đến Cape Tribulation trong AussieCamps",
           "body": [
             "Dựng hành trình thành một chuyến đi với \"Add stop\": thêm Port Douglas, Mossman Gorge, Noah Beach và Cape Tribulation, và mỗi chặng hiển thị khoảng cách và thời gian lái xe. Thêm ngày và ghi chú cho từng điểm dừng, kèm thời tiết của ngày bạn dự định đến, và đánh dấu các điểm dừng khi đã ghé qua.",
-            "Lọc các khu cắm trại bằng \"Cost\" (Free hoặc Paid), \"Dogs allowed\", \"4WD access\", \"Online booking\" và \"Popular features\" như nhà vệ sinh, nước uống và phòng tắm. Toàn bộ danh bạ nằm ngay trong ứng dụng, nên tìm kiếm, bộ lọc và thông tin địa điểm vẫn hoạt động khi <a data-guide=\"camping-without-phone-signal\">không có sóng</a> phía bắc phà. AussieCamps là ứng dụng iPhone, không cần tài khoản và không có quảng cáo."
+            "Lọc các khu cắm trại bằng \"Cost\" (Free hoặc Paid), \"Dogs allowed\", \"4WD access\", \"Online booking\" và \"Popular features\" như nhà vệ sinh, nước uống và phòng tắm. Toàn bộ danh bạ nằm ngay trong ứng dụng, nên tìm kiếm, bộ lọc và thông tin địa điểm vẫn hoạt động khi không có sóng phía bắc phà. AussieCamps là ứng dụng iPhone, không cần tài khoản và không có quảng cáo. Nó không cần tài khoản, và bài so sánh <a data-guide=\"best-road-trip-planner-apps-australia\">ứng dụng lập kế hoạch road trip</a> của chúng tôi cho thấy nó đứng ở đâu bên cạnh Google Maps và Apple Maps, những ứng dụng lo phần lái xe."
           ],
           "tips": [
             "Add stop cho mỗi đêm",
@@ -55473,7 +55763,7 @@
           "heading": "Lên kế hoạch chuyến lái đến Port Macquarie trong AussieCamps",
           "body": [
             "Xây dựng chuyến lái thành một chuyến đi bằng \"Add stop\": thêm Newcastle, Port Stephens, Myall Lakes, Forster và Port Macquarie, và mỗi chặng hiển thị quãng đường và thời gian lái. Thêm ngày, ghi chú và thời tiết cho mỗi điểm dừng, và giữ danh sách to-do cho các đặt chỗ.",
-            "Lọc các khu cắm trại bằng \"Cost\" (Free hoặc Paid), \"Dogs allowed\", \"Online booking\" và \"Popular features\" như nhà vệ sinh, nước uống và vòi sen, và sắp xếp theo \"Nearest\" khi bạn muốn một khu cắm trại gần chỗ mình. Dùng \"Sync to calendar\" để đưa chuyến đi vào lịch. Toàn bộ danh bạ nằm trong ứng dụng, nên tìm kiếm và thông tin địa điểm dùng được khi <a data-guide=\"camping-without-phone-signal\">không có sóng</a>. AussieCamps là ứng dụng iPhone, không cần tài khoản và không có quảng cáo."
+            "Lọc các khu cắm trại bằng \"Cost\" (Free hoặc Paid), \"Dogs allowed\", \"Online booking\" và \"Popular features\" như nhà vệ sinh, nước uống và vòi sen, và sắp xếp theo \"Nearest\" khi bạn muốn một khu cắm trại gần chỗ mình. Dùng \"Sync to calendar\" để đưa chuyến đi vào lịch. Toàn bộ danh bạ nằm trong ứng dụng, nên tìm kiếm và thông tin địa điểm dùng được khi không có sóng. AussieCamps là ứng dụng iPhone, không cần tài khoản và không có quảng cáo. Nó không cần tài khoản, và bài so sánh <a data-guide=\"best-road-trip-planner-apps-australia\">ứng dụng lập kế hoạch road trip</a> của chúng tôi cho thấy nó đứng ở đâu bên cạnh Google Maps và Apple Maps, những ứng dụng lo phần lái xe."
           ],
           "tips": [
             "Add stop cho mỗi đêm",
@@ -55664,7 +55954,7 @@
           "heading": "Lên kế hoạch lái xe Freycinet và Port Arthur trong AussieCamps",
           "body": [
             "Xây dựng chuyến đi bằng \"Thêm điểm dừng\": thêm Sorell, Port Arthur, Fortescue Bay, Swansea và Coles Bay, và mỗi chặng hiển thị khoảng cách và thời gian lái xe. Thêm ngày và ghi chú cho từng điểm dừng, kèm thời tiết của ngày bạn dự kiến đến, và đánh dấu các điểm dừng khi bạn đã ghé qua.",
-            "Lọc các điểm trại bằng \"Chi phí\" (Miễn phí hoặc Trả phí), \"Cho phép chó\", \"Đặt chỗ trực tuyến\" và \"Tiện ích phổ biến\" như nhà vệ sinh, nước uống, phòng tắm và <a data-guide=\"campfires-camping-australia\">lửa trại</a>. Lưu địa điểm vào các bộ sưu tập như Muốn đến, và dùng \"Bắt đầu từ nhà\" và \"Kết thúc tại nhà\" cho vòng đi. Toàn bộ danh bạ nằm trong ứng dụng, nên tìm kiếm và thông tin địa điểm vẫn dùng được khi không có sóng. AussieCamps là ứng dụng iPhone, không cần tài khoản và không có quảng cáo."
+            "Lọc các điểm trại bằng \"Chi phí\" (Miễn phí hoặc Trả phí), \"Cho phép chó\", \"Đặt chỗ trực tuyến\" và \"Tiện ích phổ biến\" như nhà vệ sinh, nước uống, phòng tắm và lửa trại. Lưu địa điểm vào các bộ sưu tập như Muốn đến, và dùng \"Bắt đầu từ nhà\" và \"Kết thúc tại nhà\" cho vòng đi. Toàn bộ danh bạ nằm trong ứng dụng, nên tìm kiếm và thông tin địa điểm vẫn dùng được khi không có sóng. AussieCamps là ứng dụng iPhone, không cần tài khoản và không có quảng cáo. Nó không cần tài khoản, và bài so sánh <a data-guide=\"best-road-trip-planner-apps-australia\">ứng dụng lập kế hoạch road trip</a> của chúng tôi cho thấy nó đứng ở đâu bên cạnh Google Maps và Apple Maps, những ứng dụng lo phần lái xe."
           ],
           "tips": [
             "Thêm một điểm dừng cho mỗi đêm",
@@ -55855,7 +56145,7 @@
           "heading": "Lên kế hoạch lái xe Kalbarri trong AussieCamps",
           "body": [
             "Hãy lập chuyến lái xe thành một chuyến đi bằng \"Add stop\": thêm Lancelin, Cervantes, Jurien Bay, Geraldton và Kalbarri, và mỗi chặng hiển thị khoảng cách và thời gian lái xe. Thêm ngày và ghi chú cho từng điểm dừng, kèm thời tiết của ngày bạn dự kiến đến, và đánh dấu các điểm khi bạn đã ghé.",
-            "Lọc các điểm cắm trại bằng \"Cost\" (Free hoặc Paid), \"Dogs allowed\", \"Popular features\" như nhà vệ sinh, nước uống và vòi sen, và sắp xếp \"Nearest\" để tìm điểm cắm trại gần nơi bạn đang ở. Dùng \"Send copy\" để chia sẻ chuyến đi dưới dạng liên kết web. Toàn bộ danh bạ nằm ngay trong ứng dụng, nên tìm kiếm, bộ lọc và thông tin địa điểm hoạt động khi <a data-guide=\"camping-without-phone-signal\">không có sóng</a>. AussieCamps là ứng dụng iPhone, không cần tài khoản và không có quảng cáo."
+            "Lọc các điểm cắm trại bằng \"Cost\" (Free hoặc Paid), \"Dogs allowed\", \"Popular features\" như nhà vệ sinh, nước uống và vòi sen, và sắp xếp \"Nearest\" để tìm điểm cắm trại gần nơi bạn đang ở. Dùng \"Send copy\" để chia sẻ chuyến đi dưới dạng liên kết web. Toàn bộ danh bạ nằm ngay trong ứng dụng, nên tìm kiếm, bộ lọc và thông tin địa điểm hoạt động khi không có sóng. AussieCamps là ứng dụng iPhone, không cần tài khoản và không có quảng cáo. Nó không cần tài khoản, và bài so sánh <a data-guide=\"best-road-trip-planner-apps-australia\">ứng dụng lập kế hoạch road trip</a> của chúng tôi cho thấy nó đứng ở đâu bên cạnh Google Maps và Apple Maps, những ứng dụng lo phần lái xe."
           ],
           "tips": [
             "Add stop cho mỗi đêm",
@@ -56034,7 +56324,7 @@
           "heading": "Lên kế hoạch lái xe Kangaroo Island trong AussieCamps",
           "body": [
             "Hãy xây dựng chuyến đi trong AussieCamps bằng Add stop: thêm Adelaide, Cape Jervis, Kingscote và Flinders Chase làm các điểm dừng, và mỗi chặng sẽ hiển thị quãng đường và thời gian lái xe. Thêm ngày, ghi chú và thời tiết cho từng điểm dừng, và dùng danh sách To-do để nhớ việc đặt phà và vé vào công viên.",
-            "Dùng các bộ lọc Cost, Dogs allowed, Online booking và Popular features như nhà vệ sinh và nước uống, rồi lưu những khu cắm trại bạn thích vào một bộ sưu tập như Want to visit. Toàn bộ danh bạ nằm ngay trong ứng dụng, nên tìm kiếm và thông tin chi tiết địa điểm vẫn hoạt động khi <a data-guide=\"camping-without-phone-signal\">không có sóng</a>. AussieCamps là ứng dụng iPhone, không cần tài khoản và không có quảng cáo."
+            "Dùng các bộ lọc Cost, Dogs allowed, Online booking và Popular features như nhà vệ sinh và nước uống, rồi lưu những khu cắm trại bạn thích vào một bộ sưu tập như Want to visit. Toàn bộ danh bạ nằm ngay trong ứng dụng, nên tìm kiếm và thông tin chi tiết địa điểm vẫn hoạt động khi không có sóng. AussieCamps là ứng dụng iPhone, không cần tài khoản và không có quảng cáo. Nó không cần tài khoản, và bài so sánh <a data-guide=\"best-road-trip-planner-apps-australia\">ứng dụng lập kế hoạch road trip</a> của chúng tôi cho thấy nó đứng ở đâu bên cạnh Google Maps và Apple Maps, những ứng dụng lo phần lái xe."
           ],
           "tips": [
             "Add stop cho mỗi đêm",
@@ -56216,7 +56506,7 @@
           "heading": "Lên kế hoạch chuyến lái Kakadu và Katherine trong AussieCamps",
           "body": [
             "Xây dựng chuyến lái thành một chuyến đi trong AussieCamps bằng Add stop: thêm Jabiru, Cooinda, Pine Creek và Katherine làm các điểm dừng, và mỗi chặng hiển thị quãng đường và thời gian lái. Thêm ngày, ghi chú và thời tiết cho mỗi điểm dừng, đánh dấu các điểm đã ghé và giữ danh sách To-do cho park pass và các đặt chỗ.",
-            "Dùng bộ lọc Cost, Online booking, 4WD access và các tính năng Popular như nhà vệ sinh, nước uống và vòi sen, và lưu các khu cắm trại bạn thích vào một bộ sưu tập như Want to visit. Toàn bộ danh bạ nằm trong ứng dụng, nên tìm kiếm, bộ lọc và thông tin địa điểm dùng được khi <a data-guide=\"camping-without-phone-signal\">không có sóng</a>, điều quan trọng trong công viên. AussieCamps là ứng dụng iPhone, không cần tài khoản và không có quảng cáo."
+            "Dùng bộ lọc Cost, Online booking, 4WD access và các tính năng Popular như nhà vệ sinh, nước uống và vòi sen, và lưu các khu cắm trại bạn thích vào một bộ sưu tập như Want to visit. Toàn bộ danh bạ nằm trong ứng dụng, nên tìm kiếm, bộ lọc và thông tin địa điểm dùng được khi không có sóng, điều quan trọng trong công viên. AussieCamps là ứng dụng iPhone, không cần tài khoản và không có quảng cáo. Nó không cần tài khoản, và bài so sánh <a data-guide=\"best-road-trip-planner-apps-australia\">ứng dụng lập kế hoạch road trip</a> của chúng tôi cho thấy nó đứng ở đâu bên cạnh Google Maps và Apple Maps, những ứng dụng lo phần lái xe."
           ],
           "tips": [
             "Add stop cho mỗi đêm",
@@ -56386,7 +56676,7 @@
           "heading": "Lên kế hoạch lái xe Canberra đến Jindabyne trong AussieCamps",
           "body": [
             "Xây dựng chuyến đi trong AussieCamps bằng Thêm điểm dừng: thêm Canberra, Cooma và Jindabyne làm các điểm dừng, và mỗi chặng hiển thị khoảng cách và thời gian lái xe. Thêm ngày, ghi chú và thời tiết cho từng điểm dừng, điều này hữu ích trong mùa tuyết, và giữ Danh sách việc cần làm cho thẻ công viên và xích bánh xe.",
-            "Dùng bộ lọc Chi phí, Cho phép chó, Đặt chỗ trực tuyến và Tiện ích phổ biến như nhà vệ sinh và nước uống, rồi lưu các điểm trại vào bộ sưu tập như Muốn đến. Toàn bộ danh bạ nằm trong ứng dụng, nên tìm kiếm, bộ lọc và thông tin địa điểm vẫn dùng được khi <a data-guide=\"camping-without-phone-signal\">không có sóng</a>, rất hữu ích ở vùng núi. AussieCamps là ứng dụng iPhone, không cần tài khoản và không có quảng cáo."
+            "Dùng bộ lọc Chi phí, Cho phép chó, Đặt chỗ trực tuyến và Tiện ích phổ biến như nhà vệ sinh và nước uống, rồi lưu các điểm trại vào bộ sưu tập như Muốn đến. Toàn bộ danh bạ nằm trong ứng dụng, nên tìm kiếm, bộ lọc và thông tin địa điểm vẫn dùng được khi không có sóng, rất hữu ích ở vùng núi. AussieCamps là ứng dụng iPhone, không cần tài khoản và không có quảng cáo. Nó không cần tài khoản, và bài so sánh <a data-guide=\"best-road-trip-planner-apps-australia\">ứng dụng lập kế hoạch road trip</a> của chúng tôi cho thấy nó đứng ở đâu bên cạnh Google Maps và Apple Maps, những ứng dụng lo phần lái xe."
           ],
           "tips": [
             "Thêm một điểm dừng cho mỗi đêm",
@@ -56556,7 +56846,7 @@
           "heading": "Lên kế hoạch lái xe Cradle Mountain trong AussieCamps",
           "body": [
             "Hãy lập chuyến lái xe thành một chuyến đi trong AussieCamps bằng Add stop: thêm Launceston, Deloraine, Sheffield và Cradle Mountain làm các điểm dừng, và mỗi chặng hiển thị khoảng cách và thời gian lái xe. Thêm ngày, ghi chú và thời tiết cho từng điểm dừng, giúp ích khi thời tiết trên núi thay đổi, và giữ một danh sách To-do cho Parks Pass của bạn.",
-            "Dùng bộ lọc Cost, Dogs allowed, Online booking và các tiện ích phổ biến như nhà vệ sinh, nước uống và vòi sen, và lưu các điểm cắm trại bạn thích vào một bộ sưu tập như Want to visit. Toàn bộ danh bạ nằm ngay trong ứng dụng, nên tìm kiếm, bộ lọc và thông tin địa điểm hoạt động khi <a data-guide=\"camping-without-phone-signal\">không có sóng</a>. AussieCamps là ứng dụng iPhone, không cần tài khoản và không có quảng cáo."
+            "Dùng bộ lọc Cost, Dogs allowed, Online booking và các tiện ích phổ biến như nhà vệ sinh, nước uống và vòi sen, và lưu các điểm cắm trại bạn thích vào một bộ sưu tập như Want to visit. Toàn bộ danh bạ nằm ngay trong ứng dụng, nên tìm kiếm, bộ lọc và thông tin địa điểm hoạt động khi không có sóng. AussieCamps là ứng dụng iPhone, không cần tài khoản và không có quảng cáo. Nó không cần tài khoản, và bài so sánh <a data-guide=\"best-road-trip-planner-apps-australia\">ứng dụng lập kế hoạch road trip</a> của chúng tôi cho thấy nó đứng ở đâu bên cạnh Google Maps và Apple Maps, những ứng dụng lo phần lái xe."
           ],
           "tips": [
             "Add stop cho mỗi đêm",
@@ -56745,7 +57035,7 @@
           "heading": "Lên kế hoạch lái xe Townsville đến Cairns trong AussieCamps",
           "body": [
             "Dựng hành trình thành một chuyến đi trong AussieCamps. Dùng Add stop để thêm Ingham, Cardwell, Mission Beach và Babinda, và mỗi chặng hiển thị khoảng cách và thời gian lái xe, kèm ghi chú, ngày và thời tiết của ngày bạn đến. Đánh dấu các điểm dừng khi đã ghé qua.",
-            "Lọc theo 4WD access, dogs allowed, nhà vệ sinh, nước uống và chi phí, và sắp xếp theo Nearest để xem những gì ở gần khi bạn đang trên đường. Toàn bộ danh bạ nằm ngay trong ứng dụng, nên tìm kiếm, bộ lọc và thông tin địa điểm vẫn hoạt động khi <a data-guide=\"camping-without-phone-signal\">không có sóng</a>. AussieCamps là ứng dụng iPhone, không cần tài khoản và không có quảng cáo, và các chuyến đi của bạn đồng bộ giữa các thiết bị của chính bạn qua iCloud."
+            "Lọc theo 4WD access, dogs allowed, nhà vệ sinh, nước uống và chi phí, và sắp xếp theo Nearest để xem những gì ở gần khi bạn đang trên đường. Toàn bộ danh bạ nằm ngay trong ứng dụng, nên tìm kiếm, bộ lọc và thông tin địa điểm vẫn hoạt động khi không có sóng. AussieCamps là ứng dụng iPhone, không cần tài khoản và không có quảng cáo, và các chuyến đi của bạn đồng bộ giữa các thiết bị của chính bạn qua iCloud. Nó không cần tài khoản, và bài so sánh <a data-guide=\"best-road-trip-planner-apps-australia\">ứng dụng lập kế hoạch road trip</a> của chúng tôi cho thấy nó đứng ở đâu bên cạnh Google Maps và Apple Maps, những ứng dụng lo phần lái xe."
           ],
           "tips": [
             "Add stop cho mỗi thị trấn",
@@ -56927,7 +57217,7 @@
           "heading": "Lên kế hoạch chuyến lái Melbourne đến Lakes Entrance trong AussieCamps",
           "body": [
             "Xây dựng chuyến lái thành một chuyến đi trong AussieCamps. Dùng Add stop để thêm Sale, Paynesville, Metung và Lakes Entrance, và mỗi chặng hiển thị quãng đường và thời gian lái, cùng ngày, ghi chú và thời tiết cho ngày bạn đến. Đánh dấu các điểm khi bạn ghé qua.",
-            "Lọc theo cho phép chó, nhà vệ sinh, nước uống, <a data-guide=\"campfires-camping-australia\">lửa trại</a> và chi phí, và sắp xếp theo Nearest khi bạn muốn một khu cắm trại gần chỗ mình. Toàn bộ danh bạ nằm trong ứng dụng, nên tìm kiếm, bộ lọc và thông tin địa điểm dùng được khi không có sóng. AussieCamps là ứng dụng iPhone, không cần tài khoản và không có quảng cáo, và đồng bộ giữa các thiết bị của chính bạn qua iCloud."
+            "Lọc theo cho phép chó, nhà vệ sinh, nước uống, lửa trại và chi phí, và sắp xếp theo Nearest khi bạn muốn một khu cắm trại gần chỗ mình. Toàn bộ danh bạ nằm trong ứng dụng, nên tìm kiếm, bộ lọc và thông tin địa điểm dùng được khi không có sóng. AussieCamps là ứng dụng iPhone, không cần tài khoản và không có quảng cáo, và đồng bộ giữa các thiết bị của chính bạn qua iCloud. Nó không cần tài khoản, và bài so sánh <a data-guide=\"best-road-trip-planner-apps-australia\">ứng dụng lập kế hoạch road trip</a> của chúng tôi cho thấy nó đứng ở đâu bên cạnh Google Maps và Apple Maps, những ứng dụng lo phần lái xe."
           ],
           "tips": [
             "Add stop cho mỗi thị trấn",
@@ -57097,7 +57387,7 @@
           "heading": "Lên kế hoạch lái xe Adelaide đến Coober Pedy trong AussieCamps",
           "body": [
             "Xây dựng chuyến đi trong AussieCamps. Dùng Thêm điểm dừng để thêm Port Augusta, Glendambo và Coober Pedy, và mỗi chặng hiển thị khoảng cách và thời gian lái xe, cùng ngày, ghi chú và thời tiết của ngày bạn đến. Danh sách việc cần làm ghi nhớ xăng, nước và thực phẩm trước khi bạn đi.",
-            "Lọc theo nhà vệ sinh, nước uống, sóng điện thoại và chi phí, và sắp xếp theo Gần nhất để xem những gì ở gần khi bạn đang trên đường. Toàn bộ danh bạ nằm trong ứng dụng, nên tìm kiếm, bộ lọc và thông tin địa điểm vẫn dùng được khi <a data-guide=\"camping-without-phone-signal\">không có sóng</a>. AussieCamps là ứng dụng iPhone, không cần tài khoản và không có quảng cáo, và đồng bộ giữa các thiết bị của chính bạn qua iCloud."
+            "Lọc theo nhà vệ sinh, nước uống, sóng điện thoại và chi phí, và sắp xếp theo Gần nhất để xem những gì ở gần khi bạn đang trên đường. Toàn bộ danh bạ nằm trong ứng dụng, nên tìm kiếm, bộ lọc và thông tin địa điểm vẫn dùng được khi không có sóng. AussieCamps là ứng dụng iPhone, không cần tài khoản và không có quảng cáo, và đồng bộ giữa các thiết bị của chính bạn qua iCloud. Nó không cần tài khoản, và bài so sánh <a data-guide=\"best-road-trip-planner-apps-australia\">ứng dụng lập kế hoạch road trip</a> của chúng tôi cho thấy nó đứng ở đâu bên cạnh Google Maps và Apple Maps, những ứng dụng lo phần lái xe."
           ],
           "tips": [
             "Thêm một điểm dừng cho mỗi trạm dừng chân",

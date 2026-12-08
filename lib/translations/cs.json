@@ -309,7 +309,7 @@
         "example": [
           "Jízda dlouhá 1 000 km ve vozidle se spotřebou 12 l/100 km při ceně 2,33 AUD za litr, což byla podle Australian Institute of Petroleum v týdnu do 1. listopadu 2026 průměrná cena benzinu v pěti největších městech.",
           "1 000 × 12 ÷ 100 = 120 litrů. 120 × 2,33 AUD = 279,60 AUD. 279,60 AUD ÷ 1 000 km = zhruba 0,28 AUD za kilometr.",
-          "Stejná jízda s naftovým vozidlem při průměrné ceně nafty ze stejného týdne 2,77 AUD za litr stojí 120 × 2,77 AUD = 332,40 AUD."
+          "Stejná jízda s naftovým vozidlem při průměrné ceně nafty ze stejného týdne 2,77 AUD za litr stojí 120 × 2,77 AUD = 332,40 AUD. Míříte i na Nový Zéland? KiwiCamping má <a data-sister=\"tools/fuel-cost-calculator\">kalkulačku nákladů na palivo pro novozélandské silnice</a>."
         ],
         "assumptions": [
           "Spotřeba je hodnota pro naložené vozidlo. Obytná dodávka, náklad na střeše nebo karavan za autem spálí víc, než uvádí prospekt, proto si spotřebu pokud možno změřte sami.",
@@ -342,8 +342,8 @@
         "ctaText": "AussieCamps ukazuje na mapě {restAreas} odpočívadel a {dumpPoints} výlevek (dump points, místa pro vylití WC kazety a šedé vody) po celé Austrálii a z uložených míst sestaví trasu s více zastávkami a vzdálenostmi."
       },
       "drive-time-calculator": {
-        "metaTitle": "Kalkulačka doby jízdy v Austrálii: čas cesty autem",
-        "metaDescription": "Jak dlouho potrvá cesta autem? Spočítejte čas jízdy podle vzdálenosti, typu silnice a zastávek, s dobami jízdy a vzdálenostmi mezi australskými městy.",
+        "metaTitle": "Doby jízdy a vzdálenosti v Austrálii: tabulka a kalkulačka",
+        "metaDescription": "Z Sydney do Melbourne je to 865 km, asi 10 h 15 min za volantem. Doby jízdy s přestávkami mezi 15 dvojicemi australských měst a kalkulačka pro jakýkoli road trip.",
         "title": "Kalkulačka doby jízdy pro road trip po Austrálii",
         "intro": "Navigace počítá čistý čas jízdy po volné silnici. Tato kalkulačka plánuje den, který skutečně odjezdíte: průměrnou rychlost podle typu silnice plus čas strávený na zastávkách kvůli palivu, jídlu a přestávkám.",
         "answer": [
@@ -390,7 +390,7 @@
         "example": [
           "Den o 250 km po klikaté pobřežní silnici se třemi zastávkami.",
           "250 ÷ 60 × 60 = 250 minut jízdy. Tři zastávky přidají 3 × 20 = 60 minut.",
-          "Den zabere 310 minut, tedy 5 h 10 min. Po hlavní silnici rychlostí 70 km/h zabere stejná vzdálenost se stejnými zastávkami 4 h 34 min."
+          "Den zabere 310 minut, tedy 5 h 10 min. Po hlavní silnici rychlostí 70 km/h zabere stejná vzdálenost se stejnými zastávkami 4 h 34 min. Míříte i na Nový Zéland? KiwiCamping má <a data-sister=\"tools/drive-time-calculator\">kalkulačku doby jízdy pro Nový Zéland</a>."
         ],
         "assumptions": [
           "Každá zastávka se počítá jako 20 minut: tankování, jídlo, přestávka na toaletu nebo střídání řidičů.",
@@ -440,7 +440,7 @@
         "example": [
           "Dva dospělí na pět nocí, srovnání 20 AUD za dospělého a noc s 50 AUD za místo a noc.",
           "Za dospělé: 2 × 5 × 20 AUD = 200 AUD. Za místo: 5 × 50 AUD = 250 AUD. Cena za dospělé je o 50 AUD nižší.",
-          "Bod zvratu je 50 AUD ÷ 20 AUD = 2,5 dospělého, takže se třemi dospělými stoupne cena za dospělé na 300 AUD a výhodnější je cena za místo."
+          "Bod zvratu je 50 AUD ÷ 20 AUD = 2,5 dospělého, takže se třemi dospělými stoupne cena za dospělé na 300 AUD a výhodnější je cena za místo. Míříte i na Nový Zéland? KiwiCamping má <a data-sister=\"tools/campsite-cost-calculator\">kalkulačku nákladů na kemp pro Nový Zéland</a>."
         ],
         "assumptions": [
           "Děti a držitelé slev často platí jinou sazbu. Zadejte jen dospělé, nebo poplatek upravte na průměr.",
@@ -546,7 +546,7 @@
     "public-transport-costs-australia-2026": "Pokud míříte za město, ukáže <a>aplikace AussieCamps</a> kempy, caravan parky a hostely pro batůžkáře po celé Austrálii, u každého místa s poplatky a otevírací dobou.",
     "melbourne-to-adelaide-coastal-route": "Chcete-li z této trasy udělat svou, uložte si kempy jako zastávky v <a>aplikaci AussieCamps</a>, která je drží ve správném pořadí se vzdáleností každého úseku a počasím na každé zastávce.",
     "driving-in-australia-road-rules-visitors": "Aby byl každý den za volantem krátký, dokud si zvykáte, naplánuje <a>aplikace AussieCamps</a> cestu zastávku po zastávce se vzdáleností každého úseku a ukáže odpočívadla po trase.",
-    "best-camping-app-australia": "Vyzkoušejte to sami: <a>stáhněte si AussieCamps pro iPhone</a>, hledejte kempy, caravan parky, odpočívadla a výlevky pomocí filtrů a pak naplánujte cestu zastávku po zastávce.",
+    "best-camping-app-australia": "Chcete-li si to vyzkoušet, <a>stáhněte si AussieCamps pro iPhone</a>: stažení je zdarma, nevyžaduje účet a otevře se rovnou mapa kempů, odpočívadel a výlevek.",
     "camping-rules-tasmania": "V <a>aplikaci AussieCamps</a> každé z těchto míst ukazuje poplatky, podmínky a aktuální upozornění a filtry zúží mapu jen na místa ke kempování zdarma.",
     "overseas-driver-licence-australia-state-guide": "Až budete smět řídit, pomůže vám <a>aplikace AussieCamps</a> naplánovat samotný road trip, s kempy a odpočívadly na jedné mapě a vzdáleností každého úseku mezi zastávkami.",
     "camping-rules-western-australia": "V <a>aplikaci AussieCamps</a> každý z nich ukazuje poplatky, podmínky a aktuální upozornění a na mapě jsou i odpočívadla pro dlouhé úseky mezi městy.",
@@ -554,7 +554,7 @@
     "australia-road-rules-state-differences": "Když cesta vede přes několik států, drží <a>aplikace AussieCamps</a> trasu v pořádku zastávku po zastávce, se vzdáleností každého úseku a poznámkou u každé zastávky k pravidlům, která se mění na další hranici.",
     "best-fuel-price-apps-australia": "Umí ale naplánovat cestu: <a>aplikace AussieCamps</a> ukazuje vzdálenost každého úseku mezi zastávkami, takže si spočítáte, kde tankovat.",
     "wikicamps-alternatives": "Pokud chcete vyzkoušet tu naši, <a>aplikace AussieCamps</a> spojuje mapu kempů, odpočívadel a výlevek s podrobnými filtry a plánovačem cesty zastávku po zastávce.",
-    "best-road-trip-planner-apps-australia": "V <a>aplikaci AussieCamps</a> si kempy uložíte jako zastávky, přetáhnete je do pořadí a u každé uvidíte vzdálenost, datum a počasí.",
+    "best-road-trip-planner-apps-australia": "V <a>aplikaci AussieCamps</a> uložíte kempy jako zastávky, přetažením je seřadíte a u každé uvidíte dobu jízdy, datum a počasí, bez zakládání účtu.",
     "campfires-camping-australia": "Než ho zapálíte, ukáže vám <a>aplikace AussieCamps</a> podmínky, aktuální upozornění a počasí každého kempu, takže zkontrolujete místo i den najednou."
   },
   "pitchUi": {
@@ -5029,7 +5029,7 @@
           "body": [
             "Nejjednodušší možností zdarma jsou státní lesy v <a data-guide=\"camping-rules-new-south-wales\">New South Wales</a> a ve státě Victoria, kde je kempování obecně povolené až čtyři týdny, respektive 28 nocí v kuse. V lesích NSW se nesmí kempovat na piknikových místech a ve státě Victoria musíte kempovat alespoň 20 metrů od vodních toků.",
             "South Australia dovoluje kempovat na státních pozemcích Crown land až 21 dní bez souhlasu, zatímco Western Australia od vás čeká, že bez souhlasu využijete licencovaný <a data-guide=\"caravan-park-vs-holiday-park\">caravan park</a>, kemp nebo označené odpočívadlo.",
-            "Když si nejste jistí, jednoduchý kemp nebo výstaviště (showground) stojí málo a nejistotu vyřeší. Přijeďte za světla, abyste si mohli přečíst značky a ověřit, zda je příjezd vhodný pro vaše vozidlo."
+            "Když si nejste jistí, jednoduchý kemp nebo výstaviště (showground) stojí málo a nejistotu vyřeší. Přijeďte za světla, abyste si mohli přečíst značky a ověřit, zda je příjezd vhodný pro vaše vozidlo. Aplikace na kempování, která ukáže pravidla každého odpočívadla a poplatky každého kempu, ušetří čtení cedulí potmě; naše srovnání <a data-guide=\"best-camping-app-australia\">nejlepších aplikací na kempování</a> říká, které fungují i bez signálu."
           ],
           "tips": [
             "Lesy zdarma: NSW a Victoria",
@@ -7561,20 +7561,20 @@
     },
     "best-camping-app-australia": {
       "title": "Nejlepší aplikace na kempování v Austrálii 2027: 7 zdarma i placených",
-      "description": "Nejlepší aplikace na kempování v Austrálii pro rok 2026, zdarma i placené: AussieCamps, WikiCamps, CAMPS, CamperMate, Hipcamp, Full Range Camping a ExplorOz podle ceny, použití bez signálu a hodnocení.",
+      "description": "Nejlepší aplikace na kempování v Austrálii, zdarma i placené, ověřené v prosinci 2026: AussieCamps, WikiCamps, CAMPS, CamperMate, Hipcamp a další podle ceny, reklam, použití bez připojení a dat.",
       "region": "Austrálie",
       "imageAlt": "Aplikace na kempování otevřená vedle australské silnice",
-      "intro": "Většinu práce při hledání místa k přespání na australských cestách v roce 2026 odvede sedm aplikací a každá je dobrá v něčem jiném. AussieCamps vyvíjíme my a v přehledu je na prvním místě. Níže vysvětlujeme proč a kdy se vám víc hodí jiná aplikace. Všechny ceny a hodnocení jsme ověřili v australském obchodě App Store 20. října 2026.",
+      "intro": "Hledání místa na přespání na cestě po Austrálii zvládá většinu práce sedm aplikací a každá je dobrá v něčem jiném. AussieCamps děláme my a je tu na prvním místě: je to ta, která na iPhonu nevyžaduje účet, nemá reklamy a nabízí oficiální data od správců parků a silničních úřadů. Níže je vysvětleno proč a kdy se vám hodí spíš jiná. Každou cenu, hodnocení i funkci jsme ověřili v australském App Store a na webech samotných vývojářů 7. prosince 2026.",
       "sections": [
         {
           "heading": "Stručný verdikt",
           "body": [
-            "Pokud máte iPhone a chcete oficiální údaje o kempech, odpočívadlech a <a data-guide=\"dump-points-australia-guide\">výlevkách (dump pointech)</a>, které se dají číst bez signálu, a k tomu plánovač cest, který drží pohromadě data, vzdálenosti i předpovědi, naší volbou je AussieCamps. Pokud chcete komunitní databázi s více než 65 000 místy (podle údajů vývojáře) a čerstvými recenzemi cestovatelů, osvědčeným favoritem je WikiCamps Australia za jednorázových 9,99 AUD. Na místa, která osobně ověřuje redakční tým, se specializuje CAMPS.",
+            "Na iPhonu začněte s AussieCamps: oficiální data o kempech, odpočívadlech a <a data-guide=\"dump-points-australia-guide\">výlevkách</a>, která zůstanou čitelná i bez signálu, plánovač cest se vzdáleností, dobou jízdy a předpovědí počasí pro každou zastávku a žádný účet ani reklamy, které by překážely. Pokud chcete databázi vytvářenou komunitou s více než 60 000 místy a recenzemi cestovatelů, je dlouholetým favoritem WikiCamps Australia za jednorázových 9,99 AUD, i když dnes vyžaduje účet a zobrazuje reklamy. Pro místa, která osobně ověřil redakční tým, je specialistou CAMPS.",
             "Uživatelé Androidu by měli začít s <a data-guide=\"wikicamps-alternatives\">WikiCamps</a> nebo CAMPS, protože AussieCamps běží pouze na iPhonu. Pokud chcete zarezervovat noc na farmě nebo na vinici, otevřete Hipcamp. Řidiči, kteří vyrážejí mimo asfalt, by ke zvolené aplikaci na kempování měli přidat topografickou navigační aplikaci, například ExplorOz Traveller."
           ],
           "tips": [],
           "table": {
-            "caption": "Srovnání sedmi australských aplikací na kempování. Ceny, platformy a hodnocení jsme ověřili v australském obchodě App Store a na webech vývojářů 20. října 2026.",
+            "caption": "Sedm australských aplikací na kempování ve srovnání. Ceny, platformy a hodnocení ověřené v australském App Store a na webech vývojářů 7. prosince 2026.",
             "head": [
               "Aplikace",
               "Cena (AUD)",
@@ -7586,33 +7586,33 @@
             "rows": [
               [
                 "AussieCamps",
-                "Stažení zdarma; Pass od 2,99 AUD",
+                "Stažení zdarma; Pass od 3,99 AUD",
                 "iPhone",
                 "Zatím málo hodnocení k zobrazení",
                 "Údaje o místech uložené v telefonu",
-                "Oficiální data a plánování cest"
+                "Oficiální data, bez účtu, plánování cesty"
               ],
               [
                 "WikiCamps Australia",
                 "9,99 AUD jednorázově za každou platformu",
                 "iPhone, iPad, Android",
-                "4,5 (16 663 hodnocení)",
-                "Mapy a až tři cesty",
+                "4,5 (asi 17 000 hodnocení)",
+                "Stažený obsah a až tři cesty",
                 "Největší komunitní databáze"
               ],
               [
                 "CAMPS Australia Wide",
-                "Zkušební verze zdarma, pak 14,99 AUD ročně",
+                "7denní zkušební verze, poté roční předplatné (14,99 AUD podle webu)",
                 "iPhone, iPad, Android",
-                "4,4 (3 476 hodnocení)",
-                "Stažené mapy a údaje o místech s placeným přístupem",
+                "4,4 (asi 3 500 hodnocení)",
+                "Stažené mapy a místa",
                 "Místa ověřená osobně"
               ],
               [
                 "CamperMate",
-                "Zdarma",
+                "Zdarma, s reklamami",
                 "iPhone, iPad, Android",
-                "4,4 (1 543 hodnocení)",
+                "4,4 (asi 1 500 hodnocení)",
                 "Stažené mapy a klíčové informace",
                 "Aplikace zdarma pro Austrálii a Nový Zéland"
               ],
@@ -7620,15 +7620,15 @@
                 "Hipcamp",
                 "Zdarma; platí se za každou rezervaci",
                 "iPhone, Android, web",
-                "4,8 (22 592 hodnocení)",
+                "4,8 (asi 23 000 hodnocení)",
                 "Uložené cesty a zprávy",
                 "Rezervace pobytů na soukromých pozemcích"
               ],
               [
                 "Full Range Camping",
-                "Zdarma; Premium 49,99 AUD ročně (nové registrace pozastaveny)",
+                "Zdarma; Premium 49,99 AUD za rok",
                 "iPhone, iPad, Android",
-                "4,0 (262 hodnocení)",
+                "4,0 (263 hodnocení)",
                 "S Premium seznamy míst i bez připojení",
                 "Členské slevy a house sitting"
               ],
@@ -7636,7 +7636,7 @@
                 "ExplorOz Traveller",
                 "59,99 AUD, k tomu mapy ke stažení od 59,99 AUD ročně",
                 "iPhone, iPad, Android",
-                "4,3 (1 352 hodnocení)",
+                "4,3 (asi 1 400 hodnocení)",
                 "Po zakoupení celá topografická mapa Austrálie",
                 "Trasy v outbacku a cestování s 4x4"
               ]
@@ -7644,15 +7644,16 @@
           }
         },
         {
-          "heading": "1. AussieCamps: nejlepší pro oficiální data a plánování cest na iPhonu",
+          "heading": "1. AussieCamps: nejlepší pro oficiální data, bez účtu a s plánováním cesty na iPhonu",
           "body": [
-            "AussieCamps je naše vlastní aplikace, určená cestovatelům, kteří chtějí na jednom místě vybrat dnešní zastávku a naplánovat zbytek cesty. Záznamy o kempech, odpočívadlech a zařízeních pocházejí od správ státních parků, silničních úřadů a veřejných datových sad, například NSW National Parks and Wildlife Service, Parks Victoria, Main Roads WA a National Public Toilet Map. Aktuální verze obsahuje 1 838 kempů, 5 552 odpočívadel, 1 393 <a data-guide=\"dump-points-australia-guide\">výlevek</a>, 3 004 míst s pitnou vodou a 1 186 veřejných toalet.",
-            "Seznam míst je uložený v telefonu, takže vybavení, poplatky, pravidla a poznámky k příjezdu zůstanou čitelné i ve chvíli, kdy zmizí poslední čárka signálu. Mapové podklady, navigace, počasí a fotky dál potřebují připojení a mapu si bez signálu nezobrazíte. <a data-guide=\"how-to-plan-trip-aussiecamps\">Plánovač cest</a> seřadí zastávky, u každého úseku ukáže vzdálenost a dobu jízdy, ke každé zastávce přidá datum příjezdu s předpovědí počasí a cestu umí synchronizovat s kalendářem.",
-            "Stažení aplikace je zdarma a zdarma jsou i hotely, motely, B&B, holiday parky (komerční kempy s chatkami a zázemím) a organizované zájezdy (tours), které lze rezervovat přes partnera BookEasy. Kempy, odpočívadla, výlevky, voda, parky, průvodce, <a data-guide=\"save-collections-aussiecamps\">sbírky</a> a plánovač cest vyžadují AussieCamps Pass, tedy týdenní předplatné nebo jednorázový doživotní nákup; australský obchod App Store uvádí nákupy v aplikaci od 2,99 do 9,99 AUD.",
-            "Co se nám líbí: data s uvedeným oficiálním zdrojem, údaje, které fungují <a data-guide=\"camping-without-phone-signal\">bez signálu</a>, aniž byste si museli předem stahovat oblasti, a filtry pro vodu, toalety, sprchy, elektřinu, psy a přístupnost pro vozidla. Co zvážit: aplikace je pouze pro iPhone, eviduje méně míst než WikiCamps a nejsou v ní recenze cestovatelů, takže nenajdete komentář z minulého týdne o rozblácené příjezdové cestě."
+            "AussieCamps je naše vlastní aplikace, vytvořená pro cestovatele, kteří chtějí na jednom místě vybrat dnešní zastávku i naplánovat zbytek cesty. Záznamy o kempech, odpočívadlech a zázemí pocházejí od státních správ parků, silničních úřadů a veřejných datových sad, například NSW National Parks and Wildlife Service, Parks Victoria, Main Roads WA a National Public Toilet Map. Aktuální verze obsahuje 1 838 kempů, 5 552 odpočívadel, 1 393 <a data-guide=\"dump-points-australia-guide\">výlevek</a> (230 z nich s oplachem), 3 004 míst s pitnou vodou a 1 186 veřejných toalet.",
+            "Nepotřebujete účet, přihlášení ani kód z e-mailu a aplikace nikdy nezobrazuje reklamy. Otevře se rovnou mapa. Filtry zúží nabídku na to, co dnes večer potřebujete: místa zdarma, <a data-guide=\"camping-water-planning\">pitnou vodu</a>, toalety, sprchy, elektřinu, povolené psy nebo přístup pro 4x4. Každé místo se otevře s vybavením, poplatky, pravidly, informacemi o příjezdu, aktuálními upozorněními a počasím a navigace se předá do Apple Maps nebo Google Maps.",
+            "Adresář míst je uložený v telefonu, takže tyto údaje zůstanou čitelné i po zmizení poslední čárky signálu a nic se nemusí předem stahovat. Dlaždice mapy, navigace, počasí a fotky ale připojení stále potřebují a offline mapa neexistuje. Plánovač cest seřadí zastávky, ukáže vzdálenost a dobu jízdy každého úseku, přidá data příjezdu s předpovědí pro každou zastávku, vede seznam úkolů a <a data-guide=\"camping-packing-list-australia\">seznam věcí na cestu</a> a synchronizuje cestu s vaším kalendářem. Uložená místa a cesty se synchronizují přes váš vlastní iCloud a partner může stejnou cestu upravovat ze svého iPhonu.",
+            "Stažení je zdarma a zdarma jsou i rezervovatelné hotely, motely, B&B, holiday parky a organizované zájezdy (tours) od rezervačního partnera BookEasy. Kempy, odpočívadla, výlevky, voda, parky, průvodce, <a data-guide=\"save-collections-aussiecamps\">sbírky</a> a cesty vyžadují AussieCamps Pass, týdenní předplatné nebo jednorázový doživotní nákup; australský App Store uvádí nákupy v aplikaci od 3,99 do 15,99 AUD.",
+            "Co se nám líbí: data s pojmenovaným oficiálním zdrojem, žádné přihlášení, o které byste mohli přijít v kempu bez signálu, žádné reklamy a údaje, které fungují bez připojení, aniž byste museli předem stahovat regiony. Co zvážit: je jen pro iPhone, eviduje méně míst než WikiCamps a nemá recenze cestovatelů, takže neuvidíte komentář z minulého týdne o rozbláceném příjezdu."
           ],
           "tips": [
-            "Nejlepší pro: uživatele iPhonu, kteří plánují předem",
+            "Nejlepší pro: uživatele iPhonu, kteří nechtějí účet ani reklamy",
             "Slabina: žádná verze pro Android, žádné recenze uživatelů",
             "Cena: stažení zdarma, Pass pro data o kempech"
           ]
@@ -7660,46 +7661,48 @@
         {
           "heading": "2. WikiCamps Australia: nejlepší pro největší komunitní databázi",
           "body": [
-            "WikiCamps je součástí australských road tripů už víc než deset let a její silnou stránkou je komunita. Každý záznam, fotku i recenzi přidávají uživatelé a vývojář uvádí víc než 65 000 míst, 1,3 milionu recenzí a 900 000 fotek. Díky tomu najdete čerstvé komentáře ke stavu silnic, komárům nebo rozbitému kohoutku na <a data-guide=\"is-free-camping-legal-australia\">free kempu</a> (místě, kde se dá kempovat zdarma). Takové informace žádná oficiální databáze nemá.",
-            "Stojí 9,99 AUD jednorázově, bez předplatného, ale na iPhonu a na Androidu se platí zvlášť. Plánovač cest odhaduje <a data-guide=\"australia-road-trip-fuel-cost-2026\">náklady na palivo</a> na trase a některá místa lze rezervovat přímo v aplikaci. Bez signálu zůstanou k dispozici mapy a až tři naplánované cesty.",
-            "Co se nám líbí: obrovský rozsah, poctivé čerstvé recenze a jedna férová cena. Co zvážit: přesnost závisí na tom, jak uživatelé záznamy aktualizují, a také limit tří naplánovaných cest bez signálu."
+            "WikiCamps je součástí australských road tripů už víc než deset let a jeho sílou je komunita. Záznamy, fotky i recenze pocházejí od uživatelů, vývojář ve výpisu v App Store uvádí více než 60 000 míst a na webu 1,3 milionu recenzí a 900 000 fotek. Díky tomu najdete čerstvé komentáře o stavu cest, komárech nebo rozbitém kohoutku na <a data-guide=\"is-free-camping-legal-australia\">free kempu</a>, což žádná oficiální databáze nenabízí.",
+            "Stojí jednorázově 9,99 AUD, bez předplatného, ale na iPhonu a Androidu platíte zvlášť a verze pro počítač neexistuje. Plánovač cest odhaduje <a data-guide=\"australia-road-trip-fuel-cost-2026\">náklady na palivo</a> mezi místy a některá místa lze rezervovat přímo v aplikaci. Bez signálu funguje z obsahu, který jste si předem stáhli, a offline zůstanou až tři naplánované cesty.",
+            "Verze 6, přestavěná aplikace, váže váš nákup na účet <a data-guide=\"wikicamps-alternatives\">WikiCamps</a> s přihlašovacím kódem zaslaným e-mailem a App Store dnes uvádí v aplikaci reklamy. Nedávné australské recenze zmiňují odhlašování a filtry, které se změnily nebo zmizely, a vývojář říká, že funkce postupně vrací.",
+            "Co se nám líbí: obrovský záběr, upřímné čerstvé recenze a jedna férová cena. Co zvážit: přesnost závisí na tom, jestli uživatelé záznamy aktualizují, účet a reklamy v placené aplikaci a limit tří naplánovaných cest offline."
           ],
           "tips": [
             "Nejlepší pro: nejširší pokrytí a čerstvé recenze",
-            "Slabina: přesnost závisí na uživatelích",
+            "Slabina: účet, reklamy a přesnost závislá na uživatelích",
             "Cena: 9,99 AUD jednorázově za platformu"
           ]
         },
         {
           "heading": "3. CAMPS Australia Wide: nejlepší pro místa ověřená osobně",
           "body": [
-            "CAMPS pochází od firmy Camps Australia Wide, jejíž tým místa prověřuje od roku 1992. Uvádí víc než 16 000 kempů, které podle firmy její lidé osobně prověřili, a žádné placené zápisy. Vedle redakčních údajů jsou tu komunitní recenze a aplikace přidává aktuální ceny paliva, <a data-guide=\"how-to-plan-trip-aussiecamps\">plánovač cest</a> a rezervace přímo v aplikaci.",
-            "Nejdřív máte 7 dní na zkoušku zdarma, pak přístup stojí 14,99 AUD ročně. V placeném tarifu si můžete stáhnout mapy s informacemi o místech, takže po stažení jsou podrobnosti dostupné i bez signálu.",
-            "Co se nám líbí: pečlivě vybraný seznam od lidí, kteří místa navštěvují, dlouhá historie a nízká roční cena. Co zvážit: po zkušební době vyžaduje předplatné celá aplikace, seznam je menší než u <a data-guide=\"wikicamps-alternatives\">WikiCamps</a> a chybí verze pro počítač, ve které by šlo plánovat na notebooku."
+            "CAMPS pochází od Camps Australia Wide, jejíž tým místa ověřuje od roku 1992. Aplikace nabízí více než 16 000 kempů a <a data-guide=\"caravan-park-vs-holiday-park\">caravan parků</a>, které podle firmy prošly ověřením a nejsou placené, a filtruje podle vybavení, od stanu po velkou soupravu, i podle domácích mazlíčků. Vedle redakčních dat jsou komunitní recenze a aplikace přidává aktuální ceny paliva a rezervace přímo v aplikaci.",
+            "Nejnovější funkcí je Camps Legend, <a data-guide=\"how-to-plan-trip-aussiecamps\">plánovač cest</a>, který popíšete běžnými slovy, třeba dva týdny z Brisbane do Cairns s ne víc než 200 km denně, a on pak trasu naplní místy, která sedí vašemu vozu. Cesta může mít až 100 bodů.",
+            "Přístup začíná 7denní zkušební verzí zdarma a poté vyžaduje roční předplatné, které web firmy uvádí za 14,99 AUD ročně. Placený plán stahuje mapy pro použití bez připojení s informacemi o místech, takže údaje zůstanou po stažení dostupné i bez signálu.",
+            "Co se nám líbí: vybraný seznam od lidí, kteří místa navštěvují, dlouhá historie, filtry podle vybavení a nízká roční cena. Co zvážit: po zkušební době vyžaduje předplatné celá aplikace, seznam míst je menší než u <a data-guide=\"wikicamps-alternatives\">WikiCamps</a> a neexistuje verze pro počítač, ve které by se dalo plánovat na notebooku."
           ],
           "tips": [
             "Nejlepší pro: lidi, kteří věří prověřeným údajům",
-            "Slabina: roční předplatné po 7denní zkušební době",
+            "Slabina: roční předplatné po 7denní zkušební verzi",
             "Cena: 14,99 AUD ročně po zkušební době"
           ]
         },
         {
           "heading": "4. CamperMate: nejlepší aplikace zdarma pro Austrálii a Nový Zéland",
           "body": [
-            "<a data-guide=\"campermate-alternatives\">CamperMate</a> pokrývá obě strany Tasmanova moře v jedné aplikaci zdarma, což se hodí těm, kdo na jedné cestě projíždějí Austrálii i Nový Zéland. Eviduje víc než 70 000 zajímavých míst, mimo jiné kempy zdarma i placené, holiday parky, výlevky (dump stations), toalety a wifi, s recenzemi a fotkami cestovatelů.",
-            "Mapy a klíčové informace si lze stáhnout pro použití bez signálu. Aplikace je k dispozici ve 27 jazycích, což je skutečná pomoc pro návštěvníky, jejichž rodným jazykem není angličtina.",
-            "Co se nám líbí: používání zdarma, dvě země v jedné aplikaci a široká jazyková podpora. Co zvážit: kempování se tu mísí s obecnými zajímavými místy, záznamy přidává komunita bez uvedených oficiálních zdrojů a vedle možností zdarma se objevují nabídky k rezervaci a slevy."
+            "<a data-guide=\"campermate-alternatives\">CamperMate</a> pokrývá oba břehy Tasmanova moře v jedné bezplatné aplikaci, což se hodí cestovatelům, kteří projíždějí Austrálii i Nový Zéland v rámci jedné cesty. Mapuje kempy, holiday parky a místa pro freedom camping spolu s výlevkami, veřejnými toaletami, wifi, supermarkety a atrakcemi, nabízí recenze a fotky cestovatelů a jeho web uvádí více než 70 000 zajímavých míst.",
+            "Mapy a klíčové informace lze stáhnout pro použití bez signálu a vývojář uvádí, že offline data se nyní udržují aktuální bez data vypršení. Aplikace je k dispozici ve 27 jazycích, což opravdu pomůže návštěvníkům, jejichž prvním jazykem není angličtina. Procházet lze bez účtu, ale uložení místa vyžaduje přihlášení.",
+            "Co se nám líbí: používání zdarma, dvě země v jedné aplikaci a široká jazyková podpora. Co zvážit: App Store uvádí reklamy, mísí kempování s obecnými zajímavými místy, záznamy přidává komunita bez pojmenovaných oficiálních zdrojů a kromě uložených seznamů nemá vlastní <a data-guide=\"how-to-plan-trip-aussiecamps\">plánovač cest</a>."
           ],
           "tips": [
             "Nejlepší pro: používání zdarma ve dvou zemích",
-            "Slabina: bez uvedených oficiálních zdrojů",
+            "Slabina: reklamy a žádné pojmenované oficiální zdroje",
             "Cena: zdarma"
           ]
         },
         {
           "heading": "5. Hipcamp: nejlepší pro rezervace pobytů na soukromých pozemcích",
           "body": [
-            "Hipcamp je spíš rezervační platforma než vyhledávač kempů. Farmáři, majitelé dobytkářských farem, vinaři a další vlastníci pozemků tu nabízejí vlastní místa pro stany, glampingové stany a stání pro karavany. Rezervujete i platíte přes aplikaci. Je to nejlépe hodnocená aplikace v přehledu: má 4,8 hvězdičky z více než 22 000 australských hodnocení.",
+            "Hipcamp je spíš rezervační platforma než hledač kempů. Farmáři, majitelé stanic (stations), vinaři a další majitelé pozemků nabízejí vlastní místa pro stany, glampingové stany a místa pro karavany a vy rezervujete a platíte přes aplikaci. Je to nejlépe hodnocená aplikace v tomto přehledu: 4,8 hvězdičky z asi 23 000 australských hodnocení.",
             "Aplikace se stahuje zdarma a cenu každého pobytu určuje hostitel. Rezervované cesty a zprávy od hostitelů má aplikace uložené pro přístup bez připojení, ale nové pobyty bez signálu vyhledávat nelze.",
             "Co se nám líbí: neobvyklá místa, která ve veřejných adresářích nenajdete, přehledné fotky a recenze a rezervace na jednom místě. Co zvážit: aplikace není určená pro <a data-guide=\"is-free-camping-legal-australia\">free kempy</a>, odpočívadla ani výlevky a většinu pobytů je potřeba rezervovat předem."
           ],
@@ -7712,9 +7715,9 @@
         {
           "heading": "6. Full Range Camping: nejlepší pro členské slevy",
           "body": [
-            "Full Range Camping je dnešní název FreeRange Camping, adresáře s více než 11 000 místy ke kempování a podniky, který má početnou členskou základnu. Aplikace je zdarma a členství Premium je uvedeno za 49,99 AUD ročně nebo 99,99 AUD na doživotí. Web 20. října 2026 uváděl, že členství Premium je momentálně nedostupné, protože se aktualizuje mapový software aplikace. Než s ním začnete počítat, ověřte si aktuální stav.",
+            "Full Range Camping je dnešní název FreeRange Camping, adresáře s více než 11 000 místy a firmami pro kempování a velkou členskou základnou. Aplikace je zdarma a App Store uvádí Premium za 49,99 AUD ročně nebo 99,99 AUD doživotně. V říjnu 2026 web uváděl, že nová členství Premium jsou pozastavená, dokud se aktualizuje mapový software aplikace, takže si to před plánováním ověřte.",
             "Premium přidává přístup k seznamům míst bez připojení, členské slevy v některých kempech (podle firmy až 30 %) a meteoradar. Stejné členství otevírá nabídky house sittingu a výměny práce za ubytování, které dlouhodobí cestovatelé využívají ke snížení <a data-guide=\"accommodation-costs-australia-2026\">nákladů na ubytování</a>.",
-            "Co se nám líbí: členství, které se může samo zaplatit, když slevy využijete, a bonusy pro dlouhé cesty. Co zvážit: přístup bez připojení vyžaduje Premium a aplikace má v obchodě App Store mnohem méně hodnocení než přední aplikace (v době kontroly 262)."
+            "Co se nám líbí: členství, které se může vyplatit, pokud využijete slevy, a bonusy pro dlouhé cesty. Co zvážit: přístup bez připojení vyžaduje Premium a aplikace má v App Store mnohem méně hodnocení než přední konkurenti, v době kontroly 263."
           ],
           "tips": [
             "Nejlepší pro: dlouhé cesty se slevami",
@@ -7736,14 +7739,169 @@
           ]
         },
         {
+          "heading": "AussieCamps, WikiCamps, CAMPS a CamperMate vedle sebe",
+          "body": [
+            "Většina lidí, kteří vybírají aplikaci na kempování, volí mezi těmito čtyřmi. Tabulka shrnuje na jednom místě rozdíly, které rozhodují: kdo záznamy píše, kolik stojí, jestli potřebujete účet a co zbude, když zmizí signál."
+          ],
+          "tips": [],
+          "table": {
+            "caption": "Čtyři nejhledanější aplikace na kempování v Austrálii, funkce po funkci. Ověřeno v australském App Store a na webech vývojářů 7. prosince 2026.",
+            "head": [
+              "",
+              "AussieCamps",
+              "WikiCamps Australia",
+              "CAMPS Australia Wide",
+              "CamperMate"
+            ],
+            "rows": [
+              [
+                "Odkud záznamy pocházejí",
+                "Správy parků, silniční úřady a veřejná data",
+                "Uživatelé",
+                "Vlastní tým od roku 1992 a recenze uživatelů",
+                "Uživatelé a partneři"
+              ],
+              [
+                "Místa",
+                "1 838 kempů, 5 552 odpočívadel, 1 393 výlevek",
+                "Více než 60 000 míst",
+                "Více než 16 000 kempů a caravan parků",
+                "Více než 70 000 zajímavých míst"
+              ],
+              [
+                "Cena",
+                "Stažení zdarma, data o kempech s Passem",
+                "9,99 AUD jednorázově za každou platformu",
+                "Roční předplatné po 7denní zkušební verzi",
+                "Zdarma"
+              ],
+              [
+                "Nutný účet",
+                "Ne",
+                "Ano, s kódem z e-mailu",
+                "Ano, registrace e-mailem a heslem",
+                "Jen pro ukládání míst"
+              ],
+              [
+                "Reklamy (podle výpisu v App Store)",
+                "Ne",
+                "Ano",
+                "Neuvedeny",
+                "Ano"
+              ],
+              [
+                "Recenze cestovatelů",
+                "Ne",
+                "Ano",
+                "Ano",
+                "Ano"
+              ],
+              [
+                "Plánovač cest",
+                "Zastávky v pořadí, vzdálenost a doba jízdy úseků, předpověď na příjezd, synchronizace s Calendar",
+                "Sekce a místa, odhad nákladů na palivo",
+                "Plánovač Camps Legend, až 100 bodů",
+                "Uložené seznamy"
+              ],
+              [
+                "Bez signálu",
+                "Údaje o místech v telefonu, nic ke stažení",
+                "Stažený obsah, až tři cesty",
+                "Stažené mapy a místa",
+                "Stažené mapy a klíčové informace"
+              ],
+              [
+                "Android",
+                "Ne",
+                "Ano",
+                "Ano",
+                "Ano"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Kolik která aplikace stojí za rok",
+          "body": [
+            "Jednorázovou cenu, roční předplatné a bezplatnou aplikaci s reklamami je podle stránky v obchodě těžké porovnat. Tabulka sečte, kolik zaplatí cestovatel s jedním telefonem za první rok, ještě před jakýmikoli rezervacemi."
+          ],
+          "tips": [],
+          "table": {
+            "caption": "Náklady za první rok pro jeden telefon, v australských dolarech, podle cen v App Store a od vývojářů ověřených 7. prosince 2026. Rezervace a poplatky za kempy se v každé aplikaci platí navíc.",
+            "head": [
+              "Aplikace",
+              "Na začátku",
+              "Poté",
+              "První rok, jeden telefon"
+            ],
+            "rows": [
+              [
+                "AussieCamps",
+                "Zdarma",
+                "Pass: týdenní předplatné nebo jednorázový doživotní nákup",
+                "Od 3,99 AUD podle Passu"
+              ],
+              [
+                "WikiCamps Australia",
+                "A$9.99",
+                "Nic; na jiné platformě se platí znovu",
+                "A$9.99"
+              ],
+              [
+                "CAMPS Australia Wide",
+                "Zkušební verze 7 dní zdarma",
+                "14,99 AUD ročně (web firmy)",
+                "14,99 AUD"
+              ],
+              [
+                "CamperMate",
+                "Zdarma",
+                "Nic; v aplikaci jsou reklamy",
+                "0 AUD"
+              ],
+              [
+                "Hipcamp",
+                "Zdarma",
+                "Každá rezervace, cenu určuje hostitel",
+                "0 AUD plus rezervace"
+              ],
+              [
+                "Full Range Camping",
+                "Zdarma",
+                "Premium 49,99 AUD ročně nebo 99,99 AUD doživotně",
+                "0 až 49,99 AUD"
+              ],
+              [
+                "ExplorOz Traveller",
+                "59,99 AUD",
+                "EOTopo Annual Access 59,99 AUD ročně za mapy pro použití bez signálu",
+                "119,98 AUD"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Další aplikace, které se hodí znát",
+          "body": [
+            "TerrainOne je novější australská aplikace na kempování postavená na krátkých videích míst natočených samotnými kempaři, s <a data-guide=\"how-to-use-aussiecamps-filters\">filtry</a> pro psy, přístup pro 4x4 a karavany. Nabízí 7denní zkušební verzi zdarma, poté 6,99 AUD měsíčně nebo 59,99 AUD ročně, a 4,3 hvězdičky z 45 australských hodnocení. Vývojář říká, že nabídka míst je místy stále řídká a každý týden roste, a ve výpisu o použití bez připojení nic neuvádí.",
+            "Park4Night je oblíbený v Evropě s více než 370 000 místy po celém světě, ale pro Austrálii žádné číslo neuvádí, takže bychom se na něj tady nespoléhali. Aplikace státních parků, například NSW National Parks, jsou zdarma a hodí se k rezervaci jejich vlastních kempů, ale končí na hranici státu.",
+            "Ať si vyberete jakoukoli aplikaci na kempování, přidejte bezplatnou aplikaci BOM Weather pro varování a stupně nebezpečí požáru a aplikaci s cenami paliva pro dlouhé úseky mezi městy."
+          ],
+          "tips": [
+            "TerrainOne pro videa míst",
+            "Park4Night je v Austrálii řídký",
+            "Přidejte aplikaci na počasí a na palivo"
+          ]
+        },
+        {
           "heading": "Jak jsme vybírali a porovnávali",
           "body": [
-            "Vyšli jsme z nejznámějších australských aplikací pro kempování a outback a ponechali ty, které pomáhají vybrat, kde přespat nebo jak se tam dostat. U každé jsme 20. října 2026 zkontrolovali cenu v australském obchodě App Store, nákupy v aplikaci, hodnocení, platformy a poslední aktualizaci a porovnali to s tím, jak vývojář sám popisuje svá data a fungování bez připojení.",
+            "Vyšli jsme z nejznámějších australských aplikací pro kempování a outback a ponechali ty, které pomáhají vybrat, kde přespat, nebo jak se tam dostat. Každou jsme 7. prosince 2026 ověřili podle ceny v australském App Store, nákupů v aplikaci, reklam, hodnocení, platforem a poslední aktualizace a podle toho, jak sám vývojář popisuje svá data a chování bez připojení.",
             "Porovnávali jsme pět věcí: odkud data pocházejí, co funguje i <a data-guide=\"camping-without-phone-signal\">bez signálu</a>, kolik aplikace stojí za typickou cestu, jak dobře se z uložených míst dá sestavit plán a pro koho je opravdu určená. Hodnocení uvádíme tak, jak jsou zveřejněná; nová aplikace, jako je ta naše, má příliš málo hodnocení k zobrazení, a to je dobré vědět.",
             "AussieCamps se financuje z Passu; bezplatné nabídky BookEasy pomáhají udržet stažení zdarma. Žádná jiná aplikace v přehledu nezaplatila za zařazení ani neměla vliv na to, co jsme napsali. Pokud se cena nebo funkce od naší kontroly změnila, napište nám přes stránku podpory a opravíme to."
           ],
           "tips": [
-            "Zkontrolováno 20. října 2026",
+            "Ověřeno 7. prosince 2026",
             "Tvrzení vývojářů uvádíme jako tvrzení",
             "Za zařazení nezaplatila žádná aplikace"
           ]
@@ -7766,6 +7924,16 @@
                 "Road trip s iPhonem a oficiálními kempy",
                 "AussieCamps",
                 "Hipcamp na rezervovaný víkend"
+              ],
+              [
+                "Karavan nebo obytný vůz, který potřebuje výlevky a vodu",
+                "AussieCamps na iPhonu, CAMPS na Androidu",
+                "WikiCamps pro čerstvé recenze"
+              ],
+              [
+                "Velký okruh Austrálií (Big Lap)",
+                "AussieCamps nebo CAMPS",
+                "ExplorOz Traveller pro odlehlé trasy"
               ],
               [
                 "Telefon s Androidem, jakákoli cesta",
@@ -7811,22 +7979,52 @@
       "faq": [
         [
           "Jaká je nejlepší aplikace na kempování v Austrálii?",
-          "Záleží na telefonu a na tom, jak cestujete. Na iPhonu spojuje AussieCamps oficiální data o kempech, odpočívadlech a výlevkách, která zůstanou čitelná i bez signálu, s plnohodnotným plánovačem cest. WikiCamps Australia má komunitní databázi s více než 65 000 místy za jednorázových 9,99 AUD a CAMPS uvádí místa, která prověřil vlastní tým."
+          "Záleží na vašem telefonu a na tom, jak cestujete. Na iPhonu AussieCamps spojuje oficiální data o kempech, odpočívadlech a výlevkách, která zůstanou čitelná i bez signálu, s plnohodnotným plánovačem cest a nevyžaduje účet. WikiCamps Australia má komunitní databázi s více než 60 000 místy za jednorázových 9,99 AUD a CAMPS uvádí místa, která ověřil jeho vlastní tým."
         ],
         [
           "Je WikiCamps zdarma?",
-          "Ne. V říjnu 2026 stojí WikiCamps Australia 9,99 AUD jednorázově na každé platformě, bez předplatného. Alternativou zdarma je CamperMate."
+          "Ne. K prosinci 2026 stojí WikiCamps Australia 9,99 AUD jako jednorázový nákup na každé platformě, bez předplatného, a App Store uvádí v aplikaci reklamy. Bezplatnou alternativou je CamperMate."
         ],
         [
           "Jaká aplikace na kempování funguje bez signálu?",
-          "Každá ukládá něco jiného. AussieCamps má údaje o místech uložené v telefonu a nemusíte nic stahovat, zatímco mapové podklady, navigace a počasí signál potřebují. WikiCamps uchovává mapy a až tři naplánované cesty, v CAMPS a CamperMate si můžete stáhnout mapy a informace o místech a ve Full Range Camping máte s Premium seznamy míst k dispozici i bez připojení."
+          "Každá si uchovává něco jiného. AussieCamps ukládá údaje o místech do telefonu bez nutnosti cokoli stahovat, zatímco dlaždice mapy, navigace a počasí potřebují signál. WikiCamps uchovává stažený obsah a až tři naplánované cesty, CAMPS a CamperMate umožňují stáhnout mapy a informace o místech a Full Range Camping uchovává záznamy offline s Premium."
         ],
         [
           "Existuje aplikace na kempování zdarma pro Austrálii?",
-          "CamperMate je zdarma a Hipcamp se stahuje zdarma, přičemž každý pobyt platíte hostiteli. AussieCamps se stahuje zdarma a nabídky hotelů, motelů a holiday parků jsou v něm zdarma, ale data o kempech, odpočívadlech a výlevkách vyžadují Pass."
+          "CamperMate je zdarma, s reklamami, a Hipcamp se stahuje zdarma, přičemž každý pobyt se platí hostiteli. AussieCamps se stahuje zdarma a nabízí zdarma záznamy hotelů, motelů a holiday parků, ale data o kempech, odpočívadlech a výlevkách vyžadují Pass."
+        ],
+        [
+          "Existuje aplikace na kempování bez přihlášení a bez reklam?",
+          "Ano. AussieCamps nemá účet, přihlášení ani kód z e-mailu a nikdy nezobrazuje reklamy a vaše uložená místa a cesty se synchronizují přes iCloud. WikiCamps dnes vyžaduje účet s kódem z e-mailu a WikiCamps i CamperMate uvádějí v App Store reklamy."
+        ],
+        [
+          "Jaká je nejlepší aplikace na kempování pro karavany a obytné vozy?",
+          "Na iPhonu AussieCamps zobrazuje z oficiálních zdrojů 1 393 výlevek (230 s oplachem), 3 004 míst s pitnou vodou a 5 552 odpočívadel. CAMPS Australia Wide filtruje místa podle vybavení včetně velkých souprav a funguje i na Androidu."
         ]
       ],
-      "sources": [],
+      "sources": [
+        {
+          "label": "WikiCamps Australia"
+        },
+        {
+          "label": "Aplikace CAMPS Australia Wide"
+        },
+        {
+          "label": "Podpora aplikace CAMPS Australia Wide"
+        },
+        {
+          "label": "CamperMate"
+        },
+        {
+          "label": "Hipcamp Australia"
+        },
+        {
+          "label": "Full Range Camping"
+        },
+        {
+          "label": "ExplorOz"
+        }
+      ],
       "priceTable": null
     },
     "australia-travel-cost-2026": {
@@ -7908,7 +8106,7 @@
           "body": [
             "Bezkontaktně kartou zaplatíte téměř všude, i v malých kavárnách na venkově, a od 1. října 2026 už podniky nesmějí k platbám eftpos, Mastercard ani Visa připočítávat příplatek. Hotovost se stále hodí na kasičky na důvěru (honesty boxes), stánky u silnice a v některých odlehlých roadhousech.",
             "Poplatky za transakci v cizí měně jsou nenápadný odliv peněz. Cestovní karta nebo banka, které je neúčtují, za měsíc ušetří znatelnou částku a zbaví vás pokušení přijmout na terminálu dynamický převod měny, který má vždy horší kurz.",
-            "Malou nouzovou rezervu mějte úplně odděleně od cestovního rozpočtu, protože smysl je právě v tom, že nikdy nemusíte řešit, jestli si nečekaný výdaj můžete dovolit."
+            "Malou nouzovou rezervu mějte úplně odděleně od cestovního rozpočtu, protože smysl je právě v tom, že nikdy nemusíte řešit, jestli si nečekaný výdaj můžete dovolit. Míříte i na Nový Zéland? KiwiCamping spočítá, <a data-sister=\"new-zealand-travel-cost-2026\">kolik stojí cesta po Novém Zélandu</a>."
           ],
           "tips": [
             "Žádný příplatek u eftpos, Mastercard ani Visa",
@@ -8046,7 +8244,7 @@
           "body": [
             "Velké supermarkety musí vedle ceny na regálu uvádět jednotkovou cenu, třeba za kilogram nebo za 100 g. Porovnávejte právě ji, ne cenu balení, protože větší balení nejsou vždy levnější v přepočtu na kilo.",
             "Řada supermarketů zlevňuje čerstvé pečivo a lahůdky ke konci dne, takže poslední nákup před zavíračkou může vyjít nejlevněji.",
-            "Páry a skupiny ušetří na osobu víc, protože jedna sklenice, sáček nebo kostka sýra vystačí dvěma lidem za o málo víc peněz než jednomu. Dělte se o základní suroviny, nejen o účet."
+            "Páry a skupiny ušetří na osobu víc, protože jedna sklenice, sáček nebo kostka sýra vystačí dvěma lidem za o málo víc peněz než jednomu. Dělte se o základní suroviny, nejen o účet. Míříte i na Nový Zéland? KiwiCamping uvádí <a data-sister=\"new-zealand-grocery-prices-2026\">ceny potravin na Novém Zélandu</a>."
           ],
           "tips": [
             "Porovnávejte jednotkovou cenu",
@@ -8192,7 +8390,7 @@
           "body": [
             "Australské porce jsou štědré a hlavní chod obvykle stačí i bez přílohy. Entrée tu znamená předkrm, ne hlavní jídlo, což pravidelně mate hosty ze Severní Ameriky. Rozdělit si předkrm je normální.",
             "Přinést si vlastní alkohol (BYO) je běžné v restauracích bez licence na jeho prodej a v některých s licencí. Obvykle se platí korkovné za láhev nebo za osobu, proto se na to zeptejte už při rezervaci. Účet za jídlo venku to může citelně snížit.",
-            "Místo hledání na internetu se zeptejte místních, hlavně v malých městech. Nejlepší jídlo tam často najdete v bowls klubu (místní sportovní klub, kde se dá i najíst) nebo v pubu, který na internetu vůbec není."
+            "Místo hledání na internetu se zeptejte místních, hlavně v malých městech. Nejlepší jídlo tam často najdete v bowls klubu (místní sportovní klub, kde se dá i najíst) nebo v pubu, který na internetu vůbec není. Míříte i na Nový Zéland? KiwiCamping ukazuje, <a data-sister=\"eating-out-new-zealand-prices-2026\">kolik stojí stravování v restauracích na Novém Zélandu</a>."
           ],
           "tips": [
             "Entrée je tu předkrm",
@@ -8635,7 +8833,7 @@
           "body": [
             "Porovnávejte konečnou částku pro vaši skutečnou skupinu a počet nocí, včetně ložního prádla, parkování, rezervačních poplatků a toho, zda je v ceně snídaně. Sazba za osobu a sazba za pokoj vypadají podobně a s každým dalším člověkem se prudce rozcházejí.",
             "Kromě ceny sledujte polohu. Levnější místo dvacet minut za městem stojí palivo dvakrát a vezme vám možnost dojít na večeři pěšky, což je často právě důvod, proč jste pokoj chtěli.",
-            "Kde je město drahé, hledejte dvacet minut od něj. Regionální ubytování těsně za turistickým centrem prudce zlevňuje a cesta tam bývá zanedbatelná."
+            "Kde je město drahé, hledejte dvacet minut od něj. Regionální ubytování těsně za turistickým centrem prudce zlevňuje a cesta tam bývá zanedbatelná. Míříte i na Nový Zéland? KiwiCamping se věnuje <a data-sister=\"accommodation-costs-new-zealand-2026\">nákladům na ubytování na Novém Zélandu</a>."
           ],
           "tips": [
             "Porovnávejte celkové částky, ne sazby",
@@ -9042,7 +9240,7 @@
           "body": [
             "Prémiový bezolovnatý benzín nemají všechny odlehlé roadhousy a některé nabízejí jen běžný bezolovnatý benzín a naftu. Pokud vaše vozidlo vyžaduje prémiový benzín, dostupnost podél trasy ověřte, nespoléhejte na odhad.",
             "Nafta je v odlehlých oblastech obvykle spolehlivě k dostání a skoro všude ji mají, protože ji používají kamiony a dobytkářské farmy (stations). Právě tato dostupnost, ne cena u pumpy, je nejsilnějším praktickým argumentem pro naftu na outbackových trasách.",
-            "Při každém tankování si zapište stav tachometru, i kdybyste nedělali nic jiného, protože tím do týdne získáte skutečný údaj o dojezdu a zmizí většina obav, jestli vám palivo vystačí."
+            "Při každém tankování si zapište stav tachometru, i kdybyste nedělali nic jiného, protože tím do týdne získáte skutečný údaj o dojezdu a zmizí většina obav, jestli vám palivo vystačí. Míříte i na Nový Zéland? KiwiCamping se věnuje <a data-sister=\"new-zealand-road-trip-fuel-cost-2026\">nákladům na palivo při road tripu po Novém Zélandu</a>."
           ],
           "tips": [
             "Prémiový benzín není vždy k dostání",
@@ -9727,7 +9925,7 @@
           "body": [
             "Zastavte co nejdřív, ale bezpečně, zůstaňte ve vozidle, pokud vás nevyzvou jinak, a mějte připravený průkaz i případný překlad nebo mezinárodní průkaz. Namátkové dechové zkoušky jsou běžné a neznamenají, že vás z něčeho podezírají.",
             "Policie v Austrálii jedná při silničních kontrolách obvykle věcně. Nepředložit průkaz je samo o sobě přestupek, proto mějte doklady ve vozidle, ne v zavazadlech.",
-            "Fotku každého dokladu si uložte odděleně od originálů, aby ztracená peněženka byla jen nepříjemnost, a ne konec řízení."
+            "Fotku každého dokladu si uložte odděleně od originálů, aby ztracená peněženka byla jen nepříjemnost, a ne konec řízení. Míříte i na Nový Zéland? KiwiCamping vysvětluje, <a data-sister=\"overseas-driver-licence-new-zealand\">jak jezdit po Novém Zélandu se zahraničním řidičským průkazem</a>."
           ],
           "tips": [
             "Namátkové dechové zkoušky jsou běžné",
@@ -11109,7 +11307,7 @@
         {
           "heading": "Jak vznikl výběr",
           "body": [
-            "U každé aplikace jsme 20. října 2026 ověřili stránku v australském App Store a u každého státu pravidla hlášení na oficiální vládní stránce. Hodnocení jsou zaokrouhlená na stovky nebo tisíce. Ceny v kterékoli aplikaci hlásí stanice nebo uživatelé a mohou za cenou na stojanu zaostávat, takže před tankováním zkontrolujte cenu na stojanu."
+            "U každé aplikace jsme 20. října 2026 ověřili stránku v australském App Store a u každého státu pravidla hlášení na oficiální vládní stránce. Hodnocení jsou zaokrouhlená na stovky nebo tisíce. Ceny v kterékoli aplikaci hlásí stanice nebo uživatelé a mohou za cenou na stojanu zaostávat, takže před tankováním zkontrolujte cenu na stojanu. Míříte i na Nový Zéland? KiwiCamping uvádí <a data-sister=\"fuel-price-apps-new-zealand\">aplikace s cenami paliva pro Nový Zéland</a>."
           ],
           "tips": [
             "Ověřeno 20. října 2026",
@@ -11183,11 +11381,11 @@
       "priceTable": null
     },
     "best-road-trip-planner-apps-australia": {
-      "title": "Plánovač road tripu po Austrálii 2027: 6 nejlepších aplikací",
-      "description": "AussieCamps, Google Maps, Apple Maps, Wanderlog, WikiCamps a ExplorOz: zastávky, vzdálenosti, použití bez signálu a cena pro road trip po Austrálii.",
+      "title": "Nejlepší plánovač road tripu v Austrálii 2027: 7 aplikací ve srovnání",
+      "description": "AussieCamps, Google Maps, Apple Maps, Wanderlog, WikiCamps, CAMPS a ExplorOz ve srovnání podle zastávek, doby jízdy, použití bez připojení a ceny, ověřeno v prosinci 2026.",
       "region": "Austrálie",
       "imageAlt": "Auto 4x4 na červené prašné silnici Great Central Road v outbacku státu Western Australia",
-      "intro": "Při plánování road tripu po Austrálii řešíte dva různé úkoly: kde se zastavíte a přespíte a jak se dostanete od jedné zastávky k další. Žádná aplikace nezvládá obojí nejlépe. AussieCamps je naše aplikace a je tu první, protože vznikla právě pro ten první úkol. Všechny aplikace níže byly ověřeny 20. října 2026 a u každé je poznámka, kdy se víc hodí jiná.",
+      "intro": "Plánování australského road tripu jsou dvě odlišné práce: rozhodnout, kde se zastavíte a přespíte, a dostat se z jedné zastávky na další. Žádná aplikace nezvládá obojí nejlépe. AussieCamps děláme my a je tu první, protože je stavěný na tu první práci: každá zastávka v pořadí s dobou jízdy, datem a předpovědí a žádný účet, který byste museli zakládat. Každou aplikaci níže jsme ověřili 7. prosince 2026 a doplnili poznámky, kdy se hodí spíš jiná.",
       "sections": [
         {
           "heading": "Rychlé srovnání",
@@ -11196,19 +11394,19 @@
           ],
           "tips": [],
           "table": {
-            "caption": "Aplikace na plánování road tripu po Austrálii. Ceny, limity a funkce bez signálu ověřeny v australském App Store a v nápovědě vývojářů 20. října 2026.",
+            "caption": "Aplikace na plánování road tripu v Austrálii. Ceny, limity a funkce bez připojení ověřené v australském App Store a na stránkách nápovědy vývojářů 7. prosince 2026.",
             "head": [
               "Aplikace",
               "Cena (AUD)",
               "Zastávek na cestu",
               "Bez signálu",
               "Navigace krok za krokem",
-              "Nejvhodnější pro"
+              "Nejlepší pro"
             ],
             "rows": [
               [
                 "AussieCamps",
-                "Stažení zdarma; cesty jen s Passem (od 2,99 AUD)",
+                "Stažení zdarma; cesty vyžadují Pass (od 3,99 AUD)",
                 "Bez uvedeného limitu",
                 "Údaje o místech v telefonu",
                 "Navigaci předá do Apple Maps nebo Google Maps",
@@ -11234,21 +11432,29 @@
                 "Wanderlog",
                 "Zdarma; plány Pro uvedené od 50,99 AUD ročně",
                 "Neomezeně (podle popisu aplikace)",
-                "S Pro plány cest i bez signálu",
+                "Plný přístup bez připojení s Pro",
                 "Ne",
                 "Itineráře, které kombinují jízdy a dny ve městech"
               ],
               [
                 "WikiCamps Australia",
-                "9,99 AUD jednorázově za platformu",
+                "9,99 AUD jednorázově za každou platformu",
                 "Úseky a místa, bez uvedeného limitu",
                 "Až tři stažené cesty",
                 "Ne",
                 "Cesty po kempech s odhadem paliva"
               ],
               [
+                "CAMPS Australia Wide",
+                "7denní zkušební verze, poté roční předplatné (14,99 AUD podle webu)",
+                "Až 100 bodů",
+                "Stažené mapy a místa",
+                "Neuvedeno",
+                "Cesta naplánovaná pro váš vůz"
+              ],
+              [
                 "ExplorOz Traveller",
-                "59,99 AUD, mapa ke stažení od 59,99 AUD ročně",
+                "59,99 AUD, mapa pro použití bez signálu od 59,99 AUD ročně",
                 "Plánování tras po terénních cestách",
                 "Celá australská topografická mapa s přístupem EOTopo",
                 "Ano, na vlastních mapách (trasy se počítají online a pak jsou použitelné bez signálu)",
@@ -11260,15 +11466,16 @@
         {
           "heading": "1. AussieCamps: naplánujte, kde se zastavíte a kde přespíte",
           "body": [
-            "AussieCamps chápe cestu jako seznam míst, ne jako čáru na mapě. Jako zastávky přidáte kempy, <a data-guide=\"caravan-park-vs-holiday-park\">caravan parky (placené kempy s místy pro karavany, obytná auta i stany, často s chatkami)</a>, odpočívadla nebo kterékoli uložené místo, seřadíte je a uvidíte vzdálenost a dobu jízdy pro každý úsek i pro celou cestu. Ke každé zastávce můžete zadat datum příjezdu, a pokud je v dosahu předpovědi, aplikace ukáže předpověď počasí. Právě ta v Austrálii mění plány nejčastěji.",
-            "Kromě trasy aplikace u cesty vede seznam úkolů, <a data-guide=\"camping-packing-list-australia\">seznam věcí na cestu</a>, poznámky, titulní fotku a průběžně i to, co už jste navštívili. Cestu můžete sdílet nebo i se zastávkami a daty synchronizovat s kalendářem. Protože adresář míst je uložený v telefonu, údaje o každé zastávce zůstanou čitelné i bez signálu, zatímco mapa, navigace a předpovědi potřebují připojení. Až vyrazíte, navigace se otevře v Apple Maps nebo Google Maps.",
-            "Stažení je zdarma, stejně jako hotely, motely, B&B, holiday parky (komerční kempy s chatkami a zázemím) a organizované zájezdy (tours) z BookEasy, které si můžete rezervovat. Cesty, sbírky a data o kempech, odpočívadlech a <a data-guide=\"dump-points-australia-guide\">výlevkách (dump pointech, místech pro vylití WC kazety a šedé vody)</a> vyžadují AussieCamps Pass. Prodává se jako týdenní předplatné nebo jednorázový doživotní nákup; v australském App Store jsou nákupy v aplikaci uvedené od 2,99 AUD do 9,99 AUD.",
+            "AussieCamps bere cestu jako seznam míst, ne jako čáru na mapě. Jako zastávky přidáváte kempy, <a data-guide=\"caravan-park-vs-holiday-park\">caravan parky</a>, odpočívadla nebo jakékoli uložené místo, seřadíte je a vidíte vzdálenost a dobu jízdy každého úseku i celé cesty. Každá zastávka může mít datum příjezdu a aplikace ukáže předpověď pro data příjezdu v dosahu předpovědi, což je v Austrálii detail, který mění plány nejčastěji. Domácí adresu zadáte jednou a cesta z ní může začínat i končit.",
+            "Kolem trasy vede seznam úkolů a <a data-guide=\"camping-packing-list-australia\">seznam věcí na cestu</a>, poznámky, titulní fotku a průběžné označování navštívených míst. Partner může stejnou cestu upravovat živě ze svého iPhonu přes iCloud a funkce Odeslat kopii vytvoří odkaz, který kdokoli otevře v prohlížeči. Cesta se také synchronizuje s kalendářem se zastávkami a daty a widget na domovské obrazovce ukazuje další zastávku. Protože adresář míst je v telefonu, údaje o každé zastávce zůstanou čitelné i bez signálu, zatímco mapa, navigace a předpovědi připojení potřebují. Když přijde čas vyrazit, navigace se otevře v Apple Maps nebo Google Maps.",
+            "Nepotřebujete účet, přihlášení ani kód z e-mailu a nejsou tu žádné reklamy. Můžete vyjít z jedné z 21 hotových australských road tripů v aplikaci, nebo si sestavit vlastní, a mezery mezi městy vyplnit 5 552 odpočívadly, 1 393 <a data-guide=\"dump-points-australia-guide\">výlevkami</a> a 1 838 kempy od správ parků a silničních úřadů.",
+            "Stažení je zdarma, stejně jako rezervovatelné hotely, motely, B&B, holiday parky a organizované zájezdy (tours) od BookEasy. Cesty, <a data-guide=\"save-collections-aussiecamps\">sbírky</a> a data o kempech, odpočívadlech a výlevkách vyžadují AussieCamps Pass, který se prodává jako týdenní předplatné nebo jednorázový doživotní nákup, s nákupy v aplikaci uvedenými v australském App Store od 3,99 do 15,99 AUD.",
             "Zvolte něco jiného, pokud potřebujete přímo v plánovači navigaci krok za krokem, pokud máte Android, nebo pokud cesta vede hlavně městy, kde se víc hodí obecná aplikace na itineráře."
           ],
           "tips": [
-            "Zastávky, data a předpovědi v jednom plánu",
-            "Cesty jen s Passem",
-            "Navigaci převezmou Apple Maps nebo Google Maps"
+            "Zastávky, doby jízdy, data a předpovědi v jednom plánu",
+            "Bez účtu, sdílené cesty přes iCloud",
+            "Cesty jen s Passem"
           ]
         },
         {
@@ -11298,12 +11505,12 @@
         {
           "heading": "4. Wanderlog: tvorba itinerářů pro smíšené cesty",
           "body": [
-            "Wanderlog je obecný cestovní plánovač s hodnocením 4,9 z více než 5 000 australských hodnocení. Podle popisu v App Store můžete zdarma přidat neomezený počet zastávek a vidět časy a vzdálenosti mezi místy, což se hodí na cestu, která střídá jízdy s dny v Sydney nebo Melbourne a lety mezi nimi.",
-            "Jako funkce Pro uvádí přístup k plánům cest bez připojení a optimalizaci tras jeho nápověda (popis v obchodě to neuvádí). Australský App Store uvádí několik cen Pro, od 50,99 AUD do 99,99 AUD ročně a 25,99 AUD měsíčně, takže si zkontrolujte cenu, kterou uvidíte vy. Nemá vlastní adresář kempů ani odpočívadel a ani navigaci v aplikaci."
+            "Wanderlog je obecný plánovač cest s hodnocením 4,9 z asi 5 500 australských hodnocení. Podle jeho výpisu v App Store lze zdarma přidat neomezený počet zastávek a vidět časy a vzdálenosti mezi místy, což se hodí pro cestu, která střídá jízdy s dny v Sydney nebo Melbourne a lety mezi nimi.",
+            "Podle výpisu se plány ukládají offline automaticky, zatímco jeho centrum nápovědy uvádí mezi funkcemi Pro stažení plánu cesty pro použití bez připojení a optimalizaci trasy. Australský App Store uvádí několik cen Pro, od 50,99 do 99,99 AUD ročně a 25,99 AUD měsíčně, takže se řiďte cenou, která se zobrazí vám. Nemá vlastní adresář kempů ani odpočívadel a žádnou navigaci v aplikaci."
           ],
           "tips": [
             "Plánování zdarma s neomezeným počtem zastávek",
-            "Bez připojení jen s Pro",
+            "Plný přístup bez připojení vyžaduje Pro",
             "Není dělaný na kempování"
           ]
         },
@@ -11311,16 +11518,28 @@
           "heading": "5. WikiCamps Australia: plánování cest přímo v aplikaci na kempování",
           "body": [
             "<a data-guide=\"wikicamps-alternatives\">WikiCamps</a> obsahuje plánovač cest (Trip Planner): vytvoříte cestu, přidáte úseky, například regiony nebo dny, pak místa a poznámky a za jízdy posouváte ukazatel postupu. Zadejte spotřebu svého vozidla a cenu za litr a aplikace odhadne spotřebu a náklady na palivo mezi místy v cestě.",
-            "Stojí 9,99 AUD jednorázově za platformu a až tři naplánované cesty lze stáhnout pro použití bez signálu. Její nápověda nezmiňuje dobu jízdy u jednotlivých úseků, takže na časy ji doplňte navigační aplikací."
+            "Stojí 9,99 AUD jednorázově za platformu a až tři naplánované cesty lze stáhnout pro použití bez signálu. Jeho stránky nápovědy nezmiňují dobu jízdy po úsecích, takže ho pro časy doplňte navigační aplikací. Verze 6 vyžaduje účet WikiCamps s přihlašovacím kódem zaslaným e-mailem a App Store uvádí v aplikaci reklamy."
           ],
           "tips": [
             "Odhad nákladů na palivo mezi místy",
             "Tři cesty bez připojení",
-            "9,99 AUD jednorázově za platformu"
+            "9,99 AUD jednorázově za každou platformu"
           ]
         },
         {
-          "heading": "6. ExplorOz Traveller: plánování tras mimo asfalt",
+          "heading": "6. CAMPS Australia Wide: plánovač, který zná váš vůz",
+          "body": [
+            "CAMPS přidal Camps Legend, <a data-guide=\"how-to-plan-trip-aussiecamps\">plánovač cest</a>, se kterým si povídáte. Popište cestu běžnými slovy, třeba dva týdny z Brisbane do Cairns, nejvýš 200 km denně, místa s elektřinou a dodávka dlouhá 7 m, a on sestaví trasu naplněnou místy z vlastního ověřeného seznamu firmy, která vyhovují vašemu vozu a vybavení. Cesta může mít až 100 bodů a aplikace při plánování upozorní na kolize termínů.",
+            "Aplikace cestou ukazuje i aktuální ceny paliva a stahuje mapy pro použití bez připojení s informacemi o místech. Po 7denní zkušební verzi zdarma vyžaduje roční předplatné, které web firmy uvádí za 14,99 AUD ročně, a účet s e-mailem a heslem. Běží na iPhonu a Androidu, ale ne na počítači."
+          ],
+          "tips": [
+            "Popíšete cestu, dostanete trasu",
+            "Až 100 bodů na cestu",
+            "Roční předplatné po 7denní zkušební verzi"
+          ]
+        },
+        {
+          "heading": "7. ExplorOz Traveller: plánování tras mimo asfalt",
           "body": [
             "Na cesty outbackem a terénem pro 4x4 ExplorOz Traveller plánuje i naviguje na vlastní topografické mapě EOTopo, která ukazuje pojmenované silnice a terénní cesty pro 4x4 i s poznámkami o přístupu na trasy. Se staženým přístupem EOTopo funguje po celé Austrálii i <a data-guide=\"camping-without-phone-signal\">bez signálu</a>.",
             "Aplikace stojí 59,99 AUD a použití bez signálu vyžaduje EOTopo za 59,99 AUD ročně, edici 2026 za 79,99 AUD na čtyři roky nebo Pro Access za 99,99 AUD ročně. To je mnohem víc, než potřebuje cesta po zpevněných silnicích, a přesně tolik, kolik potřebuje přejezd pouště Simpson Desert."
@@ -11330,6 +11549,66 @@
             "Topografická mapa ke stažení s přístupem EOTopo",
             "Nejvyšší počáteční cena v přehledu (59,99 AUD)"
           ]
+        },
+        {
+          "heading": "Jak naplánovat australský road trip se dvěma aplikacemi",
+          "body": [
+            "Začněte v plánovači. Uložte místa, kde byste mohli přespat, seřaďte je a přečtěte si dobu jízdy každého úseku. Australské kampaně za bezpečnost silničního provozu radí dělat přestávku každé dvě hodiny, takže den s výrazně víc než pěti či šesti hodinami za volantem nechává málo času na zastávky, kvůli kterým se na cestu vydáváte.",
+            "Pak vyplňte dlouhé mezery. Mezi městy zjistěte, kde jsou odpočívadla, pitná voda a <a data-guide=\"dump-points-australia-guide\">výlevky</a> a kde je poslední čerpací stanice před odlehlým úsekem. Poté přidejte data příjezdu a s blížící se cestou sledujte předpověď pro každou zastávku, protože vedro, déšť a uzavřené silnice mění plány víc než cokoli jiného.",
+            "Než ztratíte signál, stáhněte si mapy regionu pro použití bez připojení v Google Maps nebo Apple Maps a ověřte si, že místa, která budete potřebovat, se otevřou v letovém režimu. Plán sdílejte s tím, kdo s vámi cestuje, i s někým doma, kdo ví, kdy se vrátíte."
+          ],
+          "tips": [
+            "Dny jízdy držte krátké",
+            "Mějte přehled o mezerách mezi městy",
+            "Stáhněte si mapy, než zmizí signál"
+          ]
+        },
+        {
+          "heading": "Jaký plánovač pro jakou cestu",
+          "body": [
+            "Většina cest potřebuje jednu aplikaci na rozhodování o zastávkách a jednu na jízdu. Tabulka přiřazuje běžným australským cestám výchozí dvojici."
+          ],
+          "tips": [],
+          "table": {
+            "caption": "Výchozí volba podle typu road tripu. Kombinujte aplikace tam, kde jedna nepokryje všechno.",
+            "head": [
+              "Vaše cesta",
+              "Plánujte s",
+              "Jeďte s"
+            ],
+            "rows": [
+              [
+                "Cesta campervanem nebo autem, většinu nocí kempování",
+                "AussieCamps",
+                "Apple Maps nebo Google Maps"
+              ],
+              [
+                "Karavan nebo velká souprava na Androidu",
+                "CAMPS Australia Wide",
+                "Google Maps"
+              ],
+              [
+                "Velký okruh Austrálií (Big Lap)",
+                "AussieCamps nebo CAMPS",
+                "Apple Maps nebo Google Maps, ExplorOz pro odlehlé trasy"
+              ],
+              [
+                "Města, lety a několik jízd",
+                "Wanderlog",
+                "Google Maps"
+              ],
+              [
+                "Outback a trasy pro 4x4",
+                "ExplorOz Traveller",
+                "ExplorOz Traveller"
+              ],
+              [
+                "Jednodenní výlet s několika zastávkami",
+                "Google Maps nebo Apple Maps",
+                "Stejná aplikace"
+              ]
+            ]
+          }
         },
         {
           "heading": "Další aplikace, které se hodí znát",
@@ -11346,11 +11625,11 @@
         {
           "heading": "Jak vzniklo srovnání",
           "body": [
-            "Cenu, nákupy v aplikaci, hodnocení a limity každé aplikace jsme ověřili 20. října 2026 v australském App Store a v nápovědě samotného vývojáře. Limity zastávek jsou ty, které vývojáři zveřejňují. Rozhodovalo to, na čem při road tripu po Austrálii záleží: jak daleko jsou od sebe zastávky, jestli je vidět, kde přespat, a co funguje i bez signálu.",
+            "Cena, nákupy v aplikaci, hodnocení a limity každé aplikace jsme 7. prosince 2026 ověřili v australském App Store a na stránkách nápovědy samotných vývojářů. Limity zastávek jsou ty, které vývojáři zveřejňují. Zajímalo nás, na čem na australském road tripu záleží: jak daleko jsou zastávky od sebe, jestli je vidět, kde přespat, a co funguje i bez signálu.",
             "Naše vlastní aplikace vydělává na Passu a žádná z ostatních aplikací za místo v přehledu nezaplatila. Pokud se cokoli změnilo, napište nám přes stránku podpory."
           ],
           "tips": [
-            "Ověřeno 20. října 2026",
+            "Ověřeno 7. prosince 2026",
             "Jen zveřejněné limity",
             "Opravy vítány"
           ]
@@ -11359,7 +11638,7 @@
       "faq": [
         [
           "Jaká je nejlepší aplikace na plánování road tripu v Austrálii?",
-          "Použijte dva druhy aplikací. Plánovač, například AussieCamps, určí zastávky, noci a data, se vzdáleností a dobou jízdy každého úseku, a navigační aplikace, například Google Maps nebo Apple Maps, zvládne samotnou jízdu. Na odlehlé trasy pro 4x4 obojí na vlastních mapách zvládá ExplorOz Traveller."
+          "Použijte dva druhy aplikací. Plánovač jako AussieCamps rozhoduje o zastávkách, nocích a datech, s dobou jízdy a vzdáleností každého úseku a předpovědí pro každou zastávku, a navigační aplikace jako Google Maps nebo Apple Maps zvládne samotnou jízdu. Na odlehlých trasách pro 4x4 dělá obojí ExplorOz Traveller na vlastních mapách."
         ],
         [
           "Kolik zastávek se dá přidat v Google Maps?",
@@ -11371,7 +11650,15 @@
         ],
         [
           "Jde naplánovat road trip po Austrálii offline?",
-          "Částečně. Google Maps a Apple Maps umějí navigovat ve stažených oblastech, AussieCamps má s Passem údaje o místech uložené v telefonu a WikiCamps uchová až tři stažené cesty. Aktuální dopravní situace, předpovědi a nové trasy ale ve většině aplikací stále potřebují signál."
+          "Částečně. Google Maps a Apple Maps umí navigovat ve stažených oblastech, AussieCamps s Passem uchovává údaje o místech v telefonu, WikiCamps uchovává až tři stažené cesty a CAMPS stahuje mapy a místa. Aktuální doprava, předpovědi a nové trasy ale ve většině aplikací stále potřebují signál."
+        ],
+        [
+          "Existuje bezplatný plánovač road tripu pro Austrálii?",
+          "Google Maps a Apple Maps jsou zdarma, ale omezují trasu na 9 a 14 zastávek. Wanderlog plánuje neomezený počet zastávek zdarma, přístup bez připojení je v Pro. AussieCamps se stahuje zdarma a jeho plánovač cest je součástí Passu, od 3,99 AUD."
+        ],
+        [
+          "Může dvojice plánovat stejný road trip společně?",
+          "V AussieCamps ano: při sdílení cesty zvolte Spolupracovat a oba ji upravujete živě přes iCloud, bez zakládání účtu. Funkce Odeslat kopii vytvoří odkaz, který kdokoli otevře v prohlížeči."
         ]
       ],
       "sources": [
@@ -11389,6 +11676,9 @@
         },
         {
           "label": "Wanderlog Help: stažení plánu cesty pro přístup bez připojení"
+        },
+        {
+          "label": "Aplikace CAMPS Australia Wide"
         },
         {
           "label": "TripIt"
@@ -15511,7 +15801,7 @@
     },
     "can-i-drive-on-the-beach-in-australia": {
       "title": "Smím jezdit autem po pláži v Austrálii? Pravidla podle států 2027",
-      "description": "Jen tam, kde to správce území dovoluje, často s povolením ke vjezdu a vozem 4x4. Pravidla jízdy po pláži pro Qld, NSW, Vic, SA, WA, Tas a NT, 2026.",
+      "description": "Ano, na některých plážích, obvykle autem 4WD a s povolením: na K'gari, Worimi a Arthur-Pieman je potřeba. Victoria většinu jízdy po plážích zakazuje. Rychlosti, přílivy a pravidla podle států.",
       "region": "Austrálie",
       "imageAlt": "Terénní auta 4x4 zaparkovaná na písku vedle stop pneumatik na pláži na K'gari (Fraser Island) v Queenslandu",
       "intro": "Záleží na pláži: po některých plážích v Queenslandu, NSW, ve státech South Australia, Western Australia a Tasmania se jezdit smí, ale jen tam, kde to správce území dovoluje, často s povolením ke vjezdu a vozem 4WD. Ve státě Victoria jsou soukromá vozidla na plážích zakázána, pokud se nevztahuje výjimka, a kde je jízda povolena, držte se povolené pláže, cest a oblastí.",
@@ -15667,7 +15957,7 @@
         {
           "heading": "Zkontrolujte pravidlo na místě v AussieCamps",
           "body": [
-            "Stránky míst v AussieCamps uvádějí vybavení, poplatky, pravidla a informace o přístupu, které zveřejňuje správa parku, a filtr přístupu vozidel zúží seznam na místa vhodná pro vaše vozidlo. V aplikaci je 1 838 kempů a 745 národních parků. Uložené údaje se otevřou bez pokrytí, zatímco dlaždice mapy, navigace, počasí a fotografie potřebují připojení. Je jen pro iPhone.",
+            "Stránky míst v AussieCamps uvádějí vybavení, poplatky, pravidla a informace o přístupu, které zveřejňuje správa parku, a filtr přístupu vozidel zúží seznam na místa vhodná pro vaše vozidlo. V aplikaci je 1 838 kempů a 745 národních parků. Uložené údaje se otevřou bez pokrytí, zatímco dlaždice mapy, navigace, počasí a fotografie potřebují připojení. Je jen pro iPhone. Další aplikace na kempování a co si uchovávají offline najdete ve srovnání <a data-guide=\"best-camping-app-australia\">nejlepších aplikací na kempování</a>.",
             "Oficiální pravidlo ani tabulku přílivů nenahrazuje. Povolení, uzavírky i podmínky si ověřte u správce území, než vjedete na pláž."
           ],
           "tips": [
@@ -16956,7 +17246,7 @@
         {
           "heading": "Ověřte si pravidlo na místě v AussieCamps",
           "body": [
-            "AussieCamps uvádí 5 552 odpočívadel od správců silnic a z veřejných datových sad vedle 1 838 kempů a detail odpočívadla obsahuje vybavení, například toalety, které správce zveřejňuje. Uložené údaje o místech se otevřou i bez signálu, mapa, navigace, počasí a fotky potřebují připojení. Je určena jen pro iPhone.",
+            "AussieCamps uvádí 5 552 odpočívadel od správců silnic a z veřejných datových sad vedle 1 838 kempů a detail odpočívadla obsahuje vybavení, například toalety, které správce zveřejňuje. Uložené údaje o místech se otevřou i bez signálu, mapa, navigace, počasí a fotky potřebují připojení. Je určena jen pro iPhone. Jak si stojí proti WikiCamps a CAMPS, se dočtete v našem srovnání <a data-guide=\"best-camping-app-australia\">nejlepších aplikací na kempování</a>.",
             "Aplikace nenahrazuje ceduli. Záznam může být zastaralý, proto si časový limit ověřte na místě nebo u správce silnice či samosprávy."
           ],
           "tips": [
@@ -17578,7 +17868,7 @@
         {
           "heading": "Alternativy najdete v AussieCamps",
           "body": [
-            "AussieCamps stojí na veřejných kempech, odpočívadlech u silnic a ubytování, s 1 838 kempy a 745 národními parky, ne na soukromých pastvinách. Otevřete si detail místa v okolí a uvidíte, co správce území zveřejňuje o vybavení, poplatcích, pravidlech a přístupu, a porovnejte to s nocí na farmě, o které uvažujete. Uložené <a data-guide=\"save-collections-aussiecamps\">sbírky</a> drží záložní seznam a cesta spojuje zastávky dohromady.",
+            "AussieCamps stojí na veřejných kempech, odpočívadlech u silnic a ubytování, s 1 838 kempy a 745 národními parky, ne na soukromých pastvinách. Otevřete si detail místa v okolí a uvidíte, co správce území zveřejňuje o vybavení, poplatcích, pravidlech a přístupu, a porovnejte to s nocí na farmě, o které uvažujete. Uložené sbírky drží záložní seznam a cesta spojuje zastávky dohromady. Hipcamp, WikiCamps a další najdete ve srovnání <a data-guide=\"best-camping-app-australia\">nejlepších aplikací na kempování</a>.",
             "Bez signálu se uložené údaje o místech otevřou, ale navigace, předpovědi a fotky se nenačtou. Je to aplikace pro iPhone. Nepoví vám, zda má pozemek schválení od obce nebo zda povoluje oheň, proto tuto otázku položte majiteli."
           ],
           "tips": [
@@ -18502,7 +18792,7 @@
           "heading": "Naplánujte cestu ze Sydney do Melbourne v AussieCamps",
           "body": [
             "Vyberte trasu a uložte místa na přenocování jako cestu v AussieCamps: aplikace drží zastávky v pořadí, ukazuje vzdálenost a dobu jízdy mezi nimi a pro každou zastávku zobrazí předpověď na den, kdy plánujete přijet. AussieCamps uvádí 1 838 kempů, 5 552 odpočívadel a 1 393 <a data-guide=\"dump-points-australia-guide\">výlevek</a> od správců parků, silničních úřadů a z veřejných datových sad a stránka místa obsahuje vybavení, které tyto zdroje zveřejňují.",
-            "Uložené údaje o místech, uložená místa a průvodci fungují i <a data-guide=\"camping-without-phone-signal\">bez signálu</a>. Mapové dlaždice, navigace, počasí a fotky potřebují připojení, proto si cestu načtěte před úsekem Princes Highway východně od Eden. AussieCamps běží jen na zařízeních iPhone a stažení je zdarma, s nákupy v aplikaci."
+            "Uložené údaje o místech, uložená místa a průvodci fungují i bez signálu. Mapové dlaždice, navigace, počasí a fotky potřebují připojení, proto si cestu načtěte před úsekem Princes Highway východně od Eden. AussieCamps běží jen na zařízeních iPhone a stažení je zdarma, s nákupy v aplikaci. Nevyžaduje účet a naše srovnání <a data-guide=\"best-road-trip-planner-apps-australia\">aplikací na plánování road tripu</a> ukazuje, jak zapadá vedle Google Maps a Apple Maps, které zvládnou samotnou jízdu."
           ],
           "tips": [
             "Uložte každé přenocování do cesty",
@@ -18692,7 +18982,7 @@
           "heading": "Naplánujte cestu z Brisbane do Sydney v AussieCamps",
           "body": [
             "Vytvořte z jízdy cestu v AussieCamps: přidejte místa na přenocování v pořadí a aplikace ukáže vzdálenost a dobu jízdy mezi nimi a předpověď na den, kdy plánujete na každou zastávku přijet. AussieCamps uvádí 1 838 kempů, 5 552 odpočívadel a 1 393 <a data-guide=\"dump-points-australia-guide\">výlevek</a> od správců parků, silničních úřadů a z veřejných datových sad a stránka místa obsahuje vybavení, které tyto zdroje zveřejňují.",
-            "Uložené údaje o místech, uložená místa a průvodci fungují i <a data-guide=\"camping-without-phone-signal\">bez signálu</a>. Mapové dlaždice, navigace, počasí a fotky potřebují připojení, proto cestu otevřete, dokud jste v dosahu signálu. AussieCamps běží jen na zařízeních iPhone a stažení je zdarma, s nákupy v aplikaci."
+            "Uložené údaje o místech, uložená místa a průvodci fungují i bez signálu. Mapové dlaždice, navigace, počasí a fotky potřebují připojení, proto cestu otevřete, dokud jste v dosahu signálu. AussieCamps běží jen na zařízeních iPhone a stažení je zdarma, s nákupy v aplikaci. Nevyžaduje účet a naše srovnání <a data-guide=\"best-road-trip-planner-apps-australia\">aplikací na plánování road tripu</a> ukazuje, jak zapadá vedle Google Maps a Apple Maps, které zvládnou samotnou jízdu."
           ],
           "tips": [
             "Přidejte každou noc jako zastávku",
@@ -18892,7 +19182,7 @@
           "heading": "Naplánujte cestu z Melbourne do Brisbane v AussieCamps",
           "body": [
             "Naplánujte si ji jako cestu v AussieCamps: přidejte jednotlivá místa na přespání v pořadí a aplikace ukáže vzdálenost a dobu jízdy každého úseku spolu s předpovědí na den, kdy pravděpodobně dorazíte. AussieCamps uvádí 1 838 kempů, 5 552 odpočívadel a 1 393 <a data-guide=\"dump-points-australia-guide\">výleven</a> od správců parků, silničních úřadů a z veřejných datových sad, takže před rozhodnutím uvidíte, co je poblíž každé noční zastávky.",
-            "Uložené údaje o místech, uložená místa a průvodci fungují i bez signálu, zatímco dlaždice mapy, navigace, počasí a fotky signál potřebují a na Newell je dlouhé úseky bez něj. Cestu otevřete, dokud máte pokrytí, než z některého města vyjedete. AussieCamps běží jen na zařízeních iPhone a stáhnout se dá zdarma, s nákupy v aplikaci."
+            "Uložené údaje o místech, uložená místa a průvodci fungují i bez signálu, zatímco dlaždice mapy, navigace, počasí a fotky signál potřebují a na Newell je dlouhé úseky bez něj. Cestu otevřete, dokud máte pokrytí, než z některého města vyjedete. AussieCamps běží jen na zařízeních iPhone a stáhnout se dá zdarma, s nákupy v aplikaci. Nevyžaduje účet a naše srovnání <a data-guide=\"best-road-trip-planner-apps-australia\">aplikací na plánování road tripu</a> ukazuje, jak zapadá vedle Google Maps a Apple Maps, které zvládnou samotnou jízdu."
           ],
           "tips": [
             "Přidejte každé místo na přespání",
@@ -19098,7 +19388,7 @@
           "heading": "Naplánujte cestu ze Sydney do Adelaide v AussieCamps",
           "body": [
             "Přidejte místa na přespání k cestě v AussieCamps a aplikace je vypíše v pořadí se vzdáleností a dobou jízdy každého úseku a s předpovědí na den, kdy chcete dorazit. AussieCamps uvádí 1 838 kempů, 5 552 odpočívadel a 1 393 <a data-guide=\"dump-points-australia-guide\">výleven</a> od správců parků, silničních úřadů a z veřejných datových sad a detail místa ukazuje vybavení, které tyto zdroje zveřejňují. Uložte si jednu sbírku zastávek pro Sturt Highway a druhou pro Barrier Highway, abyste je mohli porovnat.",
-            "Uložené údaje o místech, uložená místa a průvodci fungují <a data-guide=\"camping-without-phone-signal\">bez signálu</a>. Dlaždice mapy, navigace, počasí a fotky potřebují připojení, proto cestu otevřete před dlouhými úseky mezi Wagga Wagga a Mildura. AussieCamps běží jen na zařízeních iPhone a stáhnout se dá zdarma, s nákupy v aplikaci."
+            "Uložené údaje o místech, uložená místa a průvodci fungují bez signálu. Dlaždice mapy, navigace, počasí a fotky potřebují připojení, proto cestu otevřete před dlouhými úseky mezi Wagga Wagga a Mildura. AussieCamps běží jen na zařízeních iPhone a stáhnout se dá zdarma, s nákupy v aplikaci. Nevyžaduje účet a naše srovnání <a data-guide=\"best-road-trip-planner-apps-australia\">aplikací na plánování road tripu</a> ukazuje, jak zapadá vedle Google Maps a Apple Maps, které zvládnou samotnou jízdu."
           ],
           "tips": [
             "Uložte si sbírku pro každou trasu",
@@ -19303,7 +19593,7 @@
           "heading": "Naplánujte cestu z Melbourne do Canberry v AussieCamps",
           "body": [
             "Naplánujte si ji jako cestu v AussieCamps: přidejte zastávky v pořadí, Albury, Gundagai a kemp v Canbeře, a aplikace ukáže vzdálenost a dobu jízdy každého úseku s předpovědí na den, kdy chcete dorazit. AussieCamps uvádí 1 838 kempů, 5 552 odpočívadel a 1 393 <a data-guide=\"dump-points-australia-guide\">výleven</a> od správců parků, silničních úřadů a z veřejných datových sad, včetně výše uvedených kempů ACT Parks a Kosciuszko, a detail místa ukazuje vybavení, které tyto zdroje zveřejňují.",
-            "Uložené údaje o místech, uložená místa a průvodci fungují <a data-guide=\"camping-without-phone-signal\">bez signálu</a>. Dlaždice mapy, navigace, počasí a fotky potřebují připojení, což je důležité na horské trase, proto cestu otevřete, než odjedete z Corryong. AussieCamps běží jen na zařízeních iPhone a stáhnout se dá zdarma, s nákupy v aplikaci."
+            "Uložené údaje o místech, uložená místa a průvodci fungují bez signálu. Dlaždice mapy, navigace, počasí a fotky potřebují připojení, což je důležité na horské trase, proto cestu otevřete, než odjedete z Corryong. AussieCamps běží jen na zařízeních iPhone a stáhnout se dá zdarma, s nákupy v aplikaci. Nevyžaduje účet a naše srovnání <a data-guide=\"best-road-trip-planner-apps-australia\">aplikací na plánování road tripu</a> ukazuje, jak zapadá vedle Google Maps a Apple Maps, které zvládnou samotnou jízdu."
           ],
           "tips": [
             "Přidejte každé místo na přespání v pořadí",
@@ -19505,7 +19795,7 @@
           "heading": "Naplánujte si cestu z Brisbane do Byron Bay v AussieCamps",
           "body": [
             "Naplánujte si ji jako cestu v AussieCamps: přidejte zastávky, od tábořiště ve Springbrook nebo Lamingtonu až po park v Byron Bay, v pořadí a aplikace u každého úseku ukáže vzdálenost a dobu jízdy i předpověď na den, kdy plánujete dorazit. AussieCamps eviduje 1 838 kempů, 5 552 odpočívadel a 1 393 <a data-guide=\"dump-points-australia-guide\">výlevek</a> od správců parků, silničních úřadů a z veřejných datových sad a detail místa ukazuje zázemí, které tyto zdroje zveřejňují.",
-            "Uložené detaily míst, uložená místa i průvodci fungují <a data-guide=\"camping-without-phone-signal\">bez signálu</a>. Mapové dlaždice, navigace, počasí a fotky připojení potřebují, proto cestu otevřete ještě před výjezdem do vnitrozemí. AussieCamps funguje jen na iPhone a stahuje se zdarma, s nákupy v aplikaci."
+            "Uložené detaily míst, uložená místa i průvodci fungují bez signálu. Mapové dlaždice, navigace, počasí a fotky připojení potřebují, proto cestu otevřete ještě před výjezdem do vnitrozemí. AussieCamps funguje jen na iPhone a stahuje se zdarma, s nákupy v aplikaci. Nevyžaduje účet a naše srovnání <a data-guide=\"best-road-trip-planner-apps-australia\">aplikací na plánování road tripu</a> ukazuje, jak zapadá vedle Google Maps a Apple Maps, které zvládnou samotnou jízdu."
           ],
           "tips": [
             "Přidávejte zastávky v pořadí",
@@ -19744,7 +20034,7 @@
           "heading": "Naplánujte si cestu z Darwinu do Alice Springs v AussieCamps",
           "body": [
             "Naplánujte si čtyři dny jako cestu v AussieCamps: přidejte jednotlivé noci v pořadí a aplikace ukáže vzdálenost a dobu jízdy mezi nimi a předpověď na den, kdy plánujete dorazit. AussieCamps eviduje 1 838 kempů, 5 552 odpočívadel a 1 393 <a data-guide=\"dump-points-australia-guide\">výlevek</a> od správců parků, silničních úřadů a z veřejných datových sad a odpočívadla na Stuart Highway uvedená výše ukazují své toalety, pitnou vodu a přístřešek.",
-            "Uložené detaily míst, uložená místa i průvodci fungují <a data-guide=\"camping-without-phone-signal\">bez signálu</a>. Mapové dlaždice, navigace, počasí a fotky připojení potřebují a mezi městy je pokrytí slabé, proto cestu otevřete, dokud jste v dosahu signálu. AussieCamps funguje jen na iPhone a stahuje se zdarma, s nákupy v aplikaci."
+            "Uložené detaily míst, uložená místa i průvodci fungují bez signálu. Mapové dlaždice, navigace, počasí a fotky připojení potřebují a mezi městy je pokrytí slabé, proto cestu otevřete, dokud jste v dosahu signálu. AussieCamps funguje jen na iPhone a stahuje se zdarma, s nákupy v aplikaci. Nevyžaduje účet a naše srovnání <a data-guide=\"best-road-trip-planner-apps-australia\">aplikací na plánování road tripu</a> ukazuje, jak zapadá vedle Google Maps a Apple Maps, které zvládnou samotnou jízdu."
           ],
           "tips": [
             "Přidávejte noci v pořadí",
@@ -19939,7 +20229,7 @@
           "heading": "Naplánujte si cestu z Cairns do Darwinu v AussieCamps",
           "body": [
             "Naplánujte si ji jako cestu v AussieCamps: přidejte noci v pořadí a aplikace u každého úseku ukáže vzdálenost a dobu jízdy i předpověď na den, kdy plánujete dorazit. AussieCamps eviduje 1 838 kempů, 5 552 odpočívadel a 1 393 <a data-guide=\"dump-points-australia-guide\">výlevek</a> od správců parků, silničních úřadů a z veřejných datových sad a odpočívadla a výlevky uvedené výše ukazují zázemí, které tyto zdroje zveřejňují.",
-            "Uložené detaily míst, uložená místa i průvodci fungují <a data-guide=\"camping-without-phone-signal\">bez signálu</a>. Mapové dlaždice, navigace, počasí a fotky připojení potřebují a na obou trasách vedou dlouhé úseky bez pokrytí, proto cestu před každým dlouhým úsekem otevřete v dosahu signálu. AussieCamps funguje jen na iPhone a stahuje se zdarma, s nákupy v aplikaci."
+            "Uložené detaily míst, uložená místa i průvodci fungují bez signálu. Mapové dlaždice, navigace, počasí a fotky připojení potřebují a na obou trasách vedou dlouhé úseky bez pokrytí, proto cestu před každým dlouhým úsekem otevřete v dosahu signálu. AussieCamps funguje jen na iPhone a stahuje se zdarma, s nákupy v aplikaci. Nevyžaduje účet a naše srovnání <a data-guide=\"best-road-trip-planner-apps-australia\">aplikací na plánování road tripu</a> ukazuje, jak zapadá vedle Google Maps a Apple Maps, které zvládnou samotnou jízdu."
           ],
           "tips": [
             "Přidávejte noci v pořadí",
@@ -20140,7 +20430,7 @@
           "heading": "Naplánujte cestu z Perthu do Exmouthu v AussieCamps",
           "body": [
             "Naplánujte ji jako cestu v AussieCamps: přidávejte noci popořadě a aplikace u každého úseku ukáže vzdálenost a dobu jízdy, k tomu předpověď na den plánovaného příjezdu. AussieCamps obsahuje 1 838 kempů, 5 552 odpočívadel a 1 393 <a data-guide=\"dump-points-australia-guide\">výlevek</a> od správců parků, silničních úřadů a z veřejných datových sad a odpočívadla a výlevky výše ukazují vybavení, které tyto zdroje zveřejňují.",
-            "Uložené údaje o místech, uložená místa a průvodci fungují i <a data-guide=\"camping-without-phone-signal\">bez signálu</a>. Mapové dlaždice, navigace, počasí a fotky potřebují připojení a na dlouhých úsecích severně od Geraldtonu je pokrytí slabé, proto před každým úsekem otevřete cestu tam, kde signál máte. AussieCamps běží jen na zařízeních iPhone a stažení je zdarma, s nákupy v aplikaci."
+            "Uložené údaje o místech, uložená místa a průvodci fungují i bez signálu. Mapové dlaždice, navigace, počasí a fotky potřebují připojení a na dlouhých úsecích severně od Geraldtonu je pokrytí slabé, proto před každým úsekem otevřete cestu tam, kde signál máte. AussieCamps běží jen na zařízeních iPhone a stažení je zdarma, s nákupy v aplikaci. Nevyžaduje účet a naše srovnání <a data-guide=\"best-road-trip-planner-apps-australia\">aplikací na plánování road tripu</a> ukazuje, jak zapadá vedle Google Maps a Apple Maps, které zvládnou samotnou jízdu."
           ],
           "tips": [
             "Přidávejte noci popořadě",
@@ -20325,7 +20615,7 @@
           "heading": "Naplánujte cestu z Broome do Darwinu v AussieCamps",
           "body": [
             "Naplánujte ji jako cestu v AussieCamps: přidávejte noci popořadě a aplikace u každého úseku ukáže vzdálenost a dobu jízdy, s předpovědí na den, kdy plánujete dorazit. AussieCamps uvádí 1 838 kempů, 5 552 odpočívadel a 1 393 <a data-guide=\"dump-points-australia-guide\">výlevek</a> od správců parků, silničních úřadů a veřejných datových sad a odpočívadla a výlevky výše ukazují vybavení, které tyto zdroje zveřejňují.",
-            "Každý detail místa má předpověď počasí a místa v okolí. Uložené údaje o místech, uložená místa a průvodci fungují <a data-guide=\"camping-without-phone-signal\">bez signálu</a>. Mapové podklady, navigace, počasí a fotky potřebují připojení a Kimberley má dlouhé úseky bez pokrytí, proto cestu před každým úsekem otevřete, dokud máte signál. AussieCamps běží jen na zařízeních iPhone, stáhnete ho zdarma a nabízí nákupy v aplikaci."
+            "Každý detail místa má předpověď počasí a místa v okolí. Uložené údaje o místech, uložená místa a průvodci fungují bez signálu. Mapové podklady, navigace, počasí a fotky potřebují připojení a Kimberley má dlouhé úseky bez pokrytí, proto cestu před každým úsekem otevřete, dokud máte signál. AussieCamps běží jen na zařízeních iPhone, stáhnete ho zdarma a nabízí nákupy v aplikaci. Nevyžaduje účet a naše srovnání <a data-guide=\"best-road-trip-planner-apps-australia\">aplikací na plánování road tripu</a> ukazuje, jak zapadá vedle Google Maps a Apple Maps, které zvládnou samotnou jízdu."
           ],
           "tips": [
             "Přidávejte noci popořadě",
@@ -20523,7 +20813,7 @@
           "heading": "Naplánujte jízdu z Adelaide do Melbourne v AussieCamps",
           "body": [
             "Naplánujte si ji jako cestu v AussieCamps: přidejte zastávky popořadě, Keith nebo Nhill, Horsham a kemp u Mount Buangor nebo v Grampians, a u každého úseku se zobrazí vzdálenost a doba jízdy i předpověď na den, kdy plánujete dorazit. AussieCamps uvádí 1 838 kempů, 5 552 odpočívadel a 1 393 <a data-guide=\"dump-points-australia-guide\">výlevek</a> od správ parků, silničních úřadů a z veřejných datových sad, včetně kempů Parks Victoria výše, a detail místa ukazuje vybavení, které tyto zdroje zveřejňují.",
-            "Údaje o místech, uložená místa a průvodci zůstávají čitelné i <a data-guide=\"camping-without-phone-signal\">bez signálu</a>. Mapové dlaždice, navigace, počasí a fotky připojení potřebují, proto cestu otevřete před odjezdem z Tailem Bend. Aplikace je jen pro iPhone a ke stažení zdarma, s nákupy v aplikaci."
+            "Údaje o místech, uložená místa a průvodci zůstávají čitelné i bez signálu. Mapové dlaždice, navigace, počasí a fotky připojení potřebují, proto cestu otevřete před odjezdem z Tailem Bend. Aplikace je jen pro iPhone a ke stažení zdarma, s nákupy v aplikaci. Nevyžaduje účet a naše srovnání <a data-guide=\"best-road-trip-planner-apps-australia\">aplikací na plánování road tripu</a> ukazuje, jak zapadá vedle Google Maps a Apple Maps, které zvládnou samotnou jízdu."
           ],
           "tips": [
             "Přidávejte noclehy popořadě",
@@ -20725,7 +21015,7 @@
           "heading": "Naplánujte cestu z Brisbane do Cairns v AussieCamps",
           "body": [
             "Naplánujte si ji jako cestu v AussieCamps: přidejte popořadě pět nocovacích zastávek a aplikace ukáže vzdálenost a dobu jízdy každého úseku s předpovědí počasí na den, kdy chcete dorazit. AussieCamps eviduje 1 838 kempů, 5 552 odpočívadel a 1 393 <a data-guide=\"dump-points-australia-guide\">výlevek</a> od správců parků, silničních úřadů a z veřejných datových sad a na stránce místa najdete vybavení, pravidla a stání pro obytné vozy, která tyto zdroje zveřejňují, například na stránce národního parku Cape Hillsborough u Mackay.",
-            "<a data-guide=\"camping-without-phone-signal\">Bez signálu</a> se podrobnosti o místech, uložená místa i průvodci v telefonu stále otevřou. Mapové dlaždice, navigace, počasí a fotky ale potřebují připojení, proto cestu otevřete ještě před odjezdem z města. AussieCamps je aplikace pro iPhone, zdarma ke stažení, s nákupy v aplikaci."
+            "Bez signálu se podrobnosti o místech, uložená místa i průvodci v telefonu stále otevřou. Mapové dlaždice, navigace, počasí a fotky ale potřebují připojení, proto cestu otevřete ještě před odjezdem z města. AussieCamps je aplikace pro iPhone, zdarma ke stažení, s nákupy v aplikaci. Nevyžaduje účet a naše srovnání <a data-guide=\"best-road-trip-planner-apps-australia\">aplikací na plánování road tripu</a> ukazuje, jak zapadá vedle Google Maps a Apple Maps, které zvládnou samotnou jízdu."
           ],
           "tips": [
             "Přidejte popořadě každou nocovací zastávku",
@@ -20901,7 +21191,7 @@
           "heading": "Naplánujte cestu ze Sydney do Canberry v AussieCamps",
           "body": [
             "Naplánujte si ji jako cestu v AussieCamps: přidejte zastávky popořadě, Goulburn, přestávku u Lake George a kemp v Canbeře, a aplikace ukáže vzdálenost a dobu jízdy každého úseku i předpověď počasí na den, kdy chcete dorazit. AussieCamps eviduje 1 838 kempů, 5 552 odpočívadel a 1 393 <a data-guide=\"dump-points-australia-guide\">výlevek</a> od správců parků, silničních úřadů a z veřejných datových sad, včetně výše uvedených kempů ACT Parks a NPWS, a na stránce místa najdete fotky, počasí a vybavení, které tyto zdroje zveřejňují.",
-            "Uložená místa, podrobnosti o místech i průvodci fungují i bez signálu. Protože mapové dlaždice, navigace, počasí a fotky potřebují připojení, otevřete cestu ještě v dosahu pokrytí v Sydney. Aplikace je pro iPhone, stáhnete ji zdarma a obsahuje nákupy v aplikaci. Jižní stranu pokrývá průvodce cestou z Melbourne do Canberry."
+            "Uložená místa, podrobnosti o místech i průvodci fungují i bez signálu. Protože mapové dlaždice, navigace, počasí a fotky potřebují připojení, otevřete cestu ještě v dosahu pokrytí v Sydney. Aplikace je pro iPhone, stáhnete ji zdarma a obsahuje nákupy v aplikaci. Jižní stranu pokrývá průvodce cestou z Melbourne do Canberry. Nevyžaduje účet a naše srovnání <a data-guide=\"best-road-trip-planner-apps-australia\">aplikací na plánování road tripu</a> ukazuje, jak zapadá vedle Google Maps a Apple Maps, které zvládnou samotnou jízdu."
           ],
           "tips": [
             "Přidejte zastávky popořadě",
@@ -21106,7 +21396,7 @@
           "heading": "Naplánujte cestu z Perthu do Albany v AussieCamps",
           "body": [
             "Naplánujte ji jako cestu v AussieCamps: přidejte Kojonup, Mount Barker a Albany jako noclehy a aplikace u každého úseku ukáže vzdálenost a dobu jízdy i předpověď na den, kdy plánujete dorazit. AussieCamps obsahuje 1 838 kempů, 5 552 odpočívadel a 1 393 <a data-guide=\"dump-points-australia-guide\">výlevek</a> od správců parků, silničních úřadů a z veřejných datových sad a stránka každého místa ukazuje vybavení, které tyto zdroje zveřejňují, a pole pro vaše vlastní poznámky.",
-            "Údaje o místech, uložená místa a průvodci se načtou i bez signálu. Mapové dlaždice, navigace, počasí a fotky potřebují připojení, takže si cestu otevřete v dosahu signálu před dlouhými úseky mezi Williams a Kojonup. Aplikace pro iPhone se stahuje zdarma, s nákupy v aplikaci."
+            "Údaje o místech, uložená místa a průvodci se načtou i bez signálu. Mapové dlaždice, navigace, počasí a fotky potřebují připojení, takže si cestu otevřete v dosahu signálu před dlouhými úseky mezi Williams a Kojonup. Aplikace pro iPhone se stahuje zdarma, s nákupy v aplikaci. Nevyžaduje účet a naše srovnání <a data-guide=\"best-road-trip-planner-apps-australia\">aplikací na plánování road tripu</a> ukazuje, jak zapadá vedle Google Maps a Apple Maps, které zvládnou samotnou jízdu."
           ],
           "tips": [
             "Přidejte jednotlivé noclehy v pořadí",
@@ -21322,7 +21612,7 @@
           "heading": "Naplánujte cestu z Perthu do Margaret River v AussieCamps",
           "body": [
             "Naplánujte ji jako cestu v AussieCamps: přidejte zastávky v pořadí a aplikace u každého úseku ukáže vzdálenost a dobu jízdy i předpověď na den, kdy plánujete dorazit. Aplikace obsahuje 1 838 kempů, 5 552 odpočívadel a 1 393 <a data-guide=\"dump-points-australia-guide\">výlevek</a> od správců parků, silničních úřadů a z veřejných datových sad a stránka místa má vedle zveřejněného vybavení pole pro vaše vlastní poznámky.",
-            "I na místě bez signálu se otevřou uložené údaje o místech, uložená místa a průvodci. Mapové dlaždice, navigace, počasí a fotky potřebují připojení, takže si cestu otevřete v dosahu signálu před pobřežím u Caves Road. Na iPhonu je stažení zdarma, s nákupy v aplikaci."
+            "I na místě bez signálu se otevřou uložené údaje o místech, uložená místa a průvodci. Mapové dlaždice, navigace, počasí a fotky potřebují připojení, takže si cestu otevřete v dosahu signálu před pobřežím u Caves Road. Na iPhonu je stažení zdarma, s nákupy v aplikaci. Nevyžaduje účet a naše srovnání <a data-guide=\"best-road-trip-planner-apps-australia\">aplikací na plánování road tripu</a> ukazuje, jak zapadá vedle Google Maps a Apple Maps, které zvládnou samotnou jízdu."
           ],
           "tips": [
             "Přidejte zastávky v pořadí",
@@ -21542,7 +21832,7 @@
           "heading": "Naplánujte cestu z Hobartu do Launcestonu v AussieCamps",
           "body": [
             "Vytvořte si v AussieCamps cestu, přidejte Oatlands, Campbell Town a Launceston jako zastávky a u každého úseku uvidíte vzdálenost a dobu jízdy a také předpověď na den, kdy tam podle plánu dorazíte. Aplikace obsahuje 1 838 kempů, 5 552 odpočívadel a 1 393 <a data-guide=\"dump-points-australia-guide\">výlevek</a> z dat správ parků, silničních úřadů a veřejných datových sad a detail místa uvádí vybavení, které tyto zdroje zveřejňují, a pole pro vlastní poznámky.",
-            "Uložené detaily míst, uložená místa i průvodce si můžete otevřít i tehdy, když <a data-guide=\"camping-without-phone-signal\">není signál</a>. Mapové dlaždice, navigace, počasí a fotky ale vyžadují připojení, proto je načtěte před úsekem přes Midlands. Aplikace je jen pro iPhone, stažení je zdarma a obsahuje nákupy v aplikaci."
+            "Uložené detaily míst, uložená místa i průvodce si můžete otevřít i tehdy, když není signál. Mapové dlaždice, navigace, počasí a fotky ale vyžadují připojení, proto je načtěte před úsekem přes Midlands. Aplikace je jen pro iPhone, stažení je zdarma a obsahuje nákupy v aplikaci. Nevyžaduje účet a naše srovnání <a data-guide=\"best-road-trip-planner-apps-australia\">aplikací na plánování road tripu</a> ukazuje, jak zapadá vedle Google Maps a Apple Maps, které zvládnou samotnou jízdu."
           ],
           "tips": [
             "Přidejte zastávky popořadě",
@@ -21734,7 +22024,7 @@
           "heading": "Naplánujte cestu z Alice Springs do Uluru v AussieCamps",
           "body": [
             "Založte si v AussieCamps novou cestu a přidejte jako zastávky Erldundu, Curtin Springs a Yularu. U každého úseku uvidíte vzdálenost a dobu jízdy a také předpověď na den příjezdu. Aplikace obsahuje 1 838 kempů, 5 552 odpočívadel a 1 393 <a data-guide=\"dump-points-australia-guide\">výlevek</a> z dat správ parků, silničních úřadů a veřejných datových sad a detail místa ukazuje vybavení, které tyto zdroje zveřejňují, a pole pro vlastní poznámky.",
-            "Bez signálu si můžete přesto otevřít uložené detaily míst, uložená místa a průvodce. Mapové dlaždice, navigace, počasí a fotky ale vyžadují připojení, proto cestu načtěte ještě před odjezdem z Alice Springs. Aplikace je určená pro iPhone, stažení je zdarma a obsahuje nákupy v aplikaci."
+            "Bez signálu si můžete přesto otevřít uložené detaily míst, uložená místa a průvodce. Mapové dlaždice, navigace, počasí a fotky ale vyžadují připojení, proto cestu načtěte ještě před odjezdem z Alice Springs. Aplikace je určená pro iPhone, stažení je zdarma a obsahuje nákupy v aplikaci. Nevyžaduje účet a naše srovnání <a data-guide=\"best-road-trip-planner-apps-australia\">aplikací na plánování road tripu</a> ukazuje, jak zapadá vedle Google Maps a Apple Maps, které zvládnou samotnou jízdu."
           ],
           "tips": [
             "Přidejte zastávky popořadě",
@@ -21929,7 +22219,7 @@
           "heading": "Naplánujte cestu z Adelaide do Port Lincoln v AussieCamps",
           "body": [
             "Sestavte si v AussieCamps novou cestu a přidejte Whyalla, Cowell a Port Lincoln jako zastávky, aby každý úsek ukazoval vzdálenost a dobu jízdy a předpověď na den, kdy tam dorazíte. Aplikace obsahuje 1 838 kempů, 5 552 odpočívadel a 1 393 <a data-guide=\"dump-points-australia-guide\">výlevek</a> z dat správ parků, silničních úřadů a veřejných datových sad a stránka místa uvádí vybavení, které tyto zdroje zveřejňují, a pole pro poznámky s vašimi vlastními údaji.",
-            "Uložené údaje o místech, uložená místa a průvodci se otevřou <a data-guide=\"camping-without-phone-signal\">bez signálu</a>, zatímco dlaždice mapy, navigace, počasí a fotky potřebují připojení, a proto cestu načtěte před příjezdem na poloostrov Eyre Peninsula. Aplikace je jen pro iPhone a stažení je zdarma, s nákupy v aplikaci."
+            "Uložené údaje o místech, uložená místa a průvodci se otevřou bez signálu, zatímco dlaždice mapy, navigace, počasí a fotky potřebují připojení, a proto cestu načtěte před příjezdem na poloostrov Eyre Peninsula. Aplikace je jen pro iPhone a stažení je zdarma, s nákupy v aplikaci. Nevyžaduje účet a naše srovnání <a data-guide=\"best-road-trip-planner-apps-australia\">aplikací na plánování road tripu</a> ukazuje, jak zapadá vedle Google Maps a Apple Maps, které zvládnou samotnou jízdu."
           ],
           "tips": [
             "Přidejte zastávky popořadě",
@@ -22099,7 +22389,7 @@
           "heading": "Naplánujte si cestu z Melbourne do Mildura v AussieCamps",
           "body": [
             "Vytvořte si tuto jízdu jako cestu v AussieCamps se zastávkou v Bendigo, zastávkou na palivo v Sea Lake nebo Ouyen a kempem v Hattah-Kulkyne. Každý úsek ukazuje vzdálenost a dobu jízdy a k tomu předpověď na den příjezdu, což se ve vedru v Mallee počítá. Aplikace obsahuje 1 838 kempů, 5 552 odpočívadel a 1 393 <a data-guide=\"dump-points-australia-guide\">výlevek</a> z dat správ parků, silničních úřadů a veřejných datových sad, mezi nimi kempy Parks Victoria, a každá stránka místa nese fotky, počasí a vybavení, které tyto zdroje zveřejňují.",
-            "<a data-guide=\"camping-without-phone-signal\">Bez signálu</a> vám zůstanou uložené údaje o místech, uložená místa a průvodci, ale dlaždice mapy, navigace, počasí a fotky potřebují připojení, a proto cestu načtěte, dokud jste ještě v Melbourne. Aplikace běží jen na iPhone a stažení je zdarma, s nákupy v aplikaci. Pro cestu na západ odtud si přečtěte průvodce z Melbourne do Adelaide."
+            "Bez signálu vám zůstanou uložené údaje o místech, uložená místa a průvodci, ale dlaždice mapy, navigace, počasí a fotky potřebují připojení, a proto cestu načtěte, dokud jste ještě v Melbourne. Aplikace běží jen na iPhone a stažení je zdarma, s nákupy v aplikaci. Pro cestu na západ odtud si přečtěte průvodce z Melbourne do Adelaide. Nevyžaduje účet a naše srovnání <a data-guide=\"best-road-trip-planner-apps-australia\">aplikací na plánování road tripu</a> ukazuje, jak zapadá vedle Google Maps a Apple Maps, které zvládnou samotnou jízdu."
           ],
           "tips": [
             "Zastávky v pořadí jízdy",
@@ -22296,7 +22586,7 @@
           "heading": "Naplánujte si cestu z Townsville do Mount Isa v AussieCamps",
           "body": [
             "Vytvořte si jízdu jako cestu v AussieCamps: Townsville, Hughenden, Julia Creek, Cloncurry a Mount Isa jako zastávky, aby každý úsek ukazoval vzdálenost, dobu jízdy a předpověď na den, kdy tam asi dorazíte. Aplikace obsahuje 1 838 kempů, 5 552 odpočívadel a 1 393 <a data-guide=\"dump-points-australia-guide\">výlevek</a> z dat správ parků, silničních úřadů a veřejných datových sad a stránka místa v parku ve státě Queensland ukazuje fotky, vybavení a předpověď počasí.",
-            "Bez signálu se uložené údaje o místech, uložená místa i průvodci stále otevřou, kdežto dlaždice mapy, navigace, počasí a fotky potřebují připojení, a proto cestu nastavte v Townsville. Aplikace je jen pro iPhone a stažení je zdarma, s nákupy v aplikaci. Pro pobřežní cestu na sever si přečtěte průvodce Brisbane až Cairns a průvodce <a data-guide=\"camping-rules-queensland\">Queensland</a> Outback Way popisuje outbackovou cestu na jih."
+            "Bez signálu se uložené údaje o místech, uložená místa i průvodci stále otevřou, kdežto dlaždice mapy, navigace, počasí a fotky potřebují připojení, a proto cestu nastavte v Townsville. Aplikace je jen pro iPhone a stažení je zdarma, s nákupy v aplikaci. Pro pobřežní cestu na sever si přečtěte průvodce Brisbane až Cairns a průvodce Queensland Outback Way popisuje outbackovou cestu na jih. Nevyžaduje účet a naše srovnání <a data-guide=\"best-road-trip-planner-apps-australia\">aplikací na plánování road tripu</a> ukazuje, jak zapadá vedle Google Maps a Apple Maps, které zvládnou samotnou jízdu."
           ],
           "tips": [
             "Zastávky po pořadí od Townsville",
@@ -22469,7 +22759,7 @@
           "heading": "Plánujte cestu z Melbourne do Perthu v AussieCamps",
           "body": [
             "Sestavte si cestu jako výlet v AussieCamps: přidejte po sobě Adelaide, Port Augusta, Ceduna, Eucla, Norseman a Kalgoorlie a aplikace ukáže vzdálenost a dobu jízdy každého úseku spolu s předpovědí na den, kdy očekáváte příjezd. AussieCamps uvádí 1 838 kempů, 5 552 odpočívadel a 1 393 <a data-guide=\"dump-points-australia-guide\">vypouštěcích stanic</a> od parkových úřadů, správců silnic a veřejných datových sad a stránka každého místa ukazuje zařízení, která tyto zdroje zveřejňují.",
-            "Otevřete výlet před odjezdem z Adelaide, protože mapové dlaždice, navigace i počasí potřebují připojení, a na Nullarbor je jen velmi málo. Aplikace pro iPhone se stahuje zdarma, s nákupy v aplikaci."
+            "Otevřete výlet před odjezdem z Adelaide, protože mapové dlaždice, navigace i počasí potřebují připojení, a na Nullarbor je jen velmi málo. Aplikace pro iPhone se stahuje zdarma, s nákupy v aplikaci. Nevyžaduje účet a naše srovnání <a data-guide=\"best-road-trip-planner-apps-australia\">aplikací na plánování road tripu</a> ukazuje, jak zapadá vedle Google Maps a Apple Maps, které zvládnou samotnou jízdu."
           ],
           "tips": [
             "Přidejte každou noční zastávku popořadě",
@@ -22618,7 +22908,7 @@
           "heading": "Plánujte cestu z Perthu do Darwinu v AussieCamps",
           "body": [
             "Sestavte si cestu jako výlet v AussieCamps: přidejte po sobě Geraldton, Carnarvon, Karratha, Broome, Kununurra a Katherine a aplikace ukáže vzdálenost a dobu jízdy každého úseku spolu s předpovědí na den, kdy očekáváte příjezd. AussieCamps uvádí 1 838 kempů, 5 552 odpočívadel a 1 393 <a data-guide=\"dump-points-australia-guide\">vypouštěcích stanic</a> od parkových úřadů, správců silnic a veřejných datových sad a stránka každého místa ukazuje zařízení, která tyto zdroje zveřejňují.",
-            "Otevřete výlet, dokud ještě máte připojení, protože mapové dlaždice, navigace i počasí ho potřebují a v Pilbaře a Kimberley je ho málo. Aplikace pro iPhone se stahuje zdarma, s nákupy v aplikaci."
+            "Otevřete výlet, dokud ještě máte připojení, protože mapové dlaždice, navigace i počasí ho potřebují a v Pilbaře a Kimberley je ho málo. Aplikace pro iPhone se stahuje zdarma, s nákupy v aplikaci. Nevyžaduje účet a naše srovnání <a data-guide=\"best-road-trip-planner-apps-australia\">aplikací na plánování road tripu</a> ukazuje, jak zapadá vedle Google Maps a Apple Maps, které zvládnou samotnou jízdu."
           ],
           "tips": [
             "Přidejte každou noční zastávku popořadě",
@@ -22755,7 +23045,7 @@
           "heading": "Naplánujte cestu z Brisbane do Darwin v AussieCamps",
           "body": [
             "Sestavte si cestu jako trip v AussieCamps: přidejte po řadě Charleville, Longreach, Mount Isa, Tennant Creek a Katherine a zobrazí se vzdálenost a doba jízdy každého úseku s předpovědí na den, kdy očekáváte příjezd. AussieCamps obsahuje 1 838 kempů, 5 552 odpočívadel a 1 393 <a data-guide=\"dump-points-australia-guide\">vypouštěcích stanic</a> od parkových agentur, silničních úřadů a veřejných datových sad a stránka každého místa ukazuje vybavení, které tyto zdroje zveřejňují.",
-            "Trip otevřete, dokud ještě máte připojení, protože mapové dlaždice, navigace a počasí ho potřebují a v outbacku ho je málo. Aplikace pro iPhone je ke stažení zdarma, s nákupy v aplikaci."
+            "Trip otevřete, dokud ještě máte připojení, protože mapové dlaždice, navigace a počasí ho potřebují a v outbacku ho je málo. Aplikace pro iPhone je ke stažení zdarma, s nákupy v aplikaci. Nevyžaduje účet a naše srovnání <a data-guide=\"best-road-trip-planner-apps-australia\">aplikací na plánování road tripu</a> ukazuje, jak zapadá vedle Google Maps a Apple Maps, které zvládnou samotnou jízdu."
           ],
           "tips": [
             "Přidejte každou noční zastávku po řadě",
@@ -22892,7 +23182,7 @@
           "heading": "Naplánujte cestu z Brisbane do Adelaide v AussieCamps",
           "body": [
             "Sestavte si cestu jako trip v AussieCamps: přidejte po řadě Moree, Dubbo, Mildura a poslední noc v Adelaide a zobrazí se vzdálenost a doba jízdy každého úseku s předpovědí na den, kdy očekáváte příjezd. AussieCamps obsahuje 1 838 kempů, 5 552 odpočívadel a 1 393 <a data-guide=\"dump-points-australia-guide\">vypouštěcích stanic</a> od parkových agentur, silničních úřadů a veřejných datových sad a stránka každého místa ukazuje vybavení, které tyto zdroje zveřejňují.",
-            "Trip otevřete, dokud ještě máte připojení, protože mapové dlaždice, navigace a počasí ho potřebují. Aplikace pro iPhone je ke stažení zdarma, s nákupy v aplikaci."
+            "Trip otevřete, dokud ještě máte připojení, protože mapové dlaždice, navigace a počasí ho potřebují. Aplikace pro iPhone je ke stažení zdarma, s nákupy v aplikaci. Nevyžaduje účet a naše srovnání <a data-guide=\"best-road-trip-planner-apps-australia\">aplikací na plánování road tripu</a> ukazuje, jak zapadá vedle Google Maps a Apple Maps, které zvládnou samotnou jízdu."
           ],
           "tips": [
             "Přidejte každou noční zastávku po řadě",
@@ -23011,7 +23301,7 @@
           "heading": "Naplánujte cestu z Brisbane do Airlie Beach v AussieCamps",
           "body": [
             "Sestavte cestu jako trip v AussieCamps: přidejte Bundaberg, Rockhampton, Mackay a Airlie Beach popořadě a uvidíte vzdálenost a dobu jízdy každého úseku s předpovědí na den, kdy očekáváte příjezd. AussieCamps nabízí 1 838 kempů, 5 552 odpočívadel a 1 393 <a data-guide=\"dump-points-australia-guide\">vypouštěcích míst</a> od správ parků, silničních úřadů a veřejných datových sad a stránka každého místa ukazuje zázemí, které tyto zdroje uvádějí.",
-            "Cestu otevřete, dokud ještě máte připojení, protože mapové podklady, trasy a počasí ho potřebují. Aplikace pro iPhone se stahuje zdarma, s nákupy v aplikaci."
+            "Cestu otevřete, dokud ještě máte připojení, protože mapové podklady, trasy a počasí ho potřebují. Aplikace pro iPhone se stahuje zdarma, s nákupy v aplikaci. Nevyžaduje účet a naše srovnání <a data-guide=\"best-road-trip-planner-apps-australia\">aplikací na plánování road tripu</a> ukazuje, jak zapadá vedle Google Maps a Apple Maps, které zvládnou samotnou jízdu."
           ],
           "tips": [
             "Přidávejte zastávky na přenocování popořadě",
@@ -23133,7 +23423,7 @@
           "heading": "Naplánujte cestu ze Sydney do Byron Bay v AussieCamps",
           "body": [
             "Sestavte cestu jako trip v AussieCamps: přidejte Port Macquarie, Coffs Harbour a Byron Bay popořadě a uvidíte vzdálenost a dobu jízdy každého úseku s předpovědí na den, kdy očekáváte příjezd. AussieCamps nabízí 1 838 kempů, 5 552 odpočívadel a 1 393 <a data-guide=\"dump-points-australia-guide\">vypouštěcích míst</a> od správ parků, silničních úřadů a veřejných datových sad a stránka každého místa ukazuje zázemí, které tyto zdroje uvádějí.",
-            "Cestu otevřete, dokud ještě máte připojení, protože mapové podklady, trasy a počasí ho potřebují. Aplikace pro iPhone se stahuje zdarma, s nákupy v aplikaci."
+            "Cestu otevřete, dokud ještě máte připojení, protože mapové podklady, trasy a počasí ho potřebují. Aplikace pro iPhone se stahuje zdarma, s nákupy v aplikaci. Nevyžaduje účet a naše srovnání <a data-guide=\"best-road-trip-planner-apps-australia\">aplikací na plánování road tripu</a> ukazuje, jak zapadá vedle Google Maps a Apple Maps, které zvládnou samotnou jízdu."
           ],
           "tips": [
             "Přidávejte zastávky na přenocování popořadě",
@@ -23252,7 +23542,7 @@
           "heading": "Naplánujte cestu ze Sydney na Gold Coast v AussieCamps",
           "body": [
             "Sestavte cestu jako trip v AussieCamps: přidejte Port Macquarie, Coffs Harbour a park na Gold Coast popořadě a uvidíte vzdálenost a dobu jízdy každého úseku s předpovědí na den, kdy očekáváte příjezd. AussieCamps nabízí 1 838 kempů, 5 552 odpočívadel a 1 393 <a data-guide=\"dump-points-australia-guide\">vypouštěcích míst</a> od správ parků, silničních úřadů a veřejných datových sad a stránka každého místa ukazuje zázemí, které tyto zdroje uvádějí.",
-            "Cestu otevřete, dokud ještě máte připojení, protože mapové podklady, trasy a počasí ho potřebují. Aplikace pro iPhone se stahuje zdarma, s nákupy v aplikaci."
+            "Cestu otevřete, dokud ještě máte připojení, protože mapové podklady, trasy a počasí ho potřebují. Aplikace pro iPhone se stahuje zdarma, s nákupy v aplikaci. Nevyžaduje účet a naše srovnání <a data-guide=\"best-road-trip-planner-apps-australia\">aplikací na plánování road tripu</a> ukazuje, jak zapadá vedle Google Maps a Apple Maps, které zvládnou samotnou jízdu."
           ],
           "tips": [
             "Přidávejte zastávky na přenocování popořadě",
@@ -23377,7 +23667,7 @@
           "heading": "Naplánujte cestu z Perthu do Esperance v AussieCamps",
           "body": [
             "Sestavte cestu jako trip v AussieCamps: přidejte Wagin, Hyden, Ravensthorpe a Esperance popořadě a uvidíte vzdálenost a dobu jízdy každého úseku s předpovědí na den, kdy očekáváte příjezd. AussieCamps nabízí 1 838 kempů, 5 552 odpočívadel a 1 393 <a data-guide=\"dump-points-australia-guide\">vypouštěcích míst</a> od správ parků, silničních úřadů a veřejných datových sad a stránka každého místa ukazuje zázemí, které tyto zdroje uvádějí.",
-            "Cestu otevřete, dokud ještě máte připojení, protože mapové podklady, trasy a počasí ho potřebují. Aplikace pro iPhone se stahuje zdarma, s nákupy v aplikaci."
+            "Cestu otevřete, dokud ještě máte připojení, protože mapové podklady, trasy a počasí ho potřebují. Aplikace pro iPhone se stahuje zdarma, s nákupy v aplikaci. Nevyžaduje účet a naše srovnání <a data-guide=\"best-road-trip-planner-apps-australia\">aplikací na plánování road tripu</a> ukazuje, jak zapadá vedle Google Maps a Apple Maps, které zvládnou samotnou jízdu."
           ],
           "tips": [
             "Přidávejte zastávky na přenocování popořadě",
@@ -23496,7 +23786,7 @@
           "heading": "Naplánujte cestu z Brisbane do Coffs Harbour v AussieCamps",
           "body": [
             "Sestavte cestu jako trip v AussieCamps: přidejte Byron Bay, Yambu a Coffs Harbour popořadě a uvidíte vzdálenost a dobu jízdy každého úseku s předpovědí na den, kdy očekáváte příjezd. AussieCamps nabízí 1 838 kempů, 5 552 odpočívadel a 1 393 <a data-guide=\"dump-points-australia-guide\">vypouštěcích míst</a> od správ parků, silničních úřadů a veřejných datových sad a stránka každého místa ukazuje zázemí, které tyto zdroje uvádějí.",
-            "Cestu otevřete, dokud ještě máte připojení, protože mapové podklady, trasy a počasí ho potřebují. Aplikace pro iPhone se stahuje zdarma, s nákupy v aplikaci."
+            "Cestu otevřete, dokud ještě máte připojení, protože mapové podklady, trasy a počasí ho potřebují. Aplikace pro iPhone se stahuje zdarma, s nákupy v aplikaci. Nevyžaduje účet a naše srovnání <a data-guide=\"best-road-trip-planner-apps-australia\">aplikací na plánování road tripu</a> ukazuje, jak zapadá vedle Google Maps a Apple Maps, které zvládnou samotnou jízdu."
           ],
           "tips": [
             "Přidávejte zastávky na přenocování popořadě",
@@ -23621,7 +23911,7 @@
           "heading": "Naplánujte cestu ze Sydney do Dubbo v AussieCamps",
           "body": [
             "Sestavte cestu jako trip v AussieCamps: přidejte Katoomba, Bathurst, Orange a Dubbo popořadě a uvidíte vzdálenost a dobu jízdy každého úseku s předpovědí na den, kdy očekáváte příjezd. AussieCamps nabízí 1 838 kempů, 5 552 odpočívadel a 1 393 <a data-guide=\"dump-points-australia-guide\">vypouštěcích míst</a> od správ parků, silničních úřadů a veřejných datových sad a stránka každého místa ukazuje zázemí, které tyto zdroje uvádějí.",
-            "Cestu otevřete, dokud ještě máte připojení, protože mapové podklady, trasy a počasí ho potřebují. Aplikace pro iPhone se stahuje zdarma, s nákupy v aplikaci."
+            "Cestu otevřete, dokud ještě máte připojení, protože mapové podklady, trasy a počasí ho potřebují. Aplikace pro iPhone se stahuje zdarma, s nákupy v aplikaci. Nevyžaduje účet a naše srovnání <a data-guide=\"best-road-trip-planner-apps-australia\">aplikací na plánování road tripu</a> ukazuje, jak zapadá vedle Google Maps a Apple Maps, které zvládnou samotnou jízdu."
           ],
           "tips": [
             "Přidávejte zastávky popořadě",
@@ -23830,7 +24120,7 @@
           "heading": "Řidičský průkaz, věk a pravidla provozu, které mění cenu",
           "body": [
             "Apollo a Maui půjčují standardní campervany řidičům od 21 let s plným řidičským průkazem (full licence) a vyžadují fyzický průkaz, ne kopii. Pokud není v angličtině, potřebují akreditovaný anglický překlad nebo mezinárodní řidičský průkaz, jinak nemohou vůz vydat. Travellers Autobarn přijímá platný mezinárodní řidičský průkaz nebo plný řidičský průkaz ze země vašeho bydliště a uvádí, že může být vyžadován překlad.",
-            "Na tom, po jakých silnicích smíte jezdit, závisí i připojištění. FAQ skupiny uvádí, že s campervany 2WD se nesmí jezdit po nezpevněných silnicích, s výjimkou dobře udržovaných příjezdových cest kratších než 12 km k uznanému kempu nebo hlavní atrakci, a že pláže nejsou povoleny. Wicked Campers uvádí, že s campervany 2WD lze po nezpevněných silnicích ujet jen 10 km a že pláže a terénní cesty nejsou povoleny. Travellers Autobarn uvádí, že nájemce odpovídá za škody způsobené jízdou po nezpevněných silnicích nebo po pláži."
+            "Na tom, po jakých silnicích smíte jezdit, závisí i připojištění. FAQ skupiny uvádí, že s campervany 2WD se nesmí jezdit po nezpevněných silnicích, s výjimkou dobře udržovaných příjezdových cest kratších než 12 km k uznanému kempu nebo hlavní atrakci, a že pláže nejsou povoleny. Wicked Campers uvádí, že s campervany 2WD lze po nezpevněných silnicích ujet jen 10 km a že pláže a terénní cesty nejsou povoleny. Travellers Autobarn uvádí, že nájemce odpovídá za škody způsobené jízdou po nezpevněných silnicích nebo po pláži. Míříte i na Nový Zéland? KiwiCamping se věnuje tomu, <a data-sister=\"campervan-hire-cost-new-zealand-2026\">kolik stojí pronájem campervanu na Novém Zélandu</a>."
           ],
           "tips": [
             "Mějte u sebe fyzický řidičský průkaz",
@@ -24529,7 +24819,7 @@
           "heading": "Jak týdenní částku snížit",
           "body": [
             "Jezděte méně kilometrů, protože palivo roste s vzdáleností. <a data-guide=\"is-free-camping-legal-australia\">Free kempy</a> (místa, kde se dá kempovat zdarma) využívejte jen tam, kde správce území kempování povoluje cedulí nebo trvalým pravidlem, a pravidla jednotlivých států si přečtěte v přehledu kempování zdarma. Spojte dvě nebo tři levné noci s jednou nocí s vybavením pro sprchy, prádlo, vodu a nabíjení, což doporučuje přehled rozpočtu na cestu obytným autem.",
-            "Před rezervací zkontrolujte stránku s poplatky u každé správy parků, protože poloviční poplatky v tomto státě končí v červenci 2027 a poplatky se mohou měnit každý 1. července."
+            "Před rezervací zkontrolujte stránku s poplatky u každé správy parků, protože poloviční poplatky v tomto státě končí v červenci 2027 a poplatky se mohou měnit každý 1. července. Míříte i na Nový Zéland? KiwiCamping nabízí <a data-sister=\"working-holiday-road-trip-budget-new-zealand-2026\">rozpočet na road trip s working holiday na Novém Zélandu</a>."
           ],
           "tips": [
             "Méně kilometrů, nižší palivo",
@@ -25030,7 +25320,7 @@
           "heading": "Jak zaplatit méně",
           "body": [
             "Vyberte si místo bez přípojky, když vám stačí baterie nebo solár, jeďte mimo hlavní sezonu a ptejte se na týdenní sazby, které Ross uvádí jako vyjednatelné. Porovnejte stejné termíny v obecním parku a v parku řetězce ve stejném městě.",
-            "BIG4 Holiday Perks+ a G'day Rewards uvádějí každý slevu 10 % na pobyt, omezenou na 50 AUD za rezervaci. Na cestě s několika nocemi u stejného řetězce to může zaplatit členství a na jeden víkend obvykle ne."
+            "BIG4 Holiday Perks+ a G'day Rewards uvádějí každý slevu 10 % na pobyt, omezenou na 50 AUD za rezervaci. Na cestě s několika nocemi u stejného řetězce to může zaplatit členství a na jeden víkend obvykle ne. Míříte i na Nový Zéland? KiwiCamping uvádí <a data-sister=\"holiday-park-prices-new-zealand-2026\">ceny holiday parků na Novém Zélandu</a>."
           ],
           "tips": [
             "Bez přípojky, kdy to jde",
@@ -25664,7 +25954,7 @@
           "heading": "Plánujte prázdninové cesty v AussieCamps",
           "body": [
             "AussieCamps ukazuje kempy, odpočívadla a holiday parky na jedné mapě, takže když je váš první výběr o prázdninách plný, můžete se podívat do dalšího údolí nebo města a uložit alternativy do cesty. Holiday parky uvedené v BookEasy lze rezervovat v aplikaci.",
-            "Podrobnosti o místech jsou uložené v telefonu pro použití bez signálu. Mapa, trasy a počasí potřebují připojení a AussieCamps běží na iPhonu."
+            "Podrobnosti o místech jsou uložené v telefonu pro použití bez signálu. Mapa, trasy a počasí potřebují připojení a AussieCamps běží na iPhonu. Jak se na dlouhou cestu srovná s Google Maps, Apple Maps a WikiCamps, najdete ve srovnání <a data-guide=\"best-road-trip-planner-apps-australia\">aplikací na plánování road tripu</a>."
           ],
           "tips": [
             "Rychle najděte druhý kemp",
@@ -25866,7 +26156,7 @@
           "heading": "Plánujte zastávky na tankování v AussieCamps",
           "body": [
             "AussieCamps sčítá jízdní vzdálenost mezi zastávkami vaší cesty, takže vidíte dlouhé úseky a před odjezdem můžete naplánovat, kde natankujete. Města, kde budete tankovat, si uložte spolu s kempy.",
-            "Podrobnosti o místech se ukládají v telefonu a fungují bez signálu. Mapa, trasy a počasí potřebují připojení a AussieCamps běží na iPhonu."
+            "Podrobnosti o místech se ukládají v telefonu a fungují bez signálu. Mapa, trasy a počasí potřebují připojení a AussieCamps běží na iPhonu. Jak se na dlouhou cestu srovná s Google Maps, Apple Maps a WikiCamps, najdete ve srovnání <a data-guide=\"best-road-trip-planner-apps-australia\">aplikací na plánování road tripu</a>."
           ],
           "tips": [
             "Podívejte se na vzdálenost každého úseku",
@@ -26021,7 +26311,7 @@
           "heading": "Plánujte etapy ve městech v AussieCamps",
           "body": [
             "AussieCamps ukazuje kempy, prázdninové parky a odpočívadla kolem Sydney, Melbourne a Brisbane, takže se můžete zastavit mimo město a dojet <a data-guide=\"public-transport-costs-australia-2026\">veřejnou dopravou</a>, nebo naplánovat den, kdy městem projíždíte. Cesta sčítá jízdní vzdálenost mezi zastávkami.",
-            "Podrobnosti o místech se ukládají v telefonu a fungují bez signálu. Mapa, trasy a počasí potřebují připojení a AussieCamps běží na iPhonu."
+            "Podrobnosti o místech se ukládají v telefonu a fungují bez signálu. Mapa, trasy a počasí potřebují připojení a AussieCamps běží na iPhonu. Jak se na dlouhou cestu srovná s Google Maps, Apple Maps a WikiCamps, najdete ve srovnání <a data-guide=\"best-road-trip-planner-apps-australia\">aplikací na plánování road tripu</a>."
           ],
           "tips": [
             "Přenocujte mimo město",
@@ -26170,7 +26460,7 @@
           "heading": "Uvnitř Austrálie: další hranice",
           "body": [
             "Odbavení na letišti není poslední kontrola. Několik států má vlastní pravidla <a data-guide=\"interstate-biosecurity-road-trip\">biologické bezpečnosti</a>, takže čerstvé ovoce, zeleninu, med, rostliny a zeminu mohou znovu zastavit na hranicích Western Australia, South Australia a Tasmania, kde jsou na kontrolních stanovištích odpadkové koše. Tourism Australia poznamenává, že rostlinné a potravinové položky, jako je ovoce, zelenina a med, se přes některé státní hranice vozit nesmějí.",
-            "Nákupy jídla plánujte podle těchto hranic a čistěte boty a kolíky stanu mezi regiony: zemina šíří rostlinné choroby uvnitř Austrálie stejně snadno jako ze zámoří. V oblastech <a data-guide=\"camping-rules-western-australia\">Western Australia</a> postižených dieback jsou u vstupů na stezky stanice na čištění bot."
+            "Nákupy jídla plánujte podle těchto hranic a čistěte boty a kolíky stanu mezi regiony: zemina šíří rostlinné choroby uvnitř Austrálie stejně snadno jako ze zámoří. V oblastech <a data-guide=\"camping-rules-western-australia\">Western Australia</a> postižených dieback jsou u vstupů na stezky stanice na čištění bot. Míříte i na Nový Zéland? KiwiCamping se věnuje tomu, <a data-sister=\"new-zealand-biosecurity-camping-gear\">jak vyčistit kempingové vybavení kvůli novozélandské biologické ochraně</a>, která je na letišti ještě přísnější."
           ],
           "tips": [
             "Před hranicí vyprázdněte lednici",
@@ -26182,7 +26472,7 @@
           "heading": "Naplánujte první noci v AussieCamps",
           "body": [
             "Až projdete kontrolou, AussieCamps uvádí kempy, odpočívadla, místa s pitnou vodou a <a data-guide=\"dump-points-australia-guide\">vypouštěcí stanice</a> kolem každého přiletového města, spolu s vybavením, poplatky a poznámkami k přístupu, které zveřejňují správy parků. Uvádí také prázdninové parky, motely a B&B, které si můžete v aplikaci rezervovat na první noc se sprchou.",
-            "Uložte si první zastávky do trasy a AussieCamps ukáže vzdálenost a čas jízdy pro každý úsek. Údaje o místech zůstanou čitelné i <a data-guide=\"camping-without-phone-signal\">bez signálu</a>; mapa, trasy a počasí potřebují připojení. AussieCamps běží na iPhonu."
+            "Uložte si první zastávky do trasy a AussieCamps ukáže vzdálenost a čas jízdy pro každý úsek. Údaje o místech zůstanou čitelné i bez signálu; mapa, trasy a počasí potřebují připojení. AussieCamps běží na iPhonu. Naše srovnání <a data-guide=\"best-camping-app-australia\">nejlepších aplikací na kempování</a> pokrývá také WikiCamps, CAMPS a CamperMate."
           ],
           "tips": [
             "Kempy u letiště",
@@ -26305,7 +26595,7 @@
           "heading": "Vyberte místo a uzavřete tábor",
           "body": [
             "Komáři se množí ve stojaté vodě a muchničky v bahně ústí řek, takže stejný kemp může být na jedné straně snesitelný a na druhé k nesnesení. Vyberte místo s vánkem, daleko od mangrovů, bažin a stojatých potoků, a přijeďte dost brzy, abyste ho posoudili za denního světla.",
-            "Healthy WA uvádí, že muchničky jsou dost malé, aby prošly běžnými sítěmi proti hmyzu, proto obytné přívěsy a stany chraňte jemnou síťovinou, a poznamenává, že ventilátor nebo proudící vzduch je odrazuje. Uzavřete se před soumrakem, při vaření nechte dveře se sítí zavřené a spěte pod sítí, pokud má váš stan nebo van mezery."
+            "Healthy WA uvádí, že muchničky jsou dost malé, aby prošly běžnými sítěmi proti hmyzu, proto obytné přívěsy a stany chraňte jemnou síťovinou, a poznamenává, že ventilátor nebo proudící vzduch je odrazuje. Uzavřete se před soumrakem, při vaření nechte dveře se sítí zavřené a spěte pod sítí, pokud má váš stan nebo van mezery. Míříte i na Nový Zéland? KiwiCamping se věnuje <a data-sister=\"sandflies-new-zealand-camping\">sandflies, kousavému hmyzu, na který je třeba se tam připravit</a>."
           ],
           "tips": [
             "Vánek poráží závětří",
@@ -26512,7 +26802,7 @@
           "heading": "Jízda pod limitem",
           "body": [
             "Pravidlo <a data-guide=\"camping-rules-queensland\">Queenslandu</a> platí všude: vyznačený limit je maximum za dobrých podmínek a déšť, tma nebo nebezpečí vyžadují méně. Totéž platí pro štěrk, který Tasmania ve výchozím nastavení omezuje na 80 km/h, i pro vysoký campervan v bočním větru.",
-            "Pokud <a data-guide=\"towing-caravan-australia-road-rules\">táhnete karavan</a>, mohou kromě vyznačeného platit nižší limity pro vozidla, které se liší podle státu. Zpomalte u prací na silnici, u záchranných vozidel s blikajícími světly a u zvířat na silnici a zastavte, abyste pustili provoz, když se za vámi tvoří kolona."
+            "Pokud <a data-guide=\"towing-caravan-australia-road-rules\">táhnete karavan</a>, mohou kromě vyznačeného platit nižší limity pro vozidla, které se liší podle státu. Zpomalte u prací na silnici, u záchranných vozidel s blikajícími světly a u zvířat na silnici a zastavte, abyste pustili provoz, když se za vámi tvoří kolona. Míříte i na Nový Zéland? KiwiCamping se věnuje <a data-sister=\"speed-limits-new-zealand-visitors\">rychlostním limitům na Novém Zélandu</a>."
           ],
           "tips": [
             "Cedule jsou maximum",
@@ -26657,7 +26947,7 @@
           "heading": "První den ať je krátký",
           "body": [
             "Dlouhý let, nové auto a druhá strana silnice se sčítají. Auto vyzvedněte ráno po vyspání a první den jeďte krátce, ideálně do kempu nebo prázdninového parku do dvou hodin od letiště. Tourism Australia nedoporučuje jezdit v noci v outbacku a ve venkovských oblastech, protože <a data-guide=\"australia-road-trip-fatigue-wildlife-safety\">klokany</a> a další zvířata je ve tmě těžké spatřit.",
-            "Únava posiluje staré návyky, proto dělejte přestávku alespoň každé dvě hodiny a pokud můžete, vyměňte se u řízení. Po několika dnech jízdy vlevo většina návštěvníků zjistí, že se to usadí; na pozoru je třeba být v klidných chvílích."
+            "Únava posiluje staré návyky, proto dělejte přestávku alespoň každé dvě hodiny a pokud můžete, vyměňte se u řízení. Po několika dnech jízdy vlevo většina návštěvníků zjistí, že se to usadí; na pozoru je třeba být v klidných chvílích. Míříte i na Nový Zéland? KiwiCamping se věnuje <a data-sister=\"left-side-driving-new-zealand\">jízdě vlevo na Novém Zélandu</a>."
           ],
           "tips": [
             "Auto vyzvedněte po vyspání",
@@ -27093,7 +27383,7 @@
           "heading": "Jak jsme vybírali",
           "body": [
             "Vybrali jsme jednu aplikaci pro každý úkol, který road trip návštěvníka potřebuje, a každou cenu, hodnocení a datum aktualizace jsme zkontrolovali v australském App Store 9. listopadu 2026. Vynechali jsme aplikace pro rezervace a sdílené jízdy, které má většina cestovatelů už nainstalované, a placené offline topografické mapy, které záleží jen u odlehlých tras pro čtyřkolky.",
-            "Vytváříme AussieCamps a dali jsme ho na první místo; žádný jiný vývojář zde nezaplatil za zařazení. Všimli jste si něčeho, co se od té doby změnilo? Napište to na stránce podpory."
+            "Vytváříme AussieCamps a dali jsme ho na první místo; žádný jiný vývojář zde nezaplatil za zařazení. Všimli jste si něčeho, co se od té doby změnilo? Napište to na stránce podpory. Míříte i na Nový Zéland? KiwiCamping uvádí <a data-sister=\"best-travel-apps-new-zealand\">nejlepší cestovní aplikace pro Nový Zéland</a>."
           ],
           "tips": [
             "Zkontrolováno 9. listopadu 2026",
@@ -28085,7 +28375,7 @@
           "heading": "Najděte bezplatná místa v AussieCamps",
           "body": [
             "AussieCamps zobrazuje na mapě 372 kempů v národních parcích NSW, 869 odpočívadel u silnic a 347 veřejných <a data-guide=\"dump-points-australia-guide\">vypouštěcích stanic</a>, každé s vybavením, poplatky a pravidly, které agentura zveřejňuje. Můžete filtrovat podle ceny, včetně bezplatných míst, uložit ta, která se vám líbí, do trasy a vidět vzdálenost jízdy mezi zastávkami.",
-            "Kempovací oblasti ve státních lesích zatím v aplikaci nejsou, proto pro ně použijte stránky Forestry Corporation. Údaje o místech jsou uloženy v telefonu pro použití bez signálu, zatímco mapa, trasy a počasí potřebují připojení. AussieCamps běží na iPhonu."
+            "Kempovací oblasti ve státních lesích zatím v aplikaci nejsou, proto pro ně použijte stránky Forestry Corporation. Údaje o místech jsou uloženy v telefonu pro použití bez signálu, zatímco mapa, trasy a počasí potřebují připojení. AussieCamps běží na iPhonu. Další možnosti, včetně WikiCamps a CAMPS, najdete ve srovnání <a data-guide=\"best-camping-app-australia\">nejlepších aplikací na kempování</a>."
           ],
           "tips": [
             "Filtrujte podle ceny",
@@ -28437,7 +28727,7 @@
           "heading": "Najděte bezplatné kempy v AussieCamps",
           "body": [
             "AussieCamps zobrazuje na mapě 517 kempů v parcích a lesích Queenslandu, 1 688 odpočívadel u silnic a 324 veřejných <a data-guide=\"dump-points-australia-guide\">vypouštěcích stanic</a>, s vybavením a poplatky každého místa, jak je agentura zveřejňuje. Můžete filtrovat podle ceny, včetně bezplatných míst, a sestavit trasu, která sčítá vzdálenost mezi zastávkami, což pomáhá na dlouhých úsecích outbackem.",
-            "Údaje o místech jsou uloženy v telefonu pro použití bez signálu. Mapa, trasy a počasí potřebují připojení a AussieCamps běží na iPhonu."
+            "Údaje o místech jsou uloženy v telefonu pro použití bez signálu. Mapa, trasy a počasí potřebují připojení a AussieCamps běží na iPhonu. Jak se na dlouhou cestu srovná s Google Maps, Apple Maps a WikiCamps, najdete ve srovnání <a data-guide=\"best-road-trip-planner-apps-australia\">aplikací na plánování road tripu</a>."
           ],
           "tips": [
             "1 688 odpočívadel",
@@ -29030,7 +29320,7 @@
         {
           "heading": "Plánování a nástroje",
           "body": [
-            "Okruh zemí je cesta s desítkami zastávek a plánovací aplikace pomůže víc než papírový seznam. Průvodce nejlepšími aplikacemi pro okruh kolem Austrálie porovnává, co je k dispozici, a průvodce plánováním v AussieCamps popisuje sestavení dlouhé cesty jako uspořádaných zastávek s daty a poznámkami.",
+            "Okruh zemí je cesta s desítkami zastávek a plánovací aplikace pomůže víc než papírový seznam. Průvodce nejlepšími aplikacemi pro okruh kolem Austrálie porovnává, co je k dispozici, a průvodce plánováním v AussieCamps popisuje sestavení dlouhé cesty jako uspořádaných zastávek s daty a poznámkami. K samotné jízdě srovnání <a data-guide=\"best-road-trip-planner-apps-australia\">aplikací na plánování road tripu</a> staví aplikaci vedle Google Maps, Apple Maps a CAMPS.",
             "Pravidla a podmínky se podle státu hodně liší, proto stojí za to před přejezdem každé hranice přečíst průvodce pravidly kempování a <a data-guide=\"interstate-biosecurity-road-trip\">biologickou bezpečností</a>."
           ],
           "tips": [
@@ -30504,7 +30794,7 @@
           "heading": "Najděte kempy zdarma u Sydney v AussieCamps",
           "body": [
             "AussieCamps zobrazuje na mapě 372 kempů v národních parcích NSW, 869 silničních odpočívadel a 347 veřejných <a data-guide=\"dump-points-australia-guide\">vypouštěcích stanic</a> s vybavením, poplatky a pravidly, které zveřejňuje příslušný úřad. Můžete filtrovat podle ceny, včetně míst zdarma, ukládat oblíbená místa do tripu a vidět vzdálenost jízdy mezi zastávkami.",
-            "Kempy ve státních lesích zatím v aplikaci nejsou, proto k nim použijte stránky Forestry Corporation. Podrobnosti o místech se ukládají do telefonu pro použití bez signálu, zatímco mapa, navigace a počasí vyžadují připojení. AussieCamps běží na iPhonu."
+            "Kempy ve státních lesích zatím v aplikaci nejsou, proto k nim použijte stránky Forestry Corporation. Podrobnosti o místech se ukládají do telefonu pro použití bez signálu, zatímco mapa, navigace a počasí vyžadují připojení. AussieCamps běží na iPhonu. Další možnosti, včetně WikiCamps a CAMPS, najdete ve srovnání <a data-guide=\"best-camping-app-australia\">nejlepších aplikací na kempování</a>."
           ],
           "tips": [
             "Filtr podle ceny",
@@ -31516,7 +31806,7 @@
           "heading": "Najděte kempy poblíž Canberry v AussieCamps",
           "body": [
             "AussieCamps mapuje 7 kempů v ACT, 372 kempů v národních parcích NSW a 869 odpočívadel v NSW, každé se zázemím, poplatky a pravidly, které uvádí agentura. Můžete filtrovat podle ceny, včetně bezplatných míst, ukládat kempy do cesty a vidět vzdálenost jízdy mezi zastávkami.",
-            "Kempovací oblasti ve státních lesích zatím v aplikaci nejsou, proto pro ně použijte stránky Forestry Corporation. Údaje o místech se ukládají do telefonu pro použití bez signálu, zatímco mapa, trasy a počasí vyžadují připojení. AussieCamps běží na iPhonu."
+            "Kempovací oblasti ve státních lesích zatím v aplikaci nejsou, proto pro ně použijte stránky Forestry Corporation. Údaje o místech se ukládají do telefonu pro použití bez signálu, zatímco mapa, trasy a počasí vyžadují připojení. AussieCamps běží na iPhonu. Další možnosti, včetně WikiCamps a CAMPS, najdete ve srovnání <a data-guide=\"best-camping-app-australia\">nejlepších aplikací na kempování</a>."
           ],
           "tips": [
             "Filtrujte podle ceny",
@@ -33558,7 +33848,7 @@
           "heading": "Naplánujte jižní pobřeží v AussieCamps",
           "body": [
             "AussieCamps zobrazuje 1 838 kempů a 745 národních parků od státních agentur pro parky a k tomu 5 552 odpočívadel od silničních úřadů, u každého místa s vybavením, poplatky a pravidly tak, jak je zveřejňuje příslušná agentura. Můžete filtrovat podle ceny, ukládat místa do výletu a vidět vzdálenost jízdy mezi zastávkami.",
-            "Prázdninové parky a obecní kempy nejsou všechny v aplikaci, proto je hledejte na jejich vlastních stránkách. AussieCamps běží na iPhonu."
+            "Prázdninové parky a obecní kempy nejsou všechny v aplikaci, proto je hledejte na jejich vlastních stránkách. AussieCamps běží na iPhonu. Jak obstojí proti WikiCamps, CAMPS a CamperMate, se dočtete ve srovnání <a data-guide=\"best-camping-app-australia\">nejlepších aplikací na kempování</a>."
           ],
           "tips": [
             "Filtrujte podle ceny",
@@ -41634,7 +41924,7 @@
         {
           "heading": "Najděte záložní kemp v AussieCamps",
           "body": [
-            "AussieCamps obsahuje kempy, národní parky, odpočívadla, <a data-guide=\"dump-points-australia-guide\">vylévací stanice</a>, místa s vodou a toalety z oficiálních zdrojů, u každého místa s vybavením, poplatky a pravidly tak, jak je zveřejňuje správce půdy, plus fotky, počasí a Street View. Filtrujte podle ceny (zdarma nebo placené), povolených psů, přístupu 4WD, minimálního hodnocení, online rezervace a oblíbeného vybavení, jako jsou toalety, pitná voda a sprchy, a pak vyberte stát nebo teritorium.",
+            "AussieCamps obsahuje kempy, národní parky, odpočívadla, vylévací stanice, místa s vodou a toalety z oficiálních zdrojů, u každého místa s vybavením, poplatky a pravidly tak, jak je zveřejňuje správce půdy, plus fotky, počasí a Street View. Filtrujte podle ceny (zdarma nebo placené), povolených psů, přístupu 4WD, minimálního hodnocení, online rezervace a oblíbeného vybavení, jako jsou toalety, pitná voda a sprchy, a pak vyberte stát nebo teritorium. Naše srovnání <a data-guide=\"best-camping-app-australia\">nejlepších aplikací na kempování</a> ukazuje, jak si stojí vedle WikiCamps, CAMPS a aplikací státních parků.",
             "Uložte si kempy poblíž své první volby do kolekce a pak sestavte trasu pomocí Add stop, abyste viděli vzdálenost a čas jízdy mezi jednotlivými úseky, s daty, poznámkami a počasím u každé zastávky. Celý adresář je přímo v aplikaci, takže vyhledávání, filtry a podrobnosti míst fungují i <a data-guide=\"camping-without-phone-signal\">bez signálu</a>. Bez účtu, bez reklam, běží na iPhonu. Před usazením si přečtěte ceduli na místě a stránku správce půdy."
           ],
           "tips": [
@@ -42331,7 +42621,7 @@
           "heading": "Zdraví na cestě",
           "body": [
             "Nemoci z vody patří mezi nejčastější způsoby, jak může kempování pokazit výlet, a téměř vždy se jim dá předejít. Myjte si ruce před jídlem a po toaletě, držte nádoby na <a data-guide=\"camping-water-planning\">pitnou vodu</a> čisté a zakryté a čistěte si zuby upravenou vodou, když si nejste jistí zdrojem.",
-            "Když někoho přepadnou žaludeční křeče nebo průjem, dopřávejte mu po malých dávkách bezpečnou vodu a poraďte se s lékařem, pokud potíže neustoupí, nebo jde o malé dítě, seniora či nemocného."
+            "Když někoho přepadnou žaludeční křeče nebo průjem, dopřávejte mu po malých dávkách bezpečnou vodu a poraďte se s lékařem, pokud potíže neustoupí, nebo jde o malé dítě, seniora či nemocného. Míříte i na Nový Zéland? KiwiCamping se věnuje <a data-sister=\"can-i-drink-the-water-at-nz-campsites\">pitné vodě v kempech na Novém Zélandu</a>."
           ],
           "tips": [
             "Myjte si ruce před jídlem",
@@ -42475,7 +42765,7 @@
           "heading": "Kazetové a přenosné toalety",
           "body": [
             "Kazetovou nebo přenosnou toaletu vyprazdňujte na <a data-guide=\"dump-points-australia-guide\">vylévací stanici</a>, nikdy v buši a nikdy do veřejné toalety, která k tomu není určená. Vylévací stanice jsou v mnoha kempech pro karavany, na obecních dvorech, odpočívadlech, výstavištích a u některých čerpacích stanic a mnohé jsou zdarma nebo stojí pár dolarů.",
-            "Kazetu vypláchněte u kohoutku, který je k tomu určen, a hadici používejte jen u vylévací stanice, mimo <a data-guide=\"camping-water-planning\">pitnou vodu</a>. Do kazety dejte správný přípravek nebo biologicky rozložitelnou alternativu, pokud to park požaduje, a vezměte si rukavice."
+            "Kazetu vypláchněte u kohoutku, který je k tomu určen, a hadici používejte jen u vylévací stanice, mimo <a data-guide=\"camping-water-planning\">pitnou vodu</a>. Do kazety dejte správný přípravek nebo biologicky rozložitelnou alternativu, pokud to park požaduje, a vezměte si rukavice. Míříte i na Nový Zéland? KiwiCamping se věnuje <a data-sister=\"can-i-go-to-the-toilet-outdoors-camping-nz\">pravidlům pro vykonání potřeby v přírodě při kempování na Novém Zélandu</a>."
           ],
           "tips": [
             "Vyprazdňujte jen na vylévací stanici",
@@ -42692,7 +42982,7 @@
         {
           "heading": "Plánujte noci v parcích v AussieCamps",
           "body": [
-            "AussieCamps nabízí kempy, národní parky, odpočívadla, <a data-guide=\"dump-points-australia-guide\">vylévací stanice</a>, odběrná místa vody a toalety z oficiálních zdrojů, u každého místa se zázemím, poplatky a pravidly tak, jak je zveřejňuje správce půdy, a k tomu fotky, počasí a Street View. Filtrujte podle ceny (zdarma nebo placené), psů, přístupu 4WD, minimálního hodnocení, online rezervace a oblíbených vybavení, jako jsou toalety, pitná voda a sprchy, a pak zúžte výběr na stát nebo teritorium.",
+            "AussieCamps nabízí kempy, národní parky, odpočívadla, vylévací stanice, odběrná místa vody a toalety z oficiálních zdrojů, u každého místa se zázemím, poplatky a pravidly tak, jak je zveřejňuje správce půdy, a k tomu fotky, počasí a Street View. Filtrujte podle ceny (zdarma nebo placené), psů, přístupu 4WD, minimálního hodnocení, online rezervace a oblíbených vybavení, jako jsou toalety, pitná voda a sprchy, a pak zúžte výběr na stát nebo teritorium. Naše srovnání <a data-guide=\"best-camping-app-australia\">nejlepších aplikací na kempování</a> ukazuje, jak si stojí vedle WikiCamps, CAMPS a aplikací státních parků.",
             "Parky, které chcete navštívit, uložte do kolekce a trasu si složte pomocí Add stop, abyste u každého úseku viděli vzdálenost a čas jízdy, s daty, poznámkami a počasím pro každou zastávku. Díky tomu spočítáte dny v parcích ještě před nákupem passu. Celý adresář je přímo v aplikaci, takže vyhledávání, filtry i podrobnosti míst fungují <a data-guide=\"camping-without-phone-signal\">bez signálu</a>. Bez účtu, bez reklam a pro iPhone. Aktuální cenu passu před platbou ověřte na stránkách správy parků."
           ],
           "tips": [
@@ -43465,8 +43755,8 @@
       "priceTable": null
     },
     "holiday-park-memberships-australia-2027": {
-      "title": "Kempy a prázdninová střediska v Austrálii 2027: členství BIG4, Discovery a NRMA a rezervace",
-      "description": "Jak fungují členství BIG4, G'day Rewards (Discovery Parks) a NRMA Parks and Resorts, kolik ušetříte, kdy se vyplatí a jak si rezervovat holiday park na rok 2027.",
+      "title": "Členství v holiday parcích 2027: vyplatí se BIG4, Discovery a NRMA?",
+      "description": "Kdy se členství BIG4 Holiday Perks+, G'day Rewards (Discovery Parks) nebo NRMA vyplatí, kolik které ušetří a jak si na rok 2027 rezervovat holiday park.",
       "region": "Austrálie",
       "imageAlt": "Hahndorf Caravan Park, Jižní Austrálie",
       "intro": "Velké skupiny holiday parků mají všechny vlastní členství a běžná nabídka je asi 10 % sleva z pobytu, nejvýše 50 $ na jednu rezervaci. BIG4 má Holiday Perks+, Discovery Parks patří do programu G'day Rewards a NRMA Parks and Resorts má vlastní věrnostní program. Členství se vyplatí, když u jedné skupiny zarezervujete dost nocí, a u jediné cesty se to stává jen zřídka. Níže: co které nabízí, kdy se přidat a jak rezervovat.",
@@ -44467,7 +44757,7 @@
         {
           "heading": "Naplánujte Mid North Coast v AussieCamps",
           "body": [
-            "AussieCamps uvádí kempy, národní parky, odpočívadla, <a data-guide=\"dump-points-australia-guide\">vylévací stanice</a>, zdroje vody a toalety z oficiálních zdrojů, vždy s vybavením, poplatky a pravidly tak, jak je zveřejňuje správce pozemku, a také fotky, počasí a Street View. Filtrujte podle ceny (Free nebo Paid), povolených psů, přístupu 4WD či online rezervace a podle státu.",
+            "AussieCamps uvádí kempy, národní parky, odpočívadla, vylévací stanice, zdroje vody a toalety z oficiálních zdrojů, vždy s vybavením, poplatky a pravidly tak, jak je zveřejňuje správce pozemku, a také fotky, počasí a Street View. Filtrujte podle ceny (Free nebo Paid), povolených psů, přístupu 4WD či online rezervace a podle státu. Nemá účet ani reklamy; srovnání <a data-guide=\"best-camping-app-australia\">nejlepších aplikací na kempování</a> ji staví proti WikiCamps a CAMPS.",
             "Místa ukládejte do kolekce a trasu z Coffs Harbour do Port Macquarie si sestavte pomocí Add stop, se vzdáleností a dobou jízdy každého úseku, daty, poznámkami a počasím. Celý adresář je přímo v aplikaci, takže funguje <a data-guide=\"camping-without-phone-signal\">bez signálu</a>, což se v kopcích hodí. Bez účtu a bez reklam, běží na iPhonu. Před usazením si přečtěte cedulku na místě."
           ],
           "tips": [
@@ -55080,7 +55370,7 @@
           "heading": "Naplánujte cestu do Noosa a Hervey Bay v AussieCamps",
           "body": [
             "Sestavte cestu jako výlet pomocí \"Přidat zastávku\": zadejte Caloundra, Noosa, Rainbow Beach a Hervey Bay a každý úsek ukáže vzdálenost a dobu jízdy. U každé zastávky přidejte data a poznámky, s počasím pro den očekávaného příjezdu, a seznam úkolů pro rezervace a povolení.",
-            "Kempy zúžíte filtry jako \"Cena\" (zdarma nebo placené), \"Psi povoleni\", \"Přístup 4WD\" a \"Online rezervace\" a řazením podle \"Nejbližší\" najdete místo blízko pro dnešní noc. Celý adresář je v aplikaci, takže vyhledávání, filtry a podrobnosti míst fungují <a data-guide=\"camping-without-phone-signal\">bez signálu</a> a \"Spolupráce\" umožňuje dvěma lidem upravovat stejný výlet živě přes iCloud. AussieCamps je aplikace pro iPhone bez účtu a bez reklam."
+            "Kempy zúžíte filtry jako \"Cena\" (zdarma nebo placené), \"Psi povoleni\", \"Přístup 4WD\" a \"Online rezervace\" a řazením podle \"Nejbližší\" najdete místo blízko pro dnešní noc. Celý adresář je v aplikaci, takže vyhledávání, filtry a podrobnosti míst fungují bez signálu a \"Spolupráce\" umožňuje dvěma lidem upravovat stejný výlet živě přes iCloud. AussieCamps je aplikace pro iPhone bez účtu a bez reklam. Nevyžaduje účet a naše srovnání <a data-guide=\"best-road-trip-planner-apps-australia\">aplikací na plánování road tripu</a> ukazuje, jak zapadá vedle Google Maps a Apple Maps, které zvládnou samotnou jízdu."
           ],
           "tips": [
             "Pro každou noc přidejte zastávku",
@@ -55277,7 +55567,7 @@
           "heading": "Naplánujte cestu do Cape Tribulation v AussieCamps",
           "body": [
             "Sestavte cestu jako výlet pomocí „Přidat zastávku“: zadejte Port Douglas, Mossman Gorge, Noah Beach a Cape Tribulation a u každé etapy uvidíte vzdálenost a dobu jízdy. U zastávek přidejte data a poznámky, s počasím na den, kdy plánujete dorazit, a navštívené zastávky odškrtávejte.",
-            "Kempy filtrujte podle „Cena“ (Zdarma nebo Placené), „Psi povoleni“, „Přístup 4WD“, „Online rezervace“ a „Oblíbené vybavení“, například toalety, pitná voda a sprchy. Celý adresář je přímo v aplikaci, takže vyhledávání, filtry i podrobnosti míst fungují i <a data-guide=\"camping-without-phone-signal\">bez signálu</a> severně od přívozu. AussieCamps je aplikace pro iPhone bez účtu a bez reklam."
+            "Kempy filtrujte podle „Cena“ (Zdarma nebo Placené), „Psi povoleni“, „Přístup 4WD“, „Online rezervace“ a „Oblíbené vybavení“, například toalety, pitná voda a sprchy. Celý adresář je přímo v aplikaci, takže vyhledávání, filtry i podrobnosti míst fungují i bez signálu severně od přívozu. AussieCamps je aplikace pro iPhone bez účtu a bez reklam. Nevyžaduje účet a naše srovnání <a data-guide=\"best-road-trip-planner-apps-australia\">aplikací na plánování road tripu</a> ukazuje, jak zapadá vedle Google Maps a Apple Maps, které zvládnou samotnou jízdu."
           ],
           "tips": [
             "Přidat zastávku pro každou noc",
@@ -55468,7 +55758,7 @@
           "heading": "Naplánujte cestu do Port Macquarie v AussieCamps",
           "body": [
             "Sestavte cestu jako trip pomocí „Přidat zastávku“: zadejte Newcastle, Port Stephens, Myall Lakes, Forster a Port Macquarie a u každé etapy uvidíte vzdálenost a dobu jízdy. Ke každé zastávce přidejte data, poznámky a počasí a veďte si seznam úkolů pro rezervace.",
-            "Kempy filtrujte podle „Ceny“ (zdarma nebo placené), „Psi povoleni“, „Online rezervace“ a „Oblíbená vybavenost“, jako toalety, pitná voda a sprchy, a řaďte podle „Nejbližší“, když chcete kemp blízko sebe. Funkce „Synchronizace s kalendářem“ přenese cestu do diáře. Celý adresář je přímo v aplikaci, takže hledání a detaily míst fungují <a data-guide=\"camping-without-phone-signal\">bez signálu</a>. AussieCamps je aplikace pro iPhone bez účtu a bez reklam."
+            "Kempy filtrujte podle „Ceny“ (zdarma nebo placené), „Psi povoleni“, „Online rezervace“ a „Oblíbená vybavenost“, jako toalety, pitná voda a sprchy, a řaďte podle „Nejbližší“, když chcete kemp blízko sebe. Funkce „Synchronizace s kalendářem“ přenese cestu do diáře. Celý adresář je přímo v aplikaci, takže hledání a detaily míst fungují bez signálu. AussieCamps je aplikace pro iPhone bez účtu a bez reklam. Nevyžaduje účet a naše srovnání <a data-guide=\"best-road-trip-planner-apps-australia\">aplikací na plánování road tripu</a> ukazuje, jak zapadá vedle Google Maps a Apple Maps, které zvládnou samotnou jízdu."
           ],
           "tips": [
             "Přidat zastávku pro každou noc",
@@ -55659,7 +55949,7 @@
           "heading": "Naplánujte cestu na Freycinet a Port Arthur v AussieCamps",
           "body": [
             "Cestu sestavte přes „Přidat zastávku“: zadejte Sorell, Port Arthur, Fortescue Bay, Swansea a Coles Bay a každý úsek ukáže vzdálenost a čas jízdy. Ke každé zastávce přidejte data a poznámky, s počasím na den, kdy čekáte příjezd, a zastávky odškrtávejte, jak je navštívíte.",
-            "Kempy filtrujte podle „Ceny“ (zdarma nebo placené), „Psi povoleni“, „Online rezervace“ a oblíbených vybavení, třeba toalet, pitné vody, sprch a <a data-guide=\"campfires-camping-australia\">ohnišť</a>. Místa ukládejte do sbírek, třeba „Chci navštívit“, a pro okruh použijte „Začít doma“ a „Skončit doma“. Celý adresář je přímo v aplikaci, takže vyhledávání i podrobnosti míst fungují bez signálu. AussieCamps je aplikace pro iPhone bez účtu a bez reklam."
+            "Kempy filtrujte podle „Ceny“ (zdarma nebo placené), „Psi povoleni“, „Online rezervace“ a oblíbených vybavení, třeba toalet, pitné vody, sprch a ohnišť. Místa ukládejte do sbírek, třeba „Chci navštívit“, a pro okruh použijte „Začít doma“ a „Skončit doma“. Celý adresář je přímo v aplikaci, takže vyhledávání i podrobnosti míst fungují bez signálu. AussieCamps je aplikace pro iPhone bez účtu a bez reklam. Nevyžaduje účet a naše srovnání <a data-guide=\"best-road-trip-planner-apps-australia\">aplikací na plánování road tripu</a> ukazuje, jak zapadá vedle Google Maps a Apple Maps, které zvládnou samotnou jízdu."
           ],
           "tips": [
             "Přidejte zastávku pro každou noc",
@@ -55850,7 +56140,7 @@
           "heading": "Naplánujte cestu do Kalbarri v AussieCamps",
           "body": [
             "Sestavte cestu jako výlet pomocí \"Přidat zastávku\": zadejte Lancelin, Cervantes, Jurien Bay, Geraldton a Kalbarri a každý úsek ukáže vzdálenost a dobu jízdy. U každé zastávky přidejte data a poznámky, s počasím pro den očekávaného příjezdu, a zastávky odškrtávejte, jak je navštívíte.",
-            "Kempy filtrujte podle \"Ceny\" (zdarma nebo placené), \"Psi povoleni\", \"Oblíbených vybavení\", třeba toalet, pitné vody a sprch, a řazením podle \"Nejbližší\" najdete kemp blízko sebe. Pomocí \"Odeslat kopii\" sdílejte výlet jako webový odkaz. Celý adresář je přímo v aplikaci, takže vyhledávání, filtry a podrobnosti míst fungují <a data-guide=\"camping-without-phone-signal\">bez signálu</a>. AussieCamps je aplikace pro iPhone bez účtu a bez reklam."
+            "Kempy filtrujte podle \"Ceny\" (zdarma nebo placené), \"Psi povoleni\", \"Oblíbených vybavení\", třeba toalet, pitné vody a sprch, a řazením podle \"Nejbližší\" najdete kemp blízko sebe. Pomocí \"Odeslat kopii\" sdílejte výlet jako webový odkaz. Celý adresář je přímo v aplikaci, takže vyhledávání, filtry a podrobnosti míst fungují bez signálu. AussieCamps je aplikace pro iPhone bez účtu a bez reklam. Nevyžaduje účet a naše srovnání <a data-guide=\"best-road-trip-planner-apps-australia\">aplikací na plánování road tripu</a> ukazuje, jak zapadá vedle Google Maps a Apple Maps, které zvládnou samotnou jízdu."
           ],
           "tips": [
             "Pro každou noc přidejte zastávku",
@@ -56029,7 +56319,7 @@
           "heading": "Naplánujte cestu na Kangaroo Island v AussieCamps",
           "body": [
             "Sestavte cestu v AussieCamps pomocí Přidat zastávku: zadejte Adelaide, Cape Jervis, Kingscote a Flinders Chase a u každé etapy uvidíte vzdálenost a dobu jízdy. U zastávek přidejte data, poznámky a počasí a veďte si seznam úkolů pro rezervaci trajektu a parkové permanentky.",
-            "Použijte filtry Cena, Psi povoleni, Online rezervace a Oblíbené vybavení, například toalety a pitná voda, a oblíbené kempy ukládejte do sbírky, například Chci navštívit. Celý adresář je přímo v aplikaci, takže vyhledávání a podrobnosti míst fungují i <a data-guide=\"camping-without-phone-signal\">bez signálu</a>. AussieCamps je aplikace pro iPhone, bez účtu a bez reklam."
+            "Použijte filtry Cena, Psi povoleni, Online rezervace a Oblíbené vybavení, například toalety a pitná voda, a oblíbené kempy ukládejte do sbírky, například Chci navštívit. Celý adresář je přímo v aplikaci, takže vyhledávání a podrobnosti míst fungují i bez signálu. AussieCamps je aplikace pro iPhone, bez účtu a bez reklam. Nevyžaduje účet a naše srovnání <a data-guide=\"best-road-trip-planner-apps-australia\">aplikací na plánování road tripu</a> ukazuje, jak zapadá vedle Google Maps a Apple Maps, které zvládnou samotnou jízdu."
           ],
           "tips": [
             "Přidat zastávku pro každou noc",
@@ -56211,7 +56501,7 @@
           "heading": "Naplánujte cestu do Kakadu a Katherine v AussieCamps",
           "body": [
             "Sestavte cestu jako trip v AussieCamps pomocí Přidat zastávku: zadejte Jabiru, Cooinda, Pine Creek a Katherine a u každé etapy uvidíte vzdálenost a dobu jízdy. Ke každé zastávce přidejte data, poznámky a počasí, navštívené zastávky odškrtávejte a veďte si seznam úkolů pro permanentky a rezervace.",
-            "Použijte filtry Cena, Online rezervace, Přístup 4WD a Oblíbená vybavenost, jako toalety, pitná voda a sprchy, a kempy, které se vám líbí, ukládejte do kolekce, například Chci navštívit. Celý adresář je v aplikaci, takže hledání, filtry i detaily míst fungují <a data-guide=\"camping-without-phone-signal\">bez signálu</a>, což se v parku hodí. AussieCamps je aplikace pro iPhone, bez účtu a bez reklam."
+            "Použijte filtry Cena, Online rezervace, Přístup 4WD a Oblíbená vybavenost, jako toalety, pitná voda a sprchy, a kempy, které se vám líbí, ukládejte do kolekce, například Chci navštívit. Celý adresář je v aplikaci, takže hledání, filtry i detaily míst fungují bez signálu, což se v parku hodí. AussieCamps je aplikace pro iPhone, bez účtu a bez reklam. Nevyžaduje účet a naše srovnání <a data-guide=\"best-road-trip-planner-apps-australia\">aplikací na plánování road tripu</a> ukazuje, jak zapadá vedle Google Maps a Apple Maps, které zvládnou samotnou jízdu."
           ],
           "tips": [
             "Přidat zastávku pro každou noc",
@@ -56381,7 +56671,7 @@
           "heading": "Naplánujte cestu z Canberry do Jindabyne v AussieCamps",
           "body": [
             "Cestu sestavte v AussieCamps přes „Přidat zastávku“: zadejte Canberru, Cooma a Jindabyne jako zastávky a každý úsek ukáže vzdálenost a čas jízdy. Ke každé zastávce přidejte data, poznámky a počasí, což se hodí ve sněhové sezóně, a veďte si seznam úkolů pro parkovou permanentku a řetězy.",
-            "Používejte filtry „Cena“, „Psi povoleni“, „Online rezervace“ a oblíbená vybavení, třeba toalety a pitnou vodu, a kempy ukládejte do sbírky, třeba „Chci navštívit“. Celý adresář je přímo v aplikaci, takže vyhledávání, filtry i podrobnosti míst fungují <a data-guide=\"camping-without-phone-signal\">bez signálu</a>, což se v horách hodí. AussieCamps je aplikace pro iPhone, bez účtu a bez reklam."
+            "Používejte filtry „Cena“, „Psi povoleni“, „Online rezervace“ a oblíbená vybavení, třeba toalety a pitnou vodu, a kempy ukládejte do sbírky, třeba „Chci navštívit“. Celý adresář je přímo v aplikaci, takže vyhledávání, filtry i podrobnosti míst fungují bez signálu, což se v horách hodí. AussieCamps je aplikace pro iPhone, bez účtu a bez reklam. Nevyžaduje účet a naše srovnání <a data-guide=\"best-road-trip-planner-apps-australia\">aplikací na plánování road tripu</a> ukazuje, jak zapadá vedle Google Maps a Apple Maps, které zvládnou samotnou jízdu."
           ],
           "tips": [
             "Přidejte zastávku pro každou noc",
@@ -56551,7 +56841,7 @@
           "heading": "Naplánujte cestu na Cradle Mountain v AussieCamps",
           "body": [
             "Sestavte cestu jako výlet v AussieCamps pomocí přidání zastávky: zadejte Launceston, Deloraine, Sheffield a Cradle Mountain jako zastávky a každý úsek ukáže vzdálenost a dobu jízdy. U každé zastávky přidejte data, poznámky a počasí, což pomůže, když se horské počasí změní, a veďte si seznam úkolů pro svůj Parks Pass.",
-            "Použijte filtry podle ceny, povolených psů, online rezervace a oblíbených vybavení, třeba toalet, pitné vody a sprch, a kempy, které se vám líbí, ukládejte do seznamu, například Chci navštívit. Celý adresář je přímo v aplikaci, takže vyhledávání, filtry a podrobnosti míst fungují <a data-guide=\"camping-without-phone-signal\">bez signálu</a>. AussieCamps je aplikace pro iPhone, bez účtu a bez reklam."
+            "Použijte filtry podle ceny, povolených psů, online rezervace a oblíbených vybavení, třeba toalet, pitné vody a sprch, a kempy, které se vám líbí, ukládejte do seznamu, například Chci navštívit. Celý adresář je přímo v aplikaci, takže vyhledávání, filtry a podrobnosti míst fungují bez signálu. AussieCamps je aplikace pro iPhone, bez účtu a bez reklam. Nevyžaduje účet a naše srovnání <a data-guide=\"best-road-trip-planner-apps-australia\">aplikací na plánování road tripu</a> ukazuje, jak zapadá vedle Google Maps a Apple Maps, které zvládnou samotnou jízdu."
           ],
           "tips": [
             "Pro každou noc přidejte zastávku",
@@ -56740,7 +57030,7 @@
           "heading": "Naplánujte cestu z Townsville do Cairns v AussieCamps",
           "body": [
             "Sestavte cestu jako výlet v AussieCamps. Pomocí Přidat zastávku zadejte Ingham, Cardwell, Mission Beach a Babinda a u každé etapy uvidíte vzdálenost a dobu jízdy, s poznámkami, daty a počasím na den příjezdu. Navštívené zastávky odškrtávejte.",
-            "Filtrujte podle přístupu 4WD, povolených psů, toalet, pitné vody a ceny a pomocí Nejbližší si na cestě zobrazte, co je poblíž. Celý adresář je přímo v aplikaci, takže vyhledávání, filtry i podrobnosti míst fungují i <a data-guide=\"camping-without-phone-signal\">bez signálu</a>. AussieCamps je aplikace pro iPhone bez účtu a bez reklam a vaše výlety se mezi vašimi zařízeními synchronizují přes iCloud."
+            "Filtrujte podle přístupu 4WD, povolených psů, toalet, pitné vody a ceny a pomocí Nejbližší si na cestě zobrazte, co je poblíž. Celý adresář je přímo v aplikaci, takže vyhledávání, filtry i podrobnosti míst fungují i bez signálu. AussieCamps je aplikace pro iPhone bez účtu a bez reklam a vaše výlety se mezi vašimi zařízeními synchronizují přes iCloud. Nevyžaduje účet a naše srovnání <a data-guide=\"best-road-trip-planner-apps-australia\">aplikací na plánování road tripu</a> ukazuje, jak zapadá vedle Google Maps a Apple Maps, které zvládnou samotnou jízdu."
           ],
           "tips": [
             "Přidat zastávku pro každé město",
@@ -56922,7 +57212,7 @@
           "heading": "Naplánujte cestu z Melbourne do Lakes Entrance v AussieCamps",
           "body": [
             "Sestavte cestu jako trip v AussieCamps. Pomocí Přidat zastávku zadejte Sale, Paynesville, Metung a Lakes Entrance a u každé etapy uvidíte vzdálenost a dobu jízdy, s daty, poznámkami a počasím pro den příjezdu. Navštívené zastávky odškrtávejte.",
-            "Filtrujte podle psů, toalet, pitné vody, <a data-guide=\"campfires-camping-australia\">táboráků</a> a ceny a řaďte podle Nejbližší, když chcete kemp blízko sebe. Celý adresář je v aplikaci, takže hledání, filtry i detaily míst fungují bez signálu. AussieCamps je aplikace pro iPhone bez účtu a bez reklam a mezi vašimi zařízeními se synchronizuje přes iCloud."
+            "Filtrujte podle psů, toalet, pitné vody, táboráků a ceny a řaďte podle Nejbližší, když chcete kemp blízko sebe. Celý adresář je v aplikaci, takže hledání, filtry i detaily míst fungují bez signálu. AussieCamps je aplikace pro iPhone bez účtu a bez reklam a mezi vašimi zařízeními se synchronizuje přes iCloud. Nevyžaduje účet a naše srovnání <a data-guide=\"best-road-trip-planner-apps-australia\">aplikací na plánování road tripu</a> ukazuje, jak zapadá vedle Google Maps a Apple Maps, které zvládnou samotnou jízdu."
           ],
           "tips": [
             "Přidat zastávku pro každé město",
@@ -57092,7 +57382,7 @@
           "heading": "Naplánujte cestu z Adelaide do Coober Pedy v AussieCamps",
           "body": [
             "Sestavte cestu jako výlet v AussieCamps. Pomocí Přidat zastávku zadejte Port Augusta, Glendambo a Coober Pedy a u každého úseku uvidíte vzdálenost a čas jízdy, s daty, poznámkami a počasím na den příjezdu. Seznam úkolů pojme palivo, vodu a potraviny před odjezdem.",
-            "Filtrujte podle toalet, pitné vody, signálu telefonu a ceny a řazením Nejblíže zjistíte, co je poblíž, když jste na cestě. Celý adresář je přímo v aplikaci, takže vyhledávání, filtry i podrobnosti míst fungují <a data-guide=\"camping-without-phone-signal\">bez signálu</a>. AussieCamps je aplikace pro iPhone bez účtu a bez reklam a synchronizuje se mezi vašimi vlastními zařízeními přes iCloud."
+            "Filtrujte podle toalet, pitné vody, signálu telefonu a ceny a řazením Nejblíže zjistíte, co je poblíž, když jste na cestě. Celý adresář je přímo v aplikaci, takže vyhledávání, filtry i podrobnosti míst fungují bez signálu. AussieCamps je aplikace pro iPhone bez účtu a bez reklam a synchronizuje se mezi vašimi vlastními zařízeními přes iCloud. Nevyžaduje účet a naše srovnání <a data-guide=\"best-road-trip-planner-apps-australia\">aplikací na plánování road tripu</a> ukazuje, jak zapadá vedle Google Maps a Apple Maps, které zvládnou samotnou jízdu."
           ],
           "tips": [
             "Přidejte zastávku pro každý roadhouse",

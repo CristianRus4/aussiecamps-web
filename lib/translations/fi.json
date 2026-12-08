@@ -314,7 +314,7 @@
         "example": [
           "1 000 km ajo ajoneuvolla, jonka kulutus on 12 l/100 km hintaan A$2,33 litralta, eli bensiinin keskihinta viidessä suurimmassa kaupungissa Australian Institute of Petroleumin luvuissa marraskuun 1. päivään 2026 päättyneeltä viikolta.",
           "1 000 × 12 ÷ 100 = 120 litraa. 120 × A$2,33 = A$279,60. A$279,60 ÷ 1 000 km = noin A$0,28 kilometriltä.",
-          "Sama ajo dieselajoneuvolla kyseisen viikon dieselin keskihinnalla A$2,77 litralta maksaa 120 × A$2,77 = A$332,40."
+          "Sama ajo dieselajoneuvolla kyseisen viikon dieselin keskihinnalla A$2,77 litralta maksaa 120 × A$2,77 = A$332,40. Matkalla myös Uuteen-Seelantiin? KiwiCampingissa on <a data-sister=\"tools/fuel-cost-calculator\">polttoainekustannuslaskuri Uuden-Seelannin teille</a>."
         ],
         "assumptions": [
           "Kulutus on kuormattu luku. Retkeilyauto, kattokuorma tai perässä oleva asuntovaunu kuluttaa enemmän kuin esitteen luku, joten mittaa oma, jos voit.",
@@ -347,8 +347,8 @@
         "ctaText": "AussieCamps kartoittaa {restAreas} levähdysaluetta ja {dumpPoints} jätevedenpurkupistettä ympäri Australiaa ja muuttaa tallennetut paikat usean pysäkin reitiksi matkoineen."
       },
       "drive-time-calculator": {
-        "metaTitle": "Ajoaikalaskuri Australia: matka-ajat autolla",
-        "metaDescription": "Kuinka kauan ajaminen kestää? Laske matka-aika autolla matkan, tietyypin ja pysähdysten perusteella sekä Australian kaupunkien väliset ajoajat ja etäisyydet.",
+        "metaTitle": "Ajoajat ja etäisyydet Australiassa: taulukko ja laskuri",
+        "metaDescription": "Sydneystä Melbourneen on 865 km, noin 10 h 15 min ratin takana. Ajoajat taukoineen 15 australialaisen kaupunkiparin välillä ja laskuri mille tahansa road tripille.",
         "title": "Ajoaikalaskuri Australian road tripeille",
         "intro": "Karttasovellukset antavat liikkumisajan vapaalla tiellä. Tämä laskuri suunnittelee päivän, jonka oikeasti ajat: tietyypin mukainen keskinopeus sekä polttoaineen, ruoan ja taukojen pysähdysaika.",
         "answer": [
@@ -395,7 +395,7 @@
         "example": [
           "250 km päivä mutkaisella rannikkotiellä kolmella pysähdyksellä.",
           "250 ÷ 60 × 60 = 250 minuuttia ajoa. Kolme pysähdystä lisää 3 × 20 = 60 minuuttia.",
-          "Päivä kestää 310 minuuttia eli 5 h 10 min. Päätiellä nopeudella 70 km/h sama matka ja samat pysähdykset kestävät 4 h 34 min."
+          "Päivä kestää 310 minuuttia eli 5 h 10 min. Päätiellä nopeudella 70 km/h sama matka ja samat pysähdykset kestävät 4 h 34 min. Matkalla myös Uuteen-Seelantiin? KiwiCampingissa on <a data-sister=\"tools/drive-time-calculator\">ajoaikalaskuri Uudelle-Seelannille</a>."
         ],
         "assumptions": [
           "Jokainen pysähdys lasketaan 20 minuutiksi: tankkaus, ateria, vessatauko tai kuljettajanvaihto.",
@@ -445,7 +445,7 @@
         "example": [
           "Kaksi aikuista viiden yön oleskelulla, vertailussa A$20 aikuista kohden yöltä ja A$50 paikkaa kohden yöltä.",
           "Aikuista kohden: 2 × 5 × A$20 = A$200. Paikkaa kohden: 5 × A$50 = A$250. Aikuista kohden on A$50 halvempi.",
-          "Tasapainopisteen seurueen koko on A$50 ÷ A$20 = 2,5 aikuista, joten kolmella aikuisella aikuiskohtainen summa nousee A$300:aan ja paikkakohtainen hinta voittaa."
+          "Tasapainopisteen seurueen koko on A$50 ÷ A$20 = 2,5 aikuista, joten kolmella aikuisella aikuiskohtainen summa nousee A$300:aan ja paikkakohtainen hinta voittaa. Matkalla myös Uuteen-Seelantiin? KiwiCampingissa on <a data-sister=\"tools/campsite-cost-calculator\">leirintäkustannuslaskuri Uudelle-Seelannille</a>."
         ],
         "assumptions": [
           "Lapsilta ja alennusoikeutetuilta veloitetaan usein eri hinta. Syötä vain aikuiset tai säädä maksu keskiarvoksi.",
@@ -551,7 +551,7 @@
     "public-transport-costs-australia-2026": "Jos suuntaat kaupunkia pidemmälle, <a>AussieCamps-sovellus</a> näyttää leirintäalueet, asuntovaunualueet ja reppureissaajien hostellit koko Australiassa, jokaisen paikan maksuineen ja aukioloaikoineen.",
     "melbourne-to-adelaide-coastal-route": "Tee reitistä omasi tallentamalla leirintäalueet pysäkeiksi <a>AussieCamps-sovellukseen</a>, joka pitää ne järjestyksessä ja näyttää jokaisen osuuden pituuden ja sään jokaisella pysäkillä.",
     "driving-in-australia-road-rules-visitors": "Jotta jokainen ajopäivä pysyy lyhyenä totutteluvaiheessa, <a>AussieCamps-sovellus</a> suunnittelee matkasi pysäkki pysäkiltä osuuksien pituuksineen ja näyttää levähdysalueet matkan varrella.",
-    "best-camping-app-australia": "Kokeile itse: <a>lataa AussieCamps iPhonelle</a>, hae suodattimilla leirintäalueita, asuntovaunualueita, levähdysalueita ja jätevedenpurkupisteitä ja suunnittele sitten reissu pysäkki pysäkiltä.",
+    "best-camping-app-australia": "Kokeile itse: <a>lataa AussieCamps iPhonelle</a>. Se on ilmainen ladata, ei vaadi tiliä ja avautuu suoraan karttaan, jossa näkyvät leirintäalueet, levähdysalueet ja dump pointit.",
     "camping-rules-tasmania": "<a>AussieCamps-sovelluksessa</a> jokainen näistä paikoista näyttää maksunsa, ehtonsa ja ajankohtaiset tiedotteet, ja suodattimet rajaavat kartan ilmaisiin leiriytymisalueisiin.",
     "overseas-driver-licence-australia-state-guide": "Kun saat ajaa, <a>AussieCamps-sovellus</a> auttaa suunnittelemaan itse road tripin: leirintäalueet ja levähdysalueet samalla kartalla ja jokaisen osuuden pituus pysäkkiesi välillä.",
     "camping-rules-western-australia": "<a>AussieCamps-sovelluksessa</a> jokainen niistä näyttää maksunsa, ehtonsa ja ajankohtaiset tiedotteet, ja kartalla ovat myös levähdysalueet kaupunkien välisille pitkille väleille.",
@@ -559,7 +559,7 @@
     "australia-road-rules-state-differences": "Kun matka kulkee usean osavaltion halki, <a>AussieCamps-sovellus</a> pitää reitin järjestyksessä pysäkki pysäkiltä, osuuksien pituuksineen ja jokaisen pysäkin muistiinpanoineen säännöistä, jotka muuttuvat seuraavalla rajalla.",
     "best-fuel-price-apps-australia": "Sen sijaan se suunnittelee ajon: <a>AussieCamps-sovellus</a> näyttää jokaisen osuuden pituuden pysäkkiesi välillä, joten voit laskea, missä tankata.",
     "wikicamps-alternatives": "Jos haluat kokeilla meidän sovellustamme, <a>AussieCamps-sovellus</a> yhdistää leirintäalueiden, levähdysalueiden ja jätevedenpurkupisteiden kartan tarkkoihin suodattimiin ja pysäkki pysäkiltä etenevään reissusuunnittelijaan.",
-    "best-road-trip-planner-apps-australia": "<a>AussieCamps-sovelluksessa</a> tallennat leirintäalueita pysäkeiksi, vedät ne järjestykseen ja näet jokaisen etäisyyden, päivämäärän ja sään.",
+    "best-road-trip-planner-apps-australia": "<a>AussieCamps-sovelluksessa</a> tallennat leirintäalueet pysäkeiksi, vedät ne järjestykseen ja näet kunkin ajoajan, päivämäärän ja sään, eikä tiliä tarvitse luoda.",
     "campfires-camping-australia": "Ennen kuin sytytät sen, <a>AussieCamps-sovellus</a> näyttää jokaisen leirintäalueen ehdot, ajankohtaiset tiedotteet ja sään, joten voit tarkistaa paikan ja päivän yhdellä kertaa."
   },
   "pitchUi": {
@@ -5034,7 +5034,7 @@
           "body": [
             "Valtion metsät ovat yksinkertaisin ilmainen vaihtoehto <a data-guide=\"camping-rules-new-south-wales\">New South Walesissa</a> ja Victoriassa, joissa leiriytyminen on yleensä sallittu enintään neljäksi viikoksi ja 28 peräkkäiseksi yöksi. NSW:n metsät eivät salli leiriytymistä piknikalueilla, ja Victoriassa pitää leiriytyä vähintään 20 metrin päässä vesistöistä.",
             "Etelä-Australia sallii leiriytymisen Crown landilla enintään 21 päivää ilman hyväksyntää, kun taas Länsi-Australia odottaa sinun käyttävän luvallista <a data-guide=\"caravan-park-vs-holiday-park\">asuntovaunualuetta</a>, leirintäaluetta tai kyltillä merkittyä levähdyspaikkaa, ellei sinulla ole hyväksyntää.",
-            "Epäselvässä tilanteessa perusleirintäalue tai näyttelyalue maksaa vähän ja poistaa kysymyksen. Saavu ennen pimeää, jotta ehdit lukea kyltit ja tarkistaa pääsyn ajoneuvollesi."
+            "Epäselvässä tilanteessa perusleirintäalue tai näyttelyalue maksaa vähän ja poistaa kysymyksen. Saavu ennen pimeää, jotta ehdit lukea kyltit ja tarkistaa pääsyn ajoneuvollesi. Retkeilysovellus, joka näyttää jokaisen levähdysalueen säännöt ja jokaisen leirintäalueen maksut, säästää kylttien lukemiselta pimeässä; <a data-guide=\"best-camping-app-australia\">parhaiden retkeilysovellusten</a> vertailumme kertoo, mitkä toimivat yhä ilman kenttää."
           ],
           "tips": [
             "Metsät: ilmaisia NSW:ssä ja Victoriassa",
@@ -7566,20 +7566,20 @@
     },
     "best-camping-app-australia": {
       "title": "Parhaat retkeilysovellukset Australiassa 2027: 7 ilmaista ja maksullista vertailussa",
-      "description": "Parhaat retkeilysovellukset Australiassa vuodelle 2026, ilmaiset ja maksulliset: AussieCamps, WikiCamps, CAMPS, CamperMate, Hipcamp, Full Range Camping ja ExplorOz hinnan, offline-käytön ja arvosanojen mukaan.",
+      "description": "Parhaat retkeilysovellukset Australiassa, ilmaiset ja maksulliset, tarkistettu joulukuussa 2026: AussieCamps, WikiCamps, CAMPS, CamperMate, Hipcamp ja muut hinnan, mainosten, offline-käytön ja tietojen perusteella.",
       "region": "Australia",
       "imageAlt": "Retkeilysovellus auki Australian tien vieressä",
-      "intro": "Seitsemän sovellusta hoitaa suurimman osan majoituspaikan etsimisestä Australian reissuilla vuonna 2026, ja ne ovat hyviä eri asioissa. Me teemme AussieCampsia, ja se on ensimmäisenä. Alla kerrotaan miksi ja milloin jokin toinen sovellus sopii sinulle paremmin. Jokainen alla oleva hinta ja arvosana on tarkistettu Australian App Storesta 20. lokakuuta 2026.",
+      "intro": "Seitsemän sovellusta hoitaa suurimman osan yöpymispaikan löytämisestä Australian-matkalla, ja ne ovat hyviä eri asioissa. Teemme AussieCampsia, ja se on listalla ensimmäisenä: iPhonella se on se, jossa ei ole tiliä, ei mainoksia ja jonka tiedot tulevat virallisilta puisto- ja tieviranomaisilta. Alla kerromme miksi, ja milloin jokin toinen sovellus sopii sinulle paremmin. Jokainen hinta, arvosana ja ominaisuus tarkistettiin Australian App Storesta ja kehittäjien omilta sivuilta 7. joulukuuta 2026.",
       "sections": [
         {
           "heading": "Lyhyt tuomio",
           "body": [
-            "iPhone-matkaajalle, joka haluaa viralliset leirintäalueiden, levähdysalueiden ja <a data-guide=\"dump-points-australia-guide\">jätevedenpurkupisteiden</a> tiedot luettavissa ilman kenttää sekä reissusuunnittelijan, joka pitää päivämäärät, matkat ja ennusteet yhdessä, AussieCamps on valintamme. Yhteisön rakentamaan yli 65 000 paikan tietokantaan (kehittäjän luku) tuoreilla matkailijoiden arvosteluilla WikiCamps Australia on pitkäaikainen suosikki ja yksittäinen A$9,99 ostos. Paikan päällä tiimin tarkastamille kohteille CAMPS on erikoisosaaja.",
+            "iPhonella aloita AussieCampsista: virallisia tietoja leirintäalueista, levähdysalueista ja <a data-guide=\"dump-points-australia-guide\">dump pointeista</a>, jotka pysyvät luettavissa ilman kenttää, reissusuunnittelija, joka näyttää jokaisen pysäkin matkan, ajoajan ja ennusteen, ja ei tiliä eikä mainoksia tiellä. Yli 60 000 paikan yhteisön rakentamaan tietokantaan matkailijoiden arvosteluineen WikiCamps Australia on pitkäaikainen suosikki hintaan A$9,99 kerran, vaikka se vaatii nykyään tilin ja näyttää mainoksia. Julkaisutiimin paikan päällä tarkastamiin kohteisiin CAMPS on erikoisosaaja.",
             "Android-käyttäjien kannattaa aloittaa <a data-guide=\"wikicamps-alternatives\">WikiCampsista</a> tai CAMPSista, koska AussieCamps toimii vain iPhonella. Jos haluat varata yön tilalta tai viinitililtä, Hipcamp on se, jonka avaat. Maastoajajien, jotka suuntaavat asfaltin ulkopuolelle, kannattaa lisätä valitsemansa retkeilysovelluksen rinnalle topografinen navigointisovellus, kuten ExplorOz Traveller."
           ],
           "tips": [],
           "table": {
-            "caption": "Seitsemän australialaista retkeilysovellusta vertailussa. Hinnat, alustat ja arvosanat tarkistettu Australian App Storesta ja kehittäjien sivuilta 20. lokakuuta 2026.",
+            "caption": "Seitsemän australialaista retkeilysovellusta vertailussa. Hinnat, alustat ja arvosanat tarkistettu Australian App Storesta ja kehittäjien sivuilta 7. joulukuuta 2026.",
             "head": [
               "Sovellus",
               "Hinta (AUD)",
@@ -7591,33 +7591,33 @@
             "rows": [
               [
                 "AussieCamps",
-                "Ilmainen lataus; Pass alkaen A$2,99",
+                "Ilmainen lataus; Pass alkaen A$3,99",
                 "iPhone",
                 "Ei vielä tarpeeksi arvosanoja näytettäväksi",
                 "Paikkatiedot tallennettu puhelimeen",
-                "Viralliset tiedot ja reissusuunnittelu"
+                "Viralliset tiedot, ei tiliä, reissusuunnittelu"
               ],
               [
                 "WikiCamps Australia",
                 "A$9,99 kerran alustaa kohden",
                 "iPhone, iPad, Android",
-                "4,5 (16 663 arvosanaa)",
-                "Kartat ja enintään kolme reissua",
+                "4,5 (noin 17 000 arvosanaa)",
+                "Ladattu sisältö ja enintään kolme reissua",
                 "Suurin yhteisön tietokanta"
               ],
               [
                 "CAMPS Australia Wide",
-                "Ilmainen kokeilu, sitten A$14,99 vuodessa",
+                "7 päivän kokeilu, sitten vuosisopimus (A$14,99 sivustollaan)",
                 "iPhone, iPad, Android",
-                "4,4 (3 476 arvosanaa)",
-                "Ladatut kartat ja kohdetiedot maksullisella käyttöoikeudella",
+                "4,4 (noin 3 500 arvosanaa)",
+                "Ladatut kartat ja kohteet",
                 "Paikan päällä tarkastetut kohteet"
               ],
               [
                 "CamperMate",
-                "Ilmainen",
+                "Ilmainen, mainoksilla",
                 "iPhone, iPad, Android",
-                "4,4 (1 543 arvosanaa)",
+                "4,4 (noin 1 500 arvosanaa)",
                 "Ladatut kartat ja keskeiset tiedot",
                 "Ilmainen sovellus Australiaan ja Uuteen-Seelantiin"
               ],
@@ -7625,15 +7625,15 @@
                 "Hipcamp",
                 "Ilmainen; maksu varausta kohden",
                 "iPhone, Android, verkko",
-                "4,8 (22 592 arvosanaa)",
+                "4,8 (noin 23 000 arvosanaa)",
                 "Välimuistissa olevat reissut ja viestit",
                 "Majoitusten varaaminen yksityismaalta"
               ],
               [
                 "Full Range Camping",
-                "Ilmainen; Premium A$49,99 vuodessa (liittymiset keskeytetty)",
+                "Ilmainen; Premium 49,99 dollaria australialaista vuodessa",
                 "iPhone, iPad, Android",
-                "4,0 (262 arvosanaa)",
+                "4,0 (263 arvosanaa)",
                 "Offline-listaukset Premiumilla",
                 "Jäsenalennukset ja talonvahtimajoitus"
               ],
@@ -7641,7 +7641,7 @@
                 "ExplorOz Traveller",
                 "A$59,99, plus offline-kartat alkaen A$59,99 vuodessa",
                 "iPhone, iPad, Android",
-                "4,3 (1 352 arvosanaa)",
+                "4,3 (noin 1 400 arvosanaa)",
                 "Koko Australian topografinen kartta oston jälkeen",
                 "Outbackin polut ja nelivetoretkeily"
               ]
@@ -7649,15 +7649,16 @@
           }
         },
         {
-          "heading": "1. AussieCamps: paras viralliselle tiedolle ja reissusuunnitteluun iPhonella",
+          "heading": "1. AussieCamps: paras viralliseen tietoon, tiliin vapaaseen käyttöön ja reissusuunnitteluun iPhonella",
           "body": [
-            "AussieCamps on oma sovelluksemme, rakennettu matkaajille, jotka haluavat valita tämän illan pysäkin ja suunnitella loput reissusta yhdessä paikassa. Sen leirintäalueiden, levähdysalueiden ja palvelujen tiedot tulevat osavaltioiden puistoviranomaisilta, tieviranomaisilta ja julkisista palveluaineistoista, kuten NSW National Parks and Wildlife Servicestä, Parks Victoriasta, Main Roads WA:sta ja National Public Toilet Mapista. Nykyinen versio sisältää 1 838 leirintäaluetta, 5 552 levähdysaluetta, 1 393 <a data-guide=\"dump-points-australia-guide\">jätevedenpurkupistettä</a>, 3 004 juomavesipistettä ja 1 186 yleistä vessaa.",
-            "Paikkahakemisto on tallennettu puhelimeen, joten palvelut, maksut, säännöt ja pääsyhuomautukset pysyvät luettavissa viimeisen kenttäpalkin jälkeen. Karttalaatat, reittiohjeet, sää ja kuvat vaativat yhä yhteyden, eikä offline-karttaa ole. <a data-guide=\"how-to-plan-trip-aussiecamps\">Reissusuunnittelija</a> järjestää pysäkit, näyttää jokaisen osuuden ajomatkan ja -ajan, lisää saapumispäivät ennusteineen jokaiselle pysäkille ja voi synkronoida reissun kalenteriisi.",
-            "Lataus on ilmainen, samoin varattavat hotellit, motellit, B&B:t, matkailualueet ja retket varauskumppanilta BookEasyltä. Leirintäalueet, levähdysalueet, jätevedenpurkupisteet, vesi, puistot, oppaat, <a data-guide=\"save-collections-aussiecamps\">kokoelmat</a> ja reissut vaativat AussieCamps Passin, viikkotilauksen tai kertaluonteisen elinikäisen oston; Australian App Store listaa sovelluksen sisäiset ostot hintaan A$2,99-A$9,99.",
-            "Mistä pidämme: tiedot, joilla on nimetty virallinen lähde, tiedot jotka toimivat <a data-guide=\"camping-without-phone-signal\">ilman kenttää</a> lataamatta ensin alueita sekä suodattimet vedelle, vessoille, suihkuille, sähkölle, koirille ja ajoneuvon pääsylle. Mitä punnita: se on vain iPhonelle, siinä on vähemmän paikkoja kuin WikiCampsissa, eikä matkailijoiden arvosteluja ole, joten et näe viime viikon kommenttia mutaisesta lähestymistiestä."
+            "AussieCamps on oma sovelluksemme, tehty matkaajille, jotka haluavat valita tämän illan pysäkin ja suunnitella loput reissusta yhdessä paikassa. Sen leirintäalue-, levähdysalue- ja palvelutiedot tulevat osavaltioiden puistovirastoilta, tieviranomaisilta ja julkisista palvelutietokannoista, kuten NSW National Parks and Wildlife Service, Parks Victoria, Main Roads WA ja National Public Toilet Map. Nykyinen versio sisältää 1 838 leirintäaluetta, 5 552 levähdysaluetta, 1 393 <a data-guide=\"dump-points-australia-guide\">dump pointia</a> (joista 230:ssä on huuhtelupaikka), 3 004 juomavesipistettä ja 1 186 yleistä vessaa.",
+            "Tiliä, kirjautumista tai sähköpostikoodia ei ole, eikä sovellus näytä koskaan mainoksia. Se avautuu suoraan karttaan. Suodattimilla rajaat sen siihen, mitä tarvitset tänä iltana: ilmaiset paikat, <a data-guide=\"camping-water-planning\">juomavesi</a>, vessat, suihkut, sähkö, koirat sallittu tai 4WD-pääsy. Jokaisen paikan tiedoissa ovat palvelut, maksut, säännöt, opasteet, ajankohtaiset ilmoitukset ja sää, ja reittiohjeet siirtyvät Apple Mapsiin tai Google Mapsiin.",
+            "Paikkahakemisto on tallennettu puhelimeen, joten tiedot pysyvät luettavissa viimeisen kenttäpalkin jälkeenkin, eikä mitään tarvitse ladata etukäteen. Karttalaatat, reittiohjeet, sää ja kuvat tarvitsevat yhä yhteyden, eikä offline-karttaa ole. Reissusuunnittelija järjestää pysäkkisi, näyttää jokaisen osuuden ajomatkan ja -ajan, lisää saapumispäivät ja ennusteen jokaiselle pysäkille, pitää tehtävälistan ja <a data-guide=\"camping-packing-list-australia\">pakkauslistan</a> sekä synkronoi reissun kalenteriisi. Tallennetut paikat ja reissut synkronoituvat oman iCloudisi kautta, ja kumppani voi muokata samaa reissua omalta iPhoneltaan.",
+            "Lataus on ilmainen, samoin varattavat hotellit, motellit, B&B-majoitukset, holiday parkit ja retket varauskumppanilta BookEasylta. Leirintäalueet, levähdysalueet, dump pointit, vesi, puistot, oppaat, <a data-guide=\"save-collections-aussiecamps\">kokoelmat</a> ja reissut vaativat AussieCamps Passin, viikkotilauksen tai kertaostoksena eliniäksi; Australian App Store listaa sovelluksen sisäiset ostokset hintaan A$3,99:stä A$15,99:ään.",
+            "Mistä pidämme: tiedot, joilla on nimetty virallinen lähde, ei kirjautumista, jonka voisi menettää ilman kenttää olevalla leirillä, ei mainoksia ja tiedot, jotka toimivat offline ilman alueiden lataamista. Mitä punnita: se on vain iPhonelle, siinä on vähemmän paikkoja kuin WikiCampsissa eikä matkailijoiden arvosteluja, joten et näe viime viikon kommenttia mutaisesta tulotiestä."
           ],
           "tips": [
-            "Paras: iPhone-käyttäjille, jotka suunnittelevat etukäteen",
+            "Paras: iPhone-käyttäjille, jotka eivät halua tiliä eivätkä mainoksia",
             "Heikkous: ei Android-versiota, ei käyttäjien arvosteluja",
             "Hinta: ilmainen lataus, Pass retkeilytiedoille"
           ]
@@ -7665,46 +7666,48 @@
         {
           "heading": "2. WikiCamps Australia: paras suurimmalle yhteisön tietokannalle",
           "body": [
-            "WikiCamps on ollut osa Australian road tripejä yli vuosikymmenen, ja sen vahvuus on sen yhteisö. Jokainen listaus, kuva ja arvostelu tulee käyttäjiltä, ja kehittäjä ilmoittaa yli 65 000 kohdetta, 1,3 miljoonaa arvostelua ja 900 000 kuvaa. Tämä määrä tarkoittaa tuoreita kommentteja tieolosuhteista, hyttysistä tai rikkinäisestä hanasta <a data-guide=\"is-free-camping-legal-australia\">ilmaisella leiripaikalla</a>, joita mikään virallinen aineisto ei sisällä.",
-            "Se maksaa A$9,99 kerran ilman tilausta, mutta maksat erikseen iPhonella ja Androidilla. Reissusuunnittelija arvioi reitin <a data-guide=\"australia-road-trip-fuel-cost-2026\">polttoainekulut</a>, ja joitain kohteita voi varata sovelluksessa. Offline-tilassa se pitää kartat ja enintään kolme suunniteltua reissua käytettävissä ilman kenttää.",
-            "Mistä pidämme: valtava kattavuus, rehelliset tuoreet arvostelut ja yksi reilu hinta. Mitä punnita: tarkkuus riippuu siitä, että käyttäjät pitävät listaukset ajan tasalla, sekä offline-rajoitus kolmeen suunniteltuun reissuun."
+            "WikiCamps on ollut osa australialaisia road tripejä yli kymmenen vuotta, ja sen vahvuus on yhteisö. Listaukset, kuvat ja arvostelut tulevat käyttäjiltä, ja kehittäjä ilmoittaa App Store -sivullaan yli 60 000 paikkaa sekä verkkosivullaan 1,3 miljoonaa arvostelua ja 900 000 kuvaa. Tuo määrä tarkoittaa tuoreita kommentteja tieoloista, hyttysistä tai rikkinäisestä hanasta <a data-guide=\"is-free-camping-legal-australia\">ilmaisella leirillä</a>, joita mikään virallinen tietoaineisto ei sisällä.",
+            "Se maksaa A$9,99 kerran, ilman tilausta, mutta maksat erikseen iPhonella ja Androidilla, eikä tietokoneversiota ole. Reissusuunnittelija arvioi paikkojen välisen <a data-guide=\"australia-road-trip-fuel-cost-2026\">polttoainekustannuksen</a>, ja joitakin paikkoja voi varata sovelluksessa. Ilman kenttää se toimii ensin ladatun sisällön varassa, ja enintään kolme suunniteltua reissua pysyy offline-tilassa.",
+            "Versio 6, uudistettu sovellus, sitoo ostoksesi <a data-guide=\"wikicamps-alternatives\">WikiCamps</a>-tiliin ja sähköpostitse tulevaan kirjautumiskoodiin, ja App Store listaa nyt sovelluksessa mainontaa. Tuoreissa australialaisissa arvosteluissa mainitaan uloskirjautumisia sekä suodattimia, jotka ovat muuttuneet tai kadonneet, ja kehittäjä sanoo tuovansa ominaisuuksia takaisin ajan myötä.",
+            "Mistä pidämme: valtava kattavuus, rehelliset tuoreet arvostelut ja yksi reilu hinta. Mitä punnita: tarkkuus riippuu siitä, että käyttäjät pitävät listaukset ajan tasalla, tili ja mainokset maksullisessa sovelluksessa sekä offline-rajoitus kolmeen suunniteltuun reissuun."
           ],
           "tips": [
             "Paras: laajin kattavuus ja tuoreet arvostelut",
-            "Heikkous: käyttäjien ylläpitämä tarkkuus vaihtelee",
+            "Heikkous: tili, mainokset ja käyttäjien ylläpitämä tarkkuus",
             "Hinta: A$9,99 kerran alustaa kohden"
           ]
         },
         {
           "heading": "3. CAMPS Australia Wide: paras paikan päällä tarkastetuille kohteille",
           "body": [
-            "CAMPS tulee Camps Australia Widelta, jonka tiimi on tarkastanut kohteita vuodesta 1992. Se listaa yli 16 000 leirintäaluetta, jotka yhtiön mukaan on henkilökohtaisesti tarkastettu, ilman maksettuja listauksia. Yhteisön arvostelut ovat toimituksellisen tiedon rinnalla, ja sovellus lisää reaaliaikaiset polttoainehinnat, <a data-guide=\"how-to-plan-trip-aussiecamps\">reissusuunnittelijan</a> ja sovelluksen sisäisen varauksen.",
-            "Käyttöoikeus alkaa 7 päivän ilmaisella kokeilulla ja maksaa sitten A$14,99 vuodessa. Maksullinen paketti antaa ladata offline-kartat kohdetietoineen, joten tiedot pysyvät saatavilla ilman kenttää latauksen jälkeen.",
-            "Mistä pidämme: kuratoitu lista ihmisiltä, jotka käyvät paikoissa, pitkä historia ja alhainen vuosihinta. Mitä punnita: koko sovellus vaatii tilauksen kokeilun jälkeen, lista on pienempi kuin <a data-guide=\"wikicamps-alternatives\">WikiCampsissa</a> eikä tietokoneversiota suunnitteluun kannettavalla ole."
+            "CAMPS tulee Camps Australia Widelta, jonka tiimi on tarkistanut paikkoja vuodesta 1992. Sovellus listaa yli 16 000 leiripaikkaa ja <a data-guide=\"caravan-park-vs-holiday-park\">asuntovaunupuistoa</a>, jotka yhtiö kertoo tarkistetuiksi, ilman maksettuja listauksia, ja suodattaa varustuksen mukaan teltasta isoon ajoneuvoyhdistelmään sekä lemmikkien mukaan. Yhteisön arvostelut ovat toimituksellisten tietojen rinnalla, ja sovellus lisää reaaliaikaiset polttoainehinnat ja varauksen sovelluksessa.",
+            "Sen uusin ominaisuus on Camps Legend, <a data-guide=\"how-to-plan-trip-aussiecamps\">reissusuunnittelija</a>, jolle kuvailet reissun tavallisin sanoin, esimerkiksi kaksi viikkoa Brisbanesta Cairnsiin enintään 200 km päivässä, ja joka täyttää reitin ajoneuvoosi sopivilla paikoilla. Reissuun mahtuu jopa 100 pistettä.",
+            "Käyttö alkaa 7 päivän ilmaisella kokeilulla, minkä jälkeen tarvitaan vuosisopimus, jonka yhtiön sivusto ilmoittaa hinnaksi A$14,99 vuodessa. Maksullinen paketti lataa offline-kartat paikkatietoineen, joten tiedot ovat käytettävissä ilman kenttää latauksen jälkeen.",
+            "Mistä pidämme: kuratoitu lista ihmisiltä, jotka käyvät paikoissa, pitkä historia, ajoneuvosuodattimet ja alhainen vuosihinta. Mitä punnita: koko sovellus vaatii tilauksen kokeilun jälkeen, lista on pienempi kuin <a data-guide=\"wikicamps-alternatives\">WikiCampsissa</a>, eikä tietokoneversiota suunnitteluun kannettavalla ole."
           ],
           "tips": [
             "Paras: matkaajille, jotka luottavat kuratoituun tietoon",
-            "Heikkous: vuositilaus 7 päivän kokeilun jälkeen",
+            "Heikkous: vuosisopimus 7 päivän kokeilun jälkeen",
             "Hinta: A$14,99 vuodessa kokeilun jälkeen"
           ]
         },
         {
           "heading": "4. CamperMate: paras ilmainen sovellus Australiaan ja Uuteen-Seelantiin",
           "body": [
-            "<a data-guide=\"campermate-alternatives\">CamperMate</a> kattaa molemmat Tasmanmeren puolet yhdessä ilmaisessa sovelluksessa, mikä sopii matkaajille, jotka tekevät Australian ja Uuden-Seelannin samalla reissulla. Se listaa yli 70 000 kiinnostavaa kohdetta, mukaan lukien ilmaiset ja maksulliset leirintäalueet, matkailualueet, jätevedenpurkupisteet, vessat ja wifin, matkailijoiden arvosteluilla ja kuvilla.",
-            "Kartat ja keskeiset tiedot voi ladata käytettäväksi ilman kenttää. Se on saatavilla 27 kielellä, mikä on todellinen apu vierailijoille, joiden äidinkieli ei ole englanti.",
-            "Mistä pidämme: ilmainen käyttää, kaksi maata yhdessä sovelluksessa ja laaja kielituki. Mitä punnita: se sekoittaa retkeilyn yleisiin kiinnostaviin kohteisiin, sen listaukset ovat yhteisön lisäämiä ilman nimettyjä virallisia lähteitä ja varaus- ja tarjouslistaukset ovat ilmaisten vaihtoehtojen rinnalla."
+            "<a data-guide=\"campermate-alternatives\">CamperMate</a> kattaa Tasmanin meren molemmat puolet yhdessä ilmaisessa sovelluksessa, mikä sopii matkaajille, jotka tekevät Australian ja Uuden-Seelannin samalla reissulla. Se kartoittaa leiripaikat, holiday parkit ja vapaan leiriytymisen paikat sekä jätevesipisteet, yleiset vessat, wifin, supermarketit ja nähtävyydet, matkailijoiden arvosteluineen ja kuvineen, ja sen verkkosivu laskee yli 70 000 kiinnostavaa kohdetta.",
+            "Kartat ja keskeiset tiedot voi ladata käytettäviksi ilman kenttää, ja kehittäjän mukaan offline-tiedot pysyvät nyt ajan tasalla ilman vanhenemista. Se on saatavilla 27 kielellä, mikä on todellinen apu vierailijoille, joiden äidinkieli ei ole englanti. Voit selata ilman tiliä, mutta paikan tallentaminen vaatii kirjautumisen.",
+            "Mistä pidämme: ilmainen käyttö, kaksi maata yhdessä sovelluksessa ja laaja kielituki. Mitä punnita: App Store listaa mainontaa, se sekoittaa retkeilyn ja yleiset kiinnostavat kohteet, sen listaukset ovat yhteisön tuottamia ilman nimettyjä virallisia lähteitä, eikä tallennettuja listoja pidemmälle mene varsinaista <a data-guide=\"how-to-plan-trip-aussiecamps\">reissusuunnittelijaa</a> ole."
           ],
           "tips": [
             "Paras: ilmainen käyttö kahdessa maassa",
-            "Heikkous: ei nimettyjä virallisia lähteitä",
+            "Heikkous: mainokset ja ei nimettyjä virallisia lähteitä",
             "Hinta: ilmainen"
           ]
         },
         {
           "heading": "5. Hipcamp: paras majoitusten varaamiseen yksityismaalla",
           "body": [
-            "Hipcamp on varausalusta eikä leiripaikkojen etsijä. Viljelijät, karjatilojen omistajat, viinitilat ja muut maanomistajat listaavat omat leirintäalueensa, glamping-telttansa ja asuntovaunupaikkansa, ja varaat ja maksat sovelluksen kautta. Se on tämän listan korkeimmin arvostettu sovellus, 4,8 tähteä yli 22 000 australialaisesta arvosanasta.",
+            "Hipcamp on varausalusta eikä leirinetsijä. Maanviljelijät, karjatilojen omistajat, viinitilat ja muut maanomistajat listaavat omat leiripaikkansa, glamping-telttansa ja asuntovaunupaikkansa, ja varaat ja maksat sovelluksessa. Se on tämän listan korkeimmin arvioitu sovellus: 4,8 tähteä noin 23 000 australialaisesta arvosanasta.",
             "Sovelluksen lataus on ilmainen ja jokainen majoitus hinnoitellaan isännän toimesta. Sovellus pitää varatut reissusi ja isäntäviestit välimuistissa offline-käyttöä varten, mutta uusia majoituksia ei voi hakea ilman kenttää.",
             "Mistä pidämme: ainutlaatuiset kohteet, joita et löydä julkisista hakemistoista, selkeät kuvat ja arvostelut sekä varaaminen yhdessä paikassa. Mitä punnita: se ei ole tehty <a data-guide=\"is-free-camping-legal-australia\">ilmaisille leiripaikoille</a>, levähdysalueille tai jätevedenpurkupisteille, ja useimmat majoitukset pitää varata etukäteen."
           ],
@@ -7717,9 +7720,9 @@
         {
           "heading": "6. Full Range Camping: paras jäsenalennuksille",
           "body": [
-            "Full Range Camping on FreeRange Campingin nykyinen nimi, yli 11 000 leiripaikan ja yrityksen hakemisto suurella jäsenkunnalla. Sovellus on ilmainen, ja Premium-jäsenyys on listattu hintaan A$49,99 vuodessa tai A$99,99 elinikäisenä. 20. lokakuuta 2026 sen verkkosivu kertoi Premium-jäsenyyksien olevan toistaiseksi poissa käytöstä, kun sovelluksen karttaohjelmistoa päivitetään, joten tarkista ennen kuin suunnittelet sen varaan.",
+            "Full Range Camping on FreeRange Campingin nykyinen nimi, yli 11 000 leiripaikan ja yrityksen hakemisto, jolla on suuri jäsenkunta. Sovellus on ilmainen, ja App Store listaa Premiumin hintaan A$49,99 vuodessa tai A$99,99 eliniäksi. Lokakuussa 2026 sen verkkosivulla kerrottiin, että uudet Premium-jäsenyydet oli keskeytetty sovelluksen karttaohjelmiston päivityksen ajaksi, joten tarkista tilanne ennen kuin suunnittelet sen varaan.",
             "Premium lisää offline-pääsyn listauksiin, jäsenalennukset, jotka yhtiö asettaa jopa 30 prosenttiin joillain leirintäalueilla, ja sadetutkan. Sama jäsenyys avaa talonvahtimajoituksen ja työvaihdon listaukset, joita pitkäaikaiset matkaajat käyttävät <a data-guide=\"accommodation-costs-australia-2026\">majoituskulujen</a> leikkaamiseen.",
-            "Mistä pidämme: jäsenyys, joka voi maksaa itsensä takaisin, jos käytät alennuksia, ja lisäominaisuudet pitkille reissuille. Mitä punnita: offline-pääsy vaatii Premiumin, ja sovelluksella on paljon vähemmän App Store -arvosanoja kuin johtajilla, 262 tarkistushetkellä."
+            "Mistä pidämme: jäsenyys, joka voi maksaa itsensä takaisin, jos käytät alennuksia, ja lisäominaisuudet pitkille reissuille. Mitä punnita: offline-käyttö vaatii Premiumin, ja sovelluksella on selvästi vähemmän App Store -arvosanoja kuin johtajilla, 263 tarkistushetkellä."
           ],
           "tips": [
             "Paras: pitkille reissuille, jotka käyttävät alennuksia",
@@ -7741,14 +7744,169 @@
           ]
         },
         {
+          "heading": "AussieCamps, WikiCamps, CAMPS ja CamperMate rinnakkain",
+          "body": [
+            "Useimmat retkeilysovellusta valitsevat valitsevat näiden neljän välillä. Taulukko kokoaa yhteen ratkaisevat erot: kuka kirjoittaa listaukset, paljonko se maksaa, tarvitaanko tili ja mitä jää jäljelle, kun kenttä katoaa."
+          ],
+          "tips": [],
+          "table": {
+            "caption": "Neljä eniten haettua retkeilysovellusta Australiaan, ominaisuus ominaisuudelta. Tarkistettu Australian App Storesta ja kehittäjien sivuilta 7. joulukuuta 2026.",
+            "head": [
+              "",
+              "AussieCamps",
+              "WikiCamps Australia",
+              "CAMPS Australia Wide",
+              "CamperMate"
+            ],
+            "rows": [
+              [
+                "Mistä listaukset tulevat",
+                "Puistoviranomaiset, tiehallinnolliset viranomaiset ja julkiset tietokannat",
+                "Käyttäjät",
+                "Oma tiimi vuodesta 1992 sekä käyttäjien arvostelut",
+                "Käyttäjät ja kumppanit"
+              ],
+              [
+                "Paikat",
+                "1 838 leirintäaluetta, 5 552 levähdysaluetta, 1 393 dump pointia",
+                "Yli 60 000 paikkaa",
+                "Yli 16 000 leiripaikkaa ja asuntovaunupuistoa",
+                "Yli 70 000 kiinnostavaa kohdetta"
+              ],
+              [
+                "Hinta",
+                "Ilmainen lataus, Pass retkeilytiedoille",
+                "A$9,99 kerran alustaa kohden",
+                "Vuosisopimus 7 päivän kokeilun jälkeen",
+                "Ilmainen"
+              ],
+              [
+                "Tili tarvitaan",
+                "Ei",
+                "Kyllä, sähköpostikoodilla",
+                "Kyllä, rekisteröityminen sähköpostilla ja salasanalla",
+                "Vain paikkojen tallentamiseen"
+              ],
+              [
+                "Mainokset (App Store -listaus)",
+                "Ei",
+                "Kyllä",
+                "Ei mainittu",
+                "Kyllä"
+              ],
+              [
+                "Matkaajien arvostelut",
+                "Ei",
+                "Kyllä",
+                "Kyllä",
+                "Kyllä"
+              ],
+              [
+                "Matkasuunnittelija",
+                "Pysäkit järjestyksessä, osuuden matka ja ajoaika, saapumisennusteet, kalenterisynkronointi",
+                "Osiot ja paikat, polttoainearvio",
+                "Camps Legend -suunnittelija, enintään 100 pistettä",
+                "Tallennetut listat"
+              ],
+              [
+                "Ilman kenttää",
+                "Paikkatiedot puhelimessa, ei ladattavaa",
+                "Ladattu sisältö, enintään kolme reissua",
+                "Ladatut kartat ja kohteet",
+                "Ladatut kartat ja keskeiset tiedot"
+              ],
+              [
+                "Android",
+                "Ei",
+                "Kyllä",
+                "Kyllä",
+                "Kyllä"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Mitä kukin sovellus maksaa vuodessa",
+          "body": [
+            "Kertamaksua, vuosisopimusta ja ilmaista mainoksilla toimivaa sovellusta on vaikea verrata kauppasivulta. Taulukko laskee yhteen, mitä yhden puhelimen matkaaja maksaa ensimmäisenä vuonna, ennen varauksia."
+          ],
+          "tips": [],
+          "table": {
+            "caption": "Ensimmäisen vuoden kustannus yhdelle puhelimelle Australian dollareina, App Storen ja kehittäjien hintojen mukaan 7. joulukuuta 2026 tarkistettuna. Varaukset ja leirintämaksut ovat lisäksi jokaisessa sovelluksessa.",
+            "head": [
+              "Sovellus",
+              "Alkuun",
+              "Sen jälkeen",
+              "Ensimmäinen vuosi, yksi puhelin"
+            ],
+            "rows": [
+              [
+                "AussieCamps",
+                "Ilmainen",
+                "Pass: viikkotilaus tai kertaostos eliniäksi",
+                "Alkaen A$3,99, Passista riippuen"
+              ],
+              [
+                "WikiCamps Australia",
+                "A$9.99",
+                "Ei mitään; maksat uudelleen toisella alustalla",
+                "A$9.99"
+              ],
+              [
+                "CAMPS Australia Wide",
+                "Ilmainen 7 päivän kokeilu",
+                "A$14,99 vuodessa (yhtiön sivusto)",
+                "A$14,99"
+              ],
+              [
+                "CamperMate",
+                "Ilmainen",
+                "Ei mitään; mainoksia sovelluksessa",
+                "A$0"
+              ],
+              [
+                "Hipcamp",
+                "Ilmainen",
+                "Jokainen varaus, isännän hinnoittelema",
+                "A$0 plus varaukset"
+              ],
+              [
+                "Full Range Camping",
+                "Ilmainen",
+                "Premium A$49,99 vuodessa tai A$99,99 eliniäksi",
+                "A$0 - A$49,99"
+              ],
+              [
+                "ExplorOz Traveller",
+                "A$59,99",
+                "EOTopo Annual Access A$59,99 vuodessa offline-kartoista",
+                "A$119,98"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Myös hyvä tietää",
+          "body": [
+            "TerrainOne on uudehko australialainen retkeilysovellus, joka perustuu leirintäläisten kuvaamiin lyhyisiin leiripaikkavideoihin ja jossa on <a data-guide=\"how-to-use-aussiecamps-filters\">suodattimet</a> koirille, 4WD-pääsylle ja asuntovaunuille. Siinä on 7 päivän ilmainen kokeilu, sitten A$6,99 kuukaudessa tai A$59,99 vuodessa, ja 4,3 tähteä 45 australialaisesta arvosanasta. Kehittäjän mukaan listaukset ovat paikoin vielä ohuita ja kasvavat joka viikko, eikä sen sivulla väitetä offline-toimintoa.",
+            "Park4Night on suosittu Euroopassa, yli 370 000 paikalla maailmanlaajuisesti, mutta se ei julkaise Australian lukuja, joten emme luottaisi siihen täällä. Osavaltioiden puistosovellukset, kuten NSW National Parks, ovat ilmaisia ja hyviä omien leirintäalueidensa varaamiseen, mutta ne loppuvat osavaltion rajalle.",
+            "Minkä retkeilysovelluksen tahansa valitset, lisää rinnalle ilmainen BOM Weather -sovellus varoituksia ja palovaaraluokituksia varten sekä polttoainehintasovellus pitkille kaupunkien välisille ajomatkoille."
+          ],
+          "tips": [
+            "TerrainOne leiripaikkavideoihin",
+            "Park4Night on ohut Australiassa",
+            "Lisää sää- ja polttoainesovellus"
+          ]
+        },
+        {
           "heading": "Miten valitsimme ja vertailimme",
           "body": [
-            "Aloitimme tunnetuimmista australialaisista retkeily- ja Outback-sovelluksista ja pidimme ne, jotka auttavat valitsemaan, missä yöpyä tai miten päästä sinne. Jokainen tarkistettiin 20. lokakuuta 2026 Australian App Store -hinnan, sovelluksen sisäisten ostojen, arvosanan, alustojen ja viimeisimmän päivityksen osalta sekä kehittäjän oman kuvauksen mukaan tiedoistaan ja offline-toiminnastaan.",
+            "Lähdimme liikkeelle tunnetuimmista australialaisista retkeily- ja Outback-sovelluksista ja pidimme ne, jotka auttavat valitsemaan yöpymispaikan tai pääsemään sinne. Kunkin Australian App Store -hinta, sovelluksen sisäiset ostokset, mainonta, arvosana, alustat ja viimeisin päivitys tarkistettiin 7. joulukuuta 2026, samoin kehittäjän oma kuvaus tiedoistaan ja offline-toiminnastaan.",
             "Vertailimme viittä asiaa: mistä tiedot tulevat, mikä toimii yhä <a data-guide=\"camping-without-phone-signal\">ilman kenttää</a>, mitä se maksaa tyypillisellä reissulla, kuinka hyvin se muuttaa tallennetut paikat suunnitelmaksi ja kenelle se oikeasti on. Arvosanat näytetään julkaistuina; uudella sovelluksella kuten meidän on liian vähän arvosanoja näytettäväksi, ja se on hyvä tietää.",
             "AussieCampsin rahoittaa Pass; ilmaiset BookEasy-listaukset auttavat pitämään latauksen ilmaisena. Mikään muu tämän listan sovellus ei maksanut mukaan pääsystä eikä vaikuttanut siihen, mitä kirjoitimme. Jos hinta tai ominaisuus on muuttunut sen jälkeen, kun tarkistimme, kerro meille tukisivun kautta, niin korjaamme sen."
           ],
           "tips": [
-            "Tarkistettu 20. lokakuuta 2026",
+            "Tarkistettu 7. joulukuuta 2026",
             "Kehittäjän väitteet lainataan väitteinä",
             "Mikään sovellus ei maksanut listauksesta"
           ]
@@ -7771,6 +7929,16 @@
                 "iPhone-road trip virallisilla leirintäalueilla",
                 "AussieCamps",
                 "Hipcamp varattuun viikonloppuun"
+              ],
+              [
+                "Asuntovaunu tai matkailuauto, joka tarvitsee dump pointit ja veden",
+                "AussieCamps iPhonella, CAMPS Androidilla",
+                "WikiCamps tuoreisiin arvosteluihin"
+              ],
+              [
+                "Big Lap eli Australian ympäriajo",
+                "AussieCamps tai CAMPS",
+                "ExplorOz Traveller syrjäisille poluille"
               ],
               [
                 "Android-puhelin, mikä tahansa reissu",
@@ -7816,22 +7984,52 @@
       "faq": [
         [
           "Mikä on paras retkeilysovellus Australiassa?",
-          "Se riippuu puhelimestasi ja tavastasi matkustaa. iPhonella AussieCamps yhdistää viralliset leirintäalueiden, levähdysalueiden ja jätevedenpurkupisteiden tiedot, jotka pysyvät luettavissa ilman kenttää, täydelliseen reissusuunnittelijaan. WikiCamps Australialla on yhteisön rakentama yli 65 000 kohteen tietokanta kertaluonteisella A$9,99:llä, ja CAMPS listaa kohteet, jotka sen oma tiimi on tarkastanut."
+          "Se riippuu puhelimestasi ja siitä, miten matkustat. iPhonella AussieCamps yhdistää viralliset leirintäalue-, levähdysalue- ja dump point -tiedot, jotka pysyvät luettavissa ilman kenttää, täyteen reissusuunnittelijaan, eikä se vaadi tiliä. WikiCampsissa on yhteisön rakentama tietokanta, jossa on yli 60 000 paikkaa kertamaksulla A$9,99, ja CAMPS listaa paikkoja, jotka sen oma tiimi on tarkistanut."
         ],
         [
           "Onko WikiCamps ilmainen?",
-          "Ei. Lokakuusta 2026 alkaen WikiCamps Australia maksaa A$9,99 kertaostoksena kullakin alustalla ilman tilausta. CamperMate on ilmainen vaihtoehto."
+          "Ei. Joulukuussa 2026 WikiCamps Australia maksaa A$9,99 kertaostoksena kullakin alustalla, ilman tilausta, ja App Store listaa sovelluksessa mainontaa. CamperMate on ilmainen vaihtoehto."
         ],
         [
           "Mikä retkeilysovellus toimii ilman puhelinkenttää?",
-          "Ne säilyttävät eri asioita. AussieCamps tallentaa paikkatiedot puhelimeen ilman latausvaihetta, kun taas karttalaatat, reittiohjeet ja sää tarvitsevat kentän. WikiCamps pitää kartat ja enintään kolme suunniteltua reissua, CAMPS ja CamperMate antavat ladata kartat ja kohdetiedot, ja Full Range Camping pitää listaukset offline-tilassa Premiumilla."
+          "Ne säilyttävät eri asioita. AussieCamps tallentaa paikkatiedot puhelimeen ilman latausvaihetta, kun taas karttalaatat, reittiohjeet ja sää tarvitsevat kentän. WikiCamps säilyttää ladatun sisällön ja enintään kolme suunniteltua reissua, CAMPSista ja CamperMatesta voi ladata karttoja ja paikkatietoja, ja Full Range Camping pitää listaukset offline Premiumilla."
         ],
         [
           "Onko Australiaan ilmaista retkeilysovellusta?",
-          "CamperMate on ilmainen, ja Hipcampin lataus on ilmainen, jolloin jokainen majoitus maksetaan sen isännälle. AussieCamps on ilmainen lataus ilmaisilla hotelli-, motelli- ja matkailualuelistauksilla, mutta sen leirintäalueiden, levähdysalueiden ja jätevedenpurkupisteiden tiedot vaativat Passin."
+          "CamperMate on ilmainen mainoksilla, ja Hipcamp on ilmainen ladata, kun jokainen yöpyminen maksetaan isännälle. AussieCamps on ilmainen lataus, ja sen hotelli-, motelli- ja holiday park -listaukset ovat ilmaisia, mutta sen leirintäalue-, levähdysalue- ja dump point -tiedot vaativat Passin."
+        ],
+        [
+          "Onko retkeilysovellusta ilman kirjautumista ja mainoksia?",
+          "Kyllä. AussieCampsissa ei ole tiliä, kirjautumista eikä sähköpostikoodia, eikä se näytä koskaan mainoksia, ja tallennetut paikat ja reissut synkronoituvat iCloudin kautta. WikiCamps vaatii nyt tilin sähköpostikoodilla, ja sekä WikiCamps että CamperMate listaavat mainontaa App Storessa."
+        ],
+        [
+          "Mikä on paras retkeilysovellus asuntovaunuille ja matkailuautoille?",
+          "iPhonella AussieCamps kartoittaa virallisista lähteistä 1 393 dump pointia (joista 230:ssä on huuhtelupaikka), 3 004 juomavesipistettä ja 5 552 levähdysaluetta. CAMPS Australia Wide suodattaa paikkoja varustuksen mukaan, isot ajoneuvoyhdistelmät mukaan lukien, ja toimii myös Androidilla."
         ]
       ],
-      "sources": [],
+      "sources": [
+        {
+          "label": "WikiCamps Australia"
+        },
+        {
+          "label": "CAMPS Australia Wide -sovellus"
+        },
+        {
+          "label": "CAMPS Australia Wide -sovelluksen tuki"
+        },
+        {
+          "label": "CamperMate"
+        },
+        {
+          "label": "Hipcamp Australia"
+        },
+        {
+          "label": "Full Range Camping"
+        },
+        {
+          "label": "ExplorOz"
+        }
+      ],
       "priceTable": null
     },
     "australia-travel-cost-2026": {
@@ -7913,7 +8111,7 @@
           "body": [
             "Korttimaksu lähimaksuna hyväksytään lähes kaikkialla, myös pienissä maaseudun kahviloissa, ja 1. lokakuuta 2026 alkaen yritykset eivät enää voi lisätä lisämaksua eftpos-, Mastercard- tai Visa-maksuihin. Käteistä tarvitaan yhä kunniallisuuslaatikoihin, tienvarsimyymälöihin ja joihinkin syrjäisiin tienvarsiasemiin.",
             "Ulkomaiset tapahtumamaksut ovat hiljainen vuoto. Matkakortti tai pankki, joka ei veloita niitä, säästää merkittävän summan kuukaudessa ja poistaa kiusauksen hyväksyä dynaaminen valuutanmuunnos päätteellä, mikä on aina huonompi kurssi.",
-            "Pidä pieni hätärahasto täysin erillään matkabudjetista, koska sen tarkoitus on, ettei sinun tarvitse koskaan päättää, onko odottamaton kulu kohtuuhintainen."
+            "Pidä pieni hätärahasto täysin erillään matkabudjetista, koska sen tarkoitus on, ettei sinun tarvitse koskaan päättää, onko odottamaton kulu kohtuuhintainen. Matkalla myös Uuteen-Seelantiin? KiwiCampingissa lasketaan, <a data-sister=\"new-zealand-travel-cost-2026\">paljonko Uuden-Seelannin kierros maksaa</a>."
           ],
           "tips": [
             "Ei lisämaksua eftpos-, Mastercard- tai Visa-maksuista",
@@ -8051,7 +8249,7 @@
           "body": [
             "Suurten supermarkettien täytyy näyttää yksikköhinta, kuten hinta kilolta tai 100 g:lta, hyllyhinnan vieressä. Vertaile sitä riviä pakkaushinnan sijaan, koska isommat pakkaukset eivät aina ole halvempia kilolta.",
             "Monet supermarketit alentavat tuoreita leipomo- ja valmisruokatuotteita päivän lopulla, joten viimeinen ostos ennen sulkemista voi olla halvin.",
-            "Pariskunnat ja ryhmät säästävät enemmän per henkilö, koska yksi purkki, pussi tai palikka riittää kahdelle vain vähän enemmän kuin yhdelle. Jaa perustarvikkeet, ei vain laskua."
+            "Pariskunnat ja ryhmät säästävät enemmän per henkilö, koska yksi purkki, pussi tai palikka riittää kahdelle vain vähän enemmän kuin yhdelle. Jaa perustarvikkeet, ei vain laskua. Matkalla myös Uuteen-Seelantiin? KiwiCampingissa on <a data-sister=\"new-zealand-grocery-prices-2026\">ruokakauppojen hinnat Uudessa-Seelannissa</a>."
           ],
           "tips": [
             "Vertaile yksikköhintaa",
@@ -8197,7 +8395,7 @@
           "body": [
             "Australialaiset annokset ovat runsaita ja pääruoka riittää yleensä ilman lisukkeita. Entree tarkoittaa alkuruokaa eikä pääruokaa, mikä hämmentää pohjoisamerikkalaisia vierailijoita säännöllisesti, ja alkuruoan jakaminen on normaalia.",
             "Oman alkoholin tuominen on yleistä anniskeluluvattomissa ravintoloissa ja joissain luvallisissa, yleensä korkkimaksulla pulloa tai henkilöä kohden, joten tarkista varatessasi. Se voi merkittävästi alentaa ulkona syömisen hintaa.",
-            "Kysy paikallisilta etsimisen sijaan, erityisesti pikkukaupungeissa, joissa paras ateria on usein keilaseurassa tai pubissa, jolla ei ole lainkaan verkkonäkyvyyttä."
+            "Kysy paikallisilta etsimisen sijaan, erityisesti pikkukaupungeissa, joissa paras ateria on usein keilaseurassa tai pubissa, jolla ei ole lainkaan verkkonäkyvyyttä. Matkalla myös Uuteen-Seelantiin? KiwiCampingissa kerrotaan, <a data-sister=\"eating-out-new-zealand-prices-2026\">paljonko ravintolassa syöminen maksaa Uudessa-Seelannissa</a>."
           ],
           "tips": [
             "Entree tarkoittaa täällä alkuruokaa",
@@ -8640,7 +8838,7 @@
           "body": [
             "Vertaa loppusummaa todelliselle seurueellesi ja öillesi, vuodevaatteet, pysäköinti, varausmaksut ja aamiaisen sisältyminen mukaan lukien. Hinta per henkilö ja hinta per huone näyttävät samanlaisilta ja eroavat jyrkästi jokaisella lisähenkilöllä.",
             "Tarkista myös sijainti hinnan lisäksi. Halvempi paikka kaksikymmentä minuuttia kaupungin ulkopuolella maksaa polttoainetta kahdesti ja poistaa mahdollisuuden kävellä päivälliselle, mikä on usein syy, miksi huonetta halusit alun perin.",
-            "Missä kaupunki on kallis, katso kaksikymmentä minuuttia ulospäin. Alueellinen majoitus halpenee jyrkästi heti matkailukeskuksen ulkopuolella ja ajomatka on yleensä vähäpätöinen."
+            "Missä kaupunki on kallis, katso kaksikymmentä minuuttia ulospäin. Alueellinen majoitus halpenee jyrkästi heti matkailukeskuksen ulkopuolella ja ajomatka on yleensä vähäpätöinen. Matkalla myös Uuteen-Seelantiin? KiwiCampingissa kerrotaan <a data-sister=\"accommodation-costs-new-zealand-2026\">majoituskustannuksista Uudessa-Seelannissa</a>."
           ],
           "tips": [
             "Vertaa loppusummia, ei otsikkohintoja",
@@ -9047,7 +9245,7 @@
           "body": [
             "Premium-lyijytön ei ole saatavilla jokaisessa syrjäisessä tienvarsiravintolassa, ja joillakin on vain tavallinen lyijytön ja diesel. Jos ajoneuvosi vaatii premiumia, tarkista saatavuus reitin varrelta äläkä oleta.",
             "Diesel syrjäisillä alueilla on yleensä luotettavaa ja laajasti varastossa, koska sitä rekat ja tilat käyttävät. Tämä saatavuus, ei pumpun hinta, on vahvin käytännön peruste dieselille outback-reiteillä.",
-            "Kirjaa matkamittari jokaisella täytöllä, vaikka et tekisi muuta, koska se antaa todellisen toimintamatkaluvun viikossa ja poistaa suurimman osan polttoaineahdistuksesta."
+            "Kirjaa matkamittari jokaisella täytöllä, vaikka et tekisi muuta, koska se antaa todellisen toimintamatkaluvun viikossa ja poistaa suurimman osan polttoaineahdistuksesta. Matkalla myös Uuteen-Seelantiin? KiwiCampingissa kerrotaan <a data-sister=\"new-zealand-road-trip-fuel-cost-2026\">polttoainekustannuksista Uuden-Seelannin road tripillä</a>."
           ],
           "tips": [
             "Premium ei ole aina saatavilla",
@@ -9732,7 +9930,7 @@
           "body": [
             "Pysähdy viipymättä ja turvallisesti, pysy ajoneuvossa, ellei toisin pyydetä, ja pidä ajokorttisi ja mahdollinen käännös tai lupa valmiina. Satunnainen puhalluskoe on rutiinia eikä tarkoita epäilyä mistään.",
             "Poliisi Australiassa on yleensä suoraviivainen tienvarsipysäytyksissä. Ajokortin esittämättä jättäminen on sellaisenaan rikkomus, joten asiakirjojen pitäminen ajoneuvossa matkatavaroiden sijaan on tärkeää.",
-            "Pidä valokuva jokaisesta asiakirjasta tallennettuna erilleen alkuperäisistä, jotta kadonnut lompakko on vaiva eikä ajamisen loppu."
+            "Pidä valokuva jokaisesta asiakirjasta tallennettuna erilleen alkuperäisistä, jotta kadonnut lompakko on vaiva eikä ajamisen loppu. Matkalla myös Uuteen-Seelantiin? KiwiCampingissa kerrotaan <a data-sister=\"overseas-driver-licence-new-zealand\">ajamisesta Uudessa-Seelannissa ulkomaisella ajokortilla</a>."
           ],
           "tips": [
             "Satunnainen puhalluskoe on rutiinia",
@@ -11114,7 +11312,7 @@
         {
           "heading": "Miten valitsimme",
           "body": [
-            "Tarkistimme jokaisen sovelluksen Australian App Store -listauksen 20. lokakuuta 2026 ja jokaisen osavaltion ilmoitussäännöt sen virallisella hallitussivulla. Arvosanat on pyöristetty lähimpään sataan tai tuhanteen. Missä tahansa sovelluksessa näkemäsi hinnat ovat asemien tai käyttäjien ilmoittamia ja voivat jäädä pumpun jälkeen, joten tarkista pumppu ennen tankkausta."
+            "Tarkistimme jokaisen sovelluksen Australian App Store -listauksen 20. lokakuuta 2026 ja jokaisen osavaltion ilmoitussäännöt sen virallisella hallitussivulla. Arvosanat on pyöristetty lähimpään sataan tai tuhanteen. Missä tahansa sovelluksessa näkemäsi hinnat ovat asemien tai käyttäjien ilmoittamia ja voivat jäädä pumpun jälkeen, joten tarkista pumppu ennen tankkausta. Matkalla myös Uuteen-Seelantiin? KiwiCampingissa on lista <a data-sister=\"fuel-price-apps-new-zealand\">Uuden-Seelannin polttoainehintasovelluksista</a>."
           ],
           "tips": [
             "Tarkistettu 20. lokakuuta 2026",
@@ -11188,11 +11386,11 @@
       "priceTable": null
     },
     "best-road-trip-planner-apps-australia": {
-      "title": "Parhaat road trip -suunnittelusovellukset Australiaan 2027: 6 vertailussa",
-      "description": "AussieCamps, Google Maps, Apple Maps, Wanderlog, WikiCamps ja ExplorOz vertailussa pysäkkien, matkojen, offline-käytön ja hinnan mukaan Australian road tripille.",
+      "title": "Paras road trip -suunnittelusovellus Australiaan 2027: 7 reissusuunnittelijaa vertailussa",
+      "description": "AussieCamps, Google Maps, Apple Maps, Wanderlog, WikiCamps, CAMPS ja ExplorOz vertailussa pysäkkien, ajoaikojen, offline-käytön ja hinnan perusteella, tarkistettu joulukuussa 2026.",
       "region": "Australia",
       "imageAlt": "Nelivetoauto ajaa punamultaista Great Central Roadia Länsi-Australian Outbackin halki",
-      "intro": "Australian road tripin suunnittelu on kaksi eri työtä: päättää, missä pysähdyt ja nukut, ja päästä pysäkiltä toiselle. Mikään yksittäinen sovellus ei tee molempia parhaiten. Me teemme AussieCampsia, ja se on täällä ensimmäisenä, koska se on rakennettu ensimmäistä työtä varten. Jokainen alla oleva sovellus tarkistettiin 20. lokakuuta 2026, ja mukana on huomautuksia siitä, milloin toinen on parempi valinta.",
+      "intro": "Australian road tripin suunnittelussa on kaksi eri tehtävää: päättää, missä pysähdyt ja yövyt, ja päästä pysäkiltä toiselle. Mikään yksittäinen sovellus ei ole paras kummassakin. Teemme AussieCampsia, ja se on tässä ensimmäisenä, koska se on tehty ensimmäistä tehtävää varten: jokainen pysäkki järjestyksessä ajoaikoineen, päivämäärineen ja ennusteineen, eikä tiliä tarvitse luoda. Jokainen alla oleva sovellus tarkistettiin 7. joulukuuta 2026, ja mukana on huomioita siitä, milloin jokin toinen on parempi valinta.",
       "sections": [
         {
           "heading": "Nopea vertailu",
@@ -11201,7 +11399,7 @@
           ],
           "tips": [],
           "table": {
-            "caption": "Road trip -suunnittelusovellukset Australiaan. Hinnat, rajat ja offline-ominaisuudet tarkistettu Australian App Storesta ja kehittäjien ohjesivuilta 20. lokakuuta 2026.",
+            "caption": "Road trip -suunnittelusovellukset Australiaan. Hinnat, rajat ja offline-ominaisuudet tarkistettu Australian App Storesta ja kehittäjien ohjesivuilta 7. joulukuuta 2026.",
             "head": [
               "Sovellus",
               "Hinta (AUD)",
@@ -11213,7 +11411,7 @@
             "rows": [
               [
                 "AussieCamps",
-                "Ilmainen lataus; reissut vaativat Passin (alkaen A$2,99)",
+                "Ilmainen lataus; reissut vaativat Passin (alkaen A$3,99)",
                 "Ei ilmoitettua rajaa",
                 "Paikkatiedot puhelimessa",
                 "Siirtää Apple Mapsiin tai Google Mapsiin",
@@ -11239,7 +11437,7 @@
                 "Wanderlog",
                 "Ilmainen; Pro-paketit alkaen A$50,99 vuodessa",
                 "Rajaton, listauksensa mukaan",
-                "Reissusuunnitelmat offline-tilassa Prolla",
+                "Täysi offline-käyttö Prolla",
                 "Ei",
                 "Reittisuunnitelmat, jotka yhdistävät ajomatkat ja kaupunkipäivät"
               ],
@@ -11250,6 +11448,14 @@
                 "Enintään kolme ladattua reissua",
                 "Ei",
                 "Retkeilyreissut polttoainearviolla"
+              ],
+              [
+                "CAMPS Australia Wide",
+                "7 päivän kokeilu, sitten vuosisopimus (A$14,99 sivustollaan)",
+                "Enintään 100 pistettä",
+                "Ladatut kartat ja kohteet",
+                "Ei ilmoitettu",
+                "Ajoneuvollesi suunniteltu reissu"
               ],
               [
                 "ExplorOz Traveller",
@@ -11265,15 +11471,16 @@
         {
           "heading": "1. AussieCamps: suunnittele, missä pysähdyt ja nukut",
           "body": [
-            "AussieCamps käsittelee reissua paikkojen listana kartan viivan sijaan. Lisäät leirintäalueita, <a data-guide=\"caravan-park-vs-holiday-park\">asuntovaunualueita</a>, levähdysalueita tai mitä tahansa tallennettua paikkaa pysäkeiksi, järjestät ne ja näet jokaisen osuuden ja koko matkan ajomatkan ja -ajan. Jokaisella pysäkillä voi olla saapumispäivä, ja sovellus näyttää ennusteen ennustealueen sisäisille saapumispäiville, mikä on yksityiskohta, joka muuttaa suunnitelmia Australiassa useimmin.",
-            "Reitin ympärillä se pitää reissun tarkistuslistan ja <a data-guide=\"camping-packing-list-australia\">pakkauslistan</a>, muistiinpanot, kansikuvan ja käytyjen edistymisen matkan edetessä. Reissun voi jakaa tai synkronoida kalenteriisi pysäkkeineen ja päivämäärineen. Koska paikkahakemisto on puhelimessa, jokaisen pysäkin tiedot pysyvät luettavissa ilman kenttää, kun taas kartta, reittiohjeet ja ennusteet tarvitsevat yhteyden. Kun on aika ajaa, reittiohjeet aukeavat Apple Mapsissa tai Google Mapsissa.",
-            "Lataus on ilmainen, samoin varattavat hotellit, motellit, B&B:t, matkailualueet ja retket BookEasyltä. Reissut, kokoelmat sekä leirintäalueiden, levähdysalueiden ja <a data-guide=\"dump-points-australia-guide\">jätevedenpurkupisteiden</a> tiedot vaativat AussieCamps Passin, jota myydään viikkotilauksena tai kertaluonteisena elinikäisenä ostona, sovelluksen sisäisillä ostoilla listattuina hintaan A$2,99-A$9,99 Australian App Storessa.",
+            "AussieCamps käsittelee reissua paikkojen listana eikä viivana kartalla. Lisäät pysäkeiksi leirintäalueita, <a data-guide=\"caravan-park-vs-holiday-park\">asuntovaunupuistoja</a>, levähdysalueita tai mitä tahansa tallennettua paikkaa, laitat ne järjestykseen ja näet ajomatkan ja -ajan jokaiselle osuudelle ja koko matkalle. Jokaiselle pysäkille voi merkitä saapumispäivän, ja sovellus näyttää ennusteen ennustejakson sisällä oleville saapumispäiville, mikä on se yksityiskohta, joka muuttaa suunnitelmia Australiassa useimmin. Aseta kotiosoitteesi kerran, niin reissu voi alkaa tai päättyä sinne.",
+            "Reitin ympärillä se pitää reissun tehtävälistaa ja <a data-guide=\"camping-packing-list-australia\">pakkauslistaa</a>, muistiinpanoja, kansikuvaa ja käytyjen paikkojen edistymistä matkan aikana. Kumppani voi muokata samaa reissua livenä omalta iPhoneltaan iCloudin kautta, ja Lähetä kopio -toiminto luo linkin, jonka kuka tahansa voi avata selaimessa. Reissu synkronoituu myös kalenteriisi pysäkkeineen ja päivineen, ja kotinäytön widget näyttää seuraavan pysäkin. Koska paikkahakemisto on puhelimessa, jokaisen pysäkin tiedot pysyvät luettavissa ilman kenttää, kun taas kartta, reittiohjeet ja ennusteet tarvitsevat yhteyden. Kun on aika ajaa, reittiohjeet avautuvat Apple Mapsissa tai Google Mapsissa.",
+            "Tiliä, kirjautumista tai sähköpostikoodia ei ole, eikä mainoksia. Voit aloittaa yhdestä sovelluksen 21 valmiista australialaisesta road tripistä tai rakentaa omasi, ja kaupunkien välisiä aukkoja täyttämään on 5 552 levähdysaluetta, 1 393 <a data-guide=\"dump-points-australia-guide\">dump pointia</a> ja 1 838 leirintäaluetta puistovirastoilta ja tieviranomaisilta.",
+            "Lataus on ilmainen, samoin BookEasyn varattavat hotellit, motellit, B&B-majoitukset, holiday parkit ja retket. Reissut, <a data-guide=\"save-collections-aussiecamps\">kokoelmat</a> sekä leirintäalue-, levähdysalue- ja dump point -tiedot vaativat AussieCamps Passin, jota myydään viikkotilauksena tai kertaostoksena eliniäksi, ja sovelluksen sisäiset ostokset on listattu Australian App Storessa hintaan A$3,99:stä A$15,99:ään.",
             "Valitse jotain muuta, jos tarvitset käännös käännökseltä -navigoinnin suunnittelijan sisällä, jos olet Androidilla tai jos reissusi on enimmäkseen kaupunkeja, joihin yleinen reittisuunnitelmasovellus sopii paremmin."
           ],
           "tips": [
-            "Pysäkit, päivämäärät ja ennusteet yhdessä suunnitelmassa",
-            "Reissut vaativat Passin",
-            "Navigointi siirtyy Apple Mapsiin tai Google Mapsiin"
+            "Pysäkit, ajoajat, päivämäärät ja ennusteet yhdessä suunnitelmassa",
+            "Ei tiliä, jaetut reissut iCloudin kautta",
+            "Reissut vaativat Passin"
           ]
         },
         {
@@ -11303,12 +11510,12 @@
         {
           "heading": "4. Wanderlog: reittisuunnitelman rakentaja sekareissuille",
           "body": [
-            "Wanderlog on yleinen matkasuunnittelija, jonka arvosana on 4,9 yli 5 000 australialaisesta arvosanasta. Sen App Store -listaus kertoo, että voit lisätä rajattomasti pysäkkejä ilmaiseksi ja nähdä paikkojen väliset ajat ja matkat, mikä sopii reissulle, joka yhdistää ajomatkoja päiviin Sydneyssä tai Melbournessa ja lentoihin niiden välillä.",
-            "Sen ohjekeskus, vaikkakaan ei sen kauppalistaus, listaa offline-pääsyn reissusuunnitelmiin ja reitin optimoinnin Pro-ominaisuuksina. Australian App Store listaa useita Pro-hintoja, A$50,99-A$99,99 vuodessa ja A$25,99 kuukaudessa, joten tarkista sinulle näytetty hinta. Siinä ei ole omaa retkeily- tai levähdysaluehakemistoa eikä sovelluksen sisäistä navigointia."
+            "Wanderlog on yleinen matkasuunnittelija, jonka arvosana on 4,9 noin 5 500 australialaisesta arvosanasta. Sen App Store -listauksen mukaan voit lisätä rajattomasti pysäkkejä ilmaiseksi ja nähdä paikkojen väliset ajat ja etäisyydet, mikä sopii reissulle, jossa yhdistyvät ajomatkat, päivät Sydneyssä tai Melbournessa ja niiden väliset lennot.",
+            "Listauksen mukaan suunnitelmat tallentuvat offline-tilaan automaattisesti, kun taas sen ohjekeskus listaa reissusuunnitelman lataamisen offline-käyttöön sekä reitin optimoinnin Pro-ominaisuuksiksi. Australian App Store listaa useita Pro-hintoja, A$50,99:stä A$99,99:ään vuodessa ja A$25,99 kuukaudessa, joten tarkista sinulle näytettävä hinta. Siinä ei ole omaa retkeily- tai levähdysaluehakemistoa eikä navigointia sovelluksessa."
           ],
           "tips": [
             "Ilmainen suunnittelu rajattomilla pysäkeillä",
-            "Offline vaatii Pron",
+            "Täysi offline-käyttö vaatii Pron",
             "Ei rakennettu retkeilypysäkeille"
           ]
         },
@@ -11316,7 +11523,7 @@
           "heading": "5. WikiCamps Australia: reissusuunnittelu retkeilysovelluksen sisällä",
           "body": [
             "<a data-guide=\"wikicamps-alternatives\">WikiCamps</a> sisältää Trip Plannerin: luot reissun, lisäät osioita kuten alueita tai päiviä, sitten paikkoja ja muistiinpanoja, ja vedät edistymispalkkia matkustaessasi. Syötä ajoneuvosi kulutus ja litrahinta, niin se arvioi polttoaineenkulutuksen ja kulut reissusi paikkojen välillä.",
-            "Se maksaa A$9,99 kerran alustaa kohden, ja enintään kolme suunniteltua reissua voi ladata käytettäväksi ilman kenttää. Sen ohjesivut eivät mainitse osuuskohtaisia ajoaikoja, joten yhdistä se navigointisovellukseen ajoitusten osalta."
+            "Se maksaa A$9,99 kerran alustaa kohden, ja enintään kolme suunniteltua reissua voi ladata käytettäväksi ilman kenttää. Sen ohjesivuilla ei mainita osuuskohtaisia ajoaikoja, joten yhdistä se navigointisovellukseen aikataulujen vuoksi. Versio 6 vaatii WikiCamps-tilin ja sähköpostitse tulevan kirjautumiskoodin, ja App Store listaa sovelluksessa mainontaa."
           ],
           "tips": [
             "Polttoainekuluarvio paikkojen välillä",
@@ -11325,7 +11532,19 @@
           ]
         },
         {
-          "heading": "6. ExplorOz Traveller: reittisuunnittelu asfaltin ulkopuolella",
+          "heading": "6. CAMPS Australia Wide: suunnittelija, joka tuntee ajoneuvosi",
+          "body": [
+            "CAMPS lisäsi Camps Legendin, <a data-guide=\"how-to-plan-trip-aussiecamps\">reissusuunnittelijan</a>, jolle puhut. Kuvaile reissu tavallisin sanoin, esimerkiksi kaksi viikkoa Brisbanesta Cairnsiin, enintään 200 km päivässä, sähköpaikat ja 7 metrin asuntoauto, ja se rakentaa reitin, joka on täytetty yhtiön oman tarkistetun listan paikoilla, jotka sopivat ajoneuvoosi ja palvelutarpeisiisi. Reissuun mahtuu jopa 100 pistettä, ja sovellus varoittaa päivämääräristiriidoista suunnitellessasi.",
+            "Sovellus näyttää myös reaaliaikaiset polttoainehinnat matkan varrella ja lataa offline-kartat paikkatietoineen. 7 päivän ilmaisen kokeilun jälkeen se vaatii vuosisopimuksen, jonka yhtiön sivusto ilmoittaa hinnaksi A$14,99 vuodessa, ja tilin sähköpostilla ja salasanalla. Se toimii iPhonella ja Androidilla, mutta ei tietokoneella."
+          ],
+          "tips": [
+            "Kuvaile reissu, saat reitin",
+            "Enintään 100 pistettä reissua kohden",
+            "Vuosisopimus 7 päivän kokeilun jälkeen"
+          ]
+        },
+        {
+          "heading": "7. ExplorOz Traveller: reittisuunnittelua asfaltin ulkopuolella",
           "body": [
             "Outbackin ja nelivetoreissuille ExplorOz Traveller suunnittelee ja navigoi omalla EOTopo-topografisella kartallaan, joka näyttää nimetyt tiet ja nelivetopolut polkujen käyttöhuomautuksineen. Kun EOTopo-käyttö on ladattu, se toimii ympäri Australiaa <a data-guide=\"camping-without-phone-signal\">ilman kenttää</a>.",
             "Sovellus on A$59,99, ja offline-käyttö vaatii EOTopon hintaan A$59,99 vuodessa, vuoden 2026 painoksen A$79,99 neljäksi vuodeksi tai Pro Accessin A$99,99 vuodessa. Se on paljon enemmän kuin päällystettyjen teiden reissu tarvitsee, ja täsmälleen sitä, mitä Simpsonin aavikon ylitys tekee."
@@ -11335,6 +11554,66 @@
             "Offline-topokartta EOTopo-käytöllä",
             "Korkein alkuhinta täällä (A$59,99)"
           ]
+        },
+        {
+          "heading": "Näin suunnittelet Australian road tripin kahdella sovelluksella",
+          "body": [
+            "Aloita suunnittelijasta. Tallenna paikat, joissa voisit yöpyä, laita ne järjestykseen ja lue kunkin osuuden ajoaika. Australian liikenneturvallisuuskampanjat neuvovat pitämään tauon kahden tunnin välein, joten päivä, jolloin istut ratin takana selvästi yli viisi tai kuusi tuntia, jättää vähän aikaa pysähdyksille, jotka tekevät reissusta reissun.",
+            "Täytä seuraavaksi pitkät välit. Tarkista kaupunkien välillä, missä levähdysalueet, juomavesi ja <a data-guide=\"dump-points-australia-guide\">dump pointit</a> ovat ja missä on viimeinen polttoaine ennen syrjäistä osuutta. Lisää sitten saapumispäivät ja katso kunkin pysäkin ennuste, kun reissu lähestyy, sillä helle, sade ja tiesulut muuttavat suunnitelmia enemmän kuin mikään muu.",
+            "Ennen kuin jätät kentän taakse, lataa alueen offline-kartat Google Mapsissa tai Apple Mapsissa ja tarkista, että tarvitsemasi paikat ovat luettavissa lentotilassa. Jaa suunnitelma matkakumppanillesi ja jollekulle kotona, joka tietää, milloin odotat saapuvasi."
+          ],
+          "tips": [
+            "Pidä ajopäivät lyhyinä",
+            "Tunne kaupunkien väliset aukot",
+            "Lataa kartat ennen kuin kenttä katoaa"
+          ]
+        },
+        {
+          "heading": "Mikä suunnittelija sopii mihinkin reissuun",
+          "body": [
+            "Useimmat reissut tarvitsevat yhden sovelluksen pysäkkien päättämiseen ja toisen ajamiseen. Taulukko yhdistää yleiset australialaiset reissut lähtöpariin."
+          ],
+          "tips": [],
+          "table": {
+            "caption": "Lähtökohta road tripin tyypin mukaan. Yhdistä sovelluksia, kun yksi ei kata kaikkea.",
+            "head": [
+              "Reissusi",
+              "Suunnittele",
+              "Aja"
+            ],
+            "rows": [
+              [
+                "Matkailuauto- tai autoreissu, leiriytymistä useimpina öinä",
+                "AussieCamps",
+                "Apple Maps tai Google Maps"
+              ],
+              [
+                "Asuntovaunu tai iso ajoneuvoyhdistelmä Androidilla",
+                "CAMPS Australia Wide",
+                "Google Maps"
+              ],
+              [
+                "Big Lap eli Australian ympäriajo",
+                "AussieCamps tai CAMPS",
+                "Apple Maps tai Google Maps, ExplorOz syrjäisille poluille"
+              ],
+              [
+                "Kaupungit, lennot ja muutama ajomatka",
+                "Wanderlog",
+                "Google Maps"
+              ],
+              [
+                "Outback ja 4WD-polut",
+                "ExplorOz Traveller",
+                "ExplorOz Traveller"
+              ],
+              [
+                "Päiväreissu muutamalla pysäkillä",
+                "Google Maps tai Apple Maps",
+                "Sama sovellus"
+              ]
+            ]
+          }
         },
         {
           "heading": "Myös hyvä tietää",
@@ -11351,20 +11630,20 @@
         {
           "heading": "Miten vertailimme",
           "body": [
-            "Jokaisen sovelluksen hinta, sovelluksen sisäiset ostot, arvosana ja rajat tarkistettiin Australian App Storesta ja kehittäjän omilta ohjesivuilta 20. lokakuuta 2026. Pysäkkirajat ovat sellaisia kuin kehittäjät ne julkaisevat. Katsoimme sitä, mikä on tärkeää Australian road tripillä: kuinka kaukana pysäkit ovat toisistaan, näetkö missä nukkua ja mikä toimii yhä ilman kenttää.",
+            "Kunkin sovelluksen hinta, sovelluksen sisäiset ostokset, arvosana ja rajat tarkistettiin Australian App Storesta ja kehittäjän omilta ohjesivuilta 7. joulukuuta 2026. Pysäkkirajat ovat kehittäjien julkaisemia. Katsoimme sitä, mikä on tärkeää Australian road tripillä: kuinka kaukana pysäkit ovat toisistaan, näkeekö, missä voi nukkua, ja mikä toimii yhä ilman kenttää.",
             "Oma sovelluksemme ansaitsee rahansa Passilla, eikä mikään muu maksanut paikasta täällä. Kerro meille tukisivun kautta, jos jokin on muuttunut."
           ],
           "tips": [
-            "Tarkistettu 20. lokakuuta 2026",
+            "Tarkistettu 7. joulukuuta 2026",
             "Vain julkaistut rajat",
-            "Korjaukset ovat tervetulleita"
+            "Korjaukset tervetulleita"
           ]
         }
       ],
       "faq": [
         [
           "Mikä on paras sovellus road tripin suunnitteluun Australiassa?",
-          "Käytä kahta lajia sovelluksia. Suunnittelija kuten AussieCamps päättää pysäkit, yöt ja päivämäärät sekä jokaisen osuuden matkan ja ajoajan, ja navigointisovellus kuten Google Maps tai Apple Maps hoitaa itse ajon. Syrjäisille nelivetopoluille ExplorOz Traveller tekee molemmat omilla kartoillaan."
+          "Käytä kahdenlaista sovellusta. AussieCampsin kaltainen suunnittelija päättää pysäkit, yöt ja päivämäärät, osuuksien matkat ja ajoajat sekä kunkin pysäkin ennusteen, ja Google Mapsin tai Apple Mapsin kaltainen navigointisovellus hoitaa itse ajamisen. Syrjäisille 4WD-poluille ExplorOz Traveller tekee molemmat omilla kartoillaan."
         ],
         [
           "Kuinka monta pysäkkiä voi lisätä Google Mapsiin?",
@@ -11376,7 +11655,15 @@
         ],
         [
           "Voiko road tripin suunnitella offline-tilassa Australiassa?",
-          "Osittain. Google Maps ja Apple Maps voivat navigoida ladattujen alueiden sisällä, AussieCamps pitää paikkatiedot puhelimessa Passilla ja WikiCamps pitää enintään kolme ladattua reissua. Reaaliaikainen liikenne, ennusteet ja uudet reitit tarvitsevat yhä kentän useimmissa sovelluksissa."
+          "Osittain. Google Maps ja Apple Maps osaavat navigoida ladatuilla alueilla, AussieCamps pitää paikkatiedot puhelimessa Passilla, WikiCamps säilyttää enintään kolme ladattua reissua ja CAMPS lataa kartat ja paikat. Reaaliaikainen liikenne, ennusteet ja uudet reitit tarvitsevat useimmissa sovelluksissa yhä kentän."
+        ],
+        [
+          "Onko Australiaan ilmaista road trip -suunnittelusovellusta?",
+          "Google Maps ja Apple Maps ovat ilmaisia, mutta rajoittavat reitin 9 ja 14 pysäkkiin. Wanderlog suunnittelee rajattomasti pysäkkejä ilmaiseksi, ja offline-käyttö kuuluu Prohon. AussieCamps on ilmainen ladata, ja sen reissusuunnittelija tulee Passin mukana, alkaen A$3,99."
+        ],
+        [
+          "Voivatko kaksi ihmistä suunnitella saman road tripin?",
+          "AussieCampsissa voivat: valitse Collaborate, kun jaat reissun, niin muokkaatte sitä molemmat livenä iCloudin kautta, eikä tiliä tarvitse luoda. Lähetä kopio -toiminto luo linkin, jonka kuka tahansa voi avata selaimessa."
         ]
       ],
       "sources": [
@@ -11394,6 +11681,9 @@
         },
         {
           "label": "Wanderlog-ohje: lataa reissusuunnitelma offline-käyttöön"
+        },
+        {
+          "label": "CAMPS Australia Wide -sovellus"
         },
         {
           "label": "TripIt"
@@ -15516,7 +15806,7 @@
     },
     "can-i-drive-on-the-beach-in-australia": {
       "title": "Voiko Australiassa ajaa rannalla? Säännöt osavaltioittain 2027",
-      "description": "Vain missä maanhaltija sallii, usein ajoneuvon pääsyluvalla ja 4WD:llä. Rantaajon säännöt Qld, NSW, Vic, SA, WA, Tas ja NT 2026.",
+      "description": "Kyllä, joillakin rannoilla, yleensä 4WD:llä ja luvalla: K'gari, Worimi ja Arthur-Pieman vaativat sellaisen. Victoria kieltää useimmat rantaajot. Nopeudet, vuorovedet ja säännöt osavaltioittain.",
       "region": "Australia",
       "imageAlt": "Nelivetoautoja pysäköitynä hiekalle renkaanjälkien viereen K'garin (Fraser Island) rannalla, Queensland",
       "intro": "Se riippuu rannasta: joillakin rannoilla Queenslandissa, NSW:ssä, Etelä-Australiassa, Länsi-Australiassa ja Tasmaniassa voi ajaa, mutta vain missä maanhaltija sallii, usein ajoneuvon pääsyluvalla ja 4WD:llä. Victoria kieltää yksityisajoneuvot rannoilla paitsi missä poikkeus pätee, ja missä ajaminen on sallittua, pysyt sallitulla rannalla, poluilla ja alueilla.",
@@ -15672,7 +15962,7 @@
         {
           "heading": "Tarkista sääntö paikan kohdalla AussieCampsissa",
           "body": [
-            "AussieCampsin paikkasivut antavat palvelut, maksut, säännöt ja pääsymuistiinpanot, jotka puistoviranomainen julkaisee, ja ajoneuvopääsyn suodatin rajaa listan paikkoihin, jotka sopivat ajoneuvollesi. Sovelluksessa on 1838 leirintäaluetta ja 745 kansallispuistoa. Tallennetut tiedot aukeavat ilman kenttää, kun taas karttalaatat, reititys, sää ja kuvat tarvitsevat yhteyden. Se on vain iPhonelle.",
+            "AussieCampsin paikkasivut antavat palvelut, maksut, säännöt ja pääsymuistiinpanot, jotka puistoviranomainen julkaisee, ja ajoneuvopääsyn suodatin rajaa listan paikkoihin, jotka sopivat ajoneuvollesi. Sovelluksessa on 1838 leirintäaluetta ja 745 kansallispuistoa. Tallennetut tiedot aukeavat ilman kenttää, kun taas karttalaatat, reititys, sää ja kuvat tarvitsevat yhteyden. Se on vain iPhonelle. Muista retkeilysovelluksista ja siitä, mitä ne säilyttävät offline-tilassa, kerrotaan <a data-guide=\"best-camping-app-australia\">parhaiden retkeilysovellusten</a> vertailussa.",
             "Se ei korvaa virallista sääntöä eikä vuorovesitaulukkoa. Vahvista lupa, sulkemiset ja olosuhteet maanhaltijalta ennen kuin ajat rannalle."
           ],
           "tips": [
@@ -16961,7 +17251,7 @@
         {
           "heading": "Tarkista sääntö paikan kohdalla AussieCampsissa",
           "body": [
-            "AussieCamps listaa 5552 levähdysaluetta tieviranomaisilta ja julkisista tietoaineistoista 1838 leirintäalueen vierellä, ja levähdysalueen paikkasivu sisältää viranomaisen julkaisemat palvelut, kuten vessat. Tallennetut tiedot aukeavat ilman kenttää, kun taas kartta, reititys, sää ja kuvat tarvitsevat yhteyden. Se toimii vain iPhonella.",
+            "AussieCamps listaa 5552 levähdysaluetta tieviranomaisilta ja julkisista tietoaineistoista 1838 leirintäalueen vierellä, ja levähdysalueen paikkasivu sisältää viranomaisen julkaisemat palvelut, kuten vessat. Tallennetut tiedot aukeavat ilman kenttää, kun taas kartta, reititys, sää ja kuvat tarvitsevat yhteyden. Se toimii vain iPhonella. Miten se on verrattuna WikiCampsiin ja CAMPSiin, selviää <a data-guide=\"best-camping-app-australia\">parhaiden retkeilysovellusten</a> vertailustamme.",
             "Sovellus ei korvaa kylttiä. Listaus voi olla vanhentunut, joten vahvista aikaraja paikan päällä tai tieviranomaiselta tai kunnalta."
           ],
           "tips": [
@@ -17583,7 +17873,7 @@
         {
           "heading": "Löydä vaihtoehdot AussieCampsista",
           "body": [
-            "AussieCamps on rakennettu julkisten leirintäalueiden, tienvarsien levähdysalueiden ja majoituksen ympärille, 1838 leirintäalueella ja 745 kansallispuistolla, ei yksityisten laidunten. Avaa läheinen paikkasivu nähdäksesi, mitä maanhaltija julkaisee palveluista, maksuista, säännöistä ja pääsystä, ja punnitse se sitten harkitsemaasi tilayöhön vasten. Tallennetut <a data-guide=\"save-collections-aussiecamps\">kokoelmat</a> pitävät varalistan, ja matka sitoo pysäkit yhteen.",
+            "AussieCamps on rakennettu julkisten leirintäalueiden, tienvarsien levähdysalueiden ja majoituksen ympärille, 1838 leirintäalueella ja 745 kansallispuistolla, ei yksityisten laidunten. Avaa läheinen paikkasivu nähdäksesi, mitä maanhaltija julkaisee palveluista, maksuista, säännöistä ja pääsystä, ja punnitse se sitten harkitsemaasi tilayöhön vasten. Tallennetut kokoelmat pitävät varalistan, ja matka sitoo pysäkit yhteen. Hipcampista, WikiCampsista ja muista kerrotaan <a data-guide=\"best-camping-app-australia\">parhaiden retkeilysovellusten</a> vertailussa.",
             "Ilman kenttää tallennetut paikkatiedot aukeavat yhä, kun taas reititys, ennusteet ja kuvat eivät lataudu. Se on iPhone-sovellus. Se ei voi kertoa, onko kiinteistöllä kunnan hyväksyntä tai sallitaanko siellä tulet, joten esitä se kysymys omistajalle."
           ],
           "tips": [
@@ -18507,7 +18797,7 @@
           "heading": "Suunnittele Sydneystä Melbourneen ajo AussieCampsissa",
           "body": [
             "Valitse reittisi ja tallenna yöpymispysäkit matkaan AussieCampsissa: se pitää pysäkit järjestyksessä, näyttää osuuden matkan ja ajoajan niiden välillä ja näyttää ennusteen kullekin pysäkille päivänä, jona aiot saapua. AussieCamps listaa 1838 leirintäaluetta, 5552 levähdysaluetta ja 1393 <a data-guide=\"dump-points-australia-guide\">tyhjennyspistettä</a> puistoviranomaisilta, tieviranomaisilta ja julkisista tietoaineistoista, ja paikkasivu sisältää niiden julkaisemat palvelut.",
-            "Tallennetut paikkatiedot, tallennetut paikat ja oppaat toimivat <a data-guide=\"camping-without-phone-signal\">ilman signaalia</a>. Karttalaatat, reititys, sää ja kuvat tarvitsevat yhteyden, joten lataa matka ennen Princes Highway -osuutta Edenistä itään. AussieCamps toimii vain iPhonella ja on ilmainen ladata sovelluksen sisäisillä ostoilla."
+            "Tallennetut paikkatiedot, tallennetut paikat ja oppaat toimivat ilman signaalia. Karttalaatat, reititys, sää ja kuvat tarvitsevat yhteyden, joten lataa matka ennen Princes Highway -osuutta Edenistä itään. AussieCamps toimii vain iPhonella ja on ilmainen ladata sovelluksen sisäisillä ostoilla. Se ei vaadi tiliä, ja <a data-guide=\"best-road-trip-planner-apps-australia\">road trip -suunnittelusovellusten</a> vertailumme näyttää, miten se asettuu Google Mapsin ja Apple Mapsin rinnalle, jotka hoitavat itse ajamisen."
           ],
           "tips": [
             "Tallenna jokainen yöpymispysäkki matkaan",
@@ -18697,7 +18987,7 @@
           "heading": "Suunnittele Brisbanesta Sydneyyn ajo AussieCampsissa",
           "body": [
             "Rakenna ajo matkana AussieCampsissa: lisää yöpymispysäkit järjestyksessä, niin se näyttää kunkin välisen matkan ja ajoajan sekä ennusteen päivälle, jona aiot saapua kullekin pysäkille. AussieCamps listaa 1838 leirintäaluetta, 5552 levähdysaluetta ja 1393 <a data-guide=\"dump-points-australia-guide\">tyhjennyspistettä</a> puistoviranomaisilta, tieviranomaisilta ja julkisista tietoaineistoista, ja paikkasivu sisältää niiden julkaisemat palvelut.",
-            "Tallennetut paikkatiedot, tallennetut paikat ja oppaat toimivat <a data-guide=\"camping-without-phone-signal\">ilman signaalia</a>. Karttalaatat, reititys, sää ja kuvat tarvitsevat yhteyden, joten avaa matka ollessasi kentällä. AussieCamps toimii vain iPhonella ja on ilmainen ladata sovelluksen sisäisillä ostoilla."
+            "Tallennetut paikkatiedot, tallennetut paikat ja oppaat toimivat ilman signaalia. Karttalaatat, reititys, sää ja kuvat tarvitsevat yhteyden, joten avaa matka ollessasi kentällä. AussieCamps toimii vain iPhonella ja on ilmainen ladata sovelluksen sisäisillä ostoilla. Se ei vaadi tiliä, ja <a data-guide=\"best-road-trip-planner-apps-australia\">road trip -suunnittelusovellusten</a> vertailumme näyttää, miten se asettuu Google Mapsin ja Apple Mapsin rinnalle, jotka hoitavat itse ajamisen."
           ],
           "tips": [
             "Lisää jokainen yö pysäkiksi",
@@ -18897,7 +19187,7 @@
           "heading": "Suunnittele Melbournesta Brisbaneen ajo AussieCampsissa",
           "body": [
             "Suunnittele se matkana AussieCampsissa: lisää jokainen yöpymispysäkki järjestyksessä, niin se näyttää kunkin osuuden matkan ja ajoajan sekä ennusteen päivälle, jona odotat saapuvasi. AussieCamps listaa 1838 leirintäaluetta, 5552 levähdysaluetta ja 1393 <a data-guide=\"dump-points-australia-guide\">tyhjennyspistettä</a> puistoviranomaisilta, tieviranomaisilta ja julkisista tietoaineistoista, joten näet, mitä on lähellä kunkin yön pysäkkiä ennen sitoutumista.",
-            "Tallennetut paikkatiedot, tallennetut paikat ja oppaat toimivat offline-tilassa, kun taas karttalaatat, reititys, sää ja kuvat tarvitsevat signaalin, ja Newellillä on pitkiä osuuksia ilman sitä. Avaa matka kentällä ennen jokaisesta kaupungista lähtöä. AussieCamps toimii vain iPhonella ja on ilmainen ladata sovelluksen sisäisillä ostoilla."
+            "Tallennetut paikkatiedot, tallennetut paikat ja oppaat toimivat offline-tilassa, kun taas karttalaatat, reititys, sää ja kuvat tarvitsevat signaalin, ja Newellillä on pitkiä osuuksia ilman sitä. Avaa matka kentällä ennen jokaisesta kaupungista lähtöä. AussieCamps toimii vain iPhonella ja on ilmainen ladata sovelluksen sisäisillä ostoilla. Se ei vaadi tiliä, ja <a data-guide=\"best-road-trip-planner-apps-australia\">road trip -suunnittelusovellusten</a> vertailumme näyttää, miten se asettuu Google Mapsin ja Apple Mapsin rinnalle, jotka hoitavat itse ajamisen."
           ],
           "tips": [
             "Lisää jokainen yöpymispysäkki",
@@ -19103,7 +19393,7 @@
           "heading": "Suunnittele Sydneystä Adelaideen ajo AussieCampsissa",
           "body": [
             "Lisää yöpymispysäkit matkaan AussieCampsissa, niin se listaa ne järjestyksessä kunkin osuuden matkan ja ajoajan kanssa sekä ennusteen päivälle, jona aiot saapua. AussieCamps listaa 1838 leirintäaluetta, 5552 levähdysaluetta ja 1393 <a data-guide=\"dump-points-australia-guide\">tyhjennyspistettä</a> puistoviranomaisilta, tieviranomaisilta ja julkisista tietoaineistoista, ja paikkasivu näyttää niiden julkaisemat palvelut. Tallenna kokoelma pysäkeistä Sturt Highwaylle ja toinen Barrier Highwaylle vertaillaksesi niitä.",
-            "Tallennetut paikkatiedot, tallennetut paikat ja oppaat toimivat <a data-guide=\"camping-without-phone-signal\">ilman signaalia</a>. Karttalaatat, reititys, sää ja kuvat tarvitsevat yhteyden, joten avaa matka ennen pitkiä osuuksia Wagga Waggan ja Mildura välillä. AussieCamps toimii vain iPhonella ja on ilmainen ladata sovelluksen sisäisillä ostoilla."
+            "Tallennetut paikkatiedot, tallennetut paikat ja oppaat toimivat ilman signaalia. Karttalaatat, reititys, sää ja kuvat tarvitsevat yhteyden, joten avaa matka ennen pitkiä osuuksia Wagga Waggan ja Mildura välillä. AussieCamps toimii vain iPhonella ja on ilmainen ladata sovelluksen sisäisillä ostoilla. Se ei vaadi tiliä, ja <a data-guide=\"best-road-trip-planner-apps-australia\">road trip -suunnittelusovellusten</a> vertailumme näyttää, miten se asettuu Google Mapsin ja Apple Mapsin rinnalle, jotka hoitavat itse ajamisen."
           ],
           "tips": [
             "Tallenna kokoelma reittiä kohden",
@@ -19308,7 +19598,7 @@
           "heading": "Suunnittele Melbournesta Canberraan ajo AussieCampsissa",
           "body": [
             "Suunnittele se matkana AussieCampsissa: lisää pysäkit järjestyksessä, Albury, Gundagai ja Canberran leirintäalue, niin se näyttää kunkin osuuden matkan ja ajoajan sekä ennusteen päivälle, jona aiot saapua. AussieCamps listaa 1838 leirintäaluetta, 5552 levähdysaluetta ja 1393 <a data-guide=\"dump-points-australia-guide\">tyhjennyspistettä</a> puistoviranomaisilta, tieviranomaisilta ja julkisista tietoaineistoista, yllä olevat ACT Parksin ja Kosciuszkon leirintäalueet mukaan lukien, ja paikkasivu näyttää niiden julkaisemat palvelut.",
-            "Tallennetut paikkatiedot, tallennetut paikat ja oppaat toimivat <a data-guide=\"camping-without-phone-signal\">ilman signaalia</a>. Karttalaatat, reititys, sää ja kuvat tarvitsevat yhteyden, millä on merkitystä alppireitillä, joten avaa matka ennen Corryongista lähtöä. AussieCamps toimii vain iPhonella ja on ilmainen ladata sovelluksen sisäisillä ostoilla."
+            "Tallennetut paikkatiedot, tallennetut paikat ja oppaat toimivat ilman signaalia. Karttalaatat, reititys, sää ja kuvat tarvitsevat yhteyden, millä on merkitystä alppireitillä, joten avaa matka ennen Corryongista lähtöä. AussieCamps toimii vain iPhonella ja on ilmainen ladata sovelluksen sisäisillä ostoilla. Se ei vaadi tiliä, ja <a data-guide=\"best-road-trip-planner-apps-australia\">road trip -suunnittelusovellusten</a> vertailumme näyttää, miten se asettuu Google Mapsin ja Apple Mapsin rinnalle, jotka hoitavat itse ajamisen."
           ],
           "tips": [
             "Lisää jokainen yöpymispysäkki järjestyksessä",
@@ -19510,7 +19800,7 @@
           "heading": "Suunnittele Brisbanesta Byron Bayhin ajo AussieCampsissa",
           "body": [
             "Suunnittele se matkana AussieCampsissa: lisää pysäkit, Springbrookin tai Lamingtonin leiristä Byron Bayn puistoon, järjestyksessä, niin se näyttää kunkin osuuden matkan ja ajoajan sekä ennusteen päivälle, jona aiot saapua. AussieCamps listaa 1838 leirintäaluetta, 5552 levähdysaluetta ja 1393 <a data-guide=\"dump-points-australia-guide\">tyhjennyspistettä</a> puistoviranomaisilta, tieviranomaisilta ja julkisista tietoaineistoista, ja paikkasivu näyttää niiden julkaisemat palvelut.",
-            "Tallennetut paikkatiedot, tallennetut paikat ja oppaat toimivat <a data-guide=\"camping-without-phone-signal\">ilman signaalia</a>. Karttalaatat, reititys, sää ja kuvat tarvitsevat yhteyden, joten avaa matka ennen sisämaahan nousemista. AussieCamps toimii vain iPhonella ja on ilmainen ladata sovelluksen sisäisillä ostoilla."
+            "Tallennetut paikkatiedot, tallennetut paikat ja oppaat toimivat ilman signaalia. Karttalaatat, reititys, sää ja kuvat tarvitsevat yhteyden, joten avaa matka ennen sisämaahan nousemista. AussieCamps toimii vain iPhonella ja on ilmainen ladata sovelluksen sisäisillä ostoilla. Se ei vaadi tiliä, ja <a data-guide=\"best-road-trip-planner-apps-australia\">road trip -suunnittelusovellusten</a> vertailumme näyttää, miten se asettuu Google Mapsin ja Apple Mapsin rinnalle, jotka hoitavat itse ajamisen."
           ],
           "tips": [
             "Lisää jokainen pysäkki järjestyksessä",
@@ -19749,7 +20039,7 @@
           "heading": "Suunnittele Darwinista Alice Springsiin ajo AussieCampsissa",
           "body": [
             "Suunnittele neljä päivää matkana AussieCampsissa: lisää jokainen yö järjestyksessä, niin se näyttää niiden välisen matkan ja ajoajan sekä ennusteen päivälle, jona aiot saapua. AussieCamps listaa 1838 leirintäaluetta, 5552 levähdysaluetta ja 1393 <a data-guide=\"dump-points-australia-guide\">tyhjennyspistettä</a> puistoviranomaisilta, tieviranomaisilta ja julkisista tietoaineistoista, ja yllä olevat Stuart Highwayn levähdysalueet näyttävät vessansa, juomavetensä ja katoksensa.",
-            "Tallennetut paikkatiedot, tallennetut paikat ja oppaat toimivat <a data-guide=\"camping-without-phone-signal\">ilman signaalia</a>. Karttalaatat, reititys, sää ja kuvat tarvitsevat yhteyden, ja kaupunkien välillä on vähän kenttää, joten avaa matka ollessasi kantamalla. AussieCamps toimii vain iPhonella ja on ilmainen ladata sovelluksen sisäisillä ostoilla."
+            "Tallennetut paikkatiedot, tallennetut paikat ja oppaat toimivat ilman signaalia. Karttalaatat, reititys, sää ja kuvat tarvitsevat yhteyden, ja kaupunkien välillä on vähän kenttää, joten avaa matka ollessasi kantamalla. AussieCamps toimii vain iPhonella ja on ilmainen ladata sovelluksen sisäisillä ostoilla. Se ei vaadi tiliä, ja <a data-guide=\"best-road-trip-planner-apps-australia\">road trip -suunnittelusovellusten</a> vertailumme näyttää, miten se asettuu Google Mapsin ja Apple Mapsin rinnalle, jotka hoitavat itse ajamisen."
           ],
           "tips": [
             "Lisää jokainen yö järjestyksessä",
@@ -19944,7 +20234,7 @@
           "heading": "Suunnittele Cairnsista Darwiniin ajo AussieCampsissa",
           "body": [
             "Suunnittele se matkana AussieCampsissa: lisää yöt järjestyksessä, niin se näyttää kunkin osuuden matkan ja ajoajan sekä ennusteen päivälle, jona aiot saapua. AussieCamps listaa 1838 leirintäaluetta, 5552 levähdysaluetta ja 1393 <a data-guide=\"dump-points-australia-guide\">tyhjennyspistettä</a> puistoviranomaisilta, tieviranomaisilta ja julkisista tietoaineistoista, ja yllä olevat levähdysalueet ja tyhjennyspisteet näyttävät niiden julkaisemat palvelut.",
-            "Tallennetut paikkatiedot, tallennetut paikat ja oppaat toimivat <a data-guide=\"camping-without-phone-signal\">ilman signaalia</a>. Karttalaatat, reititys, sää ja kuvat tarvitsevat yhteyden, ja kummallakin reitillä on pitkiä matkoja ilman kenttää, joten avaa matka kantamalla ennen jokaista pitkää osuutta. AussieCamps toimii vain iPhonella ja on ilmainen ladata sovelluksen sisäisillä ostoilla."
+            "Tallennetut paikkatiedot, tallennetut paikat ja oppaat toimivat ilman signaalia. Karttalaatat, reititys, sää ja kuvat tarvitsevat yhteyden, ja kummallakin reitillä on pitkiä matkoja ilman kenttää, joten avaa matka kantamalla ennen jokaista pitkää osuutta. AussieCamps toimii vain iPhonella ja on ilmainen ladata sovelluksen sisäisillä ostoilla. Se ei vaadi tiliä, ja <a data-guide=\"best-road-trip-planner-apps-australia\">road trip -suunnittelusovellusten</a> vertailumme näyttää, miten se asettuu Google Mapsin ja Apple Mapsin rinnalle, jotka hoitavat itse ajamisen."
           ],
           "tips": [
             "Lisää jokainen yö järjestyksessä",
@@ -20145,7 +20435,7 @@
           "heading": "Suunnittele Perthistä Exmouthiin ajo AussieCampsissa",
           "body": [
             "Suunnittele se matkana AussieCampsissa: lisää yöt järjestyksessä, niin se näyttää kunkin osuuden matkan ja ajoajan sekä ennusteen päivälle, jona aiot saapua. AussieCamps listaa 1838 leirintäaluetta, 5552 levähdysaluetta ja 1393 <a data-guide=\"dump-points-australia-guide\">tyhjennyspistettä</a> puistoviranomaisilta, tieviranomaisilta ja julkisista tietoaineistoista, ja yllä olevat levähdysalueet ja tyhjennyspisteet näyttävät niiden julkaisemat palvelut.",
-            "Tallennetut paikkatiedot, tallennetut paikat ja oppaat toimivat <a data-guide=\"camping-without-phone-signal\">ilman signaalia</a>. Karttalaatat, reititys, sää ja kuvat tarvitsevat yhteyden, ja Geraldtonin pohjoispuolella olevilla pitkillä osuuksilla on vähän kenttää, joten avaa matka kantamalla ennen jokaista osuutta. AussieCamps toimii vain iPhonella ja on ilmainen ladata sovelluksen sisäisillä ostoilla."
+            "Tallennetut paikkatiedot, tallennetut paikat ja oppaat toimivat ilman signaalia. Karttalaatat, reititys, sää ja kuvat tarvitsevat yhteyden, ja Geraldtonin pohjoispuolella olevilla pitkillä osuuksilla on vähän kenttää, joten avaa matka kantamalla ennen jokaista osuutta. AussieCamps toimii vain iPhonella ja on ilmainen ladata sovelluksen sisäisillä ostoilla. Se ei vaadi tiliä, ja <a data-guide=\"best-road-trip-planner-apps-australia\">road trip -suunnittelusovellusten</a> vertailumme näyttää, miten se asettuu Google Mapsin ja Apple Mapsin rinnalle, jotka hoitavat itse ajamisen."
           ],
           "tips": [
             "Lisää jokainen yö järjestyksessä",
@@ -20330,7 +20620,7 @@
           "heading": "Suunnittele Broomesta Darwiniin ajo AussieCampsissa",
           "body": [
             "Suunnittele se matkana AussieCampsissa: lisää yöt järjestyksessä, niin se näyttää kunkin osuuden matkan ja ajoajan sekä ennusteen päivälle, jona aiot saapua. AussieCamps listaa 1838 leirintäaluetta, 5552 levähdysaluetta ja 1393 <a data-guide=\"dump-points-australia-guide\">tyhjennyspistettä</a> puistoviranomaisilta, tieviranomaisilta ja julkisista tietoaineistoista, ja yllä olevat levähdysalueet ja tyhjennyspisteet näyttävät niiden julkaisemat palvelut.",
-            "Jokaisella paikkasivulla on sääennuste ja läheiset paikat. Tallennetut paikkatiedot, tallennetut paikat ja oppaat toimivat <a data-guide=\"camping-without-phone-signal\">ilman signaalia</a>. Karttalaatat, reititys, sää ja kuvat tarvitsevat yhteyden, ja Kimberleyssä on pitkiä osuuksia ilman kenttää, joten avaa matka kantamalla ennen jokaista osuutta. AussieCamps toimii vain iPhonella ja on ilmainen ladata sovelluksen sisäisillä ostoilla."
+            "Jokaisella paikkasivulla on sääennuste ja läheiset paikat. Tallennetut paikkatiedot, tallennetut paikat ja oppaat toimivat ilman signaalia. Karttalaatat, reititys, sää ja kuvat tarvitsevat yhteyden, ja Kimberleyssä on pitkiä osuuksia ilman kenttää, joten avaa matka kantamalla ennen jokaista osuutta. AussieCamps toimii vain iPhonella ja on ilmainen ladata sovelluksen sisäisillä ostoilla. Se ei vaadi tiliä, ja <a data-guide=\"best-road-trip-planner-apps-australia\">road trip -suunnittelusovellusten</a> vertailumme näyttää, miten se asettuu Google Mapsin ja Apple Mapsin rinnalle, jotka hoitavat itse ajamisen."
           ],
           "tips": [
             "Lisää jokainen yö järjestyksessä",
@@ -20528,7 +20818,7 @@
           "heading": "Suunnittele Adelaidesta Melbourneen ajo AussieCampsissa",
           "body": [
             "Suunnittele se matkana AussieCampsissa: lisää pysäkit järjestyksessä, Keith tai Nhill, Horsham ja leirintäalue Mount Buangorilla tai Grampiansilla, niin se näyttää kunkin osuuden matkan ja ajoajan sekä ennusteen päivälle, jona aiot saapua. AussieCamps listaa 1838 leirintäaluetta, 5552 levähdysaluetta ja 1393 <a data-guide=\"dump-points-australia-guide\">tyhjennyspistettä</a> puistoviranomaisilta, tieviranomaisilta ja julkisista tietoaineistoista, yllä olevat Parks Victorian leirintäalueet mukaan lukien, ja paikkasivu näyttää niiden julkaisemat palvelut.",
-            "Paikkatiedot, tallennetut paikat ja oppaat pysyvät luettavina <a data-guide=\"camping-without-phone-signal\">ilman signaalia</a>. Karttalaatat, reititys, sää ja kuvat tarvitsevat yhteyden, joten avaa matka ennen Tailem Bendistä lähtöä. Sovellus on vain iPhonelle ja ilmainen ladata sovelluksen sisäisillä ostoilla."
+            "Paikkatiedot, tallennetut paikat ja oppaat pysyvät luettavina ilman signaalia. Karttalaatat, reititys, sää ja kuvat tarvitsevat yhteyden, joten avaa matka ennen Tailem Bendistä lähtöä. Sovellus on vain iPhonelle ja ilmainen ladata sovelluksen sisäisillä ostoilla. Se ei vaadi tiliä, ja <a data-guide=\"best-road-trip-planner-apps-australia\">road trip -suunnittelusovellusten</a> vertailumme näyttää, miten se asettuu Google Mapsin ja Apple Mapsin rinnalle, jotka hoitavat itse ajamisen."
           ],
           "tips": [
             "Lisää jokainen yöpymispysäkki järjestyksessä",
@@ -20730,7 +21020,7 @@
           "heading": "Suunnittele Brisbanesta Cairnsiin ajo AussieCampsissa",
           "body": [
             "Suunnittele se matkana AussieCampsissa: lisää viisi yöpymispysäkkiä järjestyksessä, niin se näyttää kunkin osuuden matkan ja ajoajan sekä ennusteen päivälle, jona aiot saapua. AussieCamps listaa 1838 leirintäaluetta, 5552 levähdysaluetta ja 1393 <a data-guide=\"dump-points-australia-guide\">tyhjennyspistettä</a> puistoviranomaisilta, tieviranomaisilta ja julkisista tietoaineistoista, ja paikkasivu näyttää niiden julkaisemat palvelut, säännöt ja RV-paikat, kuten Cape Hillsborough National Parkin sivulla lähellä Mackayta.",
-            "<a data-guide=\"camping-without-phone-signal\">Ilman signaalia</a> paikkatiedot, tallennetut paikat ja oppaat aukeavat yhä puhelimessa. Karttalaatat, reititys, sää ja kuvat tarvitsevat yhteyden, joten avaa matka ennen kaupungista lähtöä. AussieCamps on iPhone-sovellus, ilmainen ladata sovelluksen sisäisillä ostoilla."
+            "Ilman signaalia paikkatiedot, tallennetut paikat ja oppaat aukeavat yhä puhelimessa. Karttalaatat, reititys, sää ja kuvat tarvitsevat yhteyden, joten avaa matka ennen kaupungista lähtöä. AussieCamps on iPhone-sovellus, ilmainen ladata sovelluksen sisäisillä ostoilla. Se ei vaadi tiliä, ja <a data-guide=\"best-road-trip-planner-apps-australia\">road trip -suunnittelusovellusten</a> vertailumme näyttää, miten se asettuu Google Mapsin ja Apple Mapsin rinnalle, jotka hoitavat itse ajamisen."
           ],
           "tips": [
             "Lisää jokainen yöpymispysäkki järjestyksessä",
@@ -20906,7 +21196,7 @@
           "heading": "Suunnittele Sydneystä Canberraan ajo AussieCampsissa",
           "body": [
             "Suunnittele se matkana AussieCampsissa: lisää pysäkit järjestyksessä, Goulburn, tauko Lake Georgella ja Canberran leirintäalue, niin se näyttää kunkin osuuden matkan ja ajoajan sekä ennusteen päivälle, jona aiot saapua. AussieCamps listaa 1838 leirintäaluetta, 5552 levähdysaluetta ja 1393 <a data-guide=\"dump-points-australia-guide\">tyhjennyspistettä</a> puistoviranomaisilta, tieviranomaisilta ja julkisista tietoaineistoista, yllä olevat ACT Parksin ja NPWS:n leirintäalueet mukaan lukien, ja paikkasivu näyttää niiden julkaisemat kuvat, sään ja palvelut.",
-            "Tallennetut paikat, paikkatiedot ja oppaat toimivat yhä, kun signaali katoaa. Koska karttalaatat, reititys, sää ja kuvat tarvitsevat yhteyden, avaa matka ollessasi vielä Sydneyn kentällä. Se toimii iPhonella ja on ilmainen ladata sovelluksen sisäisillä ostoilla. Melbournesta Canberraan -opas kattaa eteläisen puolen."
+            "Tallennetut paikat, paikkatiedot ja oppaat toimivat yhä, kun signaali katoaa. Koska karttalaatat, reititys, sää ja kuvat tarvitsevat yhteyden, avaa matka ollessasi vielä Sydneyn kentällä. Se toimii iPhonella ja on ilmainen ladata sovelluksen sisäisillä ostoilla. Melbournesta Canberraan -opas kattaa eteläisen puolen. Se ei vaadi tiliä, ja <a data-guide=\"best-road-trip-planner-apps-australia\">road trip -suunnittelusovellusten</a> vertailumme näyttää, miten se asettuu Google Mapsin ja Apple Mapsin rinnalle, jotka hoitavat itse ajamisen."
           ],
           "tips": [
             "Lisää jokainen pysäkki järjestyksessä",
@@ -21111,7 +21401,7 @@
           "heading": "Suunnittele Perthistä Albanyyn ajo AussieCampsissa",
           "body": [
             "Suunnittele se matkana AussieCampsissa: lisää Kojonup, Mount Barker ja Albany öiksi, niin se näyttää kunkin osuuden matkan ja ajoajan sekä ennusteen päivälle, jona aiot saapua. AussieCamps listaa 1838 leirintäaluetta, 5552 levähdysaluetta ja 1393 <a data-guide=\"dump-points-australia-guide\">tyhjennyspistettä</a> puistoviranomaisilta, tieviranomaisilta ja julkisista tietoaineistoista, ja jokainen paikkasivu näyttää niiden julkaisemat palvelut, ja oman muistiinpanokentän.",
-            "Paikkatiedot, tallennetut paikat ja oppaat latautuvat ilman kenttää. Karttalaatat, reititys, sää ja kuvat tarvitsevat yhteyden, joten avaa matka kantamalla ennen Williamsin ja Kojonupin välisiä pitkiä osuuksia. iPhone-sovellus on ilmainen ladata sovelluksen sisäisillä ostoilla."
+            "Paikkatiedot, tallennetut paikat ja oppaat latautuvat ilman kenttää. Karttalaatat, reititys, sää ja kuvat tarvitsevat yhteyden, joten avaa matka kantamalla ennen Williamsin ja Kojonupin välisiä pitkiä osuuksia. iPhone-sovellus on ilmainen ladata sovelluksen sisäisillä ostoilla. Se ei vaadi tiliä, ja <a data-guide=\"best-road-trip-planner-apps-australia\">road trip -suunnittelusovellusten</a> vertailumme näyttää, miten se asettuu Google Mapsin ja Apple Mapsin rinnalle, jotka hoitavat itse ajamisen."
           ],
           "tips": [
             "Lisää jokainen yö järjestyksessä",
@@ -21327,7 +21617,7 @@
           "heading": "Suunnittele Perthistä Margaret Riveriin ajo AussieCampsissa",
           "body": [
             "Suunnittele se matkana AussieCampsissa: lisää pysäkit järjestyksessä, niin se näyttää kunkin osuuden matkan ja ajoajan sekä ennusteen päivälle, jona aiot saapua. Sovelluksessa on 1838 leirintäaluetta, 5552 levähdysaluetta ja 1393 <a data-guide=\"dump-points-australia-guide\">tyhjennyspistettä</a> puistoviranomaisilta, tieviranomaisilta ja julkisista tietoaineistoista, ja paikkasivulla on muistiinpanokenttä omille huomautuksillesi julkaistujen palvelujen vieressä.",
-            "Kuolleessakin kohdassa tallennetut paikkatiedot, tallennetut paikat ja oppaat aukeavat. Karttalaatat, reititys, sää ja kuvat tarvitsevat yhteyden, joten avaa matka kantamalla ennen Caves Roadin rannikkoa. iPhonella se on ilmainen ladata sovelluksen sisäisillä ostoilla."
+            "Kuolleessakin kohdassa tallennetut paikkatiedot, tallennetut paikat ja oppaat aukeavat. Karttalaatat, reititys, sää ja kuvat tarvitsevat yhteyden, joten avaa matka kantamalla ennen Caves Roadin rannikkoa. iPhonella se on ilmainen ladata sovelluksen sisäisillä ostoilla. Se ei vaadi tiliä, ja <a data-guide=\"best-road-trip-planner-apps-australia\">road trip -suunnittelusovellusten</a> vertailumme näyttää, miten se asettuu Google Mapsin ja Apple Mapsin rinnalle, jotka hoitavat itse ajamisen."
           ],
           "tips": [
             "Lisää jokainen pysäkki järjestyksessä",
@@ -21547,7 +21837,7 @@
           "heading": "Suunnittele Hobartista Launcestoniin ajo AussieCampsissa",
           "body": [
             "Rakenna ajo matkana AussieCampsissa. Laita Oatlands, Campbell Town ja Launceston pysäkeiksi, niin jokainen osuus näyttää matkansa ja ajoaikansa sekä ennusteen päivälle, jona odotat pääseväsi sinne. Sovelluksessa on 1838 leirintäaluetta, 5552 levähdysaluetta ja 1393 <a data-guide=\"dump-points-australia-guide\">tyhjennyspistettä</a> puistoviranomaisilta, tieviranomaisilta ja julkisista tietoaineistoista, ja paikkasivu listaa niiden julkaisemat palvelut, muistiinpanokentällä omille huomautuksillesi.",
-            "Voit lukea tallennetut paikkatiedot, avata tallennetut paikat ja käyttää oppaita, kun <a data-guide=\"camping-without-phone-signal\">signaalia ei ole</a>. Karttalaatat, reititys, sää ja kuvat tarvitsevat yhteyden, joten lataa ne ennen Midlandsin osuutta. Sovellus on vain iPhonelle, ilmainen ladata sovelluksen sisäisillä ostoilla."
+            "Voit lukea tallennetut paikkatiedot, avata tallennetut paikat ja käyttää oppaita, kun signaalia ei ole. Karttalaatat, reititys, sää ja kuvat tarvitsevat yhteyden, joten lataa ne ennen Midlandsin osuutta. Sovellus on vain iPhonelle, ilmainen ladata sovelluksen sisäisillä ostoilla. Se ei vaadi tiliä, ja <a data-guide=\"best-road-trip-planner-apps-australia\">road trip -suunnittelusovellusten</a> vertailumme näyttää, miten se asettuu Google Mapsin ja Apple Mapsin rinnalle, jotka hoitavat itse ajamisen."
           ],
           "tips": [
             "Lisää jokainen pysäkki järjestyksessä",
@@ -21739,7 +22029,7 @@
           "heading": "Suunnittele Alice Springsistä Uluruun ajo AussieCampsissa",
           "body": [
             "Tee ajosta matka AussieCampsissa pysäkkeinä Erldunda, Curtin Springs ja Yulara. Jokainen osuus näyttää matkansa ja ajoaikansa sekä ennusteen päivälle, jona saavut. Sovelluksessa on 1 838 leirintäaluetta, 5 552 levähdysaluetta ja 1 393 <a data-guide=\"dump-points-australia-guide\">tyhjennyspistettä</a> puistoviranomaisilta, tieviranomaisilta ja julkisista tietoaineistoista, ja paikkasivu näyttää niiden lähteiden julkaisemat palvelut sekä muistiinpanokentän sinulle.",
-            "Ilman signaalia voit silti avata tallennetut paikkatiedot, tallennetut paikat ja oppaat. Karttalaatat, reititys, sää ja kuvat tarvitsevat yhteyden, joten lataa matka ennen kuin lähdet Alice Springsistä. Sovellus on iPhonelle ja ilmainen ladata, sovelluksen sisäisillä ostoilla."
+            "Ilman signaalia voit silti avata tallennetut paikkatiedot, tallennetut paikat ja oppaat. Karttalaatat, reititys, sää ja kuvat tarvitsevat yhteyden, joten lataa matka ennen kuin lähdet Alice Springsistä. Sovellus on iPhonelle ja ilmainen ladata, sovelluksen sisäisillä ostoilla. Se ei vaadi tiliä, ja <a data-guide=\"best-road-trip-planner-apps-australia\">road trip -suunnittelusovellusten</a> vertailumme näyttää, miten se asettuu Google Mapsin ja Apple Mapsin rinnalle, jotka hoitavat itse ajamisen."
           ],
           "tips": [
             "Lisää jokainen pysäkki järjestyksessä",
@@ -21934,7 +22224,7 @@
           "heading": "Suunnittele Adelaidesta Port Lincolniin ajo AussieCampsissa",
           "body": [
             "Tee ajosta matka AussieCampsissa lisäämällä Whyalla, Cowell ja Port Lincoln pysäkeiksi, jolloin jokainen osuus näyttää matkansa ja ajoaikansa sekä ennusteen päivälle, jona saavut. Sovelluksessa on 1 838 leirintäaluetta, 5 552 levähdysaluetta ja 1 393 <a data-guide=\"dump-points-australia-guide\">tyhjennyspistettä</a> puistoviranomaisilta, tieviranomaisilta ja julkisista tietoaineistoista, ja paikkasivu listaa niiden lähteiden julkaisemat palvelut sekä muistiinpanokentän omille tiedoillesi.",
-            "Tallennetut paikkatiedot, tallennetut paikat ja oppaat aukeavat <a data-guide=\"camping-without-phone-signal\">ilman signaalia</a>, kun taas karttalaatat, reititys, sää ja kuvat tarvitsevat yhteyden, joten lataa matka ennen Eyren niemimaata. Sovellus on tehty iPhonelle, ja sen lataaminen on ilmaista, sovelluksen sisäisillä ostoilla."
+            "Tallennetut paikkatiedot, tallennetut paikat ja oppaat aukeavat ilman signaalia, kun taas karttalaatat, reititys, sää ja kuvat tarvitsevat yhteyden, joten lataa matka ennen Eyren niemimaata. Sovellus on tehty iPhonelle, ja sen lataaminen on ilmaista, sovelluksen sisäisillä ostoilla. Se ei vaadi tiliä, ja <a data-guide=\"best-road-trip-planner-apps-australia\">road trip -suunnittelusovellusten</a> vertailumme näyttää, miten se asettuu Google Mapsin ja Apple Mapsin rinnalle, jotka hoitavat itse ajamisen."
           ],
           "tips": [
             "Lisää jokainen pysäkki järjestyksessä",
@@ -22104,7 +22394,7 @@
           "heading": "Suunnittele Melbournesta Milduraan ajo AussieCampsissa",
           "body": [
             "Tee ajosta matka AussieCampsissa Bendigon pysäkillä, polttoainepysäkillä Sea Lakessa tai Ouyenissa ja Hattah-Kulkynen leirintäalueella. Jokainen osuus näyttää matkansa ja ajoaikansa sekä ennusteen saapumispäivälle, mikä merkitsee Mallee-helteessä. Sovelluksessa on 1 838 leirintäaluetta, 5 552 levähdysaluetta ja 1 393 <a data-guide=\"dump-points-australia-guide\">tyhjennyspistettä</a> puistoviranomaisilta, tieviranomaisilta ja julkisista tietoaineistoista, Parks Victorian leirintäalueet mukaan lukien, ja jokaisella paikkasivulla on niiden lähteiden julkaisemat kuvat, sää ja palvelut.",
-            "<a data-guide=\"camping-without-phone-signal\">Ilman signaalia</a> sinulla on yhä tallennetut paikkatiedot, tallennetut paikat ja oppaat, mutta karttalaatat, reititys, sää ja kuvat tarvitsevat yhteyden, joten lataa matka, kun olet vielä Melbournessa. Se toimii vain iPhonella ja on ilmainen ladata, sovelluksen sisäisillä ostoilla. Tiellä länteen tästä lue Melbourne–Adelaide-opas."
+            "Ilman signaalia sinulla on yhä tallennetut paikkatiedot, tallennetut paikat ja oppaat, mutta karttalaatat, reititys, sää ja kuvat tarvitsevat yhteyden, joten lataa matka, kun olet vielä Melbournessa. Se toimii vain iPhonella ja on ilmainen ladata, sovelluksen sisäisillä ostoilla. Tiellä länteen tästä lue Melbourne–Adelaide-opas. Se ei vaadi tiliä, ja <a data-guide=\"best-road-trip-planner-apps-australia\">road trip -suunnittelusovellusten</a> vertailumme näyttää, miten se asettuu Google Mapsin ja Apple Mapsin rinnalle, jotka hoitavat itse ajamisen."
           ],
           "tips": [
             "Pysäkit ajojärjestyksessä",
@@ -22301,7 +22591,7 @@
           "heading": "Suunnittele Townsvillestä Mount Isaan ajo AussieCampsissa",
           "body": [
             "Tee ajosta matka AussieCampsissa: Townsville, Hughenden, Julia Creek, Cloncurry ja Mount Isa pysäkkeinä, jolloin jokainen osuus näyttää matkansa, ajoaikansa ja ennusteen päivälle, jona odotat saapuvasi. Sovelluksessa on 1 838 leirintäaluetta, 5 552 levähdysaluetta ja 1 393 <a data-guide=\"dump-points-australia-guide\">tyhjennyspistettä</a> puistoviranomaisilta, tieviranomaisilta ja julkisista tietoaineistoista, ja Queenslandin puiston paikkasivu näyttää sen kuvat, palvelut ja sääennusteen.",
-            "Ilman signaalia tallennetut paikkatiedot, tallennetut paikat ja oppaat aukeavat yhä, kun taas karttalaatat, reititys, sää ja kuvat haluavat yhteyden, joten tee matka Townsvillessä. Se on vain iPhonelle ja ilmainen ladata, sovelluksen sisäisillä ostoilla. Rannikon tiellä pohjoiseen lue Brisbane–Cairns-opas, ja <a data-guide=\"camping-rules-queensland\">Queenslandin</a> Outback Way -opas kattaa outback-tien etelässä."
+            "Ilman signaalia tallennetut paikkatiedot, tallennetut paikat ja oppaat aukeavat yhä, kun taas karttalaatat, reititys, sää ja kuvat haluavat yhteyden, joten tee matka Townsvillessä. Se on vain iPhonelle ja ilmainen ladata, sovelluksen sisäisillä ostoilla. Rannikon tiellä pohjoiseen lue Brisbane–Cairns-opas, ja Queenslandin Outback Way -opas kattaa outback-tien etelässä. Se ei vaadi tiliä, ja <a data-guide=\"best-road-trip-planner-apps-australia\">road trip -suunnittelusovellusten</a> vertailumme näyttää, miten se asettuu Google Mapsin ja Apple Mapsin rinnalle, jotka hoitavat itse ajamisen."
           ],
           "tips": [
             "Pysäkit järjestyksessä Townsvillestä",
@@ -22474,7 +22764,7 @@
           "heading": "Suunnittele Melbournesta Perthiin ajo AussieCampsissa",
           "body": [
             "Rakenna ajo matkaksi AussieCampsissa: lisää Adelaide, Port Augusta, Ceduna, Eucla, Norseman ja Kalgoorlie järjestyksessä, niin sovellus näyttää jokaisen osuuden matkan ja ajoajan sekä ennusteen päivälle, jona arvioit saapuvasi. AussieCampsissa on 1 838 leirintäaluetta, 5 552 levähdyspaikkaa ja 1 393 <a data-guide=\"dump-points-australia-guide\">tyhjennyspistettä</a> puistoviranomaisten, tieviranomaisten ja julkisten aineistojen pohjalta, ja jokaisen paikan sivu näyttää kyseisten lähteiden julkaisemat palvelut.",
-            "Avaa matka ennen kuin lähdet Adelaidesta, sillä karttalaatat, reititys ja sää tarvitsevat yhteyden, ja Nullarborilla sitä on hyvin vähän. iPhone-sovellus on ilmainen ladata, ja siinä on sovelluksensisäisiä ostoja."
+            "Avaa matka ennen kuin lähdet Adelaidesta, sillä karttalaatat, reititys ja sää tarvitsevat yhteyden, ja Nullarborilla sitä on hyvin vähän. iPhone-sovellus on ilmainen ladata, ja siinä on sovelluksensisäisiä ostoja. Se ei vaadi tiliä, ja <a data-guide=\"best-road-trip-planner-apps-australia\">road trip -suunnittelusovellusten</a> vertailumme näyttää, miten se asettuu Google Mapsin ja Apple Mapsin rinnalle, jotka hoitavat itse ajamisen."
           ],
           "tips": [
             "Lisää jokainen yöpymispysähdys järjestyksessä",
@@ -22623,7 +22913,7 @@
           "heading": "Suunnittele Perthistä Darwiniin ajo AussieCampsissa",
           "body": [
             "Rakenna ajo matkaksi AussieCampsissa: lisää Geraldton, Carnarvon, Karratha, Broome, Kununurra ja Katherine järjestyksessä, niin sovellus näyttää jokaisen osuuden matkan ja ajoajan sekä ennusteen päivälle, jona arvioit saapuvasi. AussieCampsissa on 1 838 leirintäaluetta, 5 552 levähdyspaikkaa ja 1 393 <a data-guide=\"dump-points-australia-guide\">tyhjennyspistettä</a> puistoviranomaisten, tieviranomaisten ja julkisten aineistojen pohjalta, ja jokaisen paikan sivu näyttää kyseisten lähteiden julkaisemat palvelut.",
-            "Avaa matka, kun yhteys vielä on, sillä karttalaatat, reititys ja sää tarvitsevat yhteyden, ja Pilbarassa ja Kimberleyssä sitä on vähän. iPhone-sovellus on ilmainen ladata, ja siinä on sovelluksensisäisiä ostoja."
+            "Avaa matka, kun yhteys vielä on, sillä karttalaatat, reititys ja sää tarvitsevat yhteyden, ja Pilbarassa ja Kimberleyssä sitä on vähän. iPhone-sovellus on ilmainen ladata, ja siinä on sovelluksensisäisiä ostoja. Se ei vaadi tiliä, ja <a data-guide=\"best-road-trip-planner-apps-australia\">road trip -suunnittelusovellusten</a> vertailumme näyttää, miten se asettuu Google Mapsin ja Apple Mapsin rinnalle, jotka hoitavat itse ajamisen."
           ],
           "tips": [
             "Lisää jokainen yöpymispysähdys järjestyksessä",
@@ -22760,7 +23050,7 @@
           "heading": "Suunnittele Brisbanesta Darwiniin ajo AussieCampsissa",
           "body": [
             "Rakenna ajo matkaksi AussieCampsissa: lisää Charleville, Longreach, Mount Isa, Tennant Creek ja Katherine järjestyksessä, niin sovellus näyttää jokaisen osuuden matkan ja ajoajan sekä ennusteen päivälle, jona arvioit saapuvasi. AussieCampsissa on 1 838 leirintäaluetta, 5 552 levähdyspaikkaa ja 1 393 <a data-guide=\"dump-points-australia-guide\">tyhjennyspistettä</a> puistoviranomaisten, tieviranomaisten ja julkisten aineistojen pohjalta, ja jokaisen paikan sivu näyttää kyseisten lähteiden julkaisemat palvelut.",
-            "Avaa matka, kun yhteys vielä on, sillä karttalaatat, reititys ja sää tarvitsevat sellaisen, ja outbackissa sitä on vähän. iPhone-sovellus on ilmainen ladata, ja siinä on sovelluksensisäisiä ostoja."
+            "Avaa matka, kun yhteys vielä on, sillä karttalaatat, reititys ja sää tarvitsevat sellaisen, ja outbackissa sitä on vähän. iPhone-sovellus on ilmainen ladata, ja siinä on sovelluksensisäisiä ostoja. Se ei vaadi tiliä, ja <a data-guide=\"best-road-trip-planner-apps-australia\">road trip -suunnittelusovellusten</a> vertailumme näyttää, miten se asettuu Google Mapsin ja Apple Mapsin rinnalle, jotka hoitavat itse ajamisen."
           ],
           "tips": [
             "Lisää jokainen yöpymispysähdys järjestyksessä",
@@ -22897,7 +23187,7 @@
           "heading": "Suunnittele Brisbanesta Adelaideen ajo AussieCampsissa",
           "body": [
             "Rakenna ajo matkaksi AussieCampsissa: lisää Moree, Dubbo, Mildura ja viimeinen yö Adelaidessa järjestyksessä, niin sovellus näyttää jokaisen osuuden matkan ja ajoajan sekä ennusteen päivälle, jona arvioit saapuvasi. AussieCampsissa on 1 838 leirintäaluetta, 5 552 levähdyspaikkaa ja 1 393 <a data-guide=\"dump-points-australia-guide\">tyhjennyspistettä</a> puistoviranomaisten, tieviranomaisten ja julkisten aineistojen pohjalta, ja jokaisen paikan sivu näyttää kyseisten lähteiden julkaisemat palvelut.",
-            "Avaa matka, kun yhteys vielä on, sillä karttalaatat, reititys ja sää tarvitsevat sellaisen. iPhone-sovellus on ilmainen ladata, ja siinä on sovelluksensisäisiä ostoja."
+            "Avaa matka, kun yhteys vielä on, sillä karttalaatat, reititys ja sää tarvitsevat sellaisen. iPhone-sovellus on ilmainen ladata, ja siinä on sovelluksensisäisiä ostoja. Se ei vaadi tiliä, ja <a data-guide=\"best-road-trip-planner-apps-australia\">road trip -suunnittelusovellusten</a> vertailumme näyttää, miten se asettuu Google Mapsin ja Apple Mapsin rinnalle, jotka hoitavat itse ajamisen."
           ],
           "tips": [
             "Lisää jokainen yöpymispysähdys järjestyksessä",
@@ -23016,7 +23306,7 @@
           "heading": "Suunnittele Brisbanesta Airlie Beachille ajo AussieCampsissa",
           "body": [
             "Rakenna ajo matkaksi AussieCampsissa: lisää Bundaberg, Rockhampton, Mackay ja Airlie Beach järjestyksessä, niin sovellus näyttää jokaisen osuuden matkan ja ajoajan sekä ennusteen päivälle, jona arvioit saapuvasi. AussieCampsissa on 1 838 leirintäaluetta, 5 552 levähdyspaikkaa ja 1 393 <a data-guide=\"dump-points-australia-guide\">tyhjennyspistettä</a> puistoviranomaisten, tieviranomaisten ja julkisten aineistojen pohjalta, ja jokaisen paikan sivu näyttää kyseisten lähteiden julkaisemat palvelut.",
-            "Avaa matka, kun yhteys vielä on, sillä karttalaatat, reititys ja sää tarvitsevat sellaisen. iPhone-sovellus on ilmainen ladata, ja siinä on sovelluksensisäisiä ostoja."
+            "Avaa matka, kun yhteys vielä on, sillä karttalaatat, reititys ja sää tarvitsevat sellaisen. iPhone-sovellus on ilmainen ladata, ja siinä on sovelluksensisäisiä ostoja. Se ei vaadi tiliä, ja <a data-guide=\"best-road-trip-planner-apps-australia\">road trip -suunnittelusovellusten</a> vertailumme näyttää, miten se asettuu Google Mapsin ja Apple Mapsin rinnalle, jotka hoitavat itse ajamisen."
           ],
           "tips": [
             "Lisää jokainen yöpymispysähdys järjestyksessä",
@@ -23138,7 +23428,7 @@
           "heading": "Suunnittele Sydneystä Byron Bayhin ajo AussieCampsissa",
           "body": [
             "Rakenna ajo matkaksi AussieCampsissa: lisää Port Macquarie, Coffs Harbour ja Byron Bay järjestyksessä, niin sovellus näyttää jokaisen osuuden matkan ja ajoajan sekä ennusteen päivälle, jona arvioit saapuvasi. AussieCampsissa on 1 838 leirintäaluetta, 5 552 levähdyspaikkaa ja 1 393 <a data-guide=\"dump-points-australia-guide\">tyhjennyspistettä</a> puistoviranomaisten, tieviranomaisten ja julkisten aineistojen pohjalta, ja jokaisen paikan sivu näyttää kyseisten lähteiden julkaisemat palvelut.",
-            "Avaa matka, kun yhteys vielä on, sillä karttalaatat, reititys ja sää tarvitsevat sellaisen. iPhone-sovellus on ilmainen ladata, ja siinä on sovelluksensisäisiä ostoja."
+            "Avaa matka, kun yhteys vielä on, sillä karttalaatat, reititys ja sää tarvitsevat sellaisen. iPhone-sovellus on ilmainen ladata, ja siinä on sovelluksensisäisiä ostoja. Se ei vaadi tiliä, ja <a data-guide=\"best-road-trip-planner-apps-australia\">road trip -suunnittelusovellusten</a> vertailumme näyttää, miten se asettuu Google Mapsin ja Apple Mapsin rinnalle, jotka hoitavat itse ajamisen."
           ],
           "tips": [
             "Lisää jokainen yöpymispysähdys järjestyksessä",
@@ -23257,7 +23547,7 @@
           "heading": "Suunnittele Sydneystä Gold Coastille ajo AussieCampsissa",
           "body": [
             "Rakenna ajo matkaksi AussieCampsissa: lisää Port Macquarie, Coffs Harbour ja Gold Coastin alue järjestyksessä, niin sovellus näyttää jokaisen osuuden matkan ja ajoajan sekä ennusteen päivälle, jona arvioit saapuvasi. AussieCampsissa on 1 838 leirintäaluetta, 5 552 levähdyspaikkaa ja 1 393 <a data-guide=\"dump-points-australia-guide\">tyhjennyspistettä</a> puistoviranomaisten, tieviranomaisten ja julkisten aineistojen pohjalta, ja jokaisen paikan sivu näyttää kyseisten lähteiden julkaisemat palvelut.",
-            "Avaa matka, kun yhteys vielä on, sillä karttalaatat, reititys ja sää tarvitsevat sellaisen. iPhone-sovellus on ilmainen ladata, ja siinä on sovelluksensisäisiä ostoja."
+            "Avaa matka, kun yhteys vielä on, sillä karttalaatat, reititys ja sää tarvitsevat sellaisen. iPhone-sovellus on ilmainen ladata, ja siinä on sovelluksensisäisiä ostoja. Se ei vaadi tiliä, ja <a data-guide=\"best-road-trip-planner-apps-australia\">road trip -suunnittelusovellusten</a> vertailumme näyttää, miten se asettuu Google Mapsin ja Apple Mapsin rinnalle, jotka hoitavat itse ajamisen."
           ],
           "tips": [
             "Lisää jokainen yöpymispysähdys järjestyksessä",
@@ -23382,7 +23672,7 @@
           "heading": "Suunnittele Perthistä Esperanceen ajo AussieCampsissa",
           "body": [
             "Rakenna ajo matkaksi AussieCampsissa: lisää Wagin, Hyden, Ravensthorpe ja Esperance järjestyksessä, niin sovellus näyttää jokaisen osuuden matkan ja ajoajan sekä ennusteen päivälle, jona arvioit saapuvasi. AussieCampsissa on 1 838 leirintäaluetta, 5 552 levähdyspaikkaa ja 1 393 <a data-guide=\"dump-points-australia-guide\">tyhjennyspistettä</a> puistoviranomaisten, tieviranomaisten ja julkisten aineistojen pohjalta, ja jokaisen paikan sivu näyttää kyseisten lähteiden julkaisemat palvelut.",
-            "Avaa matka, kun yhteys vielä on, sillä karttalaatat, reititys ja sää tarvitsevat sellaisen. iPhone-sovellus on ilmainen ladata, ja siinä on sovelluksensisäisiä ostoja."
+            "Avaa matka, kun yhteys vielä on, sillä karttalaatat, reititys ja sää tarvitsevat sellaisen. iPhone-sovellus on ilmainen ladata, ja siinä on sovelluksensisäisiä ostoja. Se ei vaadi tiliä, ja <a data-guide=\"best-road-trip-planner-apps-australia\">road trip -suunnittelusovellusten</a> vertailumme näyttää, miten se asettuu Google Mapsin ja Apple Mapsin rinnalle, jotka hoitavat itse ajamisen."
           ],
           "tips": [
             "Lisää jokainen yöpymispysähdys järjestyksessä",
@@ -23501,7 +23791,7 @@
           "heading": "Suunnittele Brisbanesta Coffs Harbouriin ajo AussieCampsissa",
           "body": [
             "Rakenna ajo matkaksi AussieCampsissa: lisää Byron Bay, Yamba ja Coffs Harbour järjestyksessä, niin sovellus näyttää jokaisen osuuden matkan ja ajoajan sekä ennusteen päivälle, jona arvioit saapuvasi. AussieCampsissa on 1 838 leirintäaluetta, 5 552 levähdyspaikkaa ja 1 393 <a data-guide=\"dump-points-australia-guide\">tyhjennyspistettä</a> puistoviranomaisten, tieviranomaisten ja julkisten aineistojen pohjalta, ja jokaisen paikan sivu näyttää kyseisten lähteiden julkaisemat palvelut.",
-            "Avaa matka, kun yhteys vielä on, sillä karttalaatat, reititys ja sää tarvitsevat sellaisen. iPhone-sovellus on ilmainen ladata, ja siinä on sovelluksensisäisiä ostoja."
+            "Avaa matka, kun yhteys vielä on, sillä karttalaatat, reititys ja sää tarvitsevat sellaisen. iPhone-sovellus on ilmainen ladata, ja siinä on sovelluksensisäisiä ostoja. Se ei vaadi tiliä, ja <a data-guide=\"best-road-trip-planner-apps-australia\">road trip -suunnittelusovellusten</a> vertailumme näyttää, miten se asettuu Google Mapsin ja Apple Mapsin rinnalle, jotka hoitavat itse ajamisen."
           ],
           "tips": [
             "Lisää jokainen yöpymispysähdys järjestyksessä",
@@ -23626,7 +23916,7 @@
           "heading": "Suunnittele Sydneystä Dubboon ajo AussieCampsissa",
           "body": [
             "Rakenna ajo matkaksi AussieCampsissa: lisää Katoomba, Bathurst, Orange ja Dubbo järjestyksessä, niin sovellus näyttää jokaisen osuuden matkan ja ajoajan sekä ennusteen päivälle, jona arvioit saapuvasi. AussieCampsissa on 1 838 leirintäaluetta, 5 552 levähdyspaikkaa ja 1 393 <a data-guide=\"dump-points-australia-guide\">tyhjennyspistettä</a> puistoviranomaisten, tieviranomaisten ja julkisten aineistojen pohjalta, ja jokaisen paikan sivu näyttää kyseisten lähteiden julkaisemat palvelut.",
-            "Avaa matka, kun yhteys vielä on, sillä karttalaatat, reititys ja sää tarvitsevat sellaisen. iPhone-sovellus on ilmainen ladata, ja siinä on sovelluksensisäisiä ostoja."
+            "Avaa matka, kun yhteys vielä on, sillä karttalaatat, reititys ja sää tarvitsevat sellaisen. iPhone-sovellus on ilmainen ladata, ja siinä on sovelluksensisäisiä ostoja. Se ei vaadi tiliä, ja <a data-guide=\"best-road-trip-planner-apps-australia\">road trip -suunnittelusovellusten</a> vertailumme näyttää, miten se asettuu Google Mapsin ja Apple Mapsin rinnalle, jotka hoitavat itse ajamisen."
           ],
           "tips": [
             "Lisää jokainen pysähdys järjestyksessä",
@@ -23835,7 +24125,7 @@
           "heading": "Ajokortti, ikä ja tieliikennesäännöt, jotka muuttavat hintaa",
           "body": [
             "Apollo ja Maui vuokraavat tavalliset matkailuautot 21-vuotiaille tai vanhemmille kuljettajille täydellä ajokortilla ja tarvitsevat fyysisen ajokortin, ei valokopiota. Jos se ei ole englanniksi, ne tarvitsevat akkreditoidun englanninkielisen käännöksen tai kansainvälisen ajokortin (International Driving Permit), tai ne eivät voi luovuttaa autoa. Travellers Autobarn hyväksyy voimassa olevan kansainvälisen ajokortin tai täyden ajokortin asuinmaastasi ja kertoo, että käännös voidaan vaatia.",
-            "Teillä, joilla saat ajaa, on vaikutusta vakuutukseesi. Konsernin UKK kertoo, että 2WD-matkailuautoilla ei saa ajaa päällystämättömillä teillä, lukuun ottamatta hyvin hoidettuja yhteysteitä alle 12 km tunnetulle leirintäalueelle tai suurelle nähtävyydelle, eikä rannoilla saa ajaa. Wicked Campers kertoo, että 2WD-matkailuautoilla saa ajaa vain 10 km päällystämättömillä teillä ja että rannat ja maastopolut eivät ole sallittuja. Travellers Autobarn kertoo, että vuokraaja on vastuussa päällystämättömillä teillä tai rannalla ajamisen aiheuttamista vahingoista."
+            "Teillä, joilla saat ajaa, on vaikutusta vakuutukseesi. Konsernin UKK kertoo, että 2WD-matkailuautoilla ei saa ajaa päällystämättömillä teillä, lukuun ottamatta hyvin hoidettuja yhteysteitä alle 12 km tunnetulle leirintäalueelle tai suurelle nähtävyydelle, eikä rannoilla saa ajaa. Wicked Campers kertoo, että 2WD-matkailuautoilla saa ajaa vain 10 km päällystämättömillä teillä ja että rannat ja maastopolut eivät ole sallittuja. Travellers Autobarn kertoo, että vuokraaja on vastuussa päällystämättömillä teillä tai rannalla ajamisen aiheuttamista vahingoista. Matkalla myös Uuteen-Seelantiin? KiwiCampingissa kerrotaan, <a data-sister=\"campervan-hire-cost-new-zealand-2026\">paljonko matkailuautovuokraus maksaa Uudessa-Seelannissa</a>."
           ],
           "tips": [
             "Pidä fyysinen ajokortti mukana",
@@ -24534,7 +24824,7 @@
           "heading": "Tapoja pienentää viikkosummaa",
           "body": [
             "Aja vähemmän kilometrejä, koska polttoaine skaalautuu matkan mukaan. Käytä <a data-guide=\"is-free-camping-legal-australia\">ilmaisia leirejä</a> vain siellä, missä alueen haltija sallii leirinnän opasteella tai pysyvällä säännöllä, ja lue osavaltioiden säännöt ilmaisen leirinnän oppaasta. Yhdistä kaksi tai kolme edullista yötä yhteen palveltuun yöhön suihkuja, pyykinpesua, vettä ja lataamista varten, mitä matkailuauton budjettiopas suosittelee.",
-            "Tarkista kunkin puistoviraston maksusivu ennen varaamista, koska Victorian puolen hinnan maksut päättyvät heinäkuussa 2027 ja maksut voivat muuttua joka 1. heinäkuuta."
+            "Tarkista kunkin puistoviraston maksusivu ennen varaamista, koska Victorian puolen hinnan maksut päättyvät heinäkuussa 2027 ja maksut voivat muuttua joka 1. heinäkuuta. Matkalla myös Uuteen-Seelantiin? KiwiCampingissa on <a data-sister=\"working-holiday-road-trip-budget-new-zealand-2026\">working holiday -road tripin budjetti Uuteen-Seelantiin</a>."
           ],
           "tips": [
             "Vähemmän kilometrejä, pienempi polttoainelasku",
@@ -25035,7 +25325,7 @@
           "heading": "Miten maksaa vähemmän",
           "body": [
             "Valitse sähkötön paikka, kun akku tai aurinko riittää, matkusta off-peak-tasolla ja kysy viikkohinnoista, jotka Ross listaa neuvoteltaviksi. Vertaa samoja päiviä kunnan puiston ja ketjun puiston välillä samassa kaupungissa.",
-            "BIG4 Holiday Perks+ ja G'day Rewards listaavat kumpikin 10 % alennuksen oleskelusta, enintään 50 $ varausta kohden. Matkalla, jossa on useita öitä samalla ketjulla, se voi maksaa jäsenyyden, ja yhdelle viikonlopulle se yleensä ei."
+            "BIG4 Holiday Perks+ ja G'day Rewards listaavat kumpikin 10 % alennuksen oleskelusta, enintään 50 $ varausta kohden. Matkalla, jossa on useita öitä samalla ketjulla, se voi maksaa jäsenyyden, ja yhdelle viikonlopulle se yleensä ei. Matkalla myös Uuteen-Seelantiin? KiwiCampingissa on <a data-sister=\"holiday-park-prices-new-zealand-2026\">holiday parkien hinnat Uudessa-Seelannissa</a>."
           ],
           "tips": [
             "Sähkötön, kun voit",
@@ -25669,7 +25959,7 @@
           "heading": "Suunnittele lomamatkat AussieCampsissa",
           "body": [
             "AussieCamps näyttää leirintäalueet, levähdysalueet ja holiday parkit yhdellä kartalla, joten kun ensimmäinen valintasi on täynnä lomien aikaan, voit katsoa seuraavaa laaksoa tai seuraavaa kaupunkia ja tallentaa vaihtoehdot matkaasi. BookEasyn listaamat holiday parkit voi varata sovelluksessa.",
-            "Paikkatiedot tallennetaan puhelimeen käytettäviksi ilman signaalia. Kartta, reititys ja sää tarvitsevat yhteyden, ja AussieCamps toimii iPhonella."
+            "Paikkatiedot tallennetaan puhelimeen käytettäviksi ilman signaalia. Kartta, reititys ja sää tarvitsevat yhteyden, ja AussieCamps toimii iPhonella. Vertailun Google Mapsiin, Apple Mapsiin ja WikiCampsiin pitkää ajomatkaa varten löydät <a data-guide=\"best-road-trip-planner-apps-australia\">road trip -suunnittelusovellusten</a> vertailusta."
           ],
           "tips": [
             "Löydä toinen leirintäalue nopeasti",
@@ -25871,7 +26161,7 @@
           "heading": "Suunnittele tankkauspysähdykset AussieCampsissa",
           "body": [
             "AussieCamps laskee yhteen matkasi pysäkkien väliset ajomatkat, joten näet pitkät osuudet ja voit suunnitella, missä tankata ennen lähtöä. Tallenna kaupungit, joissa tankkaat, leirintäpaikkojesi rinnalle.",
-            "Paikkatiedot tallennetaan puhelimeen käytettäviksi ilman signaalia. Kartta, reititys ja sää tarvitsevat yhteyden, ja AussieCamps toimii iPhonella."
+            "Paikkatiedot tallennetaan puhelimeen käytettäviksi ilman signaalia. Kartta, reititys ja sää tarvitsevat yhteyden, ja AussieCamps toimii iPhonella. Vertailun Google Mapsiin, Apple Mapsiin ja WikiCampsiin pitkää ajomatkaa varten löydät <a data-guide=\"best-road-trip-planner-apps-australia\">road trip -suunnittelusovellusten</a> vertailusta."
           ],
           "tips": [
             "Näe kunkin osuuden matka",
@@ -26026,7 +26316,7 @@
           "heading": "Suunnittele kaupunkiosuudet AussieCampsissa",
           "body": [
             "AussieCamps näyttää leirintäalueet, holiday parkit ja levähdysalueet Sydneyn, Melbournen ja Brisbanen ympärillä, joten voit pysähtyä kaupungin ulkopuolelle ja ajaa sisään <a data-guide=\"public-transport-costs-australia-2026\">julkisella liikenteellä</a> tai suunnitella päivän, jona ylität kaupungin. Matka laskee yhteen pysäkkien väliset ajomatkat.",
-            "Paikkatiedot tallennetaan puhelimeen käytettäviksi ilman signaalia. Kartta, reititys ja sää tarvitsevat yhteyden, ja AussieCamps toimii iPhonella."
+            "Paikkatiedot tallennetaan puhelimeen käytettäviksi ilman signaalia. Kartta, reititys ja sää tarvitsevat yhteyden, ja AussieCamps toimii iPhonella. Vertailun Google Mapsiin, Apple Mapsiin ja WikiCampsiin pitkää ajomatkaa varten löydät <a data-guide=\"best-road-trip-planner-apps-australia\">road trip -suunnittelusovellusten</a> vertailusta."
           ],
           "tips": [
             "Yövy kaupungin ulkopuolella",
@@ -26175,7 +26465,7 @@
           "heading": "Australian sisällä: seuraavat rajat",
           "body": [
             "Lentokentän läpäiseminen ei ole viimeinen tarkastus. Useilla osavaltioilla on omat <a data-guide=\"interstate-biosecurity-road-trip\">biosuojaus</a>sääntönsä, joten tuoreet hedelmät, vihannekset, hunaja, kasvit ja maa voidaan pysäyttää uudelleen Western Australian, South Australian ja Tasmanian rajoilla, tarkastuspisteillä hävityslaatikoita. Tourism Australia huomauttaa, että kasvi- ja ruokatuotteet, kuten hedelmät, vihannekset ja hunaja, eivät ole sallittuja joidenkin osavaltioiden rajojen välillä.",
-            "Suunnittele ruokaostokset näiden rajojen ympärille ja puhdista kengät ja teltan pitimet alueiden välillä: maa levittää kasvitauteja Australian sisällä yhtä helposti kuin ulkomailta. <a data-guide=\"camping-rules-western-australia\">Western Australian</a> dieback-alueilla on kenkienpesuasemia kävelyreittien sisäänkäynneillä."
+            "Suunnittele ruokaostokset näiden rajojen ympärille ja puhdista kengät ja teltan pitimet alueiden välillä: maa levittää kasvitauteja Australian sisällä yhtä helposti kuin ulkomailta. <a data-guide=\"camping-rules-western-australia\">Western Australian</a> dieback-alueilla on kenkienpesuasemia kävelyreittien sisäänkäynneillä. Matkalla myös Uuteen-Seelantiin? KiwiCampingissa kerrotaan, <a data-sister=\"new-zealand-biosecurity-camping-gear\">miten retkeilyvarusteet puhdistetaan Uuden-Seelannin biosuojelua varten</a>, joka on lentokentällä vielä tiukempaa."
           ],
           "tips": [
             "Tyhjennä jääkaappi ennen rajaa",
@@ -26187,7 +26477,7 @@
           "heading": "Suunnittele ensimmäiset yöt AussieCampsissa",
           "body": [
             "Kun olet päässyt läpi, AussieCamps listaa leirintäalueet, levähdysalueet, juomavesipisteet ja <a data-guide=\"dump-points-australia-guide\">tyhjennyspisteet</a> kunkin saapumiskaupungin ympärillä palveluineen, maksuineen ja pääsyhuomautuksineen, jotka puistoviranomaiset julkaisevat. Se listaa myös holiday parkit, motellit ja B&B:t, jotka voit varata sovelluksessa ensimmäiselle yölle suihkulla.",
-            "Tallenna ensimmäiset pysäkkisi matkaan, ja AussieCamps näyttää kunkin osuuden ajomatkan ja ajan. Paikkatiedot pysyvät luettavina <a data-guide=\"camping-without-phone-signal\">ilman signaalia</a>; kartta, ajo-ohjeet ja sää tarvitsevat yhteyden. AussieCamps toimii iPhonella."
+            "Tallenna ensimmäiset pysäkkisi matkaan, ja AussieCamps näyttää kunkin osuuden ajomatkan ja ajan. Paikkatiedot pysyvät luettavina ilman signaalia; kartta, ajo-ohjeet ja sää tarvitsevat yhteyden. AussieCamps toimii iPhonella. <a data-guide=\"best-camping-app-australia\">Parhaiden retkeilysovellusten</a> vertailumme käsittelee myös WikiCampsin, CAMPSin ja CamperMaten."
           ],
           "tips": [
             "Leirit lentokentän lähellä",
@@ -26310,7 +26600,7 @@
           "heading": "Valitse paikka ja sulje leiri",
           "body": [
             "Hyttyset lisääntyvät seisovassa vedessä ja polttiaiset jokisuiston mudassa, joten sama leirintäalue voi olla toiselta puolelta siedettävä ja toiselta kurja. Valitse paikka, jossa on tuulenvire, kaukana mangrovemetsistä, soista ja seisovista puroista, ja saavu riittävän ajoissa arvioidaksesi paikkaa päivänvalossa.",
-            "Healthy WA:n mukaan polttiaiset ovat tarpeeksi pieniä päästäkseen tavallisten hyönteisverkkojen läpi, joten suojaa asuntovaunut ja teltat hienolla verkolla, ja se toteaa, että tuuletin tai liikkuva ilma lannistaa niitä. Sulje leiri ennen hämärää, pidä verkko-ovi kiinni ruokaa laittaessasi ja nuku verkon alla, jos teltassasi tai autossasi on rakoja."
+            "Healthy WA:n mukaan polttiaiset ovat tarpeeksi pieniä päästäkseen tavallisten hyönteisverkkojen läpi, joten suojaa asuntovaunut ja teltat hienolla verkolla, ja se toteaa, että tuuletin tai liikkuva ilma lannistaa niitä. Sulje leiri ennen hämärää, pidä verkko-ovi kiinni ruokaa laittaessasi ja nuku verkon alla, jos teltassasi tai autossasi on rakoja. Matkalla myös Uuteen-Seelantiin? KiwiCampingissa kerrotaan <a data-sister=\"sandflies-new-zealand-camping\">hiekkakärpäsistä, joiden puremiin siellä kannattaa varautua</a>."
           ],
           "tips": [
             "Tuuli voittaa suojan",
@@ -26517,7 +26807,7 @@
           "heading": "Ajaminen rajan alapuolella",
           "body": [
             "<a data-guide=\"camping-rules-queensland\">Queenslandin</a> nyrkkisääntö pätee kaikkialla: kyltitetty raja on enimmäisnopeus hyvissä olosuhteissa, ja sade, pimeys tai vaara vaativat vähemmän. Sama pätee soratiehen, jonka Tasmania rajaa oletuksena 80 km/h:iin, ja korkeaan matkailuautoon sivutuulessa.",
-            "Jos <a data-guide=\"towing-caravan-australia-road-rules\">vedät asuntovaunua</a>, alemmat ajoneuvorajat voivat päteä kyltitetyn lisäksi, ja ne eroavat osavaltioittain. Hidasta tietöiden, vilkkuvalojen hälytysajoneuvojen ja tiellä olevan karjan kohdalla, ja pysähdy päästämään liikenne ohi, kun jono kasvaa takanasi."
+            "Jos <a data-guide=\"towing-caravan-australia-road-rules\">vedät asuntovaunua</a>, alemmat ajoneuvorajat voivat päteä kyltitetyn lisäksi, ja ne eroavat osavaltioittain. Hidasta tietöiden, vilkkuvalojen hälytysajoneuvojen ja tiellä olevan karjan kohdalla, ja pysähdy päästämään liikenne ohi, kun jono kasvaa takanasi. Matkalla myös Uuteen-Seelantiin? KiwiCampingissa kerrotaan <a data-sister=\"speed-limits-new-zealand-visitors\">nopeusrajoituksista Uudessa-Seelannissa</a>."
           ],
           "tips": [
             "Kyltit ovat enimmäisraja",
@@ -26662,7 +26952,7 @@
           "heading": "Pidä ensimmäinen päivä lyhyenä",
           "body": [
             "Pitkä lento, uusi auto ja tien toinen puoli kasautuvat. Hae auto aamulla yöunien jälkeen ja pidä ensimmäinen ajomatka lyhyenä, mieluiten leirintäalueelle tai lomapuistoon kahden tunnin sisällä lentokentältä. Tourism Australia ei suosittele ajamaan yöllä outbackilla ja maaseudulla, koska <a data-guide=\"australia-road-trip-fatigue-wildlife-safety\">kenguruita</a> ja muita eläimiä on vaikea nähdä pimeässä.",
-            "Väsymys vahvistaa vanhoja tapoja, joten pidä tauko vähintään kahden tunnin välein ja vaihda kuljettajaa, jos voit. Muutaman vasemmalla ajetun päivän jälkeen useimmat matkailijat huomaavat tavan asettuvan; valppaana on oltava rauhallisina hetkinä."
+            "Väsymys vahvistaa vanhoja tapoja, joten pidä tauko vähintään kahden tunnin välein ja vaihda kuljettajaa, jos voit. Muutaman vasemmalla ajetun päivän jälkeen useimmat matkailijat huomaavat tavan asettuvan; valppaana on oltava rauhallisina hetkinä. Matkalla myös Uuteen-Seelantiin? KiwiCampingissa kerrotaan <a data-sister=\"left-side-driving-new-zealand\">vasemmanpuoleisesta liikenteestä Uudessa-Seelannissa</a>."
           ],
           "tips": [
             "Hae auto yöunien jälkeen",
@@ -27098,7 +27388,7 @@
           "heading": "Miten valitsimme",
           "body": [
             "Valitsimme yhden sovelluksen jokaiseen tehtävään, jota vierailijan automatka tarvitsee, ja tarkistimme jokaisen hinnan, arvosanan ja päivityspäivämäärän Australian App Storesta 9. marraskuuta 2026. Jätimme pois varaus- ja kimppakyytisovellukset, jotka useimmilla matkailijoilla jo on, sekä maksulliset offline-topografikartta-sovellukset, joilla on merkitystä vain syrjäisillä nelivetoreiteillä.",
-            "Teemme AussieCampsia ja laitoimme sen ensimmäiseksi; kukaan muu kehittäjä ei maksanut tänne pääsystä. Huomasitko jotain, mikä on sen jälkeen muuttunut? Kerro siitä tukisivulla."
+            "Teemme AussieCampsia ja laitoimme sen ensimmäiseksi; kukaan muu kehittäjä ei maksanut tänne pääsystä. Huomasitko jotain, mikä on sen jälkeen muuttunut? Kerro siitä tukisivulla. Matkalla myös Uuteen-Seelantiin? KiwiCampingissa on lista <a data-sister=\"best-travel-apps-new-zealand\">Uuden-Seelannin parhaista matkasovelluksista</a>."
           ],
           "tips": [
             "Tarkistettu 9. marraskuuta 2026",
@@ -28090,7 +28380,7 @@
           "heading": "Löydä ilmaiset paikat AussieCampsista",
           "body": [
             "AussieCamps kartoittaa 372 NSW:n kansallispuiston leirintäaluetta, 869 tienvarren levähdyspaikkaa ja 347 julkista <a data-guide=\"dump-points-australia-guide\">tyhjennyspistettä</a>, kullakin viranomaisen julkaisemat palvelut, maksut ja säännöt. Voit suodattaa kustannuksen mukaan, ilmaiset paikat mukaan lukien, tallentaa pitämäsi paikat matkaan ja nähdä ajomatkan pysähdysten välillä.",
-            "Valtionmetsien telttailualueita ei vielä ole sovelluksessa, joten käytä niihin Forestry Corporationin sivuja. Paikkatiedot tallennetaan puhelimeen käytettäväksi ilman kenttää, kun taas kartta, reititys ja sää tarvitsevat yhteyden. AussieCamps toimii iPhonella."
+            "Valtionmetsien telttailualueita ei vielä ole sovelluksessa, joten käytä niihin Forestry Corporationin sivuja. Paikkatiedot tallennetaan puhelimeen käytettäväksi ilman kenttää, kun taas kartta, reititys ja sää tarvitsevat yhteyden. AussieCamps toimii iPhonella. Muista vaihtoehdoista, myös WikiCampsista ja CAMPSista, kerrotaan <a data-guide=\"best-camping-app-australia\">parhaiden retkeilysovellusten</a> vertailussa."
           ],
           "tips": [
             "Suodata kustannuksen mukaan",
@@ -28442,7 +28732,7 @@
           "heading": "Löydä ilmaiset leirit AussieCampsista",
           "body": [
             "AussieCamps kartoittaa 517 Queenslandin puisto- ja metsäleirintäaluetta, 1 688 tienvarren levähdyspaikkaa ja 324 julkista <a data-guide=\"dump-points-australia-guide\">tyhjennyspistettä</a>, kunkin paikan palvelut ja maksut viranomaisen julkaisemina. Voit suodattaa kustannuksen mukaan, ilmaiset paikat mukaan lukien, ja rakentaa matkan, joka laskee pysähdysten välisen etäisyyden yhteen, mikä auttaa pitkillä outback-osuuksilla.",
-            "Paikkatiedot tallennetaan puhelimeen käytettäväksi ilman kenttää. Kartta, reititys ja sää tarvitsevat yhteyden, ja AussieCamps toimii iPhonella."
+            "Paikkatiedot tallennetaan puhelimeen käytettäväksi ilman kenttää. Kartta, reititys ja sää tarvitsevat yhteyden, ja AussieCamps toimii iPhonella. Vertailun Google Mapsiin, Apple Mapsiin ja WikiCampsiin pitkää ajomatkaa varten löydät <a data-guide=\"best-road-trip-planner-apps-australia\">road trip -suunnittelusovellusten</a> vertailusta."
           ],
           "tips": [
             "1 688 levähdyspaikkaa",
@@ -29035,7 +29325,7 @@
         {
           "heading": "Suunnittelu ja työkalut",
           "body": [
-            "Kierros maan ympäri on matka, jossa on kymmeniä pysähdyksiä, ja suunnittelusovellus auttaa enemmän kuin paperilista. Opas Australian kierroksen parhaista sovelluksista vertailee tarjolla olevaa, ja AussieCampsin suunnitteluopas kertoo, miten pitkä matka rakennetaan järjestetyistä pysähdyksistä päivämäärineen ja muistiinpanoineen.",
+            "Kierros maan ympäri on matka, jossa on kymmeniä pysähdyksiä, ja suunnittelusovellus auttaa enemmän kuin paperilista. Opas Australian kierroksen parhaista sovelluksista vertailee tarjolla olevaa, ja AussieCampsin suunnitteluopas kertoo, miten pitkä matka rakennetaan järjestetyistä pysähdyksistä päivämäärineen ja muistiinpanoineen. Itse ajamiseen <a data-guide=\"best-road-trip-planner-apps-australia\">road trip -suunnittelusovellusten</a> vertailu asettaa sovelluksen Google Mapsin, Apple Mapsin ja CAMPSin rinnalle.",
             "Säännöt ja olosuhteet vaihtelevat paljon osavaltioittain, joten leiriytymissääntöjen ja <a data-guide=\"interstate-biosecurity-road-trip\">biosuojauksen</a> oppaat kannattaa lukea ennen jokaisen rajan ylitystä."
           ],
           "tips": [
@@ -30509,7 +30799,7 @@
           "heading": "Löydä ilmaiset leirit Sydneyn läheltä AussieCampsissa",
           "body": [
             "AussieCamps kartoittaa 372 NSW:n kansallispuistojen leirintäaluetta, 869 tienvarsilevähdyspaikkaa ja 347 julkista <a data-guide=\"dump-points-australia-guide\">tyhjennyspistettä</a>, kussakin viranomaisen julkaisemat palvelut, maksut ja säännöt. Voit suodattaa kustannuksen mukaan, ilmaiset paikat mukaan lukien, tallentaa suosikkisi matkaan ja nähdä pysähdysten välisen ajomatkan.",
-            "Osavaltion metsien leiriytymisalueet eivät ole vielä sovelluksessa, joten käytä niihin Forestry Corporationin sivuja. Paikkatiedot tallennetaan puhelimeen käytettäväksi ilman kenttää, kun taas kartta, reititys ja sää tarvitsevat yhteyden. AussieCamps toimii iPhonella."
+            "Osavaltion metsien leiriytymisalueet eivät ole vielä sovelluksessa, joten käytä niihin Forestry Corporationin sivuja. Paikkatiedot tallennetaan puhelimeen käytettäväksi ilman kenttää, kun taas kartta, reititys ja sää tarvitsevat yhteyden. AussieCamps toimii iPhonella. Muista vaihtoehdoista, myös WikiCampsista ja CAMPSista, kerrotaan <a data-guide=\"best-camping-app-australia\">parhaiden retkeilysovellusten</a> vertailussa."
           ],
           "tips": [
             "Suodata kustannuksen mukaan",
@@ -31521,7 +31811,7 @@
           "heading": "Löydä leirit Canberran läheltä AussieCampsissa",
           "body": [
             "AussieCamps kartoittaa 7 ACT:n leirintäaluetta, 372 NSW:n kansallispuistojen leirintäaluetta ja 869 NSW:n levähdyspaikkaa, kussakin viranomaisen julkaisemat palvelut, maksut ja säännöt. Voit suodattaa kustannuksen mukaan, ilmaiset paikat mukaan lukien, tallentaa leirit matkaan ja nähdä pysähdysten välisen ajomatkan.",
-            "Osavaltion metsien leiriytymisalueet eivät ole vielä sovelluksessa, joten käytä niihin Forestry Corporationin sivuja. Paikkatiedot tallennetaan puhelimeen käytettäväksi ilman kenttää, kun taas kartta, reititys ja sää tarvitsevat yhteyden. AussieCamps toimii iPhonella."
+            "Osavaltion metsien leiriytymisalueet eivät ole vielä sovelluksessa, joten käytä niihin Forestry Corporationin sivuja. Paikkatiedot tallennetaan puhelimeen käytettäväksi ilman kenttää, kun taas kartta, reititys ja sää tarvitsevat yhteyden. AussieCamps toimii iPhonella. Muista vaihtoehdoista, myös WikiCampsista ja CAMPSista, kerrotaan <a data-guide=\"best-camping-app-australia\">parhaiden retkeilysovellusten</a> vertailussa."
           ],
           "tips": [
             "Suodata kustannuksen mukaan",
@@ -33563,7 +33853,7 @@
           "heading": "Suunnittele Etelä-Australian rannikkoa AussieCampsilla",
           "body": [
             "AussieCamps listaa 1 838 leirintäpaikkaa ja 745 kansallispuistoa osavaltioiden puistoviranomaisilta, plus 5 552 pysähdyspaikkaa tietoviranomaisilta, ja jokaisen paikan palvelut, maksut ja sään ovat samalla tavalla kuin viranomaiset julkaisevat ne. Voit suodattaa kustannusten mukaan, tallentaa paikkoja matkaan ja nähdä ajomatkan etäisyyden pysähdyksien välillä.",
-            "Lomapaikoita ja kunnan leirintöjä ei ole kaikki sovelluksessa, joten tarkista ne omilta sivuilta. AussieCamps toimii iPhone-sovelluksella."
+            "Lomapaikoita ja kunnan leirintöjä ei ole kaikki sovelluksessa, joten tarkista ne omilta sivuilta. AussieCamps toimii iPhone-sovelluksella. Voit punnita sitä WikiCampsia, CAMPSia ja CamperMatea vasten <a data-guide=\"best-camping-app-australia\">parhaiden retkeilysovellusten</a> vertailussa."
           ],
           "tips": [
             "Suodatin kustannuksen mukaan",
@@ -41639,7 +41929,7 @@
         {
           "heading": "Etsi varaleiri AussieCampsista",
           "body": [
-            "AussieCamps listaa leirintäalueet, kansallispuistot, rest areat, <a data-guide=\"dump-points-australia-guide\">tyhjennyspisteet</a>, vesipisteet ja vessat virallisista lähteistä, kunkin paikan palvelut, maksut ja säännöt sellaisina kuin maanhoitaja ne julkaisee, sekä kuvat, sään ja Street View'n. Suodata hinnan (Free tai Paid), koirien sallimisen, 4WD-pääsyn, vähimmäisarvosanan, verkkovarauksen ja suosittujen ominaisuuksien, kuten vessojen, juomaveden ja suihkujen, mukaan ja rajaa sitten osavaltioon tai territorioon.",
+            "AussieCamps listaa leirintäalueet, kansallispuistot, rest areat, tyhjennyspisteet, vesipisteet ja vessat virallisista lähteistä, kunkin paikan palvelut, maksut ja säännöt sellaisina kuin maanhoitaja ne julkaisee, sekä kuvat, sään ja Street View'n. Suodata hinnan (Free tai Paid), koirien sallimisen, 4WD-pääsyn, vähimmäisarvosanan, verkkovarauksen ja suosittujen ominaisuuksien, kuten vessojen, juomaveden ja suihkujen, mukaan ja rajaa sitten osavaltioon tai territorioon. <a data-guide=\"best-camping-app-australia\">Parhaiden retkeilysovellusten</a> vertailumme näyttää, miten se asettuu WikiCampsin, CAMPSin ja osavaltioiden puistosovellusten rinnalle.",
             "Tallenna ensisijaisen valintasi lähellä olevat leirit kokoelmaan ja rakenna sitten matka Add stop -toiminnolla, jolloin näet ajomatkan ja -ajan jokaisen osuuden välillä, pysähdyskohtaisine päivämäärineen, muistiinpanoineen ja säätietoineen. Koko hakemisto on sovelluksen sisällä, joten haku, suodattimet ja paikkojen tiedot toimivat <a data-guide=\"camping-without-phone-signal\">ilman kenttää</a>. Tiliä ei tarvita, mainoksia ei ole, ja sovellus toimii iPhonella. Tarkista kyltti paikan päällä ja maanhoitajan sivu ennen asettumista."
           ],
           "tips": [
@@ -42336,7 +42626,7 @@
           "heading": "Terveenä tiellä",
           "body": [
             "Vesivälitteinen sairastuminen on yksi yleisimmistä tavoista, joilla retki menee pieleen, ja se on lähes aina estettävissä. Pese kädet ennen syömistä ja vessakäynnin jälkeen, pidä <a data-guide=\"camping-water-planning\">juomavesiastiat</a> puhtaina ja peitettyinä ja käytä hampaiden pesuun käsiteltyä vettä, kun vesihuollosta ei ole varmuutta.",
-            "Jos jollakulla on vatsakramppeja tai ripulia, anna hänen juoda pieniä määriä turvallista vettä ja hakeudu neuvoon, jos oireet eivät rauhoitu tai jos kyseessä on hyvin nuori, iäkäs tai muuten sairas ihminen."
+            "Jos jollakulla on vatsakramppeja tai ripulia, anna hänen juoda pieniä määriä turvallista vettä ja hakeudu neuvoon, jos oireet eivät rauhoitu tai jos kyseessä on hyvin nuori, iäkäs tai muuten sairas ihminen. Matkalla myös Uuteen-Seelantiin? KiwiCampingissa kerrotaan <a data-sister=\"can-i-drink-the-water-at-nz-campsites\">juomavedestä Uuden-Seelannin leirintäalueilla</a>."
           ],
           "tips": [
             "Pese kädet ennen syömistä",
@@ -42480,7 +42770,7 @@
           "heading": "Kasetti- ja kannettavat vessat",
           "body": [
             "Kasetti- tai kannettava vessa tyhjennetään <a data-guide=\"dump-points-australia-guide\">dump pointissa</a>, ei koskaan luontoon eikä julkiseen vessaan, jota ei ole siihen tarkoitettu. Dump pointteja on monilla asuntovaunualueilla, kuntien varikoilla, levähdysalueilla, näyttelyalueilla ja joillakin huoltoasemilla, ja moni on ilmainen tai maksaa muutaman dollarin.",
-            "Huuhtele kasetti tarjolla olevalla hanalla ja käytä letkua vain dump pointissa, erillään <a data-guide=\"camping-water-planning\">juomavedestä</a>. Lisää kasettiin oikea kemikaali tai biohajoava vaihtoehto, jos puisto sitä pyytää, ja varaa mukaan kumihanskat."
+            "Huuhtele kasetti tarjolla olevalla hanalla ja käytä letkua vain dump pointissa, erillään <a data-guide=\"camping-water-planning\">juomavedestä</a>. Lisää kasettiin oikea kemikaali tai biohajoava vaihtoehto, jos puisto sitä pyytää, ja varaa mukaan kumihanskat. Matkalla myös Uuteen-Seelantiin? KiwiCampingissa kerrotaan <a data-sister=\"can-i-go-to-the-toilet-outdoors-camping-nz\">leiriytymisen vessasäännöistä Uudessa-Seelannissa</a>."
           ],
           "tips": [
             "Tyhjennä vain dump pointissa",
@@ -42697,7 +42987,7 @@
         {
           "heading": "Suunnittele puistoyösi AussieCampsissa",
           "body": [
-            "AussieCamps listaa leirintäalueet, kansallispuistot, levähdyspaikat, <a data-guide=\"dump-points-australia-guide\">jätevedenpurkupisteet</a>, vesipisteet ja WC:t virallisista lähteistä, kunkin paikan palveluineen, maksuineen ja sääntöineen sellaisina kuin maanhaltija ne julkaisee, sekä valokuvat, sään ja Street Viewn. Suodata hinnan (ilmainen tai maksullinen), koirien sallimisen, 4WD-pääsyn, vähimmäisarvosanan, verkkovarauksen ja suosittujen ominaisuuksien, kuten WC:n, juomaveden ja suihkujen, mukaan ja rajaa sitten osavaltioon tai territorioon.",
+            "AussieCamps listaa leirintäalueet, kansallispuistot, levähdyspaikat, jätevedenpurkupisteet, vesipisteet ja WC:t virallisista lähteistä, kunkin paikan palveluineen, maksuineen ja sääntöineen sellaisina kuin maanhaltija ne julkaisee, sekä valokuvat, sään ja Street Viewn. Suodata hinnan (ilmainen tai maksullinen), koirien sallimisen, 4WD-pääsyn, vähimmäisarvosanan, verkkovarauksen ja suosittujen ominaisuuksien, kuten WC:n, juomaveden ja suihkujen, mukaan ja rajaa sitten osavaltioon tai territorioon. <a data-guide=\"best-camping-app-australia\">Parhaiden retkeilysovellusten</a> vertailumme näyttää, miten se asettuu WikiCampsin, CAMPSin ja osavaltioiden puistosovellusten rinnalle.",
             "Tallenna aiotut puistot kokoelmaan ja rakenna matka Add stop -toiminnolla, jolloin näet kunkin etapin ajomatkan ja -ajan sekä pysäkkikohtaiset päivät, muistiinpanot ja sään. Näin voit laskea puistopäivät ennen kuin ostat passin. Koko hakemisto on sovelluksen sisällä, joten haku, suodattimet ja paikkojen tiedot toimivat <a data-guide=\"camping-without-phone-signal\">ilman kenttää</a>. Tiliä ei tarvita, mainoksia ei ole, ja sovellus toimii iPhonella. Tarkista ajantasainen passin hinta puistoviranomaisen sivulta ennen maksamista."
           ],
           "tips": [
@@ -43470,8 +43760,8 @@
       "priceTable": null
     },
     "holiday-park-memberships-australia-2027": {
-      "title": "Holiday Parkit Australiassa 2027: BIG4, Discovery ja NRMA -jäsenyydet, hinnat ja varaaminen",
-      "description": "Miten BIG4-, G'day Rewards (Discovery Parks) ja NRMA Parks and Resorts -jäsenyydet toimivat, paljonko ne säästävät, milloin jäsenyys kannattaa ja miten holiday park varataan vuodelle 2027.",
+      "title": "Holiday Park -jäsenyydet 2027: kannattavatko BIG4, Discovery ja NRMA?",
+      "description": "Milloin BIG4 Holiday Perks+, G'day Rewards (Discovery Parks) tai NRMA -jäsenyys maksaa itsensä takaisin, paljonko kukin säästää ja miten holiday park varataan vuodelle 2027.",
       "region": "Australia",
       "imageAlt": "Hahndorf Caravan Park, South Australia",
       "intro": "Isot holiday park -ketjut pyörittävät kaikki jäsenyysohjelmaa, ja yleinen etu on noin 10 % alennus majoituksesta, enintään $50 varausta kohti. BIG4:llä on Holiday Perks+, Discovery Parks kuuluu G'day Rewards -ohjelmaan, ja NRMA Parks and Resortsilla on oma palkkio-ohjelmansa. Jäsenyys maksaa itsensä takaisin, kun varaat tarpeeksi öitä samalta ketjulta, mutta yhden matkan takia se harvoin kannattaa. Alla: mitä kukin antaa, milloin liittyä ja miten varata.",
@@ -44472,7 +44762,7 @@
         {
           "heading": "Suunnittele Mid North Coast AussieCampsissa",
           "body": [
-            "AussieCamps listaa leirintäalueet, kansallispuistot, levähdyspaikat, <a data-guide=\"dump-points-australia-guide\">jätevesipisteet</a>, vesipisteet ja vessat virallisista lähteistä, ja jokaisen paikan palvelut, maksut ja säännöt ovat sellaisina kuin maanhaltija ne julkaisee, sekä kuvat, sää ja Street View. Suodata Cost-kohdasta Free tai Paid, Dogs allowed, 4WD access tai Online booking sekä osavaltion mukaan.",
+            "AussieCamps listaa leirintäalueet, kansallispuistot, levähdyspaikat, jätevesipisteet, vesipisteet ja vessat virallisista lähteistä, ja jokaisen paikan palvelut, maksut ja säännöt ovat sellaisina kuin maanhaltija ne julkaisee, sekä kuvat, sää ja Street View. Suodata Cost-kohdasta Free tai Paid, Dogs allowed, 4WD access tai Online booking sekä osavaltion mukaan. Tiliä ja mainoksia ei ole; <a data-guide=\"best-camping-app-australia\">parhaiden retkeilysovellusten</a> vertailu asettaa sen WikiCampsia ja CAMPSia vastaan.",
             "Tallenna paikkoja kokoelmaan ja rakenna Coffs Harbourin ja Port Macquarien välinen reitti Add stop -toiminnolla, jolloin näet kunkin osuuden ajomatkan ja -ajan, päivämäärät, muistiinpanot ja sään. Koko hakemisto on sovelluksen sisällä, joten se toimii <a data-guide=\"camping-without-phone-signal\">ilman kenttää</a>, mikä on tärkeää mäillä. Tiliä ei tarvita, mainoksia ei ole, ja sovellus toimii iPhonella. Tarkista kyltti paikan päällä ennen kuin asetut."
           ],
           "tips": [
@@ -55085,7 +55375,7 @@
           "heading": "Suunnittele Noosan ja Hervey Bayn ajo AussieCampsissa",
           "body": [
             "Rakenna ajo matkaksi Lisää pysäkki -toiminnolla: lisää Caloundra, Noosa, Rainbow Beach ja Hervey Bay, ja jokaisella osuudella näkyy ajomatka ja -aika. Lisää jokaiselle pysäkille päivämäärät ja muistiinpanot sekä sää päivälle, jona odotat saapuvasi, ja tehtävälista varauksia ja lupia varten.",
-            "Käytä suodattimia, kuten Kustannus (Ilmainen tai Maksullinen), Koirat sallittu, 4WD-pääsy ja Verkkovaraus, rajataksesi leirit, ja järjestä lähimmän mukaan, kun haluat paikan läheltä tälle yölle. Koko hakemisto on sovelluksessa, joten haku, suodattimet ja paikkojen tiedot toimivat <a data-guide=\"camping-without-phone-signal\">ilman kenttää</a>, ja Yhteistyö antaa kahden ihmisen muokata samaa matkaa reaaliajassa iCloudin kautta. AussieCamps on iPhone-sovellus ilman tiliä ja ilman mainoksia."
+            "Käytä suodattimia, kuten Kustannus (Ilmainen tai Maksullinen), Koirat sallittu, 4WD-pääsy ja Verkkovaraus, rajataksesi leirit, ja järjestä lähimmän mukaan, kun haluat paikan läheltä tälle yölle. Koko hakemisto on sovelluksessa, joten haku, suodattimet ja paikkojen tiedot toimivat ilman kenttää, ja Yhteistyö antaa kahden ihmisen muokata samaa matkaa reaaliajassa iCloudin kautta. AussieCamps on iPhone-sovellus ilman tiliä ja ilman mainoksia. Se ei vaadi tiliä, ja <a data-guide=\"best-road-trip-planner-apps-australia\">road trip -suunnittelusovellusten</a> vertailumme näyttää, miten se asettuu Google Mapsin ja Apple Mapsin rinnalle, jotka hoitavat itse ajamisen."
           ],
           "tips": [
             "Lisää pysäkki jokaiselle yölle",
@@ -55282,7 +55572,7 @@
           "heading": "Suunnittele Cape Tribulationin ajomatka AussieCampsissa",
           "body": [
             "Rakenna ajomatka matkaksi ”Add stop” -toiminnolla: lisää Port Douglas, Mossman Gorge, Noah Beach ja Cape Tribulation, ja jokainen osuus näyttää ajomatkan ja -ajan. Lisää päivämäärät ja muistiinpanot jokaiselle pysäkille, sekä sää päivälle, jolloin odotat saapuvasi, ja merkitse pysäkit käydyiksi.",
-            "Suodata leirit ”Cost” (Free tai Paid), ”Dogs allowed”, ”4WD access”, ”Online booking” ja ”Popular features” -ominaisuuksilla, kuten vessat, juomavesi ja suihkut. Koko hakemisto on sovelluksen sisällä, joten haku, suodattimet ja paikkatiedot toimivat <a data-guide=\"camping-without-phone-signal\">ilman kenttää</a> lautan pohjoispuolella. AussieCamps on iPhone-sovellus ilman tiliä ja ilman mainoksia."
+            "Suodata leirit ”Cost” (Free tai Paid), ”Dogs allowed”, ”4WD access”, ”Online booking” ja ”Popular features” -ominaisuuksilla, kuten vessat, juomavesi ja suihkut. Koko hakemisto on sovelluksen sisällä, joten haku, suodattimet ja paikkatiedot toimivat ilman kenttää lautan pohjoispuolella. AussieCamps on iPhone-sovellus ilman tiliä ja ilman mainoksia. Se ei vaadi tiliä, ja <a data-guide=\"best-road-trip-planner-apps-australia\">road trip -suunnittelusovellusten</a> vertailumme näyttää, miten se asettuu Google Mapsin ja Apple Mapsin rinnalle, jotka hoitavat itse ajamisen."
           ],
           "tips": [
             "Add stop jokaiselle yölle",
@@ -55473,7 +55763,7 @@
           "heading": "Suunnittele Port Macquarien ajomatka AussieCampsissa",
           "body": [
             "Rakenna ajomatka matkaksi \"Lisää pysäkki\" -toiminnolla: lisää Newcastle, Port Stephens, Myall Lakes, Forster ja Port Macquarie, ja jokainen osuus näyttää ajomatkan ja -ajan. Lisää jokaiselle pysäkille päivämäärät, muistiinpanot ja sää ja pidä tehtävälista varauksille.",
-            "Suodata leirejä \"Hinta\" (Ilmainen tai Maksullinen), \"Koirat sallittu\", \"Verkkovaraus\" ja \"Suositut ominaisuudet\", kuten vessat, juomavesi ja suihkut, ja lajittele \"Lähimmät\", kun haluat leirin läheltä itseäsi. Käytä \"Synkronoi kalenteriin\" viedäksesi matkan kalenteriisi. Koko hakemisto on sovelluksen sisällä, joten haku ja paikkojen tiedot toimivat <a data-guide=\"camping-without-phone-signal\">ilman kenttää</a>. AussieCamps on iPhone-sovellus ilman tiliä ja ilman mainoksia."
+            "Suodata leirejä \"Hinta\" (Ilmainen tai Maksullinen), \"Koirat sallittu\", \"Verkkovaraus\" ja \"Suositut ominaisuudet\", kuten vessat, juomavesi ja suihkut, ja lajittele \"Lähimmät\", kun haluat leirin läheltä itseäsi. Käytä \"Synkronoi kalenteriin\" viedäksesi matkan kalenteriisi. Koko hakemisto on sovelluksen sisällä, joten haku ja paikkojen tiedot toimivat ilman kenttää. AussieCamps on iPhone-sovellus ilman tiliä ja ilman mainoksia. Se ei vaadi tiliä, ja <a data-guide=\"best-road-trip-planner-apps-australia\">road trip -suunnittelusovellusten</a> vertailumme näyttää, miten se asettuu Google Mapsin ja Apple Mapsin rinnalle, jotka hoitavat itse ajamisen."
           ],
           "tips": [
             "Lisää pysäkki jokaiselle yölle",
@@ -55664,7 +55954,7 @@
           "heading": "Suunnittele Freycinetin ja Port Arthurin ajo AussieCampsissa",
           "body": [
             "Rakenna ajo matkaksi \"Lisää pysähdys\" -toiminnolla: lisää Sorell, Port Arthur, Fortescue Bay, Swansea ja Coles Bay, niin jokaisesta osuudesta näkyy ajomatka ja -aika. Lisää jokaiselle pysähdykselle päivämäärät ja muistiinpanot sekä sää päivälle, jona odotat saapuvasi, ja merkitse pysähdykset käydyiksi.",
-            "Suodata leirit \"Hinta\" (Ilmainen tai Maksullinen), \"Koirat sallittu\", \"Verkkovaraus\" ja \"Suositut ominaisuudet\", kuten vessat, juomavesi, suihkut ja <a data-guide=\"campfires-camping-australia\">nuotiot</a>. Tallenna paikkoja kokoelmiin, kuten Haluan käydä, ja käytä \"Aloita kotoa\" ja \"Päätä kotiin\" kierrosta varten. Koko hakemisto on sovelluksen sisällä, joten haku ja paikkojen tiedot toimivat ilman kenttää. AussieCamps on iPhone-sovellus ilman tiliä ja ilman mainoksia."
+            "Suodata leirit \"Hinta\" (Ilmainen tai Maksullinen), \"Koirat sallittu\", \"Verkkovaraus\" ja \"Suositut ominaisuudet\", kuten vessat, juomavesi, suihkut ja nuotiot. Tallenna paikkoja kokoelmiin, kuten Haluan käydä, ja käytä \"Aloita kotoa\" ja \"Päätä kotiin\" kierrosta varten. Koko hakemisto on sovelluksen sisällä, joten haku ja paikkojen tiedot toimivat ilman kenttää. AussieCamps on iPhone-sovellus ilman tiliä ja ilman mainoksia. Se ei vaadi tiliä, ja <a data-guide=\"best-road-trip-planner-apps-australia\">road trip -suunnittelusovellusten</a> vertailumme näyttää, miten se asettuu Google Mapsin ja Apple Mapsin rinnalle, jotka hoitavat itse ajamisen."
           ],
           "tips": [
             "Lisää pysähdys jokaiselle yölle",
@@ -55855,7 +56145,7 @@
           "heading": "Suunnittele Kalbarrin ajo AussieCampsissa",
           "body": [
             "Rakenna ajo matkaksi Lisää pysäkki -toiminnolla: lisää Lancelin, Cervantes, Jurien Bay, Geraldton ja Kalbarri, ja jokaisella osuudella näkyy ajomatka ja -aika. Lisää jokaiselle pysäkille päivämäärät ja muistiinpanot sekä sää päivälle, jona odotat saapuvasi, ja merkitse pysäkit rastilla, kun käyt niissä.",
-            "Suodata leirit kustannuksen (Ilmainen tai Maksullinen), Koirat sallittu ja Suositut ominaisuudet, kuten vessat, juomavesi ja suihkut, mukaan ja käytä Lähimmän mukaan -järjestystä löytääksesi leirin läheltä sijaintiasi. Käytä Lähetä kopio -toimintoa jakaaksesi matkan verkkolinkkinä. Koko hakemisto on sovelluksen sisällä, joten haku, suodattimet ja paikkojen tiedot toimivat <a data-guide=\"camping-without-phone-signal\">ilman kenttää</a>. AussieCamps on iPhone-sovellus ilman tiliä ja ilman mainoksia."
+            "Suodata leirit kustannuksen (Ilmainen tai Maksullinen), Koirat sallittu ja Suositut ominaisuudet, kuten vessat, juomavesi ja suihkut, mukaan ja käytä Lähimmän mukaan -järjestystä löytääksesi leirin läheltä sijaintiasi. Käytä Lähetä kopio -toimintoa jakaaksesi matkan verkkolinkkinä. Koko hakemisto on sovelluksen sisällä, joten haku, suodattimet ja paikkojen tiedot toimivat ilman kenttää. AussieCamps on iPhone-sovellus ilman tiliä ja ilman mainoksia. Se ei vaadi tiliä, ja <a data-guide=\"best-road-trip-planner-apps-australia\">road trip -suunnittelusovellusten</a> vertailumme näyttää, miten se asettuu Google Mapsin ja Apple Mapsin rinnalle, jotka hoitavat itse ajamisen."
           ],
           "tips": [
             "Lisää pysäkki jokaiselle yölle",
@@ -56034,7 +56324,7 @@
           "heading": "Suunnittele Kangaroo Islandin ajomatka AussieCampsissa",
           "body": [
             "Rakenna matka AussieCampsissa Add stop -toiminnolla: lisää Adelaide, Cape Jervis, Kingscote ja Flinders Chase pysäkeiksi, ja jokainen osuus näyttää ajomatkan ja -ajan. Lisää päivämäärät, muistiinpanot ja sää jokaiselle pysäkille ja pidä To-do-lista lauttavarausta ja puistokortteja varten.",
-            "Käytä suodattimia Cost, Dogs allowed, Online booking ja Popular features, kuten vessat ja juomavesi, ja tallenna suosimasi leirit kokoelmaan kuten Want to visit. Koko hakemisto on sovelluksen sisällä, joten haku ja paikkatiedot toimivat <a data-guide=\"camping-without-phone-signal\">ilman kenttää</a>. AussieCamps on iPhone-sovellus ilman tiliä ja ilman mainoksia."
+            "Käytä suodattimia Cost, Dogs allowed, Online booking ja Popular features, kuten vessat ja juomavesi, ja tallenna suosimasi leirit kokoelmaan kuten Want to visit. Koko hakemisto on sovelluksen sisällä, joten haku ja paikkatiedot toimivat ilman kenttää. AussieCamps on iPhone-sovellus ilman tiliä ja ilman mainoksia. Se ei vaadi tiliä, ja <a data-guide=\"best-road-trip-planner-apps-australia\">road trip -suunnittelusovellusten</a> vertailumme näyttää, miten se asettuu Google Mapsin ja Apple Mapsin rinnalle, jotka hoitavat itse ajamisen."
           ],
           "tips": [
             "Add stop jokaiselle yölle",
@@ -56216,7 +56506,7 @@
           "heading": "Suunnittele Kakadun ja Katherinen ajomatka AussieCampsissa",
           "body": [
             "Rakenna ajomatka matkaksi AussieCampsissa Lisää pysäkki -toiminnolla: lisää Jabiru, Cooinda, Pine Creek ja Katherine pysäkeiksi, ja jokainen osuus näyttää ajomatkan ja -ajan. Lisää jokaiselle pysäkille päivämäärät, muistiinpanot ja sää, merkitse pysäkit käydyiksi ja pidä tehtävälista puistopasseille ja varauksille.",
-            "Käytä suodattimia Hinta, Verkkovaraus, 4WD-pääsy ja suositut ominaisuudet, kuten vessat, juomavesi ja suihkut, ja tallenna pitämäsi leirit kokoelmaan, kuten Haluan käydä. Koko hakemisto on sovelluksen sisällä, joten haku, suodattimet ja paikkojen tiedot toimivat <a data-guide=\"camping-without-phone-signal\">ilman kenttää</a>, mikä on tärkeää puistossa. AussieCamps on iPhone-sovellus ilman tiliä ja ilman mainoksia."
+            "Käytä suodattimia Hinta, Verkkovaraus, 4WD-pääsy ja suositut ominaisuudet, kuten vessat, juomavesi ja suihkut, ja tallenna pitämäsi leirit kokoelmaan, kuten Haluan käydä. Koko hakemisto on sovelluksen sisällä, joten haku, suodattimet ja paikkojen tiedot toimivat ilman kenttää, mikä on tärkeää puistossa. AussieCamps on iPhone-sovellus ilman tiliä ja ilman mainoksia. Se ei vaadi tiliä, ja <a data-guide=\"best-road-trip-planner-apps-australia\">road trip -suunnittelusovellusten</a> vertailumme näyttää, miten se asettuu Google Mapsin ja Apple Mapsin rinnalle, jotka hoitavat itse ajamisen."
           ],
           "tips": [
             "Lisää pysäkki jokaiselle yölle",
@@ -56386,7 +56676,7 @@
           "heading": "Suunnittele Canberran ja Jindabynen ajo AussieCampsissa",
           "body": [
             "Rakenna ajo matkaksi AussieCampsissa Lisää pysähdys -toiminnolla: lisää Canberra, Cooma ja Jindabyne pysähdyksiksi, niin jokaisesta osuudesta näkyy ajomatka ja -aika. Lisää jokaiselle pysähdykselle päivämäärät, muistiinpanot ja sää, mikä auttaa lumikaudella, ja pidä Tehtävälista puistopassia ja ketjuja varten.",
-            "Käytä suodattimia: Hinta, Koirat sallittu, Verkkovaraus ja Suositut ominaisuudet, kuten vessat ja juomavesi, ja tallenna leirit kokoelmaan, kuten Haluan käydä. Koko hakemisto on sovelluksen sisällä, joten haku, suodattimet ja paikkojen tiedot toimivat <a data-guide=\"camping-without-phone-signal\">ilman kenttää</a>, mikä auttaa vuoristossa. AussieCamps on iPhone-sovellus ilman tiliä ja ilman mainoksia."
+            "Käytä suodattimia: Hinta, Koirat sallittu, Verkkovaraus ja Suositut ominaisuudet, kuten vessat ja juomavesi, ja tallenna leirit kokoelmaan, kuten Haluan käydä. Koko hakemisto on sovelluksen sisällä, joten haku, suodattimet ja paikkojen tiedot toimivat ilman kenttää, mikä auttaa vuoristossa. AussieCamps on iPhone-sovellus ilman tiliä ja ilman mainoksia. Se ei vaadi tiliä, ja <a data-guide=\"best-road-trip-planner-apps-australia\">road trip -suunnittelusovellusten</a> vertailumme näyttää, miten se asettuu Google Mapsin ja Apple Mapsin rinnalle, jotka hoitavat itse ajamisen."
           ],
           "tips": [
             "Lisää pysähdys jokaiselle yölle",
@@ -56556,7 +56846,7 @@
           "heading": "Suunnittele Cradle Mountainin ajo AussieCampsissa",
           "body": [
             "Rakenna ajo matkaksi AussieCampsissa Lisää pysäkki -toiminnolla: lisää Launceston, Deloraine, Sheffield ja Cradle Mountain pysäkeiksi, ja jokaisella osuudella näkyy ajomatka ja -aika. Lisää jokaiselle pysäkille päivämäärät, muistiinpanot ja sää, mikä auttaa vuoriston sään muuttuessa, ja pidä tehtävälistaa Parks Passia varten.",
-            "Käytä suodattimia Kustannus, Koirat sallittu, Verkkovaraus ja Suositut ominaisuudet, kuten vessat, juomavesi ja suihkut, ja tallenna pitämäsi leirit kokoelmaan, kuten Haluan käydä. Koko hakemisto on sovelluksen sisällä, joten haku, suodattimet ja paikkojen tiedot toimivat <a data-guide=\"camping-without-phone-signal\">ilman kenttää</a>. AussieCamps on iPhone-sovellus, jossa ei ole tiliä eikä mainoksia."
+            "Käytä suodattimia Kustannus, Koirat sallittu, Verkkovaraus ja Suositut ominaisuudet, kuten vessat, juomavesi ja suihkut, ja tallenna pitämäsi leirit kokoelmaan, kuten Haluan käydä. Koko hakemisto on sovelluksen sisällä, joten haku, suodattimet ja paikkojen tiedot toimivat ilman kenttää. AussieCamps on iPhone-sovellus, jossa ei ole tiliä eikä mainoksia. Se ei vaadi tiliä, ja <a data-guide=\"best-road-trip-planner-apps-australia\">road trip -suunnittelusovellusten</a> vertailumme näyttää, miten se asettuu Google Mapsin ja Apple Mapsin rinnalle, jotka hoitavat itse ajamisen."
           ],
           "tips": [
             "Lisää pysäkki jokaiselle yölle",
@@ -56745,7 +57035,7 @@
           "heading": "Suunnittele Townsville - Cairns -ajomatka AussieCampsissa",
           "body": [
             "Rakenna ajomatka matkaksi AussieCampsissa. Lisää Add stop -toiminnolla Ingham, Cardwell, Mission Beach ja Babinda, ja jokainen osuus näyttää ajomatkan ja -ajan sekä muistiinpanot, päivämäärät ja sään saapumispäivälle. Merkitse pysäkit käydyiksi.",
-            "Suodata 4WD access, dogs allowed, vessat, juomavesi ja hinta, ja järjestä Nearest-toiminnolla nähdäksesi lähellä olevat paikat tiellä ollessasi. Koko hakemisto on sovelluksen sisällä, joten haku, suodattimet ja paikkatiedot toimivat <a data-guide=\"camping-without-phone-signal\">ilman kenttää</a>. AussieCamps on iPhone-sovellus ilman tiliä ja ilman mainoksia, ja matkasi synkronoituvat omien laitteidesi välillä iCloudin kautta."
+            "Suodata 4WD access, dogs allowed, vessat, juomavesi ja hinta, ja järjestä Nearest-toiminnolla nähdäksesi lähellä olevat paikat tiellä ollessasi. Koko hakemisto on sovelluksen sisällä, joten haku, suodattimet ja paikkatiedot toimivat ilman kenttää. AussieCamps on iPhone-sovellus ilman tiliä ja ilman mainoksia, ja matkasi synkronoituvat omien laitteidesi välillä iCloudin kautta. Se ei vaadi tiliä, ja <a data-guide=\"best-road-trip-planner-apps-australia\">road trip -suunnittelusovellusten</a> vertailumme näyttää, miten se asettuu Google Mapsin ja Apple Mapsin rinnalle, jotka hoitavat itse ajamisen."
           ],
           "tips": [
             "Add stop jokaiselle kaupungille",
@@ -56927,7 +57217,7 @@
           "heading": "Suunnittele Melbourne - Lakes Entrance -ajomatka AussieCampsissa",
           "body": [
             "Rakenna ajomatka matkaksi AussieCampsissa. Lisää Lisää pysäkki -toiminnolla Sale, Paynesville, Metung ja Lakes Entrance, ja jokainen osuus näyttää ajomatkan ja -ajan sekä päivämäärät, muistiinpanot ja sään saapumispäivälle. Merkitse pysäkit käydyiksi, kun vierailet niissä.",
-            "Suodata koirat sallittu, vessat, juomavesi, <a data-guide=\"campfires-camping-australia\">nuotiot</a> ja hinta, ja lajittele Lähimmät, kun haluat leirin läheltä itseäsi. Koko hakemisto on sovelluksen sisällä, joten haku, suodattimet ja paikkojen tiedot toimivat ilman kenttää. AussieCamps on iPhone-sovellus ilman tiliä ja ilman mainoksia, ja se synkronoi omien laitteidesi välillä iCloudin kautta."
+            "Suodata koirat sallittu, vessat, juomavesi, nuotiot ja hinta, ja lajittele Lähimmät, kun haluat leirin läheltä itseäsi. Koko hakemisto on sovelluksen sisällä, joten haku, suodattimet ja paikkojen tiedot toimivat ilman kenttää. AussieCamps on iPhone-sovellus ilman tiliä ja ilman mainoksia, ja se synkronoi omien laitteidesi välillä iCloudin kautta. Se ei vaadi tiliä, ja <a data-guide=\"best-road-trip-planner-apps-australia\">road trip -suunnittelusovellusten</a> vertailumme näyttää, miten se asettuu Google Mapsin ja Apple Mapsin rinnalle, jotka hoitavat itse ajamisen."
           ],
           "tips": [
             "Lisää pysäkki jokaiselle kaupungille",
@@ -57097,7 +57387,7 @@
           "heading": "Suunnittele Adelaiden ja Coober Pedyn ajo AussieCampsissa",
           "body": [
             "Rakenna ajo matkaksi AussieCampsissa. Lisää Port Augusta, Glendambo ja Coober Pedy Lisää pysähdys -toiminnolla, niin jokaisesta osuudesta näkyy ajomatka ja -aika sekä päivämäärät, muistiinpanot ja sää saapumispäivälle. Tehtävälistaan voi kirjata polttoaineen, veden ja ruokatarvikkeet ennen lähtöä.",
-            "Suodata vessojen, juomaveden, puhelinyhteyden ja hinnan mukaan ja lajittele Lähin ensin -järjestykseen nähdäksesi, mitä on lähellä tiellä ollessasi. Koko hakemisto on sovelluksen sisällä, joten haku, suodattimet ja paikkojen tiedot toimivat <a data-guide=\"camping-without-phone-signal\">ilman kenttää</a>. AussieCamps on iPhone-sovellus ilman tiliä ja ilman mainoksia, ja se synkronoituu omien laitteidesi välillä iCloudin kautta."
+            "Suodata vessojen, juomaveden, puhelinyhteyden ja hinnan mukaan ja lajittele Lähin ensin -järjestykseen nähdäksesi, mitä on lähellä tiellä ollessasi. Koko hakemisto on sovelluksen sisällä, joten haku, suodattimet ja paikkojen tiedot toimivat ilman kenttää. AussieCamps on iPhone-sovellus ilman tiliä ja ilman mainoksia, ja se synkronoituu omien laitteidesi välillä iCloudin kautta. Se ei vaadi tiliä, ja <a data-guide=\"best-road-trip-planner-apps-australia\">road trip -suunnittelusovellusten</a> vertailumme näyttää, miten se asettuu Google Mapsin ja Apple Mapsin rinnalle, jotka hoitavat itse ajamisen."
           ],
           "tips": [
             "Lisää pysähdys jokaiselle tienvarsiasemalle",

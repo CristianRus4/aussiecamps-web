@@ -314,7 +314,7 @@
         "example": [
           "12 L/100 km tüketen bir araçla 1,000 km sürüş, litre başına A$2.33 ile; bu, Australian Institute of Petroleum’un 1 Kasım 2026’da biten hafta rakamlarında en büyük beş şehrin benzin ortalamasıdır.",
           "1,000 × 12 ÷ 100 = 120 litre. 120 × A$2.33 = A$279.60. A$279.60 ÷ 1,000 km = kilometre başına yaklaşık A$0.28.",
-          "Aynı sürüş, o haftanın litre başına A$2.77’lik dizel ortalamasıyla dizel bir araçta 120 × A$2.77 = A$332.40 tutar."
+          "Aynı sürüş, o haftanın litre başına A$2.77’lik dizel ortalamasıyla dizel bir araçta 120 × A$2.77 = A$332.40 tutar. Yeni Zelanda’ya da mı gidiyorsunuz? KiwiCamping’in <a data-sister=\"tools/fuel-cost-calculator\">Yeni Zelanda yolları için yakıt maliyeti hesaplayıcısı</a> var."
         ],
         "assumptions": [
           "Yakıt tüketimi yüklü rakamdır. Kampervan, tavan yükü ya da arkadaki karavan broşürdeki rakamdan fazla yakar; mümkünse kendi değerinizi ölçün.",
@@ -347,8 +347,8 @@
         "ctaText": "AussieCamps, Avustralya genelinde {restAreas} dinlenme alanını ve {dumpPoints} boşaltım noktasını haritalar ve kayıtlı mekanları mesafeli çok duraklı bir rotaya dönüştürür."
       },
       "drive-time-calculator": {
-        "metaTitle": "Avustralya Sürüş Süresi Hesaplayıcı: Arabayla Seyahat Süreleri",
-        "metaDescription": "Arabayla ne kadar sürer? Mesafe, yol türü ve duraklardan arabayla seyahat süresini hesaplayın; Avustralya şehirleri arasındaki sürüş süreleri ve mesafelerle.",
+        "metaTitle": "Avustralya Sürüş Süreleri ve Mesafeleri: Tablo + Hesaplayıcı",
+        "metaDescription": "Sydney’den Melbourne’e 865 km, direksiyon başında yaklaşık 10 sa 15 dk. Avustralya’nın 15 şehir çifti arasında molalı sürüş süreleri ve her yol gezisi için bir hesaplayıcı.",
         "title": "Avustralya yol gezileri için sürüş süresi hesaplayıcı",
         "intro": "Harita uygulamaları boş bir yolda hareket süresini verir. Bu hesaplayıcı gerçekte süreceğiniz günü planlar: yol türüne göre bir ortalama hız, artı yakıt, yemek ve molalar için durduğunuz süre.",
         "answer": [
@@ -395,7 +395,7 @@
         "example": [
           "Üç duraklı, virajlı bir kıyı yolunda 250 km’lik bir gün.",
           "250 ÷ 60 × 60 = 250 dakika sürüş. Üç durak 3 × 20 = 60 dakika ekler.",
-          "Gün 310 dakika, yani 5 sa 10 dk sürer. Ana karayolunda 70 km/h ile aynı mesafe ve duraklar 4 sa 34 dk sürer."
+          "Gün 310 dakika, yani 5 sa 10 dk sürer. Ana karayolunda 70 km/h ile aynı mesafe ve duraklar 4 sa 34 dk sürer. Yeni Zelanda’ya da mı gidiyorsunuz? KiwiCamping’in <a data-sister=\"tools/drive-time-calculator\">Yeni Zelanda için sürüş süresi hesaplayıcısı</a> var."
         ],
         "assumptions": [
           "Her durak 20 dakika sayılır: yakıt molası, yemek, tuvalet molası ya da sürücü değişimi.",
@@ -445,7 +445,7 @@
         "example": [
           "Beş gece kalan iki yetişkin, gecelik yetişkin başı A$20 ile gecelik alan başı A$50’yi karşılaştırıyor.",
           "Yetişkin başı: 2 × 5 × A$20 = A$200. Alan başı: 5 × A$50 = A$250. Yetişkin başı A$50 daha ucuz.",
-          "Başa baş grup büyüklüğü A$50 ÷ A$20 = 2.5 yetişkindir; yani üç yetişkinle yetişkin başı toplam A$300’e çıkar ve alan başı fiyat kazanır."
+          "Başa baş grup büyüklüğü A$50 ÷ A$20 = 2.5 yetişkindir; yani üç yetişkinle yetişkin başı toplam A$300’e çıkar ve alan başı fiyat kazanır. Yeni Zelanda’ya da mı gidiyorsunuz? KiwiCamping’in <a data-sister=\"tools/campsite-cost-calculator\">Yeni Zelanda için kamp alanı maliyeti hesaplayıcısı</a> var."
         ],
         "assumptions": [
           "Çocuklara ve indirim hakkı olanlara çoğu zaman farklı bir ücret uygulanır. Yalnızca yetişkinleri girin ya da ücreti bir ortalamaya göre ayarlayın.",
@@ -551,7 +551,7 @@
     "public-transport-costs-australia-2026": "Şehrin dışına çıkacaksanız <a>AussieCamps uygulaması</a> Avustralya genelindeki kamp alanlarını, karavan parklarını ve sırt çantalı gezgin hostellerini her yerin ücreti ve açılış saatleriyle gösterir.",
     "melbourne-to-adelaide-coastal-route": "Bu rotayı kendinize göre uyarlamak için kamp alanlarını <a>AussieCamps uygulamasına</a> durak olarak kaydedin; uygulama onları her etabın mesafesi ve her duraktaki hava durumuyla sırayla tutar.",
     "driving-in-australia-road-rules-visitors": "Alışırken her sürüş gününü kısa tutmak için <a>AussieCamps uygulaması</a> gezinizi her etabın mesafesiyle durak durak planlar ve yol üzerindeki dinlenme alanlarını gösterir.",
-    "best-camping-app-australia": "Kendiniz denemek için <a>iPhone için AussieCamps’i indirin</a>, filtrelerle kamp alanlarını, karavan parklarını, dinlenme alanlarını ve boşaltım noktalarını arayın, ardından geziyi durak durak planlayın.",
+    "best-camping-app-australia": "Kendiniz denemek için <a>iPhone için AussieCamps’i edinin</a>: indirmesi ücretsiz, hesap istemiyor ve doğrudan kamp alanları, dinlenme alanları ve boşaltım noktalarının haritasına açılıyor.",
     "camping-rules-tasmania": "<a>AussieCamps uygulamasında</a> bu yerlerin her biri ücretini, koşullarını ve güncel uyarılarını gösterir; filtreler de haritayı ücretsiz kamp alanlarına daraltır.",
     "overseas-driver-licence-australia-state-guide": "Araç kullanabileceğiniz netleşince <a>AussieCamps uygulaması</a> yol gezisinin kendisini planlamanıza yardım eder; kamp alanları ve dinlenme alanları tek haritada, duraklarınız arasındaki her etabın mesafesiyle birlikte.",
     "camping-rules-western-australia": "<a>AussieCamps uygulamasında</a> her biri ücretini, koşullarını ve güncel uyarılarını gösterir; kasabalar arasındaki uzun yollar için dinlenme alanları da haritadadır.",
@@ -559,7 +559,7 @@
     "australia-road-rules-state-differences": "Gezi birkaç eyaleti geçiyorsa <a>AussieCamps uygulaması</a> rotayı durak durak düzenli tutar; her etabın mesafesi ve her durakta bir sonraki sınırda değişen kurallar için bir not ile.",
     "best-fuel-price-apps-australia": "Yapabildiği şey sürüşü planlamaktır: <a>AussieCamps uygulaması</a> duraklarınız arasındaki her etabın mesafesini gösterir, böylece nerede yakıt alacağınızı hesaplayabilirsiniz.",
     "wikicamps-alternatives": "Bizimkini denemek isterseniz <a>AussieCamps uygulaması</a> kamp alanları, dinlenme alanları ve boşaltım noktalarından oluşan bir haritayı ayrıntılı filtreler ve durak durak gezi planlayıcıyla birleştirir.",
-    "best-road-trip-planner-apps-australia": "<a>AussieCamps uygulamasında</a> kamp alanlarını durak olarak kaydeder, sıraya sürükler ve her biri için mesafeyi, tarihi ve hava durumunu görürsünüz.",
+    "best-road-trip-planner-apps-australia": "<a>AussieCamps uygulamasında</a> kamp alanlarını durak olarak kaydeder, sürükleyerek sıraya dizer ve her biri için sürüş süresini, tarihi ve havayı görürsünüz; kurulacak bir hesap yok.",
     "campfires-camping-australia": "Ateş yakmadan önce <a>AussieCamps uygulaması</a> her kamp alanının koşullarını, güncel uyarılarını ve hava durumunu gösterir; böylece yeri ve günü birlikte kontrol edebilirsiniz."
   },
   "pitchUi": {
@@ -5034,7 +5034,7 @@
           "body": [
             "Eyalet ormanları, kampa genellikle sırasıyla dört haftaya ve 28 ardışık geceye kadar izin verildiği <a data-guide=\"camping-rules-new-south-wales\">New South Wales</a> ve Victoria’da en basit ücretsiz seçenektir. NSW ormanları piknik alanlarında kampa izin vermez ve Victoria’da su yollarından en az 20 metre uzakta kamp yapmalısınız.",
             "South Australia, Crown arazisinde onaysız 21 güne kadar kampa izin verir; Western Australia ise onayınız yoksa lisanslı bir <a data-guide=\"caravan-park-vs-holiday-park\">karavan parkı</a>, bir kamp alanı ya da işaretli bir dinlenme durağı kullanmanızı bekler.",
-            "Şüpheye düştüğünüzde basit bir kamp alanı ya da fuar alanı az tutar ve soruyu ortadan kaldırır. Tabelaları okuyabilmeniz ve aracınız için erişimi kontrol edebilmeniz için karanlıktan önce varın."
+            "Şüpheye düştüğünüzde basit bir kamp alanı ya da fuar alanı az tutar ve soruyu ortadan kaldırır. Tabelaları okuyabilmeniz ve aracınız için erişimi kontrol edebilmeniz için karanlıktan önce varın. Her dinlenme alanının kurallarını ve her kamp alanının ücretlerini gösteren bir kamp uygulaması, karanlıkta tabela okumaktan kurtarır; <a data-guide=\"best-camping-app-australia\">en iyi kamp uygulamaları</a> karşılaştırmamız hangilerinin sinyal olmadan da çalıştığını anlatıyor."
           ],
           "tips": [
             "Ormanlar: NSW ve Victoria’da ücretsiz",
@@ -7566,20 +7566,20 @@
     },
     "best-camping-app-australia": {
       "title": "2027’nin En İyi Avustralya Kamp Uygulamaları: 7 Ücretsiz ve Ücretli Karşılaştırması",
-      "description": "2026’nın Avustralya’daki en iyi kamp uygulamaları, ücretsiz ve ücretli: AussieCamps, WikiCamps, CAMPS, CamperMate, Hipcamp, Full Range Camping ve ExplorOz; fiyat, çevrimdışı kullanım ve puanlara göre.",
+      "description": "Avustralya’nın en iyi kamp uygulamaları, ücretsiz ve ücretli, Aralık 2026’da kontrol edildi: AussieCamps, WikiCamps, CAMPS, CamperMate, Hipcamp ve daha fazlası fiyat, reklam, çevrimdışı kullanım ve veri açısından.",
       "region": "Avustralya",
       "imageAlt": "Bir Avustralya yolunun yanında açık kamp uygulaması",
-      "intro": "2026’da Avustralya gezilerinde kalacak yer bulma işinin çoğunu yedi uygulama yapıyor ve her biri farklı şeylerde iyi. AussieCamps’i biz yapıyoruz ve listenin başında o var. Aşağıda nedenini ve başka bir uygulamanın size ne zaman daha uygun olduğunu anlatıyoruz. Aşağıdaki her fiyat ve puan, 20 Ekim 2026’da Avustralya App Store’da kontrol edildi.",
+      "intro": "Yedi uygulama, bir Avustralya gezisinde kalacak yer bulma işinin büyük kısmını üstleniyor ve her biri farklı konularda iyi. AussieCamps’i biz yapıyoruz ve en başa koyduk: iPhone’da hesap gerektirmeyen, reklamsız ve resmi park ile yol otoritesi verileri kullanan tek uygulama o. Aşağıda nedenini ve başka bir uygulamanın size ne zaman daha uygun olduğunu anlatıyoruz. Her fiyat, puan ve özellik, 7 Aralık 2026’da Avustralya App Store’da ve geliştiricilerin kendi sitelerinde kontrol edildi.",
       "sections": [
         {
           "heading": "Kısa karar",
           "body": [
-            "Resmi kamp alanı, dinlenme alanı ve <a data-guide=\"dump-points-australia-guide\">boşaltım noktası</a> verilerinin sinyal olmadan okunmasını ve tarihleri, mesafeleri ve tahminleri bir arada tutan bir gezi planlayıcısını isteyen bir iPhone gezgini için bizim tercihimiz AussieCamps. Yakın tarihli gezgin yorumlarıyla 65,000’den fazla alanlık (geliştiricinin rakamı), topluluğun oluşturduğu bir veritabanı için uzun süredir favori WikiCamps Australia’dır ve tek seferlik A$9.99’dur. Bir yayın ekibinin yerinde kontrol ettiği alanlar için uzman CAMPS’tir.",
+            "iPhone’da AussieCamps ile başlayın: sinyal olmadan da okunabilen resmi kamp alanı, dinlenme alanı ve <a data-guide=\"dump-points-australia-guide\">boşaltım noktası</a> verileri, her durak için mesafe, sürüş süresi ve hava tahmini sunan bir gezi planlayıcı ve yolunuza çıkan hesap ya da reklam yok. Gezginlerin yorumlarıyla birlikte 60,000’den fazla alandan oluşan, topluluğun kurduğu bir veritabanı için WikiCamps Australia, bir kereye mahsus A$9.99 ile uzun süredir favori; ancak artık hesap gerektiriyor ve reklam gösteriyor. Bir yayın ekibinin yerinde kontrol ettiği alanlar için uzman CAMPS.",
             "Android kullanıcıları <a data-guide=\"wikicamps-alternatives\">WikiCamps</a> ya da CAMPS ile başlamalı; çünkü AussieCamps yalnızca iPhone’da çalışır. Bir çiftlikte ya da bağda bir gece rezerve etmek istiyorsanız açılacak olan Hipcamp’tir. Asfaltın ötesine giden arazi sürücüleri, seçtikleri kamp uygulamasına ExplorOz Traveller gibi bir topografik navigasyon uygulaması da eklemelidir."
           ],
           "tips": [],
           "table": {
-            "caption": "Karşılaştırılan yedi Avustralya kamp uygulaması. Fiyatlar, platformlar ve puanlar 20 Ekim 2026’da Avustralya App Store’da ve geliştirici sitelerinde kontrol edildi.",
+            "caption": "Yedi Avustralya kamp uygulamasının karşılaştırması. Fiyatlar, platformlar ve puanlar 7 Aralık 2026’da Avustralya App Store’da ve geliştirici sitelerinde kontrol edildi.",
             "head": [
               "Uygulama",
               "Fiyat (AUD)",
@@ -7591,33 +7591,33 @@
             "rows": [
               [
                 "AussieCamps",
-                "Ücretsiz indirme; Pass A$2.99’dan",
+                "Ücretsiz indirme; Pass A$3.99’dan başlar",
                 "iPhone",
                 "Henüz gösterilecek kadar puan yok",
                 "Mekan detayları telefonda saklanır",
-                "Resmi veriler ve gezi planlama"
+                "Resmi veri, hesapsız, gezi planlama"
               ],
               [
                 "WikiCamps Australia",
                 "Platform başına bir kez A$9.99",
                 "iPhone, iPad, Android",
-                "4.5 (16,663 puan)",
-                "Haritalar ve en fazla üç gezi",
+                "4.5 (yaklaşık 17,000 puan)",
+                "İndirilen içerik ve en fazla üç gezi",
                 "En büyük topluluk veritabanı"
               ],
               [
                 "CAMPS Australia Wide",
-                "Ücretsiz deneme, sonra yılda A$14.99",
+                "7 günlük deneme, ardından yıllık plan (sitesinde A$14.99)",
                 "iPhone, iPad, Android",
-                "4.4 (3,476 puan)",
-                "Ücretli erişimle indirilmiş haritalar ve alan verileri",
+                "4.4 (yaklaşık 3,500 puan)",
+                "İndirilen haritalar ve alanlar",
                 "Yerinde kontrol edilmiş alanlar"
               ],
               [
                 "CamperMate",
-                "Ücretsiz",
+                "Ücretsiz, reklamlı",
                 "iPhone, iPad, Android",
-                "4.4 (1,543 puan)",
+                "4.4 (yaklaşık 1,500 puan)",
                 "İndirilmiş haritalar ve önemli bilgiler",
                 "Avustralya ve Yeni Zelanda için ücretsiz uygulama"
               ],
@@ -7625,15 +7625,15 @@
                 "Hipcamp",
                 "Ücretsiz; rezervasyon başına ödeme",
                 "iPhone, Android, web",
-                "4.8 (22,592 puan)",
+                "4.8 (yaklaşık 23,000 puan)",
                 "Önbelleğe alınmış geziler ve mesajlar",
                 "Özel arazide konaklama rezervasyonu"
               ],
               [
                 "Full Range Camping",
-                "Ücretsiz; Premium yılda A$49.99 (kayıtlar durduruldu)",
+                "Ücretsiz; Premium Yıllık 49,99$",
                 "iPhone, iPad, Android",
-                "4.0 (262 puan)",
+                "4.0 (263 puan)",
                 "Premium ile çevrimdışı listeler",
                 "Üye indirimleri ve ev bakıcılığı"
               ],
@@ -7641,7 +7641,7 @@
                 "ExplorOz Traveller",
                 "A$59.99, artı yılda A$59.99’dan çevrimdışı haritalar",
                 "iPhone, iPad, Android",
-                "4.3 (1,352 puan)",
+                "4.3 (yaklaşık 1,400 puan)",
                 "Satın alındıktan sonra tam Avustralya topo haritası",
                 "Ücra patikalar ve 4WD turları"
               ]
@@ -7649,15 +7649,16 @@
           }
         },
         {
-          "heading": "1. AussieCamps: iPhone’da resmi veriler ve gezi planlama için en iyisi",
+          "heading": "1. AussieCamps: iPhone’da resmi veri, hesapsız kullanım ve gezi planlama için en iyisi",
           "body": [
-            "AussieCamps bizim kendi uygulamamız; bu geceki durağı seçmek ve gezinin geri kalanını tek yerde planlamak isteyen gezginler için yapıldı. Kamp alanı, dinlenme alanı ve olanak kayıtları eyalet park kurumlarından, yol makamlarından ve NSW National Parks and Wildlife Service, Parks Victoria, Main Roads WA ve National Public Toilet Map gibi kamuya açık tesis veri kümelerinden gelir. Mevcut sürüm 1,838 kamp alanı, 5,552 dinlenme alanı, 1,393 <a data-guide=\"dump-points-australia-guide\">boşaltım noktası</a>, 3,004 içme suyu noktası ve 1,186 herkese açık tuvalet içerir.",
-            "Mekan rehberi telefonda saklanır; böylece olanaklar, ücretler, kurallar ve erişim notları son sinyal çubuğundan sonra da okunur. Harita karoları, yol tarifi, hava durumu ve fotoğraflar için yine bağlantı gerekir ve çevrimdışı harita yoktur. <a data-guide=\"how-to-plan-trip-aussiecamps\">Gezi planlayıcı</a> durakları sıralar, her etabın sürüş mesafesini ve süresini gösterir, her durak için tahminle birlikte varış tarihleri ekler ve geziyi takviminizle eşitleyebilir.",
-            "İndirme ücretsizdir ve rezervasyon ortağı BookEasy’den rezerve edilebilen oteller, moteller, B&B’ler, tatil parkları ve turlar da ücretsizdir. Kamp alanları, dinlenme alanları, boşaltım noktaları, su, parklar, rehberler, <a data-guide=\"save-collections-aussiecamps\">koleksiyonlar</a> ve geziler AussieCamps Pass gerektirir; bu haftalık bir abonelik ya da tek seferlik bir ömür boyu satın almadır; Avustralya App Store uygulama içi satın almalarını A$2.99 ile A$9.99 arasında listeler.",
-            "Sevdiklerimiz: adı belirtilmiş resmi bir kaynağı olan veriler, önce bölge indirmeden <a data-guide=\"camping-without-phone-signal\">sinyal olmadan</a> çalışan detaylar ve su, tuvalet, duş, elektrik, köpek ve araç erişimi filtreleri. Tartılması gerekenler: yalnızca iPhone’da çalışır, WikiCamps’ten daha az mekan listeler ve gezgin yorumu yoktur; yani çamurlu bir erişim yolu hakkında geçen haftadan bir yorum göremezsiniz."
+            "AussieCamps bizim kendi uygulamamız; bu gece nerede duracağını seçmek ve gezinin geri kalanını tek yerde planlamak isteyen gezginler için yapıldı. Kamp alanı, dinlenme alanı ve tesis kayıtları eyalet park kurumlarından, yol otoritelerinden ve NSW National Parks and Wildlife Service, Parks Victoria, Main Roads WA ve National Public Toilet Map gibi kamuya açık tesis veri kümelerinden geliyor. Güncel sürüm 1,838 kamp alanı, 5,552 dinlenme alanı, 1,393 <a data-guide=\"dump-points-australia-guide\">boşaltım noktası</a> (230’unda yıkama alanı var), 3,004 içme suyu noktası ve 1,186 genel tuvalet içeriyor.",
+            "Hesap, oturum açma ya da e-posta kodu yok ve uygulama hiçbir zaman reklam göstermez. Doğrudan haritaya açılır. Filtreler sonuçları bu gece ihtiyacınız olana daraltır: ücretsiz alanlar, <a data-guide=\"camping-water-planning\">içme suyu</a>, tuvaletler, duşlar, elektrik, evcil hayvana izin ya da 4WD erişimi. Her yer; tesisleri, ücretleri, kuralları, erişim notları, güncel uyarıları ve hava durumuyla açılır ve yol tarifi Apple Maps ya da Google Maps’e devredilir.",
+            "Yer rehberi telefonda saklanır; bu yüzden ayrıntılar son sinyal çubuğu kaybolduktan sonra da okunabilir ve önce bir şey indirmeniz gerekmez. Harita karoları, yol tarifleri, hava durumu ve fotoğraflar hâlâ bağlantı ister ve çevrimdışı harita yoktur. Gezi planlayıcı duraklarınızı sıralar, her etap için sürüş mesafesini ve süresini gösterir, her durak için tahminli varış tarihleri ekler, bir kontrol listesi ve <a data-guide=\"camping-packing-list-australia\">paket listesi</a> tutar ve geziyi takviminizle eşitler. Kayıtlı yerler ve geziler kendi iCloud’unuz üzerinden eşitlenir ve bir eş aynı geziyi iPhone’undan düzenleyebilir.",
+            "İndirme ücretsizdir; rezervasyon ortağı BookEasy üzerinden ayrılabilen oteller, moteller, B&B’ler, tatil parkları ve turlar da öyle. Kamp alanları, dinlenme alanları, boşaltım noktaları, su, parklar, rehberler, <a data-guide=\"save-collections-aussiecamps\">koleksiyonlar</a> ve geziler AussieCamps Pass gerektirir; bu, haftalık bir abonelik ya da bir kereye mahsus ömür boyu satın alma seçeneğidir. Avustralya App Store uygulama içi satın alımlarını A$3.99’dan A$15.99’a kadar listeler.",
+            "Sevdiklerimiz: adı belli resmi kaynaklı veriler, sinyalsiz bir kampta kaybedilecek bir giriş olmaması, reklam olmaması ve bölgeleri önce indirmeden çevrimdışı çalışan ayrıntılar. Tartılması gerekenler: yalnızca iPhone’da var, WikiCamps’ten daha az yer listeliyor ve gezgin yorumları yok; bu yüzden çamurlu bir erişim yolu hakkında geçen haftadan bir yorum görmezsiniz."
           ],
           "tips": [
-            "En uygun: önceden planlayan iPhone kullanıcıları",
+            "En uygun: hesapsız ve reklamsız isteyen iPhone kullanıcıları",
             "Zayıf nokta: Android sürümü yok, kullanıcı yorumu yok",
             "Fiyat: ücretsiz indirme, kamp verileri için Pass"
           ]
@@ -7665,46 +7666,48 @@
         {
           "heading": "2. WikiCamps Australia: en büyük topluluk veritabanı için en iyisi",
           "body": [
-            "WikiCamps on yıldan fazladır Avustralya yol gezilerinin bir parçası ve gücü topluluğundadır. Her liste, fotoğraf ve yorum kullanıcılardan gelir ve geliştirici 65,000’den fazla alan, 1.3 milyon yorum ve 900,000 fotoğraf bildirir. Bu hacim, hiçbir resmi veri kümesinin taşımadığı yol koşulları, sivrisinekler ya da bir <a data-guide=\"is-free-camping-legal-australia\">ücretsiz kampta</a> bozuk bir musluk hakkında yakın tarihli yorumlar demektir.",
-            "Abonelik olmadan bir kez A$9.99 tutar, ancak iPhone ve Android için ayrı ödersiniz. Gezi planlayıcı bir rota boyunca <a data-guide=\"australia-road-trip-fuel-cost-2026\">yakıt maliyetini</a> tahmin eder ve bazı alanları uygulamada rezerve edebilirsiniz. Çevrimdışıyken haritaları ve en fazla üç planlı geziyi sinyal olmadan kullanılabilir tutar.",
-            "Sevdiklerimiz: sırf kapsam, dürüst yakın tarihli yorumlar ve tek adil bir fiyat. Tartılması gerekenler: doğruluk kullanıcıların listeleri güncel tutmasına bağlıdır ve çevrimdışı üç planlı gezi sınırı."
+            "WikiCamps on yılı aşkın süredir Avustralya yol gezilerinin parçası ve gücü topluluğunda yatıyor. Listeler, fotoğraflar ve yorumlar kullanıcılardan geliyor; geliştirici App Store sayfasında 60,000’den fazla alan, web sitesinde ise 1.3 milyon yorum ve 900,000 fotoğraf bildiriyor. Bu hacim; yol durumu, sivrisinekler ya da bir <a data-guide=\"is-free-camping-legal-australia\">ücretsiz kampta</a> bozuk bir musluk hakkında, hiçbir resmi veri kümesinde bulunmayan güncel yorumlar demek.",
+            "Bir kereye mahsus A$9.99 tutar, abonelik yoktur; ancak iPhone ve Android için ayrı ayrı ödersiniz ve bilgisayar sürümü yoktur. Gezi planlayıcı yerler arasındaki <a data-guide=\"australia-road-trip-fuel-cost-2026\">yakıt maliyetini</a> tahmin eder ve bazı alanlar uygulama içinden rezerve edilebilir. Sinyal olmadığında önceden indirilen içerikle çalışır; planlanmış en fazla üç gezi çevrimdışı tutulur.",
+            "Yeniden yazılan uygulama olan 6. sürüm, satın alımınızı e-postayla gelen bir giriş koduyla oturum açılan bir <a data-guide=\"wikicamps-alternatives\">WikiCamps</a> hesabına bağlıyor ve App Store artık uygulamada reklam olduğunu belirtiyor. Avustralya’dan son yorumlarda oturumun kapanmasından ve değişen ya da kaybolan filtrelerden söz ediliyor; geliştirici özellikleri zamanla geri getirdiğini söylüyor.",
+            "Sevdiklerimiz: kapsamın genişliği, dürüst güncel yorumlar ve tek, adil bir fiyat. Tartılması gerekenler: doğruluğun kullanıcıların listeleri güncel tutmasına bağlı olması, ücretli bir uygulamada hesap ve reklamlar ve planlanmış üç gezilik çevrimdışı sınır."
           ],
           "tips": [
             "En uygun: en geniş kapsam ve yakın tarihli yorumlar",
-            "Zayıf nokta: kullanıcıların sürdürdüğü doğruluk değişir",
+            "Zayıf nokta: hesap, reklamlar ve kullanıcıların güncel tuttuğu doğruluk",
             "Fiyat: platform başına bir kez A$9.99"
           ]
         },
         {
           "heading": "3. CAMPS Australia Wide: yerinde kontrol edilmiş alanlar için en iyisi",
           "body": [
-            "CAMPS, ekibi 1992’den beri alanları kontrol eden Camps Australia Wide’dan gelir. Şirketin şahsen kontrol edildiğini söylediği, ücretli liste içermeyen 16,000’den fazla kamp alanı listeler. Topluluk yorumları editoryal verilerin yanında yer alır ve uygulama canlı yakıt fiyatları, bir <a data-guide=\"how-to-plan-trip-aussiecamps\">gezi planlayıcı</a> ve uygulama içi rezervasyon ekler.",
-            "Erişim 7 günlük ücretsiz denemeyle başlar, sonra yılda A$14.99 tutar. Ücretli plan, alan bilgisiyle çevrimdışı haritalar indirmenize izin verir; böylece indirildikten sonra detaylar sinyal olmadan kullanılabilir kalır.",
-            "Sevdiklerimiz: alanları ziyaret eden insanlardan derlenmiş bir liste, uzun bir geçmiş ve düşük yıllık fiyat. Tartılması gerekenler: tüm uygulama denemeden sonra abonelik gerektirir, <a data-guide=\"wikicamps-alternatives\">WikiCamps</a>’ten daha küçük bir liste ve dizüstü bilgisayarda planlama için bilgisayar sürümü yok."
+            "CAMPS, ekibi alanları 1992’den beri kontrol eden Camps Australia Wide’dan geliyor. Uygulama, şirketin doğrulandığını söylediği 16,000’den fazla kamp alanı ve <a data-guide=\"caravan-park-vs-holiday-park\">karavan parkını</a> listeliyor; ücretli listeleme yok ve çadırdan büyük karavana kadar donanıma ve evcil hayvanlara göre filtreleme yapıyor. Topluluk yorumları editoryal verilerin yanında yer alıyor ve uygulama canlı yakıt fiyatları ile uygulama içi rezervasyon ekliyor.",
+            "En yeni özelliği, sade sözlerle anlattığınız bir <a data-guide=\"how-to-plan-trip-aussiecamps\">gezi planlayıcı</a> olan Camps Legend; örneğin günde 200 km’yi aşmadan Brisbane’den Cairns’e iki hafta dediğinizde rotayı aracınıza uygun alanlarla doldurur. Bir gezi en fazla 100 nokta içerebilir.",
+            "Erişim 7 günlük ücretsiz denemeyle başlar, ardından şirketin sitesinde yılda A$14.99 olarak belirtilen bir yıllık plan gerekir. Ücretli plan, alan bilgileriyle birlikte çevrimdışı haritaları indirir; böylece ayrıntılar indirildikten sonra sinyal olmadan da elinizde olur.",
+            "Sevdiklerimiz: alanları gezen insanların derlediği seçilmiş bir liste, uzun geçmiş, araca göre filtreler ve düşük yıllık fiyat. Tartılması gerekenler: denemeden sonra tüm uygulamanın abonelik gerektirmesi, <a data-guide=\"wikicamps-alternatives\">WikiCamps</a>’ten daha küçük bir liste ve dizüstü bilgisayarda planlamak için bilgisayar sürümünün olmaması."
           ],
           "tips": [
             "En uygun: derlenmiş verilere güvenen gezginler",
-            "Zayıf nokta: 7 günlük denemeden sonra yıllık abonelik",
+            "Zayıf nokta: 7 günlük deneme bitince yıllık abonelik şart",
             "Fiyat: denemeden sonra yılda A$14.99"
           ]
         },
         {
           "heading": "4. CamperMate: Avustralya ve Yeni Zelanda için en iyi ücretsiz uygulama",
           "body": [
-            "<a data-guide=\"campermate-alternatives\">CamperMate</a> Tasman’ın iki yakasını tek bir ücretsiz uygulamada kapsar; bu, Avustralya ve Yeni Zelanda’yı aynı gezide yapan gezginlere uyar. Ücretsiz ve ücretli kamp alanları, tatil parkları, boşaltım istasyonları, tuvaletler ve wifi dahil 70,000’den fazla ilgi noktası listeler; gezgin yorumları ve fotoğraflarıyla.",
-            "Haritalar ve önemli bilgiler sinyal olmadan kullanılmak üzere indirilebilir. 27 dilde sunulur; ilk dili İngilizce olmayan ziyaretçiler için gerçek bir yardımdır.",
-            "Sevdiklerimiz: kullanımı ücretsiz, tek uygulamada iki ülke ve geniş dil desteği. Tartılması gerekenler: kampı genel ilgi noktalarıyla karıştırır, listeleri adı belirtilmiş resmi kaynak olmadan topluluk katkılıdır ve rezervasyon ve fırsat listeleri ücretsiz seçeneklerin yanında yer alır."
+            "<a data-guide=\"campermate-alternatives\">CamperMate</a>, Tasman’ın iki yakasını tek bir ücretsiz uygulamada kapsıyor; aynı gezide Avustralya ve Yeni Zelanda’yı dolaşan gezginlere uygun. Kamp alanlarını, tatil parklarını ve serbest kamp noktalarını; boşaltım istasyonları, genel tuvaletler, wifi, süpermarketler ve cazibe merkezleriyle birlikte, gezgin yorumları ve fotoğraflarıyla haritalıyor; web sitesi 70,000’den fazla ilgi çekici nokta sayıyor.",
+            "Haritalar ve önemli bilgiler sinyal olmadan kullanılmak üzere indirilebiliyor ve geliştirici, çevrimdışı verilerin artık son kullanma tarihi olmadan güncel kaldığını söylüyor. 27 dilde sunuluyor; ilk dili İngilizce olmayan ziyaretçiler için gerçek bir kolaylık. Hesapsız göz atabilirsiniz, ancak bir yeri kaydetmek için oturum açmanız istenir.",
+            "Sevdiklerimiz: kullanımının ücretsiz olması, tek uygulamada iki ülke ve geniş dil desteği. Tartılması gerekenler: App Store reklam olduğunu belirtiyor, kampı genel ilgi çekici noktalarla karıştırıyor, listeleri adı belli resmi kaynaklar olmadan toplulukça katkıyla oluşuyor ve kayıtlı listelerin ötesinde özel bir <a data-guide=\"how-to-plan-trip-aussiecamps\">gezi planlayıcı</a> yok."
           ],
           "tips": [
             "En uygun: iki ülkede ücretsiz kullanım",
-            "Zayıf nokta: adı belirtilmiş resmi kaynak yok",
+            "Zayıf nokta: reklamlar ve adı belli resmi kaynak olmaması",
             "Fiyat: ücretsiz"
           ]
         },
         {
           "heading": "5. Hipcamp: özel arazide konaklama rezervasyonu için en iyisi",
           "body": [
-            "Hipcamp bir kamp bulucu değil, bir rezervasyon platformudur. Çiftçiler, çiftlik sahipleri, bağlar ve diğer arazi sahipleri kendi kamp alanlarını, glamping çadırlarını ve karavan yerlerini listeler; rezervasyonu ve ödemeyi uygulama üzerinden yaparsınız. Bu listedeki en yüksek puanlı uygulamadır; 22,000’den fazla Avustralya puanından 4.8 yıldız.",
+            "Hipcamp, kamp bulucudan çok bir rezervasyon platformu. Çiftçiler, çiftlik sahipleri, bağlar ve diğer arazi sahipleri kendi kamp alanlarını, glamping çadırlarını ve karavan yerlerini listeliyor; siz de uygulama üzerinden rezerve edip ödüyorsunuz. Bu listedeki en yüksek puanlı uygulama; Avustralya’dan yaklaşık 23,000 puanla 4.8 yıldız.",
             "Uygulamanın indirilmesi ücretsizdir ve her konaklamanın fiyatını ev sahibi belirler. Uygulama, rezerve ettiğiniz gezileri ve ev sahibi mesajlarını çevrimdışı erişim için önbellekte tutar, ancak sinyal olmadan yeni konaklama arayamazsınız.",
             "Sevdiklerimiz: herkese açık rehberlerde bulamayacağınız benzersiz alanlar, net fotoğraflar ve yorumlar ve tek yerde rezervasyon. Tartılması gerekenler: <a data-guide=\"is-free-camping-legal-australia\">ücretsiz kamplar</a>, dinlenme alanları ya da boşaltım noktaları için yapılmamıştır ve çoğu konaklamanın önceden rezerve edilmesi gerekir."
           ],
@@ -7717,9 +7720,9 @@
         {
           "heading": "6. Full Range Camping: üye indirimleri için en iyisi",
           "body": [
-            "Full Range Camping, 11,000’den fazla kamp yeri ve işletmeden oluşan, geniş bir üyeliği olan bir rehber olan FreeRange Camping’in güncel adıdır. Uygulama ücretsizdir ve Premium üyelik yılda A$49.99 ya da ömür boyu A$99.99 olarak listelenir. 20 Ekim 2026’da web sitesi, uygulamanın harita yazılımı güncellenirken Premium üyeliklerin şu anda kullanılamadığını söylüyordu; bu yüzden etrafında plan yapmadan önce kontrol edin.",
+            "Full Range Camping, 11,000’den fazla kamp yeri ve işletmeden oluşan, geniş bir üyeliği olan FreeRange Camping’in güncel adı. Uygulama ücretsiz; App Store Premium’u yılda A$49.99 ya da ömür boyu A$99.99 olarak listeliyor. Ekim 2026’da web sitesi, uygulamanın harita yazılımı güncellenirken yeni Premium üyeliklerin durdurulduğunu söylüyordu; bu yüzden plan yapmadan önce kontrol edin.",
             "Premium, listelere çevrimdışı erişim, şirketin bazı kamp alanlarında yüzde 30’a kadar olarak belirttiği üye indirimleri ve hava durumu radarı ekler. Aynı üyelik, uzun süreli gezginlerin <a data-guide=\"accommodation-costs-australia-2026\">konaklama maliyetlerini</a> düşürmek için kullandığı ev bakıcılığı ve iş takası listelerini açar.",
-            "Sevdiklerimiz: indirimleri kullanırsanız kendini amorti edebilen bir üyelik ve uzun geziler için ekstralar. Tartılması gerekenler: çevrimdışı erişim Premium gerektirir ve uygulamanın liderlerden çok daha az App Store puanı vardır; kontrol sırasında 262."
+            "Sevdiklerimiz: indirimlerden yararlanırsanız kendini amorti edebilecek bir üyelik ve uzun geziler için ekstralar. Tartılması gerekenler: çevrimdışı erişimin Premium gerektirmesi ve uygulamanın liderlere kıyasla çok daha az App Store puanı olması; kontrol sırasında 263."
           ],
           "tips": [
             "En uygun: indirimlerden yararlanan uzun geziler",
@@ -7741,14 +7744,169 @@
           ]
         },
         {
+          "heading": "AussieCamps, WikiCamps, CAMPS ve CamperMate yan yana",
+          "body": [
+            "Kamp uygulaması seçen çoğu kişi bu dördü arasında seçim yapıyor. Tablo, kararı belirleyen farkları tek yerde topluyor: listeleri kimin yazdığı, maliyeti, hesap gerekip gerekmediği ve sinyal gidince geriye ne kaldığı."
+          ],
+          "tips": [],
+          "table": {
+            "caption": "Avustralya için en çok aranan dört kamp uygulaması, özellik özellik. Avustralya App Store’da ve geliştirici sitelerinde 7 Aralık 2026’da kontrol edildi.",
+            "head": [
+              "",
+              "AussieCamps",
+              "WikiCamps Australia",
+              "CAMPS Australia Wide",
+              "CamperMate"
+            ],
+            "rows": [
+              [
+                "Listelerin kaynağı",
+                "Park ajansları, yol otoriteleri ve genel veri setleri",
+                "Kullanıcılar",
+                "1992’den beri kendi ekibi, artı kullanıcı yorumları",
+                "Kullanıcılar ve ortaklar"
+              ],
+              [
+                "Yerler",
+                "1,838 kamp alanı, 5,552 dinlenme alanı, 1,393 boşaltım noktası",
+                "60,000’den fazla alan",
+                "16,000’den fazla kamp alanı ve karavan parkı",
+                "70,000’den fazla ilgi çekici nokta"
+              ],
+              [
+                "Fiyat",
+                "Ücretsiz indirme, kamp verileri için Pass",
+                "Platform başına bir kez A$9.99",
+                "7 günlük denemeden sonra yıllık plan",
+                "Ücretsiz"
+              ],
+              [
+                "Hesap gerekli mi",
+                "Hayır",
+                "Evet, e-postayla gelen kodla",
+                "Evet, e-posta ve parolayla kayıt",
+                "Yalnızca yer kaydetmek için"
+              ],
+              [
+                "Reklamlar (App Store listesi)",
+                "Hayır",
+                "Evet",
+                "Belirtilmemiş",
+                "Evet"
+              ],
+              [
+                "Gezgin yorumları",
+                "Hayır",
+                "Evet",
+                "Evet",
+                "Evet"
+              ],
+              [
+                "Gezi planlayıcı",
+                "Sıralı duraklar, etap mesafesi ve sürüş süresi, varış tahminleri, Calendar eşitleme",
+                "Bölümler ve yerler, yakıt maliyeti tahmini",
+                "Camps Legend planlayıcı, en fazla 100 nokta",
+                "Kayıtlı listeler"
+              ],
+              [
+                "Sinyal olmadan",
+                "Yer ayrıntıları telefonda, indirme yok",
+                "İndirilen içerik, en fazla üç gezi",
+                "İndirilen haritalar ve alanlar",
+                "İndirilmiş haritalar ve önemli bilgiler"
+              ],
+              [
+                "Android",
+                "Hayır",
+                "Evet",
+                "Evet",
+                "Evet"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Her uygulama bir yılda neye mal olur",
+          "body": [
+            "Bir kereye mahsus fiyat, yıllık plan ve reklamlı ücretsiz uygulamayı mağaza sayfasından karşılaştırmak zor. Tablo, tek telefonu olan bir gezginin ilk yılda, herhangi bir rezervasyondan önce ne ödediğini topluyor."
+          ],
+          "tips": [],
+          "table": {
+            "caption": "Tek telefon için ilk yıl maliyeti, Avustralya doları cinsinden; 7 Aralık 2026’da kontrol edilen App Store ve geliştirici fiyatlarından. Rezervasyonlar ve kamp alanı ücretleri her uygulamada ayrıca ödenir.",
+            "head": [
+              "Uygulama",
+              "Peşin",
+              "Sonrasında",
+              "İlk yıl, tek telefon"
+            ],
+            "rows": [
+              [
+                "AussieCamps",
+                "Ücretsiz",
+                "Pass: haftalık abonelik ya da bir kereye mahsus ömür boyu satın alma",
+                "A$3.99’dan, Pass’e göre"
+              ],
+              [
+                "WikiCamps Australia",
+                "A$9.99",
+                "Yok; başka platformda yeniden ödenir",
+                "A$9.99"
+              ],
+              [
+                "CAMPS Australia Wide",
+                "7 günlük ücretsiz deneme",
+                "Yılda A$14.99 (şirket sitesi)",
+                "A$14.99"
+              ],
+              [
+                "CamperMate",
+                "Ücretsiz",
+                "Yok; uygulamada reklamlar",
+                "A$0"
+              ],
+              [
+                "Hipcamp",
+                "Ücretsiz",
+                "Her rezervasyon, fiyatı ev sahibi belirler",
+                "A$0 artı rezervasyonlar"
+              ],
+              [
+                "Full Range Camping",
+                "Ücretsiz",
+                "Premium yılda A$49.99 ya da ömür boyu A$99.99",
+                "A$0 ile A$49.99 arası"
+              ],
+              [
+                "ExplorOz Traveller",
+                "A$59.99",
+                "Çevrimdışı haritalar için yılda A$59.99 EOTopo Annual Access",
+                "A$119.98"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Bilmeye değer diğerleri",
+          "body": [
+            "TerrainOne, kampçıların kaydettiği kısa kamp alanı videoları etrafında kurulu, daha yeni bir Avustralya kamp uygulaması; köpekler, 4WD erişimi ve karavanlar için <a data-guide=\"how-to-use-aussiecamps-filters\">filtreleri</a> var. 7 günlük ücretsiz denemesi, ardından aylık A$6.99 ya da yıllık A$59.99 fiyatı ve Avustralya’dan 45 puanla 4.3 yıldızı var. Geliştirici, listelerinin bazı yerlerde hâlâ seyrek olduğunu ve her hafta büyüdüğünü söylüyor; sayfasında çevrimdışı kullanıma dair bir iddia yok.",
+            "Park4Night Avrupa’da popüler ve dünya genelinde 370,000’den fazla yeri var, ancak Avustralya için bir rakam yayımlamıyor; bu yüzden burada ona güvenmezdik. NSW National Parks gibi eyalet park uygulamaları ücretsiz ve kendi kamp alanlarını rezerve etmek için iyi, ama eyalet sınırında bitiyor.",
+            "Hangi kamp uygulamasını seçerseniz seçin, uyarılar ve yangın tehlikesi dereceleri için ücretsiz BOM Weather uygulamasını ve kasabalar arasındaki uzun sürüşler için bir yakıt fiyatı uygulamasını ekleyin."
+          ],
+          "tips": [
+            "Kamp alanı videoları için TerrainOne",
+            "Park4Night Avustralya’da seyrek",
+            "Bir hava durumu ve bir yakıt uygulaması ekleyin"
+          ]
+        },
+        {
           "heading": "Nasıl seçtik ve karşılaştırdık",
           "body": [
-            "En bilinen Avustralya kamp ve ıssız bölge uygulamalarından başladık, ardından nerede kalacağınızı ya da oraya nasıl gideceğinizi seçmenize yardım edenleri tuttuk. Her biri 20 Ekim 2026’da Avustralya App Store fiyatı, uygulama içi satın almaları, puanı, platformları ve son güncellemesi açısından ve geliştiricinin kendi veri ve çevrimdışı davranış tanımına göre kontrol edildi.",
+            "En bilinen Avustralya kamp ve ücra bölge uygulamalarından yola çıktık, ardından nerede kalacağınızı ya da oraya nasıl gideceğinizi seçmenize yardım edenleri tuttuk. Her biri 7 Aralık 2026’da Avustralya App Store fiyatı, uygulama içi satın alımlar, reklam, puan, platformlar ve son güncelleme açısından ve geliştiricinin kendi veri ile çevrimdışı davranış tanımına karşı kontrol edildi.",
             "Beş şeyi karşılaştırdık: verinin nereden geldiği, <a data-guide=\"camping-without-phone-signal\">sinyal olmadan</a> hâlâ neyin çalıştığı, tipik bir gezide neye mal olduğu, kayıtlı mekanları ne kadar iyi bir plana dönüştürdüğü ve gerçekte kimin için olduğu. Puanlar yayımlandığı gibi gösterilir; bizimki gibi yeni bir uygulamanın gösterilecek kadar puanı yoktur ve bunu bilmeye değer.",
             "AussieCamps’in masrafını Pass karşılar; ücretsiz BookEasy listeleri indirmeyi ücretsiz tutmaya yardım eder. Bu listedeki başka hiçbir uygulama dahil edilmek için ödeme yapmadı ya da yazdıklarımızda söz sahibi olmadı. Biz kontrol ettikten sonra bir fiyat ya da özellik değiştiyse destek sayfası üzerinden bize bildirin, düzeltelim."
           ],
           "tips": [
-            "20 Ekim 2026’da kontrol edildi",
+            "7 Aralık 2026’da kontrol edildi",
             "Geliştirici iddiaları iddia olarak aktarıldı",
             "Hiçbir uygulama listelenmek için ödeme yapmadı"
           ]
@@ -7771,6 +7929,16 @@
                 "Resmi kamp alanlarını kullanan iPhone yol gezisi",
                 "AussieCamps",
                 "Rezerve edilmiş bir hafta sonu için Hipcamp"
+              ],
+              [
+                "Boşaltım noktası ve su gerektiren karavan ya da motorhome",
+                "iPhone’da AussieCamps, Android’de CAMPS",
+                "Güncel yorumlar için WikiCamps"
+              ],
+              [
+                "Big Lap of Australia",
+                "AussieCamps ya da CAMPS",
+                "Ücra patikalar için ExplorOz Traveller"
               ],
               [
                 "Android telefon, herhangi bir gezi",
@@ -7816,22 +7984,52 @@
       "faq": [
         [
           "Avustralya’daki en iyi kamp uygulaması hangisi?",
-          "Telefonunuza ve nasıl seyahat ettiğinize bağlıdır. iPhone’da AussieCamps, sinyal olmadan da okunan resmi kamp alanı, dinlenme alanı ve boşaltım noktası verilerini tam bir gezi planlayıcıyla eşleştirir. WikiCamps Australia, tek seferlik A$9.99 karşılığında 65,000’den fazla alanlık topluluk yapımı bir veritabanına sahiptir ve CAMPS kendi ekibinin kontrol ettiği alanları listeler."
+          "Telefonunuza ve nasıl gezdiğinize bağlı. iPhone’da AussieCamps, sinyal olmadan da okunabilen resmi kamp alanı, dinlenme alanı ve boşaltım noktası verilerini tam bir gezi planlayıcıyla birleştirir ve hesap gerektirmez. WikiCamps Australia, bir kereye mahsus A$9.99 karşılığında 60,000’den fazla alanlık, topluluğun kurduğu bir veritabanına sahiptir; CAMPS ise kendi ekibinin kontrol ettiği alanları listeler."
         ],
         [
           "WikiCamps ücretsiz mi?",
-          "Hayır. Ekim 2026 itibarıyla WikiCamps Australia her platformda tek seferlik A$9.99 tutar, abonelik yoktur. CamperMate ücretsiz bir alternatiftir."
+          "Hayır. Aralık 2026 itibarıyla WikiCamps Australia her platformda bir kereye mahsus satın alma olarak A$9.99 tutar, abonelik yoktur ve App Store uygulamada reklam olduğunu belirtir. CamperMate ücretsiz bir alternatiftir."
         ],
         [
           "Hangi kamp uygulaması telefon sinyali olmadan çalışır?",
-          "Farklı şeyleri saklarlar. AussieCamps mekan detaylarını indirme adımı olmadan telefonda saklar; harita karoları, yol tarifi ve hava durumu ise sinyal ister. WikiCamps haritaları ve en fazla üç planlı geziyi saklar, CAMPS ve CamperMate harita ve alan bilgisi indirmenize izin verir ve Full Range Camping Premium ile listeleri çevrimdışı tutar."
+          "Farklı şeyleri saklarlar. AussieCamps yer ayrıntılarını indirme adımı olmadan telefonda saklar; harita karoları, yol tarifleri ve hava durumu ise sinyal ister. WikiCamps indirilen içeriği ve planlanmış en fazla üç geziyi tutar, CAMPS ve CamperMate harita ile alan bilgilerini indirmenize izin verir, Full Range Camping ise listeleri Premium ile çevrimdışı tutar."
         ],
         [
           "Avustralya için ücretsiz bir kamp uygulaması var mı?",
-          "CamperMate ücretsizdir ve Hipcamp indirmesi ücretsizdir; her konaklama ev sahibine ödenir. AussieCamps ücretsiz indirilir ve otel, motel ve tatil parkı listeleri ücretsizdir, ancak kamp alanı, dinlenme alanı ve boşaltım noktası verileri Pass gerektirir."
+          "CamperMate ücretsizdir, reklamlıdır; Hipcamp indirmesi ücretsizdir ve her konaklama ev sahibine ödenir. AussieCamps ücretsiz indirilir ve otel, motel ile tatil parkı listeleri ücretsizdir, ancak kamp alanı, dinlenme alanı ve boşaltım noktası verileri Pass gerektirir."
+        ],
+        [
+          "Girişsiz ve reklamsız bir kamp uygulaması var mı?",
+          "Evet. AussieCamps’te hesap, oturum açma ya da e-posta kodu yoktur ve hiçbir zaman reklam göstermez; kayıtlı yerleriniz ve geziniz iCloud üzerinden eşitlenir. WikiCamps artık e-postayla gelen kodla bir hesap gerektiriyor ve hem WikiCamps hem de CamperMate App Store’da reklam olduğunu belirtiyor."
+        ],
+        [
+          "Karavan ve motorhome için en iyi kamp uygulaması hangisi?",
+          "iPhone’da AussieCamps, resmi kaynaklardan 1,393 boşaltım noktasını (230’unda yıkama alanı var), 3,004 içme suyu noktasını ve 5,552 dinlenme alanını haritalar. CAMPS Australia Wide alanları büyük karavanlar dahil donanıma göre filtreler ve Android’de de çalışır."
         ]
       ],
-      "sources": [],
+      "sources": [
+        {
+          "label": "WikiCamps Australia"
+        },
+        {
+          "label": "CAMPS Australia Wide uygulaması"
+        },
+        {
+          "label": "CAMPS Australia Wide uygulaması desteği"
+        },
+        {
+          "label": "CamperMate"
+        },
+        {
+          "label": "Hipcamp Australia"
+        },
+        {
+          "label": "Full Range Camping"
+        },
+        {
+          "label": "ExplorOz"
+        }
+      ],
       "priceTable": null
     },
     "australia-travel-cost-2026": {
@@ -7913,7 +8111,7 @@
           "body": [
             "Temassız kartla ödeme küçük bölgesel kafeler dahil neredeyse her yerde kabul edilir ve 1 Ekim 2026’dan itibaren işletmeler eftpos, Mastercard ya da Visa ödemelerine ek ücret ekleyemiyor. Dürüstlük kutuları, yol kenarı tezgahları ve bazı ücra yol üstü tesisleri için nakit hâlâ gereklidir.",
             "Yurt dışı işlem ücretleri sessiz sızıntıdır. Bunları almayan bir seyahat kartı ya da banka bir ay boyunca anlamlı bir tutar tasarruf ettirir ve bir terminalde dinamik para birimi dönüşümünü kabul etme cazibesini ortadan kaldırır; bu her zaman daha kötü kurdur.",
-            "Küçük bir acil durum fonunu gezi bütçesinden tamamen ayrı tutun; çünkü amacı, beklenmedik bir maliyetin karşılanabilir olup olmadığına hiç karar vermek zorunda kalmamanızdır."
+            "Küçük bir acil durum fonunu gezi bütçesinden tamamen ayrı tutun; çünkü amacı, beklenmedik bir maliyetin karşılanabilir olup olmadığına hiç karar vermek zorunda kalmamanızdır. Yeni Zelanda’ya da mı gidiyorsunuz? KiwiCamping <a data-sister=\"new-zealand-travel-cost-2026\">Yeni Zelanda’yı dolaşan bir gezinin maliyetini</a> hesaplıyor."
           ],
           "tips": [
             "eftpos, Mastercard ya da Visa’da ek ücret yok",
@@ -8051,7 +8249,7 @@
           "body": [
             "Büyük marketler, raf fiyatının yanında kilogram ya da 100 g başına fiyat gibi bir birim fiyat göstermek zorundadır. Paket fiyatını değil bu satırı karşılaştırın; çünkü daha büyük paketler kilo başına her zaman daha ucuz değildir.",
             "Birçok market, günün geç saatlerinde taze fırın ve şarküteri ürünlerinde indirim yapar; bu yüzden kapanıştan önceki son alışveriş en ucuzu olabilir.",
-            "Çiftler ve gruplar kişi başına daha çok tasarruf eder; çünkü bir kavanoz, torba ya da blok, bir kişiye yettiğinden pek de fazla olmayan bir maliyetle iki kişiye yeter. Yalnızca hesabı değil, temel ürünleri de bölüşün."
+            "Çiftler ve gruplar kişi başına daha çok tasarruf eder; çünkü bir kavanoz, torba ya da blok, bir kişiye yettiğinden pek de fazla olmayan bir maliyetle iki kişiye yeter. Yalnızca hesabı değil, temel ürünleri de bölüşün. Yeni Zelanda’ya da mı gidiyorsunuz? KiwiCamping’de <a data-sister=\"new-zealand-grocery-prices-2026\">Yeni Zelanda’daki market fiyatları</a> var."
           ],
           "tips": [
             "Birim fiyatı karşılaştırın",
@@ -8197,7 +8395,7 @@
           "body": [
             "Avustralya porsiyonları cömerttir ve bir ana yemek genellikle garnitür olmadan yeter. Entree burada başlangıçtır, ana yemek değil; bu Kuzey Amerikalı ziyaretçileri düzenli olarak şaşırtır ve bir başlangıcı paylaşmak normaldir.",
             "Kendi alkolünü getirme (BYO), lisanssız restoranlarda ve bazı lisanslılarda yaygındır; genellikle şişe ya da kişi başı tapa ücretiyle, bu yüzden rezervasyon yaparken kontrol edin. Dışarıda bir yemeğin maliyetini önemli ölçüde azaltabilir.",
-            "Aramak yerine yerlilere sorun; özellikle en iyi yemeğin çoğu zaman bir bowls kulübünde ya da hiç çevrimiçi varlığı olmayan bir pubda olduğu küçük kasabalarda."
+            "Aramak yerine yerlilere sorun; özellikle en iyi yemeğin çoğu zaman bir bowls kulübünde ya da hiç çevrimiçi varlığı olmayan bir pubda olduğu küçük kasabalarda. Yeni Zelanda’ya da mı gidiyorsunuz? KiwiCamping’de <a data-sister=\"eating-out-new-zealand-prices-2026\">Yeni Zelanda’da dışarıda yemenin maliyeti</a> var."
           ],
           "tips": [
             "Entree burada başlangıç demek",
@@ -8640,7 +8838,7 @@
           "body": [
             "Gerçek partiniz ve geceleriniz için, çarşaf, otopark, rezervasyon ücretleri dahil ve kahvaltı dahil olup olmadığı dahil son tutarı karşılaştırın. Kişi başı ücret ve oda başı ücret benzer görünür ve her ek kişiyle keskin bir şekilde ayrılır.",
             "Hem konumu hem de fiyatı kontrol edin. Kasadan yirmi dakika uzakta daha ucuz bir yer, yakıtı iki kat artırır ve ilk başta bir oda istemenizin sıkça nedeni olan yürüyerek akşam yemeğine gitme seçeneğini ortadan kaldırır.",
-            "Bir kasaba pahalıysa, yirmi dakika dışarı bakın. Bölgesel konaklama, turistik merkezden hemen dışına doğru keskin bir düşüş gösterir ve yolculuk genellikle önemsizdir."
+            "Bir kasaba pahalıysa, yirmi dakika dışarı bakın. Bölgesel konaklama, turistik merkezden hemen dışına doğru keskin bir düşüş gösterir ve yolculuk genellikle önemsizdir. Yeni Zelanda’ya da mı gidiyorsunuz? KiwiCamping <a data-sister=\"accommodation-costs-new-zealand-2026\">Yeni Zelanda’daki konaklama maliyetlerini</a> ele alıyor."
           ],
           "tips": [
             "Başlık oranlarını değil, toplamları karşılaştırın",
@@ -9047,7 +9245,7 @@
           "body": [
             "Premium benzin her uzak yol kenarında bulunmuyor ve bazıları sadece normal benzin ve dizel taşıyor. Aracınız premium gerektiriyorsa, varsayım yapmak yerine güzergah boyunca bulunup bulunmadığını kontrol edin.",
             "Uzaktaki bölgelerde dizel genellikle güvenilir ve yaygın olarak bulunur çünkü kamyonlar ve istasyonlar bunu kullanır. Bu bulunabilirlik, pompa fiyatından ziyade, arka yollarda dizel için en güçlü pratik argümandır.",
-            "Başka hiçbir şey yapmasanız bile her yakıt alımında kilometre sayacını kaydedin, çünkü bu size bir hafta içinde gerçek bir menzil değeri verir ve çoğu yakıt kaygısını ortadan kaldırır."
+            "Başka hiçbir şey yapmasanız bile her yakıt alımında kilometre sayacını kaydedin, çünkü bu size bir hafta içinde gerçek bir menzil değeri verir ve çoğu yakıt kaygısını ortadan kaldırır. Yeni Zelanda’ya da mı gidiyorsunuz? KiwiCamping <a data-sister=\"new-zealand-road-trip-fuel-cost-2026\">Yeni Zelanda yol gezisinin yakıt maliyetlerini</a> ele alıyor."
           ],
           "tips": [
             "Premium her zaman mevcut değildir",
@@ -9732,7 +9930,7 @@
           "body": [
             "Hızla ve güvenle kenara çekin, aksi istenmedikçe araçta kalın ve ehliyetinizi ve varsa çeviriyi ya da belgeyi hazır tutun. Rastgele nefes testi rutindir ve herhangi bir şeyden şüphelenildiği anlamına gelmez.",
             "Avustralya’da polis yol kenarı durdurmalarında genellikle açık sözlüdür. Bir ehliyeti ibraz edememek başlı başına bir suçtur; bu yüzden belgeleri bagajda değil araçta tutmak önemlidir.",
-            "Her belgenin fotoğrafını orijinallerden ayrı saklayın; böylece kaybolan bir cüzdan, araç kullanmanın sonu değil bir sıkıntı olur."
+            "Her belgenin fotoğrafını orijinallerden ayrı saklayın; böylece kaybolan bir cüzdan, araç kullanmanın sonu değil bir sıkıntı olur. Yeni Zelanda’ya da mı gidiyorsunuz? KiwiCamping <a data-sister=\"overseas-driver-licence-new-zealand\">yurt dışı ehliyetiyle Yeni Zelanda’da araç kullanmayı</a> ele alıyor."
           ],
           "tips": [
             "Rastgele nefes testi rutindir",
@@ -11114,7 +11312,7 @@
         {
           "heading": "Nasıl seçtik",
           "body": [
-            "Her uygulamanın Avustralya App Store listesini 20 Ekim 2026’da, her eyaletin bildirim kurallarını ise resmi devlet sayfasında kontrol ettik. Puanlar en yakın yüze ya da bine yuvarlanmıştır. Herhangi bir uygulamada gördüğünüz fiyatlar istasyonlar ya da kullanıcılar tarafından bildirilir ve pompanın gerisinde kalabilir; bu yüzden doldurmadan önce pompayı kontrol edin."
+            "Her uygulamanın Avustralya App Store listesini 20 Ekim 2026’da, her eyaletin bildirim kurallarını ise resmi devlet sayfasında kontrol ettik. Puanlar en yakın yüze ya da bine yuvarlanmıştır. Herhangi bir uygulamada gördüğünüz fiyatlar istasyonlar ya da kullanıcılar tarafından bildirilir ve pompanın gerisinde kalabilir; bu yüzden doldurmadan önce pompayı kontrol edin. Yeni Zelanda’ya da mı gidiyorsunuz? KiwiCamping <a data-sister=\"fuel-price-apps-new-zealand\">Yeni Zelanda için yakıt fiyatı uygulamalarını</a> listeliyor."
           ],
           "tips": [
             "20 Ekim 2026’da kontrol edildi",
@@ -11188,11 +11386,11 @@
       "priceTable": null
     },
     "best-road-trip-planner-apps-australia": {
-      "title": "2027’nin Avustralya İçin En İyi Yol Gezisi Planlayıcı Uygulamaları: 6 Karşılaştırma",
-      "description": "AussieCamps, Google Maps, Apple Maps, Wanderlog, WikiCamps ve ExplorOz, bir Avustralya yol gezisi için duraklar, mesafeler, çevrimdışı kullanım ve fiyat açısından karşılaştırıldı.",
+      "title": "2027’nin En İyi Avustralya Yol Gezisi Planlayıcı Uygulamaları: 7 Planlayıcının Karşılaştırması",
+      "description": "AussieCamps, Google Maps, Apple Maps, Wanderlog, WikiCamps, CAMPS ve ExplorOz; duraklar, sürüş süreleri, çevrimdışı kullanım ve fiyat açısından karşılaştırıldı, Aralık 2026’da kontrol edildi.",
       "region": "Avustralya",
       "imageAlt": "Western Australia ıssız bölgesinde kırmızı topraklı Great Central Road’da giden bir 4WD",
-      "intro": "Bir Avustralya yol gezisi planlamak iki farklı iş demektir: nerede duracağınıza ve uyuyacağınıza karar vermek ve bir duraktan diğerine gitmek. Hiçbir tek uygulama ikisini de en iyi yapmaz. AussieCamps’i biz yapıyoruz ve burada ilk sırada, çünkü ilk iş için yapıldı. Aşağıdaki her uygulama 20 Ekim 2026’da kontrol edildi; başka birinin ne zaman daha iyi seçim olduğuna dair notlarla.",
+      "intro": "Bir Avustralya yol gezisi planlamak iki ayrı iş demek: nerede duracağınıza ve uyuyacağınıza karar vermek ve bir duraktan diğerine gitmek. Hiçbir uygulama ikisini birden en iyi yapmıyor. AussieCamps’i biz yapıyoruz ve burada birinci işe göre yapıldığı için ilk sırada: her durak sırasıyla sürüş süresi, tarih ve hava tahminiyle geliyor ve kurulacak bir hesap yok. Aşağıdaki her uygulama 7 Aralık 2026’da kontrol edildi ve başka birinin ne zaman daha iyi seçim olduğuna dair notlar eklendi.",
       "sections": [
         {
           "heading": "Hızlı karşılaştırma",
@@ -11201,7 +11399,7 @@
           ],
           "tips": [],
           "table": {
-            "caption": "Avustralya için yol gezisi planlayıcı uygulamaları. Fiyatlar, sınırlar ve çevrimdışı özellikler 20 Ekim 2026’da Avustralya App Store’da ve geliştirici yardım sayfalarında kontrol edildi.",
+            "caption": "Avustralya için yol gezisi planlayıcı uygulamaları. Fiyatlar, sınırlar ve çevrimdışı özellikler 7 Aralık 2026’da Avustralya App Store’da ve geliştirici yardım sayfalarında kontrol edildi.",
             "head": [
               "Uygulama",
               "Fiyat (AUD)",
@@ -11213,7 +11411,7 @@
             "rows": [
               [
                 "AussieCamps",
-                "Ücretsiz indirme; geziler Pass gerektirir (A$2.99’dan)",
+                "Ücretsiz indirme; geziler için Pass gerekir (A$3.99’dan)",
                 "Belirtilmiş sınır yok",
                 "Mekan detayları telefonda",
                 "Apple Maps ya da Google Maps’e devreder",
@@ -11239,7 +11437,7 @@
                 "Wanderlog",
                 "Ücretsiz; Pro planlar yılda A$50.99’dan listelenir",
                 "Listesine göre sınırsız",
-                "Pro ile çevrimdışı gezi planları",
+                "Pro ile tam çevrimdışı erişim",
                 "Hayır",
                 "Sürüşleri ve şehir günlerini karıştıran programlar"
               ],
@@ -11250,6 +11448,14 @@
                 "En fazla üç indirilmiş gezi",
                 "Hayır",
                 "Yakıt tahminli kamp gezileri"
+              ],
+              [
+                "CAMPS Australia Wide",
+                "7 günlük deneme, ardından yıllık plan (sitesinde A$14.99)",
+                "En fazla 100 nokta",
+                "İndirilen haritalar ve alanlar",
+                "Belirtilmemiş",
+                "Aracınıza göre planlanmış bir gezi"
               ],
               [
                 "ExplorOz Traveller",
@@ -11265,15 +11471,16 @@
         {
           "heading": "1. AussieCamps: nerede duracağınızı ve uyuyacağınızı planlayın",
           "body": [
-            "AussieCamps bir geziyi haritada bir çizgi değil, bir mekanlar listesi olarak ele alır. Kamp alanlarını, <a data-guide=\"caravan-park-vs-holiday-park\">karavan parklarını</a>, dinlenme alanlarını ya da kayıtlı herhangi bir mekanı durak olarak eklersiniz, sıraya koyarsınız ve her etabın ve tüm yolculuğun sürüş mesafesini ve süresini görürsünüz. Her durak bir varış tarihi taşıyabilir ve uygulama, tahmin aralığındaki varış tarihleri için tahmini gösterir; bu, Avustralya’da planları en sık değiştiren ayrıntıdır.",
-            "Rotanın çevresinde bir gezi kontrol listesi ve <a data-guide=\"camping-packing-list-australia\">paket listesi</a>, notlar, bir kapak fotoğrafı ve ilerledikçe gidildi ilerlemesi tutar. Bir gezi, durakları ve tarihleriyle paylaşılabilir ya da takviminizle eşitlenebilir. Mekan rehberi telefonda durduğu için her durağın detayları sinyal dışında da okunur; harita, yol tarifi ve tahminler ise bağlantı ister. Sürme zamanı geldiğinde yol tarifi Apple Maps ya da Google Maps’te açılır.",
-            "İndirme ücretsizdir; BookEasy’den rezerve edilebilen oteller, moteller, B&B’ler, tatil parkları ve turlar da öyle. Geziler, koleksiyonlar ve kamp alanı, dinlenme alanı ve <a data-guide=\"dump-points-australia-guide\">boşaltım noktası</a> verileri, haftalık abonelik ya da tek seferlik ömür boyu satın alma olarak satılan ve Avustralya App Store’da uygulama içi satın almaları A$2.99 ile A$9.99 arasında listelenen AussieCamps Pass gerektirir.",
+            "AussieCamps bir geziyi haritadaki bir çizgi olarak değil, bir yer listesi olarak ele alır. Kamp alanlarını, <a data-guide=\"caravan-park-vs-holiday-park\">karavan parklarını</a>, dinlenme alanlarını ya da kayıtlı herhangi bir yeri durak olarak eklersiniz, sıralarsınız ve her etap ile tüm yolculuk için sürüş mesafesini ve süresini görürsünüz. Her durak bir varış tarihi taşıyabilir ve uygulama, tahmin aralığı içindeki varış tarihleri için hava tahminini gösterir; bu, Avustralya’da planları en sık değiştiren ayrıntıdır. Ev adresinizi bir kez ayarlayın; gezi oradan başlayıp orada bitebilir.",
+            "Rotanın çevresinde bir gezi kontrol listesi ve <a data-guide=\"camping-packing-list-australia\">paket listesi</a>, notlar, bir kapak fotoğrafı ve ilerledikçe ziyaret edilenlerin takibini tutar. Bir eş aynı geziyi kendi iPhone’undan iCloud üzerinden canlı düzenleyebilir ve Send copy, herkesin tarayıcıda açabileceği bir bağlantı oluşturur. Bir gezi, durakları ve tarihleriyle takviminizle de eşitlenir ve ana ekran widget’ı bir sonraki durağı gösterir. Yer rehberi telefonda durduğu için her durağın ayrıntıları sinyal dışında da okunabilir; harita, yol tarifleri ve hava tahminleri ise bağlantı ister. Sürme zamanı geldiğinde yol tarifi Apple Maps ya da Google Maps’te açılır.",
+            "Hesap, oturum açma ya da e-posta kodu yok ve reklam yok. Uygulamadaki 21 hazır Avustralya yol gezisinden birinden başlayabilir ya da kendinizinkini kurabilirsiniz; kasabalar arasındaki boşlukları doldurmak için park kurumlarından ve yol otoritelerinden 5,552 dinlenme alanı, 1,393 <a data-guide=\"dump-points-australia-guide\">boşaltım noktası</a> ve 1,838 kamp alanı var.",
+            "İndirme ücretsizdir; BookEasy üzerinden ayrılabilen oteller, moteller, B&B’ler, tatil parkları ve turlar da öyle. Geziler, <a data-guide=\"save-collections-aussiecamps\">koleksiyonlar</a> ile kamp alanı, dinlenme alanı ve boşaltım noktası verileri AussieCamps Pass gerektirir; bu, haftalık abonelik ya da bir kereye mahsus ömür boyu satın alma olarak satılır ve uygulama içi satın alımlar Avustralya App Store’da A$3.99’dan A$15.99’a kadar listelenir.",
             "Planlayıcının içinde adım adım navigasyona ihtiyacınız varsa, Android kullanıyorsanız ya da geziniz çoğunlukla şehirlerden oluşuyorsa, genel bir program uygulamasının daha uygun olduğu durumlarda başka bir şey seçin."
           ],
           "tips": [
-            "Duraklar, tarihler ve tahminler tek planda",
-            "Geziler Pass gerektirir",
-            "Navigasyon Apple ya da Google Maps’e devredilir"
+            "Duraklar, sürüş süreleri, tarihler ve tahminler tek planda",
+            "Hesapsız, iCloud ile paylaşılan geziler",
+            "Geziler Pass gerektirir"
           ]
         },
         {
@@ -11303,12 +11510,12 @@
         {
           "heading": "4. Wanderlog: karma geziler için bir program oluşturucu",
           "body": [
-            "Wanderlog, 5,000’den fazla Avustralya puanından 4.9 puanı olan genel bir seyahat planlayıcıdır. App Store listesi ücretsiz olarak sınırsız durak ekleyebileceğinizi ve yerler arasındaki süreleri ve mesafeleri görebileceğinizi söyler; bu, sürüşleri Sydney ya da Melbourne’daki günlerle ve aradaki uçuşlarla karıştıran bir geziye uyar.",
-            "Yardım merkezi, mağaza listesi değil, gezi planlarına çevrimdışı erişimi ve rota optimizasyonunu Pro özellikleri olarak listeler. Avustralya App Store birkaç Pro fiyatı listeler: yılda A$50.99 ile A$99.99 arası ve ayda A$25.99; bu yüzden size gösterilen fiyata bakın. Özel bir kamp ya da dinlenme alanı rehberi ve uygulama içi navigasyonu yoktur."
+            "Wanderlog, Avustralya’dan yaklaşık 5,500 puanla 4.9 puanı olan genel bir seyahat planlayıcı. App Store sayfası, ücretsiz sınırsız durak ekleyebileceğinizi ve yerler arasındaki süre ile mesafeleri görebileceğinizi söylüyor; bu, sürüşleri Sydney ya da Melbourne’deki günler ve aradaki uçuşlarla karıştıran bir geziye uygun.",
+            "Sayfası planların otomatik olarak çevrimdışı saklandığını söylerken, yardım merkezi bir gezi planını çevrimdışı erişim için indirmeyi ve rota optimizasyonunu Pro özellikleri olarak listeliyor. Avustralya App Store yılda A$50.99’dan A$99.99’a ve ayda A$25.99 olmak üzere birkaç Pro fiyatı listeliyor; bu yüzden size gösterilen fiyata bakın. Özel bir kamp ya da dinlenme alanı rehberi ve uygulama içi navigasyonu yok."
           ],
           "tips": [
             "Sınırsız duraklı ücretsiz planlama",
-            "Çevrimdışı Pro gerektirir",
+            "Tam çevrimdışı erişim Pro gerektirir",
             "Kamp durakları için yapılmamıştır"
           ]
         },
@@ -11316,7 +11523,7 @@
           "heading": "5. WikiCamps Australia: bir kamp uygulamasının içinde gezi planlama",
           "body": [
             "<a data-guide=\"wikicamps-alternatives\">WikiCamps</a> bir Trip Planner içerir: bir gezi oluşturur, bölgeler ya da günler gibi bölümler, sonra mekanlar ve notlar eklersiniz ve seyahat ederken bir ilerleme çubuğunu sürüklersiniz. Aracınızın yakıt tüketimini ve litre fiyatını girin; gezinizdeki yerler arasındaki yakıt kullanımını ve maliyetini tahmin eder.",
-            "Platform başına bir kez A$9.99 tutar ve en fazla üç planlı gezi sinyal olmadan kullanılmak üzere indirilebilir. Yardım sayfaları etap başına sürüş sürelerinden söz etmez; bu yüzden zamanlamalar için bir navigasyon uygulamasıyla eşleştirin."
+            "Platform başına bir kez A$9.99 tutar ve planlanmış en fazla üç gezi sinyal olmadan kullanılmak üzere indirilebilir. Yardım sayfaları etap başına sürüş süresinden söz etmiyor; süreler için bir navigasyon uygulamasıyla eşleştirin. 6. sürüm, e-postayla gelen bir giriş koduyla bir WikiCamps hesabı gerektiriyor ve App Store uygulamada reklam olduğunu belirtiyor."
           ],
           "tips": [
             "Yerler arası yakıt maliyeti tahmini",
@@ -11325,7 +11532,19 @@
           ]
         },
         {
-          "heading": "6. ExplorOz Traveller: asfaltın dışında rota planlama",
+          "heading": "6. CAMPS Australia Wide: aracınızı tanıyan bir planlayıcı",
+          "body": [
+            "CAMPS, konuştuğunuz bir <a data-guide=\"how-to-plan-trip-aussiecamps\">gezi planlayıcı</a> olan Camps Legend’i ekledi. Geziyi sade sözlerle anlatın; örneğin Brisbane’den Cairns’e iki hafta, günde 200 km’yi aşmayan, elektrikli alanlar ve 7 m’lik bir van; o da şirketin kendi kontrol ettiği listeden aracınıza ve tesis ihtiyaçlarınıza uygun alanlarla dolu bir rota kurar. Bir gezi en fazla 100 nokta içerebilir ve uygulama siz planlarken tarih çakışmaları konusunda uyarır.",
+            "Uygulama ayrıca yol boyunca canlı yakıt fiyatlarını gösterir ve alan bilgileriyle birlikte çevrimdışı haritaları indirir. 7 günlük ücretsiz denemeden sonra şirketin sitesinde yılda A$14.99 olarak belirtilen bir yıllık plan gerekir ve e-posta ile parolayla bir hesap şarttır. iPhone ve Android’de çalışır, bilgisayarda çalışmaz."
+          ],
+          "tips": [
+            "Geziyi anlatın, rotayı alın",
+            "Gezi başına en fazla 100 nokta",
+            "7 günlük denemeden sonra yıllık plan"
+          ]
+        },
+        {
+          "heading": "7. ExplorOz Traveller: asfaltın ötesinde rota planlama",
           "body": [
             "Ücra bölge ve 4WD gezileri için ExplorOz Traveller, adlandırılmış yolları ve 4WD patikalarını patika erişim notlarıyla gösteren kendi EOTopo topografik haritasında planlama ve navigasyon yapar. EOTopo erişimi indirildiğinde Avustralya genelinde <a data-guide=\"camping-without-phone-signal\">sinyal olmadan</a> çalışır.",
             "Uygulama A$59.99’dur ve çevrimdışı kullanım için yılda A$59.99’luk EOTopo, dört yıl için A$79.99’luk 2026 sürümü ya da yılda A$99.99’luk Pro Access gerekir. Bu, asfalt yollu bir gezinin ihtiyacından çok daha fazlasıdır ve bir Simpson Desert geçişinin tam olarak yaptığı şeydir."
@@ -11335,6 +11554,66 @@
             "EOTopo erişimiyle çevrimdışı topo harita",
             "Buradaki en yüksek baştan fiyat (A$59.99)"
           ]
+        },
+        {
+          "heading": "İki uygulamayla bir Avustralya yol gezisi nasıl planlanır",
+          "body": [
+            "Planlayıcıda başlayın. Kalabileceğiniz yerleri kaydedin, sıralayın ve her etabın sürüş süresini okuyun. Avustralya trafik güvenliği kampanyaları her iki saatte bir mola önerir; bu yüzden direksiyon başında beş ya da altı saati çok aşan bir gün, geziyi gezi yapan duraklara çok az zaman bırakır.",
+            "Sonra uzun boşlukları doldurun. Kasabalar arasında dinlenme alanlarının, içme suyunun ve <a data-guide=\"dump-points-australia-guide\">boşaltım noktalarının</a> nerede olduğuna ve ücra bir kesimden önceki son yakıtın nerede olduğuna bakın. Ardından varış tarihlerini ekleyin ve gezi yaklaştıkça her durağın hava tahminine bakın; çünkü sıcak, yağmur ve yol kapanmaları planları her şeyden fazla değiştirir.",
+            "Sinyalden ayrılmadan önce Google Maps ya da Apple Maps’te bölgenin çevrimdışı haritalarını indirin ve ihtiyacınız olacak yerlerin uçak modunda okunabildiğini kontrol edin. Planı yanınızdaki gezginlerle ve evde, ne zaman varmanızı beklediğini bilen biriyle paylaşın."
+          ],
+          "tips": [
+            "Sürüş günlerini kısa tutun",
+            "Kasabalar arasındaki boşlukları bilin",
+            "Sinyal kesilmeden önce haritaları indirin"
+          ]
+        },
+        {
+          "heading": "Hangi gezi için hangi planlayıcı",
+          "body": [
+            "Çoğu gezi, durakları belirlemek için bir uygulamaya ve onları sürmek için bir uygulamaya ihtiyaç duyar. Tablo yaygın Avustralya gezilerini bir başlangıç çiftiyle eşleştirir."
+          ],
+          "tips": [],
+          "table": {
+            "caption": "Yol gezisi türüne göre bir başlangıç noktası. Biri her şeyi kapsamıyorsa uygulamaları birleştirin.",
+            "head": [
+              "Geziniz",
+              "Planlamak için",
+              "Sürmek için"
+            ],
+            "rows": [
+              [
+                "Karavan ya da araba gezisi, çoğu gece kamp",
+                "AussieCamps",
+                "Apple Maps ya da Google Maps"
+              ],
+              [
+                "Android’de karavan ya da büyük karavan",
+                "CAMPS Australia Wide",
+                "Google Maps"
+              ],
+              [
+                "Big Lap of Australia",
+                "AussieCamps ya da CAMPS",
+                "Apple Maps ya da Google Maps, ücra patikalar için ExplorOz"
+              ],
+              [
+                "Şehirler, uçuşlar ve birkaç sürüş",
+                "Wanderlog",
+                "Google Maps"
+              ],
+              [
+                "Ücra bölge ve 4WD patikaları",
+                "ExplorOz Traveller",
+                "ExplorOz Traveller"
+              ],
+              [
+                "Birkaç duraklı günübirlik gezi",
+                "Google Maps veya Apple Maps",
+                "Aynı uygulama"
+              ]
+            ]
+          }
         },
         {
           "heading": "Bilmeye değer diğerleri",
@@ -11351,11 +11630,11 @@
         {
           "heading": "Nasıl karşılaştırdık",
           "body": [
-            "Her uygulamanın fiyatı, uygulama içi satın almaları, puanı ve sınırları 20 Ekim 2026’da Avustralya App Store’da ve geliştiricinin kendi yardım sayfalarında kontrol edildi. Durak sınırları, geliştiricilerin yayımladıklarıdır. Bir Avustralya yol gezisinde önemli olanlara baktık: durakların birbirinden ne kadar uzak olduğu, nerede uyuyacağınızı görüp göremediğiniz ve sinyal dışında hâlâ neyin çalıştığı.",
+            "Her uygulamanın fiyatı, uygulama içi satın alımları, puanı ve sınırları 7 Aralık 2026’da Avustralya App Store’da ve geliştiricinin kendi yardım sayfalarında kontrol edildi. Durak sınırları, geliştiricilerin yayımladığı sınırlardır. Bir Avustralya yol gezisinde önemli olana baktık: durakların birbirinden ne kadar uzak olduğu, nerede uyuyacağınızı görüp göremediğiniz ve sinyal dışında neyin hâlâ çalıştığı.",
             "Kendi uygulamamız parasını Pass’ten kazanır ve diğerlerinin hiçbiri burada yer için ödeme yapmadı. Bir şey değiştiyse destek sayfası üzerinden bize bildirin."
           ],
           "tips": [
-            "20 Ekim 2026’da kontrol edildi",
+            "7 Aralık 2026’da kontrol edildi",
             "Yalnızca yayımlanmış sınırlar",
             "Düzeltmeler memnuniyetle karşılanır"
           ]
@@ -11364,7 +11643,7 @@
       "faq": [
         [
           "Avustralya’da bir yol gezisi planlamak için en iyi uygulama hangisi?",
-          "İki tür uygulama kullanın. AussieCamps gibi bir planlayıcı, her etap için mesafe ve sürüş süresiyle durakları, geceleri ve tarihleri belirler; Google Maps ya da Apple Maps gibi bir navigasyon uygulaması ise sürüşün kendisini yürütür. Ücra 4WD patikaları için ExplorOz Traveller ikisini de kendi haritalarında yapar."
+          "İki tür uygulama kullanın. AussieCamps gibi bir planlayıcı durakları, geceleri ve tarihleri her etap için mesafe ve sürüş süresi, her durak için hava tahminiyle belirler; Google Maps ya da Apple Maps gibi bir navigasyon uygulaması ise sürüşün kendisini yönetir. Ücra 4WD patikaları için ExplorOz Traveller ikisini de kendi haritalarında yapar."
         ],
         [
           "Google Maps’te kaç durak ekleyebilirsiniz?",
@@ -11376,7 +11655,15 @@
         ],
         [
           "Avustralya’da çevrimdışı yol gezisi planlayabilir miyim?",
-          "Kısmen. Google Maps ve Apple Maps indirilmiş alanlar içinde navigasyon yapabilir, AussieCamps Pass ile mekan detaylarını telefonda tutar ve WikiCamps en fazla üç indirilmiş geziyi saklar. Canlı trafik, tahminler ve yeni rotalar çoğu uygulamada hâlâ sinyal ister."
+          "Kısmen. Google Maps ve Apple Maps indirilen alanlarda navigasyon yapabilir, AussieCamps Pass ile yer ayrıntılarını telefonda tutar, WikiCamps indirilen en fazla üç geziyi saklar ve CAMPS haritaları ile alanları indirir. Canlı trafik, hava tahminleri ve yeni rotalar çoğu uygulamada hâlâ sinyal ister."
+        ],
+        [
+          "Avustralya için ücretsiz bir yol gezisi planlayıcı uygulaması var mı?",
+          "Google Maps ve Apple Maps ücretsizdir ancak bir rotayı 9 ve 14 durakla sınırlar. Wanderlog sınırsız durağı ücretsiz planlar, çevrimdışı erişim Pro’dadır. AussieCamps ücretsiz indirilir ve gezi planlayıcısı A$3.99’dan başlayan Pass ile gelir."
+        ],
+        [
+          "İki kişi aynı yol gezisini birlikte planlayabilir mi?",
+          "AussieCamps’te evet: bir geziyi paylaşırken Collaborate’i seçin; ikiniz de hesap kurmadan iCloud üzerinden canlı düzenlersiniz. Send copy, herkesin tarayıcıda açabileceği bir bağlantı oluşturur."
         ]
       ],
       "sources": [
@@ -11394,6 +11681,9 @@
         },
         {
           "label": "Wanderlog Yardım: çevrimdışı erişim için gezi planı indirme"
+        },
+        {
+          "label": "CAMPS Australia Wide uygulaması"
         },
         {
           "label": "TripIt"
@@ -15516,7 +15806,7 @@
     },
     "can-i-drive-on-the-beach-in-australia": {
       "title": "Avustralya'da Plajda Araba Kullanabilir Miyim? Eyaletlere Göre Kurallar 2027",
-      "description": "Arazi yöneticisinin izin verdiği yerlerde, genellikle araç erişim izni ve 4WD ile. Qld, NSW, Vic, SA, WA, Tas ve NT için plaj sürüş kuralları, 2026.",
+      "description": "Evet, bazı plajlarda, genellikle 4WD ve izinle: K’gari, Worimi ve Arthur-Pieman izin gerektirir. Victoria çoğu plaj sürüşünü yasaklar. Eyaletlere göre hızlar, gel-git ve kurallar.",
       "region": "Avustralya",
       "imageAlt": "K'gari (Fraser Adası), Queensland'daki plajda lastik izlerinin yanında kumun üzerinde park etmiş dört çeker araçlar",
       "intro": "Plaja bağlı: bazı plajlarda araba kullanabilirsiniz Queensland, NSW, South Australia, Western Australia ve Tasmania'da, ancak arazi yöneticisinin izin verdiği yerlerde, genellikle bir araç erişim izni ve 4WD ile. Victoria istisnalar uygulanmadığı yerlerde plajlarda özel araçları yasaklar ve araç kullanılmasına izin verilen yerlerde izin verilen plaj, patikalar ve alanlarda kalın.",
@@ -15672,7 +15962,7 @@
         {
           "heading": "Bu kuralı AussieCamps'teki yerde kontrol edin",
           "body": [
-            "Park ajansının yayınladığı tesisleri, ücretleri, kuralları ve erişim notlarını AussieCamps sayfalarına yerleştirin ve araç erişimi filtresi, aracınıza uygun alanları listeleyerek daraltır. Uygulamada 1.838 kamp alanı ve 745 milli park bulunmaktadır. Depolanan ayrıntılar kapsama alanı olmadan açılırken, harita karoları, yönlendirme, hava durumu ve fotoğraflar bağlantı gerektirir. Yalnızca iPhone içindir.",
+            "Park ajansının yayınladığı tesisleri, ücretleri, kuralları ve erişim notlarını AussieCamps sayfalarına yerleştirin ve araç erişimi filtresi, aracınıza uygun alanları listeleyerek daraltır. Uygulamada 1.838 kamp alanı ve 745 milli park bulunmaktadır. Depolanan ayrıntılar kapsama alanı olmadan açılırken, harita karoları, yönlendirme, hava durumu ve fotoğraflar bağlantı gerektirir. Yalnızca iPhone içindir. Diğer kamp uygulamaları ve çevrimdışı neleri sakladıkları için <a data-guide=\"best-camping-app-australia\">en iyi kamp uygulamaları</a> karşılaştırmasına bakın.",
             "Resmi kuralı veya gelgit tablosunu değiştirmez. Bir plaja girmeden önce izinleri, kapanmaları ve koşulları ara yöneticiden teyit edin."
           ],
           "tips": [
@@ -16961,7 +17251,7 @@
         {
           "heading": "Bu kuralı AussieCamps'te yerinde kontrol edin",
           "body": [
-            "AussieCamps, karayolu otoritelerinden ve kamu veri setlerinden 5.552 dinlenme alanını 1.838 kamp alanının yanında listeler ve bir dinlenme alanının yer sayfası, otoritenin yayımladığı tuvaletler gibi olanakları taşır. Kayıtlı ayrıntılar kapsama olmadan açılır; harita, rota, hava durumu ve fotoğraflar için bağlantı gerekir. Yalnızca iPhone'da çalışır.",
+            "AussieCamps, karayolu otoritelerinden ve kamu veri setlerinden 5.552 dinlenme alanını 1.838 kamp alanının yanında listeler ve bir dinlenme alanının yer sayfası, otoritenin yayımladığı tuvaletler gibi olanakları taşır. Kayıtlı ayrıntılar kapsama olmadan açılır; harita, rota, hava durumu ve fotoğraflar için bağlantı gerekir. Yalnızca iPhone'da çalışır. WikiCamps ve CAMPS ile nasıl karşılaştığını görmek için <a data-guide=\"best-camping-app-australia\">en iyi kamp uygulamaları</a> karşılaştırmamızı okuyun.",
             "Uygulama levhanın yerini tutmaz. Bir liste güncel olmayabilir, bu yüzden süre sınırını yerinde ya da karayolu otoritesi veya belediyeyle doğrulayın."
           ],
           "tips": [
@@ -17583,7 +17873,7 @@
         {
           "heading": "AussieCamps'teki alternatifleri bul",
           "body": [
-            "AussieCamps, özel çayırları yerine 1.838 kamp alanı ve 745 milli park etrafında halka açık kamp alanları, yol kenarı dinlenme alanları ve konaklama üzerine kuruludur. Yakındaki bir yer sayfasını açarak arazi yöneticisinin tesisler, ücretler, kurallar ve erişim hakkında ne yayınladığını görün, ardından düşündüğünüz çiftlik gecesiyle karşılaştırın. Kaydedilmiş <a data-guide=\"save-collections-aussiecamps\">koleksiyonlar</a> yedek bir liste tutar ve bir gezi durakları bir araya getirir.",
+            "AussieCamps, özel çayırları yerine 1.838 kamp alanı ve 745 milli park etrafında halka açık kamp alanları, yol kenarı dinlenme alanları ve konaklama üzerine kuruludur. Yakındaki bir yer sayfasını açarak arazi yöneticisinin tesisler, ücretler, kurallar ve erişim hakkında ne yayınladığını görün, ardından düşündüğünüz çiftlik gecesiyle karşılaştırın. Kaydedilmiş koleksiyonlar yedek bir liste tutar ve bir gezi durakları bir araya getirir. Hipcamp, WikiCamps ve diğerleri için <a data-guide=\"best-camping-app-australia\">en iyi kamp uygulamaları</a> karşılaştırmasına bakın.",
             "Alıcı olmadan depolama yeri detayları hala açık kalırken, yönlendirme, tahminler ve fotoğraflar yüklenmiyor. Bu bir iPhone uygulamasıdır. Bir mülkün belediye onayı olup olmadığını veya ateş yakılmasına izin verip vermediğini söyleyemez, bu soruyu sahibine sorun."
           ],
           "tips": [
@@ -18507,7 +18797,7 @@
           "heading": "Sydney'den Melbourne'e yolculuğu AussieCamps'te planlayın",
           "body": [
             "Rotanızı seçin ve gecelik durakları AussieCamps'te bir geziye kaydedin: durakları sırada tutar, aralarındaki etap mesafesini ve sürüş süresini gösterir ve varmayı planladığınız gün için her durağın hava tahminini gösterir. AussieCamps, park kurumlarından, yol idarelerinden ve kamuya açık veri kümelerinden 1.838 kamp alanını, 5.552 dinlenme alanını ve 1.393 <a data-guide=\"dump-points-australia-guide\">atık boşaltma noktasını</a> listeler ve bir yer sayfası bu kaynakların yayımladığı olanakları taşır.",
-            "Kayıtlı yer ayrıntıları, kaydedilmiş yerler ve rehberler <a data-guide=\"camping-without-phone-signal\">sinyal olmadan</a> çalışır. Harita parçaları, rota, hava durumu ve fotoğraflar bağlantı gerektirir, bu yüzden Eden'in doğusundaki Princes Highway bölümünden önce geziyi yükleyin. AussieCamps yalnızca iPhone'da çalışır ve uygulama içi satın alımlarla ücretsiz indirilir."
+            "Kayıtlı yer ayrıntıları, kaydedilmiş yerler ve rehberler sinyal olmadan çalışır. Harita parçaları, rota, hava durumu ve fotoğraflar bağlantı gerektirir, bu yüzden Eden'in doğusundaki Princes Highway bölümünden önce geziyi yükleyin. AussieCamps yalnızca iPhone'da çalışır ve uygulama içi satın alımlarla ücretsiz indirilir. Hesap gerektirmez ve <a data-guide=\"best-road-trip-planner-apps-australia\">yol gezisi planlayıcı uygulamaları</a> karşılaştırmamız, sürüşün kendisini üstlenen Google Maps ve Apple Maps’in yanında nerede durduğunu gösteriyor."
           ],
           "tips": [
             "Her gecelik durağı bir geziye kaydedin",
@@ -18697,7 +18987,7 @@
           "heading": "Brisbane'den Sydney'e yolculuğu AussieCamps'te planlayın",
           "body": [
             "Sürüşü AussieCamps'te bir gezi olarak kurun: konaklama duraklarını sırayla ekleyin; her biri arasındaki mesafeyi ve sürüş süresini, ayrıca her durağa varmayı planladığınız gün için hava tahminini gösterir. AussieCamps, park kurumlarından, yol idarelerinden ve kamuya açık veri setlerinden 1.838 kamp alanı, 5.552 dinlenme alanı ve 1.393 <a data-guide=\"dump-points-australia-guide\">atık boşaltma noktası</a> listeler ve bir yer sayfası bu kaynakların yayımladığı olanakları taşır.",
-            "Kayıtlı yer ayrıntıları, kaydedilen yerler ve rehberler <a data-guide=\"camping-without-phone-signal\">sinyal olmadan</a> çalışır. Harita karoları, rota, hava durumu ve fotoğraflar bağlantı ister, bu yüzden geziyi kapsama alanındayken açın. AussieCamps yalnızca iPhone'da çalışır, indirmesi ücretsizdir ve uygulama içi satın alımlar sunar."
+            "Kayıtlı yer ayrıntıları, kaydedilen yerler ve rehberler sinyal olmadan çalışır. Harita karoları, rota, hava durumu ve fotoğraflar bağlantı ister, bu yüzden geziyi kapsama alanındayken açın. AussieCamps yalnızca iPhone'da çalışır, indirmesi ücretsizdir ve uygulama içi satın alımlar sunar. Hesap gerektirmez ve <a data-guide=\"best-road-trip-planner-apps-australia\">yol gezisi planlayıcı uygulamaları</a> karşılaştırmamız, sürüşün kendisini üstlenen Google Maps ve Apple Maps’in yanında nerede durduğunu gösteriyor."
           ],
           "tips": [
             "Her geceyi bir durak olarak ekleyin",
@@ -18897,7 +19187,7 @@
           "heading": "AussieCamps'te Melbourne'den Brisbane'e yolculuğunu planlayın",
           "body": [
             "AussieCamps'te bir gezi planı olarak ekleyin: her bir geceleme noktasını sırayla ekler ve her bir bölümün mesafesini ve sürüş süresini gösterir, var etmeyi beklediğiniz gün için bir tahmin sunar. AussieCamps, park ajanslarından, yol otoritelerinden ve genel veri kümelerinden 1.838 kamp alanı, 5.552 dinlenme alanı ve 1.393 <a data-guide=\"dump-points-australia-guide\">atık noktası</a> listeler, böylece her geceleme noktasından önce neyin yakın olduğunu görebilirsiniz.",
-            "Saklanan yer detayları, kaydedilmiş yerler ve rehberler çevrimdışı çalışırken, harita karoları, yönlendirme, hava durumu ve fotoğraflar sinyal gerektirir ve Newell'da sinyalsiz uzun kısımlar bulunmaktadır. Her kasabadaki yolculuğu ayrılmadan önce kapsama alanında açın. AussieCamps yalnızca iPhone üzerinde çalışır ve uygulama içi satın almalarla ücretsiz olarak indirilebilir."
+            "Saklanan yer detayları, kaydedilmiş yerler ve rehberler çevrimdışı çalışırken, harita karoları, yönlendirme, hava durumu ve fotoğraflar sinyal gerektirir ve Newell'da sinyalsiz uzun kısımlar bulunmaktadır. Her kasabadaki yolculuğu ayrılmadan önce kapsama alanında açın. AussieCamps yalnızca iPhone üzerinde çalışır ve uygulama içi satın almalarla ücretsiz olarak indirilebilir. Hesap gerektirmez ve <a data-guide=\"best-road-trip-planner-apps-australia\">yol gezisi planlayıcı uygulamaları</a> karşılaştırmamız, sürüşün kendisini üstlenen Google Maps ve Apple Maps’in yanında nerede durduğunu gösteriyor."
           ],
           "tips": [
             "Her geceki durakları ekle",
@@ -19103,7 +19393,7 @@
           "heading": "AussieCamps'te Sydney'den Adelaide'e yolculuğunu planlayın",
           "body": [
             "AussieCamps'e gece duraklarını eklediğinizde, her bir etabı sırasıyla, mesafesi ve sürüş süresiyle birlikte listeler ve varacağınız günün tahminini gösterir. AussieCamps, park ajanslarından, yol otoritelerinden ve genel veri kümelerinden 1.838 kamp alanı, 5.552 dinlenme alanı ve 1.393 <a data-guide=\"dump-points-australia-guide\">atık noktası</a> listeler ve bir yer sayfası bu kaynakların yayınladığı olanakları gösterir. Sturt Highway için bir durak koleksiyonu ve Barrier Highway için başka bir koleksiyon kaydederek bunları karşılaştırın.",
-            "Saklanan yer detayları, kaydedilmiş yerler ve rehberler <a data-guide=\"camping-without-phone-signal\">sinyal yok</a> ile çalışır. Harita karoları, yönlendirme, hava durumu ve fotoğraflar bağlantı gerektirir, bu yüzden Wagga Wagga ile Mildura arasındaki uzun etaplardan önce geziyi açın. AussieCamps yalnızca iPhone üzerinde çalışır ve uygulama içi satın almalarla ücretsiz olarak indirilebilir."
+            "Saklanan yer detayları, kaydedilmiş yerler ve rehberler sinyal yok ile çalışır. Harita karoları, yönlendirme, hava durumu ve fotoğraflar bağlantı gerektirir, bu yüzden Wagga Wagga ile Mildura arasındaki uzun etaplardan önce geziyi açın. AussieCamps yalnızca iPhone üzerinde çalışır ve uygulama içi satın almalarla ücretsiz olarak indirilebilir. Hesap gerektirmez ve <a data-guide=\"best-road-trip-planner-apps-australia\">yol gezisi planlayıcı uygulamaları</a> karşılaştırmamız, sürüşün kendisini üstlenen Google Maps ve Apple Maps’in yanında nerede durduğunu gösteriyor."
           ],
           "tips": [
             "Rota başına bir koleksiyon kaydet",
@@ -19308,7 +19598,7 @@
           "heading": "AussieCamps'te Melbourne'den Canberra'ya yolculuğunu planlayın",
           "body": [
             "AussieCamps'te bir gezi olarak planlayın: durakları sırasıyla Albury, Gundagai ve bir Canberra kamp alanı ekleyin ve bu, var etmeyi planladığınız gün için her bir bölümün mesafesini ve sürüş süresini gösterir. AussieCamps, ACT Parks ve Kosciuszko kamp alanları dahil olmak üzere park ajanslarından, yol otoritelerinden ve genel veri kümelerinden 1.838 kamp alanı, 5.552 dinlenme alanı ve 1.393 <a data-guide=\"dump-points-australia-guide\">atık noktası</a> listeler ve bir yer sayfası bu kaynakların yayınladığı olanakları gösterir.",
-            "Saklanan yer detayları, kaydedilmiş yerler ve rehberler <a data-guide=\"camping-without-phone-signal\">sinyal yok</a> ile çalışır. Harita karoları, yönlendirme, hava durumu ve fotoğraflar bağlantı gerektirir, bu da alpin rota üzerinde önemlidir, bu yüzden Corryong'dan ayrılmadan geziyi açın. AussieCamps yalnızca iPhone üzerinde çalışır ve uygulama içi satın almalarla ücretsiz olarak indirilebilir."
+            "Saklanan yer detayları, kaydedilmiş yerler ve rehberler sinyal yok ile çalışır. Harita karoları, yönlendirme, hava durumu ve fotoğraflar bağlantı gerektirir, bu da alpin rota üzerinde önemlidir, bu yüzden Corryong'dan ayrılmadan geziyi açın. AussieCamps yalnızca iPhone üzerinde çalışır ve uygulama içi satın almalarla ücretsiz olarak indirilebilir. Hesap gerektirmez ve <a data-guide=\"best-road-trip-planner-apps-australia\">yol gezisi planlayıcı uygulamaları</a> karşılaştırmamız, sürüşün kendisini üstlenen Google Maps ve Apple Maps’in yanında nerede durduğunu gösteriyor."
           ],
           "tips": [
             "Her gece duraklamayı sırayla ekleyin",
@@ -19510,7 +19800,7 @@
           "heading": "AussieCamps'te Brisbane'den Byron Bay'e sürüşünü planlayın",
           "body": [
             "AussieCamps'te bir gezi olarak planlayın: Springbrook veya Lamington kampından Byron Bay parkına kadar durakları sırayla ekleyin, her bir bölümün mesafesini ve sürüş süresini gösterin, varacağınız gün için bir tahminle birlikte. AussieCamps, park ajanslarından, yol otoritelerinden ve genel veri kümelerinden 1.838 kamp alanı, 5.552 dinlenme alanı ve 1.393 <a data-guide=\"dump-points-australia-guide\">çöp toplama noktası</a> listeler ve bir yer sayfası bu kaynakların yayınladığı olanakları gösterir.",
-            "Saklanmış yer detayları, kaydedilmiş yerler ve rehberler <a data-guide=\"camping-without-phone-signal\">sinyal yok</a> ile çalışır. Harita karoları, yönlendirme, hava durumu ve fotoğraflar bağlantı gerektirir, bu yüzden iç bölgelere girmeden önce geziyi açın. AussieCamps yalnızca iPhone üzerinde çalışır ve uygulama içi satın alımlarla ücretsiz olarak indirilebilir."
+            "Saklanmış yer detayları, kaydedilmiş yerler ve rehberler sinyal yok ile çalışır. Harita karoları, yönlendirme, hava durumu ve fotoğraflar bağlantı gerektirir, bu yüzden iç bölgelere girmeden önce geziyi açın. AussieCamps yalnızca iPhone üzerinde çalışır ve uygulama içi satın alımlarla ücretsiz olarak indirilebilir. Hesap gerektirmez ve <a data-guide=\"best-road-trip-planner-apps-australia\">yol gezisi planlayıcı uygulamaları</a> karşılaştırmamız, sürüşün kendisini üstlenen Google Maps ve Apple Maps’in yanında nerede durduğunu gösteriyor."
           ],
           "tips": [
             "Her durağı sırayla ekle",
@@ -19749,7 +20039,7 @@
           "heading": "AussieCamps'te Darwin'den Alice Springs'e sürüşünü planlayın",
           "body": [
             "Dört günlük geziyi AussieCamps'te planlayın: her geceyi sırayla ekleyin, bu size aralarındaki mesafeyi ve sürüş süresini gösterir ve varacağınız gün için bir tahmin sunar. AussieCamps, park ajanslarından, yol otoritelerinden ve genel veri kümelerinden 1.838 kamp alanı, 5.552 dinlenme alanı ve 1.393 <a data-guide=\"dump-points-australia-guide\">atık noktası</a> listeler ve yukarıdaki Stuart Highway dinlenme alanları tuvaletlerini, içme suyunu ve barınaklarını gösterir.",
-            "Saklanan yer detayları, kaydedilmiş yerler ve rehberler <a data-guide=\"camping-without-phone-signal\">sinyal yok</a> ile çalışır. Harita karoları, yönlendirme, hava durumu ve fotoğraflar bağlantı gerektirir ve kasabalar arasında kapsama alanı azdır, bu nedenle gezintiyi menzilinizdeyken açın. AussieCamps yalnızca iPhone üzerinde çalışır ve uygulama içi satın almalarla ücretsiz olarak indirilebilir."
+            "Saklanan yer detayları, kaydedilmiş yerler ve rehberler sinyal yok ile çalışır. Harita karoları, yönlendirme, hava durumu ve fotoğraflar bağlantı gerektirir ve kasabalar arasında kapsama alanı azdır, bu nedenle gezintiyi menzilinizdeyken açın. AussieCamps yalnızca iPhone üzerinde çalışır ve uygulama içi satın almalarla ücretsiz olarak indirilebilir. Hesap gerektirmez ve <a data-guide=\"best-road-trip-planner-apps-australia\">yol gezisi planlayıcı uygulamaları</a> karşılaştırmamız, sürüşün kendisini üstlenen Google Maps ve Apple Maps’in yanında nerede durduğunu gösteriyor."
           ],
           "tips": [
             "Her gece sırayla ekle",
@@ -19944,7 +20234,7 @@
           "heading": "AussieCamps'te Cairns'ten Darwin'e yolculuğunu planlayın",
           "body": [
             "Bunu bir gezi olarak planla AussieCamps geceleri sırayla ekleyin ve her bir bölümün mesafesini ve sürüş süresini, varacağınız gün için bir tahmini gösterin. AussieCamps 1.838 kamp alanı, 5.552 dinlenme alanı ve 1.393 <a data-guide=\"dump-points-australia-guide\">döküm noktaları</a> park ajanslarından, yol otoritelerinden ve genel veri kümelerinden, yukarıdaki dinlenme alanları ve çöplük noktaları bu kaynakların yayınladığı tesisleri göstermektedir.",
-            "Saklanan yer detayları, kaydedilmiş yerler ve rehberler <a data-guide=\"camping-without-phone-signal\">sinyal yok</a> ile çalışır. Harita karoları, yönlendirme, hava durumu ve fotoğraflar bağlantı gerektirir ve her iki güzergahta da kapsama alanı olmayan uzun mesafeler olduğu için her uzun etap öncesinde geziyi menzil içinde açın. AussieCamps yalnızca iPhone üzerinde çalışır ve uygulama içi satın almalarla ücretsiz olarak indirilebilir."
+            "Saklanan yer detayları, kaydedilmiş yerler ve rehberler sinyal yok ile çalışır. Harita karoları, yönlendirme, hava durumu ve fotoğraflar bağlantı gerektirir ve her iki güzergahta da kapsama alanı olmayan uzun mesafeler olduğu için her uzun etap öncesinde geziyi menzil içinde açın. AussieCamps yalnızca iPhone üzerinde çalışır ve uygulama içi satın almalarla ücretsiz olarak indirilebilir. Hesap gerektirmez ve <a data-guide=\"best-road-trip-planner-apps-australia\">yol gezisi planlayıcı uygulamaları</a> karşılaştırmamız, sürüşün kendisini üstlenen Google Maps ve Apple Maps’in yanında nerede durduğunu gösteriyor."
           ],
           "tips": [
             "Her gece sırayla ekle",
@@ -20145,7 +20435,7 @@
           "heading": "AussieCamps'te Perth'ten Exmouth'a sürüşünü planlayın",
           "body": [
             "AussieCamps'de bir gezi planlayın: geceleri sırayla ekleyin ve her bir bacağın mesafesini ve sürüş süresini gösterin, varacağınız gün için bir tahminle birlikte. AussieCamps park kurumları, yol otoriteleri ve genel veri kümelerinden 1.838 kamp alanı, 5.552 dinlenme alanı ve 1.393 <a data-guide=\"dump-points-australia-guide\">atık noktası</a> listeler ve yukarıdaki dinlenme alanları ile atık noktaları bu kaynakların yayınladığı olan tesisleri gösterir.",
-            "Saklanan yer detayları, kaydedilmiş yerler ve rehberler <a data-guide=\"camping-without-phone-signal\">sinyal yok</a> ile çalışır. Harita karoları, yönlendirme, hava durumu ve fotoğraflar bağlantı gerektirir ve Geraldton'un kuzeyindeki uzun kısımlarda çok az kapsama alanı vardır, bu nedenle her bir etap başlamadan önce geziyi menzil içinde açın. AussieCamps yalnızca iPhone üzerinde çalışır ve uygulama içi satın almalarla ücretsiz olarak indirilebilir."
+            "Saklanan yer detayları, kaydedilmiş yerler ve rehberler sinyal yok ile çalışır. Harita karoları, yönlendirme, hava durumu ve fotoğraflar bağlantı gerektirir ve Geraldton'un kuzeyindeki uzun kısımlarda çok az kapsama alanı vardır, bu nedenle her bir etap başlamadan önce geziyi menzil içinde açın. AussieCamps yalnızca iPhone üzerinde çalışır ve uygulama içi satın almalarla ücretsiz olarak indirilebilir. Hesap gerektirmez ve <a data-guide=\"best-road-trip-planner-apps-australia\">yol gezisi planlayıcı uygulamaları</a> karşılaştırmamız, sürüşün kendisini üstlenen Google Maps ve Apple Maps’in yanında nerede durduğunu gösteriyor."
           ],
           "tips": [
             "Her gece sırayla ekle",
@@ -20330,7 +20620,7 @@
           "heading": "AussieCamps'te Broome'dan Darwin'e yolculuğunu planlayın",
           "body": [
             "AussieCamps'de bir gezi planlayın: geceleri sırayla ekleyin ve her bir bacağın mesafesini ve sürüş süresini gösterin, varacağınız gün için bir tahminle birlikte. AussieCamps park kurumları, yol otoriteleri ve genel veri kümelerinden 1.838 kamp alanı, 5.552 dinlenme alanı ve 1.393 <a data-guide=\"dump-points-australia-guide\">atık noktası</a> listeler ve yukarıdaki dinlenme alanları ile atık noktaları bu kaynakların yayınladığı olan tesisleri gösterir.",
-            "Her yer sayfasında bir hava durumu tahmini ve yakındaki yerler bulunur. Saklanan yer detayları, kaydedilmiş yerler ve rehberler <a data-guide=\"camping-without-phone-signal\">sinyal yok</a> durumunda çalışır. Harita karoları, yönlendirme, hava durumu ve fotoğraflar bağlantı gerektirir ve Kimberley'de kapsama alanı olmayan uzun kısımlar olduğu için her bir etap öncesinde geziyi menzil içinde açın. AussieCamps yalnızca iPhone üzerinde çalışır ve uygulama içi satın almalarla ücretsiz olarak indirilebilir."
+            "Her yer sayfasında bir hava durumu tahmini ve yakındaki yerler bulunur. Saklanan yer detayları, kaydedilmiş yerler ve rehberler sinyal yok durumunda çalışır. Harita karoları, yönlendirme, hava durumu ve fotoğraflar bağlantı gerektirir ve Kimberley'de kapsama alanı olmayan uzun kısımlar olduğu için her bir etap öncesinde geziyi menzil içinde açın. AussieCamps yalnızca iPhone üzerinde çalışır ve uygulama içi satın almalarla ücretsiz olarak indirilebilir. Hesap gerektirmez ve <a data-guide=\"best-road-trip-planner-apps-australia\">yol gezisi planlayıcı uygulamaları</a> karşılaştırmamız, sürüşün kendisini üstlenen Google Maps ve Apple Maps’in yanında nerede durduğunu gösteriyor."
           ],
           "tips": [
             "Her gece sırayla ekle",
@@ -20528,7 +20818,7 @@
           "heading": "Adelaide'den Melbourne'a olan yolculuğu AussieCamps'te planlayın",
           "body": [
             "Bu geziyi AussieCamps olarak planlayın: durakları sırasıyla Keith veya Nhill, Horsham ve Mount Buangor veya Grampians'taki bir kamp alanı olarak ekleyin ve varacağınız gün için tahminle birlikte her bir bölümün mesafesini ve sürüş süresini gösterin. AussieCamps park ajansları, yol otoriteleri ve genel veri kümelerinden 1.838 kamp alanı, 5.552 dinlenme alanı ve 1.393 <a data-guide=\"dump-points-australia-guide\">atık noktası</a> listeler, bu listeler arasında yukarıdaki Parks Victoria kamp alanları da bulunur ve bir yer sayfası bu kaynakların yayınladığı olan tesisleri gösterir.",
-            "<a data-guide=\"camping-without-phone-signal\">Sinyal yok</a> durumunda yer detayları, kaydedilmiş yerler ve rehberler okunabilir kalır. Harita karoları, yönlendirme, hava durumu ve fotoğraflar bağlantı gerektirir, bu yüzden Tailem Bend'den ayrılmadan önce geziyi açın. Uygulama yalnızca iPhone içindir ve ücretsiz indirilebilir, uygulama içi satın alımlar içerir."
+            "Sinyal yok durumunda yer detayları, kaydedilmiş yerler ve rehberler okunabilir kalır. Harita karoları, yönlendirme, hava durumu ve fotoğraflar bağlantı gerektirir, bu yüzden Tailem Bend'den ayrılmadan önce geziyi açın. Uygulama yalnızca iPhone içindir ve ücretsiz indirilebilir, uygulama içi satın alımlar içerir. Hesap gerektirmez ve <a data-guide=\"best-road-trip-planner-apps-australia\">yol gezisi planlayıcı uygulamaları</a> karşılaştırmamız, sürüşün kendisini üstlenen Google Maps ve Apple Maps’in yanında nerede durduğunu gösteriyor."
           ],
           "tips": [
             "Her gece duraklamayı sırayla ekleyin",
@@ -20730,7 +21020,7 @@
           "heading": "AussieCamps'te Brisbane'den Cairns'e sürüşünü planlayın",
           "body": [
             "AussieCamps'te bir gezi olarak planlayın: beş gece konaklama noktasını sırayla ekleyin ve planladığınız varış gününe göre her bir bölümün mesafesini ve sürüş süresini gösterin. AussieCamps, park kurumları, yol otoriteleri ve genel veri kümelerinden 1.838 kamp alanı, 5.552 dinlenme alanı ve 1.393 <a data-guide=\"dump-points-australia-guide\">atık noktası</a> listeler ve Cape Hillsborough Milli Parkı sayfasındaki Mackay yakınlarındaki bir yer sayfası, bu kaynakların yayınladığı olan olan tesisleri, kuralları ve RV alanlarını gösterir.",
-            "<a data-guide=\"camping-without-phone-signal\">Sinyalsiz</a> durumda, yer detayları, kaydedilmiş yerler ve rehberler telefonda açık kalır. Harita karoları, yönlendirme, hava durumu ve fotoğraflar bağlantı gerektirir, bu yüzden şehirden ayrılmadan önce geziyi açın. AussieCamps, uygulama içi satın alımlı, ücretsiz indirilebilir bir iPhone uygulamasıdır."
+            "Sinyalsiz durumda, yer detayları, kaydedilmiş yerler ve rehberler telefonda açık kalır. Harita karoları, yönlendirme, hava durumu ve fotoğraflar bağlantı gerektirir, bu yüzden şehirden ayrılmadan önce geziyi açın. AussieCamps, uygulama içi satın alımlı, ücretsiz indirilebilir bir iPhone uygulamasıdır. Hesap gerektirmez ve <a data-guide=\"best-road-trip-planner-apps-australia\">yol gezisi planlayıcı uygulamaları</a> karşılaştırmamız, sürüşün kendisini üstlenen Google Maps ve Apple Maps’in yanında nerede durduğunu gösteriyor."
           ],
           "tips": [
             "Her gece duraklamayı sırayla ekleyin",
@@ -20906,7 +21196,7 @@
           "heading": "AussieCamps'te Sydney'den Canberra'ya yolculuğunu planlayın",
           "body": [
             "AussieCamps'te bir gezi olarak planlayın: durakları sırayla ekleyin, Goulburn, Lake George'da bir mola ve bir Canberra kamp alanı ve her bir bölümün mesafesini ve tahmini sürüş süresini, var etmeyi planladığınız gün için bir tahmini gösterir. AussieCamps, ACT Parks ve NPWS kamp alanları dahil olmak üzere park ajanslarından, yol otoritelerinden ve genel veri kümelerinden 1.838 kamp alanı, 5.552 dinlenme alanı ve 1.393 <a data-guide=\"dump-points-australia-guide\">atık noktası</a> listeler ve bir yer sayfası bu kaynakların yayınladığı fotoğrafları, hava durumunu ve olanakları gösterir.",
-            "Kaydedilen yerler, yer detayları ve rehberler sinyal kesildiğinde çalışmaya devam eder. Çünkü harita karoları, yönlendirme, hava durumu ve fotoğraflar bağlantı gerektirir, Sydney'nin kapsama alanı içindeyken geziyi açın. iPhone üzerinde çalışır ve uygulama içi satın almalarla ücretsiz olarak indirilebilir. Melbourne'dan Canberra'ya rehber güney tarafını kapsar."
+            "Kaydedilen yerler, yer detayları ve rehberler sinyal kesildiğinde çalışmaya devam eder. Çünkü harita karoları, yönlendirme, hava durumu ve fotoğraflar bağlantı gerektirir, Sydney'nin kapsama alanı içindeyken geziyi açın. iPhone üzerinde çalışır ve uygulama içi satın almalarla ücretsiz olarak indirilebilir. Melbourne'dan Canberra'ya rehber güney tarafını kapsar. Hesap gerektirmez ve <a data-guide=\"best-road-trip-planner-apps-australia\">yol gezisi planlayıcı uygulamaları</a> karşılaştırmamız, sürüşün kendisini üstlenen Google Maps ve Apple Maps’in yanında nerede durduğunu gösteriyor."
           ],
           "tips": [
             "Her durağı sırayla ekle",
@@ -21111,7 +21401,7 @@
           "heading": "Perth'ten Albany'ye yolu AussieCamps'te planlayın",
           "body": [
             "AussieCamps'te bir seyahat olarak planlayın: Kojonup, Mount Barker ve Albany'yi geceler olarak ekleyin; her etabın mesafesini ve sürüş süresini, varmayı planladığınız gün için tahminle birlikte gösterir. AussieCamps, park kurumlarından, karayolu otoritelerinden ve kamuya açık veri setlerinden 1.838 kamp alanı, 5.552 dinlenme alanı ve 1.393 <a data-guide=\"dump-points-australia-guide\">atık boşaltma noktası</a> listeler ve her yer sayfası bu kaynakların yayımladığı olanakları, size ait bir not alanıyla birlikte gösterir.",
-            "Yer ayrıntıları, kayıtlı yerler ve rehberler sinyal olmadan yüklenir. Harita karoları, rota, hava durumu ve fotoğraflar için bağlantı gerekir, bu yüzden Williams ile Kojonup arasındaki uzun kesimlerden önce seyahati kapsama alanındayken açın. iPhone uygulaması indirmesi ücretsizdir, uygulama içi satın almalar vardır."
+            "Yer ayrıntıları, kayıtlı yerler ve rehberler sinyal olmadan yüklenir. Harita karoları, rota, hava durumu ve fotoğraflar için bağlantı gerekir, bu yüzden Williams ile Kojonup arasındaki uzun kesimlerden önce seyahati kapsama alanındayken açın. iPhone uygulaması indirmesi ücretsizdir, uygulama içi satın almalar vardır. Hesap gerektirmez ve <a data-guide=\"best-road-trip-planner-apps-australia\">yol gezisi planlayıcı uygulamaları</a> karşılaştırmamız, sürüşün kendisini üstlenen Google Maps ve Apple Maps’in yanında nerede durduğunu gösteriyor."
           ],
           "tips": [
             "Her geceyi sırayla ekleyin",
@@ -21327,7 +21617,7 @@
           "heading": "AussieCamps'te Perth'ten Margaret River'a sürüşünü planlayın",
           "body": [
             "AussieCamps'te bir gezi olarak planlayın: durakları sırayla ekleyin ve her bir bölümün mesafesini ve sürüş süresini, var etmeyi planladığınız gün için bir tahmini gösterir. Uygulama, park ajanslarından, yol otoritelerinden ve genel veri kümelerinden alınan 1.838 kamp alanı, 5.552 dinlenme alanı ve 1.393 <a data-guide=\"dump-points-australia-guide\">atık noktası</a> barındırır ve bir yer sayfası, yayınlanan olanların yanında kendi notlarınızı ekleyebileceğiniz bir not alanı içerir.",
-            "Ölü bir noktada bile, depolanan yer detayları, kaydedilmiş yerler ve rehberler açılır. Harita karoları, yönlendirme, hava durumu ve fotoğraflar bağlantı gerektirir, bu yüzden Mağaralar Yolu kıyısında menzilde geziyi açın. iPhone'da uygulama içi satın almalarla ücretsizdir."
+            "Ölü bir noktada bile, depolanan yer detayları, kaydedilmiş yerler ve rehberler açılır. Harita karoları, yönlendirme, hava durumu ve fotoğraflar bağlantı gerektirir, bu yüzden Mağaralar Yolu kıyısında menzilde geziyi açın. iPhone'da uygulama içi satın almalarla ücretsizdir. Hesap gerektirmez ve <a data-guide=\"best-road-trip-planner-apps-australia\">yol gezisi planlayıcı uygulamaları</a> karşılaştırmamız, sürüşün kendisini üstlenen Google Maps ve Apple Maps’in yanında nerede durduğunu gösteriyor."
           ],
           "tips": [
             "Her durağı sırayla ekle",
@@ -21547,7 +21837,7 @@
           "heading": "Hobart'tan Launceston'a sürüşü AussieCamps'te planlayın",
           "body": [
             "Sürüşü AussieCamps'te bir gezi olarak oluşturun. Oatlands, Campbell Town ve Launceston'ı durak olarak ekleyin; her etap mesafesini ve sürüş süresini, ayrıca varmayı beklediğiniz gün için bir hava tahminini gösterir. Uygulama, park kurumlarından, yol idarelerinden ve kamu veri kümelerinden alınan 1.838 kamp alanı, 5.552 dinlenme alanı ve 1.393 <a data-guide=\"dump-points-australia-guide\">atık boşaltma noktası</a> barındırır; bir yer sayfası o kaynakların yayımladığı olanakları ve kendi notlarınız için bir not alanını listeler.",
-            "Kayıtlı yer ayrıntılarını okuyabilir, kaydedilmiş yerleri açabilir ve <a data-guide=\"camping-without-phone-signal\">çekim olmadığında</a> rehberleri kullanabilirsiniz. Harita karoları, rota, hava durumu ve fotoğraflar bağlantı gerektirir; bu yüzden Midlands kesiminden önce yükleyin. Uygulama yalnızca iPhone içindir, indirmesi ücretsizdir ve uygulama içi satın alımlar vardır."
+            "Kayıtlı yer ayrıntılarını okuyabilir, kaydedilmiş yerleri açabilir ve çekim olmadığında rehberleri kullanabilirsiniz. Harita karoları, rota, hava durumu ve fotoğraflar bağlantı gerektirir; bu yüzden Midlands kesiminden önce yükleyin. Uygulama yalnızca iPhone içindir, indirmesi ücretsizdir ve uygulama içi satın alımlar vardır. Hesap gerektirmez ve <a data-guide=\"best-road-trip-planner-apps-australia\">yol gezisi planlayıcı uygulamaları</a> karşılaştırmamız, sürüşün kendisini üstlenen Google Maps ve Apple Maps’in yanında nerede durduğunu gösteriyor."
           ],
           "tips": [
             "Her durağı sırayla ekleyin",
@@ -21739,7 +22029,7 @@
           "heading": "Alice Springs'ten Uluru'ya yolu AussieCamps'te planlayın",
           "body": [
             "Sürüşü AussieCamps'te Erldunda, Curtin Springs ve Yulara duraklarıyla bir seyahat olarak kurun. Her etap mesafesini ve sürüş süresini, varacağınız gün için de tahmini gösterir. Uygulama, park kurumlarından, karayolu otoritelerinden ve kamuya açık veri setlerinden alınan 1.838 kamp alanı, 5.552 dinlenme alanı ve 1.393 <a data-guide=\"dump-points-australia-guide\">atık boşaltma noktası</a> taşır ve bir yer sayfası bu kaynakların yayımladığı olanakları, artı size ait bir not alanını gösterir.",
-            "Sinyal olmadan da kayıtlı yer ayrıntılarını, kayıtlı yerleri ve rehberleri açabilirsiniz. Harita karoları, rota, hava durumu ve fotoğraflar için bağlantı gerekir, bu yüzden Alice Springs'ten ayrılmadan seyahati yükleyin. Uygulama iPhone içindir, indirmesi ücretsizdir, uygulama içi satın almalar vardır."
+            "Sinyal olmadan da kayıtlı yer ayrıntılarını, kayıtlı yerleri ve rehberleri açabilirsiniz. Harita karoları, rota, hava durumu ve fotoğraflar için bağlantı gerekir, bu yüzden Alice Springs'ten ayrılmadan seyahati yükleyin. Uygulama iPhone içindir, indirmesi ücretsizdir, uygulama içi satın almalar vardır. Hesap gerektirmez ve <a data-guide=\"best-road-trip-planner-apps-australia\">yol gezisi planlayıcı uygulamaları</a> karşılaştırmamız, sürüşün kendisini üstlenen Google Maps ve Apple Maps’in yanında nerede durduğunu gösteriyor."
           ],
           "tips": [
             "Her durağı sırayla ekleyin",
@@ -21934,7 +22224,7 @@
           "heading": "Adelaide'den Port Lincoln'a AussieCamps ile yapılacak yolculuğu planlayın",
           "body": [
             "Sürüşü bir gezi olarak inşa et AussieCamps Whyalla, Cowell ve Port Lincoln'u durak olarak ekleyerek her aya mesafesini ve sürüş süresini, varacağınız gün için bir tahmini gösteriyor. Uygulama 1.838 kamp alanı, 5.552 dinlenme alanı ve 1.393 <a data-guide=\"dump-points-australia-guide\">döküm noktaları</a> park agencies, yol otoriteleri ve genel veri kümelerinden ve bir yer sayfası bu kaynakların yayınladığı olanakları listeler, ayrıca kendi ayrıntılarınız için bir not alanı.",
-            "Depolanan yer detayları, kaydedilmiş yerler ve rehberler <a data-guide=\"camping-without-phone-signal\">sinyal yok</a> ile açılırken, harita karoları, yönlendirme, hava durumu ve fotoğraflar bağlantı gerektirir, bu yüzden Eyre Yarımadası'ndan önce geziyi yükleyin. Uygulama iPhone için yapılmıştır ve uygulama içi satın almalarla indirmek ücretsizdir."
+            "Depolanan yer detayları, kaydedilmiş yerler ve rehberler sinyal yok ile açılırken, harita karoları, yönlendirme, hava durumu ve fotoğraflar bağlantı gerektirir, bu yüzden Eyre Yarımadası'ndan önce geziyi yükleyin. Uygulama iPhone için yapılmıştır ve uygulama içi satın almalarla indirmek ücretsizdir. Hesap gerektirmez ve <a data-guide=\"best-road-trip-planner-apps-australia\">yol gezisi planlayıcı uygulamaları</a> karşılaştırmamız, sürüşün kendisini üstlenen Google Maps ve Apple Maps’in yanında nerede durduğunu gösteriyor."
           ],
           "tips": [
             "Her durağı sırayla ekle",
@@ -22104,7 +22394,7 @@
           "heading": "AussieCamps'te Melbourne'dan Mildura'ya yolculuğunu planlayın",
           "body": [
             "Bu sürüşü Bendigo durağı, Sea Lake veya Ouyen'deki bir yakıt ikmali ve Hattah-Kulkyne kamp alanı ile AussieCamps'te bir gezi olarak oluşturun. Her etap mesafesini ve sürüş süresini, ayrıca Mallee sıcağında sayılan varış gününüz için bir tahmini içerir. Uygulama, park ajanslarından, yol otoritelerinden ve genel veri kümelerinden elde edilen 1.838 kamp alanı, 5.552 dinlenme alanı ve 1.393 <a data-guide=\"dump-points-australia-guide\">atık noktası</a> barındırır; bunlara Parks Victoria kamp alanları da dahildir ve her yer sayfası bu kaynakların yayınladığı fotoğrafları, hava durumunu ve olanakları taşır.",
-            "<a data-guide=\"camping-without-phone-signal\">Sinyalsiz</a> olsanız bile depoladığınız yer detaylarına, kaydedilmiş yerlere ve rehberlere sahip olursunuz, ancak harita karoları, yönlendirme, hava durumu ve fotoğraflar bağlantı gerektirir, bu yüzden Melburn'deyken yolculuğu yükleyin. Yalnızca iPhone'da çalışır ve indirmek ücretsizdir, uygulama içi satın alımlar sunulmaktadır. Buradan batıya doğru yolculuk için Melbourne'dan Adelaide'e rehberini okuyun."
+            "Sinyalsiz olsanız bile depoladığınız yer detaylarına, kaydedilmiş yerlere ve rehberlere sahip olursunuz, ancak harita karoları, yönlendirme, hava durumu ve fotoğraflar bağlantı gerektirir, bu yüzden Melburn'deyken yolculuğu yükleyin. Yalnızca iPhone'da çalışır ve indirmek ücretsizdir, uygulama içi satın alımlar sunulmaktadır. Buradan batıya doğru yolculuk için Melbourne'dan Adelaide'e rehberini okuyun. Hesap gerektirmez ve <a data-guide=\"best-road-trip-planner-apps-australia\">yol gezisi planlayıcı uygulamaları</a> karşılaştırmamız, sürüşün kendisini üstlenen Google Maps ve Apple Maps’in yanında nerede durduğunu gösteriyor."
           ],
           "tips": [
             "Sürüş sırasındaki duraklar",
@@ -22301,7 +22591,7 @@
           "heading": "Townsville'den Mount Isa'ya yolculuğu AussieCamps'te planlayın",
           "body": [
             "Yolculuğu AussieCamps'te bir gezi olarak kurun: Townsville, Hughenden, Julia Creek, Cloncurry ve Mount Isa durak olarak, böylece her etap mesafesini, sürüş süresini ve varmayı beklediğiniz gün için bir hava tahminini gösterir. Uygulama, park kurumlarından, yol idarelerinden ve kamuya açık veri kümelerinden alınan 1.838 kamp alanı, 5.552 dinlenme alanı ve 1.393 <a data-guide=\"dump-points-australia-guide\">atık boşaltma noktası</a> barındırır ve bir Queensland parkının yer sayfası fotoğraflarını, olanaklarını ve hava tahminini gösterir.",
-            "Sinyal olmadığında kayıtlı yer ayrıntıları, kaydedilmiş yerler ve rehberler yine açılır, harita parçaları, rota, hava durumu ve fotoğraflar ise bağlantı ister, bu yüzden geziyi Townsville'de kurun. Yalnızca iPhone'da çalışır ve indirmesi ücretsizdir, uygulama içi satın alımlar mevcuttur. Kuzeye giden kıyı yolu için Brisbane'den Cairns'e rehberini okuyun, güneydeki outback yolunu ise <a data-guide=\"camping-rules-queensland\">Queensland</a> Outback Way rehberi anlatır."
+            "Sinyal olmadığında kayıtlı yer ayrıntıları, kaydedilmiş yerler ve rehberler yine açılır, harita parçaları, rota, hava durumu ve fotoğraflar ise bağlantı ister, bu yüzden geziyi Townsville'de kurun. Yalnızca iPhone'da çalışır ve indirmesi ücretsizdir, uygulama içi satın alımlar mevcuttur. Kuzeye giden kıyı yolu için Brisbane'den Cairns'e rehberini okuyun, güneydeki outback yolunu ise Queensland Outback Way rehberi anlatır. Hesap gerektirmez ve <a data-guide=\"best-road-trip-planner-apps-australia\">yol gezisi planlayıcı uygulamaları</a> karşılaştırmamız, sürüşün kendisini üstlenen Google Maps ve Apple Maps’in yanında nerede durduğunu gösteriyor."
           ],
           "tips": [
             "Townsville'den başlayarak duraklar sırayla",
@@ -22474,7 +22764,7 @@
           "heading": "Melbourne'dan Perth'e sürüşü AussieCamps'te planlayın",
           "body": [
             "Sürüşü AussieCamps'te bir gezi olarak oluşturun: Adelaide, Port Augusta, Ceduna, Eucla, Norseman ve Kalgoorlie'yi sırayla ekleyin; her etabın mesafesini ve sürüş süresini, varmayı beklediğiniz gün için bir tahminle gösterir. AussieCamps, park kurumlarından, yol idarelerinden ve kamu veri kümelerinden 1.838 kamp alanı, 5.552 dinlenme alanı ve 1.393 <a data-guide=\"dump-points-australia-guide\">atık boşaltma noktası</a> listeler ve her yer sayfası o kaynakların yayımladığı olanakları gösterir.",
-            "Adelaide'den ayrılmadan önce geziyi açın, çünkü harita karoları, rota ve hava durumu bağlantı gerektirir ve Nullarbor'da çok azı vardır. iPhone uygulamasını indirmek ücretsizdir ve uygulama içi satın alımlar vardır."
+            "Adelaide'den ayrılmadan önce geziyi açın, çünkü harita karoları, rota ve hava durumu bağlantı gerektirir ve Nullarbor'da çok azı vardır. iPhone uygulamasını indirmek ücretsizdir ve uygulama içi satın alımlar vardır. Hesap gerektirmez ve <a data-guide=\"best-road-trip-planner-apps-australia\">yol gezisi planlayıcı uygulamaları</a> karşılaştırmamız, sürüşün kendisini üstlenen Google Maps ve Apple Maps’in yanında nerede durduğunu gösteriyor."
           ],
           "tips": [
             "Her gecelik durağı sırayla ekleyin",
@@ -22623,7 +22913,7 @@
           "heading": "AussieCamps'te Perth'ten Darwin'e yolculuğunu planlayın",
           "body": [
             "Sürüşü bir gezi olarak AussieCamps oluşturun: Geraldton, Carnarvon, Karratha, Broome, Kununurra ve Katherine'ı sırayla ekleyin ve her bir etabı için mesafeyi ve sürüş süresini, varacağınız gün için bir tahmini gösterin. AussieCamps park ajanslarından, yol otoritelerinden ve genel veri kümelerinden 1.838 kamp alanı, 5.552 dinlenme alanı ve 1.393 <a data-guide=\"dump-points-australia-guide\">atık noktası</a> listeler ve her yer sayfası bu kaynakların yayınladığı olan tesisleri gösterir.",
-            "Bağlantınız varken geziyi açın, çünkü harita karoları, yönlendirme ve hava durumu buna ihtiyaç duyar ve Pilbara ile Kimberley'de az vardır. iPhone uygulaması ücretsiz indirilebilir, uygulama içi satın alımlar mevcuttur."
+            "Bağlantınız varken geziyi açın, çünkü harita karoları, yönlendirme ve hava durumu buna ihtiyaç duyar ve Pilbara ile Kimberley'de az vardır. iPhone uygulaması ücretsiz indirilebilir, uygulama içi satın alımlar mevcuttur. Hesap gerektirmez ve <a data-guide=\"best-road-trip-planner-apps-australia\">yol gezisi planlayıcı uygulamaları</a> karşılaştırmamız, sürüşün kendisini üstlenen Google Maps ve Apple Maps’in yanında nerede durduğunu gösteriyor."
           ],
           "tips": [
             "Her gece duraklamayı sırayla ekleyin",
@@ -22760,7 +23050,7 @@
           "heading": "Brisbane'den Darwin'e yolculuğu AussieCamps'te planlayın",
           "body": [
             "Sürüşü AussieCamps'te bir gezi olarak kurun: Charleville, Longreach, Mount Isa, Tennant Creek ve Katherine'i sırayla ekleyin; her etabın mesafesini ve sürüş süresini, ayrıca varmayı beklediğiniz gün için hava tahminini gösterir. AussieCamps, park kurumlarından, yol idarelerinden ve kamuya açık veri setlerinden 1.838 kamp alanı, 5.552 dinlenme alanı ve 1.393 <a data-guide=\"dump-points-australia-guide\">atık boşaltma noktası</a> listeler ve her yer sayfası bu kaynakların yayımladığı olanakları gösterir.",
-            "Geziyi bağlantınız varken açın, çünkü harita karoları, rota ve hava durumu bağlantı ister, outback'te ise bağlantı azdır. iPhone uygulamasını indirmek ücretsizdir ve uygulama içi satın alımlar sunar."
+            "Geziyi bağlantınız varken açın, çünkü harita karoları, rota ve hava durumu bağlantı ister, outback'te ise bağlantı azdır. iPhone uygulamasını indirmek ücretsizdir ve uygulama içi satın alımlar sunar. Hesap gerektirmez ve <a data-guide=\"best-road-trip-planner-apps-australia\">yol gezisi planlayıcı uygulamaları</a> karşılaştırmamız, sürüşün kendisini üstlenen Google Maps ve Apple Maps’in yanında nerede durduğunu gösteriyor."
           ],
           "tips": [
             "Her konaklama durağını sırayla ekleyin",
@@ -22897,7 +23187,7 @@
           "heading": "Brisbane'den Adelaide'e yolculuğu AussieCamps'te planlayın",
           "body": [
             "Sürüşü AussieCamps'te bir gezi olarak kurun: Moree, Dubbo, Mildura ve Adelaide'de son bir geceyi sırayla ekleyin; her etabın mesafesini ve sürüş süresini, ayrıca varmayı beklediğiniz gün için hava tahminini gösterir. AussieCamps, park kurumlarından, yol idarelerinden ve kamuya açık veri setlerinden 1.838 kamp alanı, 5.552 dinlenme alanı ve 1.393 <a data-guide=\"dump-points-australia-guide\">atık boşaltma noktası</a> listeler ve her yer sayfası bu kaynakların yayımladığı olanakları gösterir.",
-            "Geziyi bağlantınız varken açın, çünkü harita karoları, rota ve hava durumu bağlantı ister. iPhone uygulamasını indirmek ücretsizdir ve uygulama içi satın alımlar sunar."
+            "Geziyi bağlantınız varken açın, çünkü harita karoları, rota ve hava durumu bağlantı ister. iPhone uygulamasını indirmek ücretsizdir ve uygulama içi satın alımlar sunar. Hesap gerektirmez ve <a data-guide=\"best-road-trip-planner-apps-australia\">yol gezisi planlayıcı uygulamaları</a> karşılaştırmamız, sürüşün kendisini üstlenen Google Maps ve Apple Maps’in yanında nerede durduğunu gösteriyor."
           ],
           "tips": [
             "Her konaklama durağını sırayla ekleyin",
@@ -23016,7 +23306,7 @@
           "heading": "Brisbane'den Airlie Beach'e yolculuğu AussieCamps'te planlayın",
           "body": [
             "Sürüşü AussieCamps'te bir gezi olarak kurun: Bundaberg, Rockhampton, Mackay ve Airlie Beach'i sırayla ekleyin; her etabın mesafesini ve sürüş süresini, ayrıca varmayı beklediğiniz gün için hava tahminini gösterir. AussieCamps, park kurumlarından, yol idarelerinden ve kamuya açık veri setlerinden 1.838 kamp alanı, 5.552 dinlenme alanı ve 1.393 <a data-guide=\"dump-points-australia-guide\">atık boşaltma noktası</a> listeler ve her yer sayfası bu kaynakların yayımladığı olanakları gösterir.",
-            "Geziyi bağlantınız varken açın, çünkü harita karoları, rota ve hava durumu bağlantı ister. iPhone uygulamasını indirmek ücretsizdir ve uygulama içi satın alımlar sunar."
+            "Geziyi bağlantınız varken açın, çünkü harita karoları, rota ve hava durumu bağlantı ister. iPhone uygulamasını indirmek ücretsizdir ve uygulama içi satın alımlar sunar. Hesap gerektirmez ve <a data-guide=\"best-road-trip-planner-apps-australia\">yol gezisi planlayıcı uygulamaları</a> karşılaştırmamız, sürüşün kendisini üstlenen Google Maps ve Apple Maps’in yanında nerede durduğunu gösteriyor."
           ],
           "tips": [
             "Her konaklama durağını sırayla ekleyin",
@@ -23138,7 +23428,7 @@
           "heading": "Sydney'den Byron Bay'e yolculuğu AussieCamps'te planlayın",
           "body": [
             "Yolculuğu AussieCamps'te bir gezi olarak kurun: Port Macquarie, Coffs Harbour ve Byron Bay'i sırayla ekleyin, her etabın mesafesini ve sürüş süresini, ayrıca varmayı beklediğiniz gün için bir hava tahminini gösterir. AussieCamps, park kurumlarından, yol idarelerinden ve kamuya açık veri kümelerinden 1.838 kamp alanını, 5.552 dinlenme alanını ve 1.393 <a data-guide=\"dump-points-australia-guide\">atık boşaltma noktasını</a> listeler ve her yer sayfası bu kaynakların yayımladığı olanakları gösterir.",
-            "Bağlantınız varken geziyi açın, çünkü harita parçaları, rota ve hava durumu bağlantı gerektirir. iPhone uygulaması uygulama içi satın alımlarla ücretsiz indirilir."
+            "Bağlantınız varken geziyi açın, çünkü harita parçaları, rota ve hava durumu bağlantı gerektirir. iPhone uygulaması uygulama içi satın alımlarla ücretsiz indirilir. Hesap gerektirmez ve <a data-guide=\"best-road-trip-planner-apps-australia\">yol gezisi planlayıcı uygulamaları</a> karşılaştırmamız, sürüşün kendisini üstlenen Google Maps ve Apple Maps’in yanında nerede durduğunu gösteriyor."
           ],
           "tips": [
             "Her gecelik durağı sırayla ekleyin",
@@ -23257,7 +23547,7 @@
           "heading": "AussieCamps'te Sydney'den Gold Coast'a yolculuğunu planlayın",
           "body": [
             "Sürüşü AussieCamps bir gezi olarak oluşturun: Port Macquarie, Coffs Harbour ve bir Gold Coast parkı sırayla ekleyin ve her bir bölümün mesafesini ve sürüş süresini, varacağınız gün için bir tahmini gösterin. AussieCamps park ajanslarından, yol otoritelerinden ve genel veri kümelerinden 1.838 kamp alanı, 5.552 dinlenme alanı ve 1.393 <a data-guide=\"dump-points-australia-guide\">atık noktası</a> listeler ve her yer sayfası bu kaynakların yayınladığı olan olan olan tesisleri gösterir.",
-            "Bağlantınız varken geziyi açın, çünkü harita karoları, yönlendirme ve hava durumu buna ihtiyaç duyar. iPhone uygulaması ücretsiz indirilebilir, uygulama içi satın alımlar mevcuttur."
+            "Bağlantınız varken geziyi açın, çünkü harita karoları, yönlendirme ve hava durumu buna ihtiyaç duyar. iPhone uygulaması ücretsiz indirilebilir, uygulama içi satın alımlar mevcuttur. Hesap gerektirmez ve <a data-guide=\"best-road-trip-planner-apps-australia\">yol gezisi planlayıcı uygulamaları</a> karşılaştırmamız, sürüşün kendisini üstlenen Google Maps ve Apple Maps’in yanında nerede durduğunu gösteriyor."
           ],
           "tips": [
             "Her gece duraklamayı sırayla ekleyin",
@@ -23382,7 +23672,7 @@
           "heading": "Perth'ten Esperance'a sürüşü AussieCamps'te planlayın",
           "body": [
             "Sürüşü AussieCamps'te bir gezi olarak oluşturun: Wagin, Hyden, Ravensthorpe ve Esperance'ı sırayla ekleyin; her etabın mesafesini ve sürüş süresini, varmayı beklediğiniz gün için bir tahminle gösterir. AussieCamps, park kurumlarından, yol idarelerinden ve kamu veri kümelerinden 1.838 kamp alanı, 5.552 dinlenme alanı ve 1.393 <a data-guide=\"dump-points-australia-guide\">atık boşaltma noktası</a> listeler ve her yer sayfası o kaynakların yayımladığı olanakları gösterir.",
-            "Hâlâ bağlantınız varken geziyi açın, çünkü harita karoları, rota ve hava durumu bağlantı gerektirir. iPhone uygulamasını indirmek ücretsizdir ve uygulama içi satın alımlar vardır."
+            "Hâlâ bağlantınız varken geziyi açın, çünkü harita karoları, rota ve hava durumu bağlantı gerektirir. iPhone uygulamasını indirmek ücretsizdir ve uygulama içi satın alımlar vardır. Hesap gerektirmez ve <a data-guide=\"best-road-trip-planner-apps-australia\">yol gezisi planlayıcı uygulamaları</a> karşılaştırmamız, sürüşün kendisini üstlenen Google Maps ve Apple Maps’in yanında nerede durduğunu gösteriyor."
           ],
           "tips": [
             "Her gecelik durağı sırayla ekleyin",
@@ -23501,7 +23791,7 @@
           "heading": "Brisbane'den Coffs Harbour'a yolculuğu AussieCamps'te planlayın",
           "body": [
             "Sürüşü AussieCamps'te bir gezi olarak kurun: Byron Bay, Yamba ve Coffs Harbour'u sırayla ekleyin; her etabın mesafesini ve sürüş süresini, ayrıca varmayı beklediğiniz gün için hava tahminini gösterir. AussieCamps, park kurumlarından, yol idarelerinden ve kamuya açık veri setlerinden 1.838 kamp alanı, 5.552 dinlenme alanı ve 1.393 <a data-guide=\"dump-points-australia-guide\">atık boşaltma noktası</a> listeler ve her yer sayfası bu kaynakların yayımladığı olanakları gösterir.",
-            "Geziyi bağlantınız varken açın, çünkü harita karoları, rota ve hava durumu bağlantı ister. iPhone uygulamasını indirmek ücretsizdir ve uygulama içi satın alımlar sunar."
+            "Geziyi bağlantınız varken açın, çünkü harita karoları, rota ve hava durumu bağlantı ister. iPhone uygulamasını indirmek ücretsizdir ve uygulama içi satın alımlar sunar. Hesap gerektirmez ve <a data-guide=\"best-road-trip-planner-apps-australia\">yol gezisi planlayıcı uygulamaları</a> karşılaştırmamız, sürüşün kendisini üstlenen Google Maps ve Apple Maps’in yanında nerede durduğunu gösteriyor."
           ],
           "tips": [
             "Her konaklama durağını sırayla ekleyin",
@@ -23626,7 +23916,7 @@
           "heading": "AussieCamps'te Sydney'den Dubbo'ya yolculuğunu planlayın",
           "body": [
             "Sürüşü bir gezi olarak AussieCamps oluşturun: Katoomba, Bathurst, Orange ve Dubbo'yu sırayla ekleyin ve her bir etabı için mesafeyi ve sürüş süresini, var etmeyi beklediğiniz gün için bir tahmini gösterin. AussieCamps park ajanslarından, yol otoritelerinden ve genel veri kümelerinden 1.838 kamp alanı, 5.552 dinlenme alanı ve 1.393 <a data-guide=\"dump-points-australia-guide\">atık noktası</a> listeler ve her yer sayfası bu kaynakların yayınladığı olan tesisleri gösterir.",
-            "Bağlantınız varken geziyi açın, çünkü harita karoları, yönlendirme ve hava durumu buna ihtiyaç duyar. iPhone uygulaması ücretsiz indirilebilir, uygulama içi satın alımlar mevcuttur."
+            "Bağlantınız varken geziyi açın, çünkü harita karoları, yönlendirme ve hava durumu buna ihtiyaç duyar. iPhone uygulaması ücretsiz indirilebilir, uygulama içi satın alımlar mevcuttur. Hesap gerektirmez ve <a data-guide=\"best-road-trip-planner-apps-australia\">yol gezisi planlayıcı uygulamaları</a> karşılaştırmamız, sürüşün kendisini üstlenen Google Maps ve Apple Maps’in yanında nerede durduğunu gösteriyor."
           ],
           "tips": [
             "Her durağı sırayla ekle",
@@ -23835,7 +24125,7 @@
           "heading": "Fiyatı değiştiren ehliyet, yaş ve yol kuralları",
           "body": [
             "Apollo ve Maui standart karavanları, tam ehliyetli 21 yaş ve üzeri sürücülere kiralar ve fotokopi değil, fiziksel ehliyeti ister. İngilizce değilse akredite bir İngilizce tercüme veya Uluslararası Sürücü Belgesi isterler, aksi halde minibüsü teslim edemezler. Travellers Autobarn geçerli bir uluslararası ehliyeti veya ikamet ettiğiniz ülkeden bir tam ehliyeti kabul eder ve tercüme gerekebileceğini söyler.",
-            "Sürebileceğiniz yollar teminatınızı etkiler. Grup SSS'si, 2WD karavanların, tanınmış bir kamp alanına veya büyük bir cazibe merkezine giden 12 km'den kısa, iyi bakımlı erişim yolları dışında asfaltsız yollarda sürülemeyeceğini ve plajlara izin verilmediğini söylüyor. Wicked Campers, 2WD karavanların asfaltsız yollarda yalnızca 10 km sürebileceğini ve plajlara ve arazi parkurlarına izin verilmediğini söylüyor. Travellers Autobarn, kiracının asfaltsız yollarda veya plajda sürmenin yol açtığı hasardan sorumlu olduğunu söylüyor."
+            "Sürebileceğiniz yollar teminatınızı etkiler. Grup SSS'si, 2WD karavanların, tanınmış bir kamp alanına veya büyük bir cazibe merkezine giden 12 km'den kısa, iyi bakımlı erişim yolları dışında asfaltsız yollarda sürülemeyeceğini ve plajlara izin verilmediğini söylüyor. Wicked Campers, 2WD karavanların asfaltsız yollarda yalnızca 10 km sürebileceğini ve plajlara ve arazi parkurlarına izin verilmediğini söylüyor. Travellers Autobarn, kiracının asfaltsız yollarda veya plajda sürmenin yol açtığı hasardan sorumlu olduğunu söylüyor. Yeni Zelanda’ya da mı gidiyorsunuz? KiwiCamping <a data-sister=\"campervan-hire-cost-new-zealand-2026\">Yeni Zelanda’da karavan kiralamanın maliyetini</a> ele alıyor."
           ],
           "tips": [
             "Fiziksel ehliyetinizi yanınızda taşıyın",
@@ -24534,7 +24824,7 @@
           "heading": "Haftalık rakamı düşürmenin yolları",
           "body": [
             "Daha az kilometre sürün, çünkü yakıt mesafeyle ölçeklenir. <a data-guide=\"is-free-camping-legal-australia\">Ücretsiz kamplar</a>ı yalnızca arazi yöneticisi tabela veya genel kuralla kampa izin verdiği yerlerde kullanın ve ücretsiz kamp rehberindeki eyalet kurallarını okuyun. Kamp minibüsü bütçe rehberinin önerdiği gibi, iki veya üç düşük maliyetli geceyi duş, çamaşır, su ve şarj için bir hizmetli geceyle eşleştirin.",
-            "Rezervasyondan önce her park kurumunun ücret sayfasına bakın; çünkü Victoria'nın yarı fiyat ücretleri Temmuz 2027'de bitiyor ve ücretler her 1 Temmuz'da değişebilir."
+            "Rezervasyondan önce her park kurumunun ücret sayfasına bakın; çünkü Victoria'nın yarı fiyat ücretleri Temmuz 2027'de bitiyor ve ücretler her 1 Temmuz'da değişebilir. Yeni Zelanda’ya da mı gidiyorsunuz? KiwiCamping’de <a data-sister=\"working-holiday-road-trip-budget-new-zealand-2026\">Yeni Zelanda için çalışma tatili yol gezisi bütçesi</a> var."
           ],
           "tips": [
             "Daha az kilometre, daha düşük yakıt",
@@ -25035,7 +25325,7 @@
           "heading": "Daha az nasıl ödenir",
           "body": [
             "Bir pil veya güneş enerjisi sizi kapsadığında elektrik gerektirmeyen bir site seçin, yoğun olmayan dönemde seyahat edin ve Ross'un müzakere edilebilir olarak listelediği haftalık ücretler hakkında bilgi alın. Aynı kasabadaki bir belediye parkı ile bir zincir parktaki aynı tarihleri karşılaştırın.",
-            "BIG4 Holiday Perks+ ve G'day Rewards her biri konaklamada %10 indirim sunar, bu indirim rezervasyon başına 50$ ile sınırlıdır. Aynı zincirde birkaç gece konaklayacağınız bir gezi, üyelik ücretini karşılayabilir; ancak bir hafta sonu için genellikle karşılamaz."
+            "BIG4 Holiday Perks+ ve G'day Rewards her biri konaklamada %10 indirim sunar, bu indirim rezervasyon başına 50$ ile sınırlıdır. Aynı zincirde birkaç gece konaklayacağınız bir gezi, üyelik ücretini karşılayabilir; ancak bir hafta sonu için genellikle karşılamaz. Yeni Zelanda’ya da mı gidiyorsunuz? KiwiCamping’de <a data-sister=\"holiday-park-prices-new-zealand-2026\">Yeni Zelanda’daki tatil parkı fiyatları</a> var."
           ],
           "tips": [
             "Güçsüz olduğunda",
@@ -25669,7 +25959,7 @@
           "heading": "AussieCamps'te tatil gezileri planlayın",
           "body": [
             "AussieCamps, kamp alanlarını, dinlenme alanlarını ve tatil parklarını tek bir haritada gösterir, bu nedenle ilk tercihiniz tatiller için dolu olduğunda, bir sonraki vadide veya bir sonraki kasabada bakabilir ve alternatifleri gezinize kaydedebilirsiniz. BookEasy tarafından listelenen tatil parkları uygulama üzerinden rezerve edilebilir.",
-            "Yer ayrıntıları sinyalsiz kullanım için telefona kaydedilir. Harita, rota ve hava durumu için bağlantı gerekir ve AussieCamps iPhone'da çalışır."
+            "Yer ayrıntıları sinyalsiz kullanım için telefona kaydedilir. Harita, rota ve hava durumu için bağlantı gerekir ve AussieCamps iPhone'da çalışır. Uzun bir sürüş için Google Maps, Apple Maps ve WikiCamps ile karşılaştırmak için <a data-guide=\"best-road-trip-planner-apps-australia\">yol gezisi planlayıcı uygulamaları</a> karşılaştırmasına bakın."
           ],
           "tips": [
             "Hemen ikinci bir kamp alanı bul",
@@ -25871,7 +26161,7 @@
           "heading": "AussieCamps'te yakıt durakları planlayın",
           "body": [
             "AussieCamps, yolculuğunuzdaki duraklar arasındaki sürüş mesafesini toplar, böylece uzun etapları görebilir ve ayrılmadan nerede yakıt alacağınızı planlayabilirsiniz. Yakıt alacağınız kasabaları kamp alanlarınızla birlikte kaydedin.",
-            "Yer ayrıntıları sinyalsiz kullanım için telefona kaydedilir. Harita, rota ve hava durumu için bağlantı gerekir ve AussieCamps iPhone'da çalışır."
+            "Yer ayrıntıları sinyalsiz kullanım için telefona kaydedilir. Harita, rota ve hava durumu için bağlantı gerekir ve AussieCamps iPhone'da çalışır. Uzun bir sürüş için Google Maps, Apple Maps ve WikiCamps ile karşılaştırmak için <a data-guide=\"best-road-trip-planner-apps-australia\">yol gezisi planlayıcı uygulamaları</a> karşılaştırmasına bakın."
           ],
           "tips": [
             "Her etabın mesafesini görün",
@@ -26026,7 +26316,7 @@
           "heading": "AussieCamps'te şehir gezileri planla",
           "body": [
             "AussieCamps, Sydney, Melbourne ve Brisbane çevresindeki kamp alanlarını, tatil parklarını ve dinlenme alanlarını gösterir, böylece şehir dışında durup <a data-guide=\"public-transport-costs-australia-2026\">toplu taşıma</a> ile içeri girebilir veya şehir içinde geçireceğiniz günü planlayabilirsiniz. Bir gezi, duraklar arasındaki sürüş mesafesini toplar.",
-            "Yer ayrıntıları sinyalsiz kullanım için telefona kaydedilir. Harita, rota ve hava durumu için bağlantı gerekir ve AussieCamps iPhone'da çalışır."
+            "Yer ayrıntıları sinyalsiz kullanım için telefona kaydedilir. Harita, rota ve hava durumu için bağlantı gerekir ve AussieCamps iPhone'da çalışır. Uzun bir sürüş için Google Maps, Apple Maps ve WikiCamps ile karşılaştırmak için <a data-guide=\"best-road-trip-planner-apps-australia\">yol gezisi planlayıcı uygulamaları</a> karşılaştırmasına bakın."
           ],
           "tips": [
             "Şehrin dışında kalın",
@@ -26175,7 +26465,7 @@
           "heading": "Avustralya içinde: sıradaki sınırlar",
           "body": [
             "Havalimanından çıkmak son kontrol değildir. Birçok eyaletin kendi <a data-guide=\"interstate-biosecurity-road-trip\">biyogüvenlik</a> kuralları vardır; bu yüzden taze meyve, sebze, bal, bitki ve toprak Western Australia, South Australia ve Tasmania sınırlarında yeniden durdurulabilir, kontrol noktalarında atık kutuları bulunur. Tourism Australia, meyve, sebze ve bal gibi bitki ve gıda ürünlerinin bazı eyalet sınırları arasında yasak olduğunu belirtiyor.",
-            "Yiyecek alışverişinizi bu sınırlara göre planlayın ve bölgeler arasında botlarınızı ve çadır kazıklarınızı temizlemeye devam edin: toprak, bitki hastalıklarını Avustralya içinde de yurt dışından olduğu kadar kolay taşır. <a data-guide=\"camping-rules-western-australia\">Western Australia</a>'nın dieback bölgelerinde yürüyüş girişlerinde bot temizleme istasyonları vardır."
+            "Yiyecek alışverişinizi bu sınırlara göre planlayın ve bölgeler arasında botlarınızı ve çadır kazıklarınızı temizlemeye devam edin: toprak, bitki hastalıklarını Avustralya içinde de yurt dışından olduğu kadar kolay taşır. <a data-guide=\"camping-rules-western-australia\">Western Australia</a>'nın dieback bölgelerinde yürüyüş girişlerinde bot temizleme istasyonları vardır. Yeni Zelanda’ya da mı gidiyorsunuz? KiwiCamping, havalimanında daha da sıkı olan <a data-sister=\"new-zealand-biosecurity-camping-gear\">Yeni Zelanda biyogüvenliği için kamp ekipmanı temizliğini</a> ele alıyor."
           ],
           "tips": [
             "Sınırdan önce buzdolabını boşaltın",
@@ -26187,7 +26477,7 @@
           "heading": "İlk geceleri AussieCamps ile planlayın",
           "body": [
             "Girişi geçtikten sonra AussieCamps, her varış şehrinin çevresindeki kamp alanlarını, dinlenme noktalarını, içme suyu noktalarını ve <a data-guide=\"dump-points-australia-guide\">atık boşaltma noktalarını</a>, park kurumlarının yayımladığı olanaklar, ücretler ve erişim notlarıyla birlikte listeler. Ayrıca ilk gece duş imkânı için uygulamadan rezerve edebileceğiniz tatil parklarını, motelleri ve B&B'leri de gösterir.",
-            "İlk duraklarınızı bir geziye kaydedin; AussieCamps her etap için sürüş mesafesini ve süresini gösterir. Yer ayrıntıları <a data-guide=\"camping-without-phone-signal\">sinyal olmadan</a> da okunabilir; harita, yol tarifi ve hava durumu için bağlantı gerekir. AussieCamps iPhone'da çalışır."
+            "İlk duraklarınızı bir geziye kaydedin; AussieCamps her etap için sürüş mesafesini ve süresini gösterir. Yer ayrıntıları sinyal olmadan da okunabilir; harita, yol tarifi ve hava durumu için bağlantı gerekir. AussieCamps iPhone'da çalışır. <a data-guide=\"best-camping-app-australia\">En iyi kamp uygulamaları</a> karşılaştırmamız WikiCamps, CAMPS ve CamperMate’i de kapsıyor."
           ],
           "tips": [
             "Havalimanına yakın kamplar",
@@ -26310,7 +26600,7 @@
           "heading": "Kamp yerini seçin ve kampı kapatın",
           "body": [
             "Sivrisinekler durgun suda, tatarcıklar haliç çamurunda ürer; bu yüzden aynı kamp alanı bir tarafta katlanılabilir, diğer tarafta sefil olabilir. Esintili bir yer seçin, mangrovlardan, bataklıklardan ve durgun derelerden uzakta ve gün ışığında değerlendirmek için yeterince erken varın.",
-            "Healthy WA, tatarcıkların standart sinekliklerden geçebilecek kadar küçük olduğunu söylüyor; bu yüzden karavanları ve çadırları ince ağ ile kapatın ve bir fanın veya hareket eden havanın onları caydırdığını not ediyor. Alacakaranlıktan önce kapatın, yemek yaparken sineklik kapısını kapalı tutun ve çadırınızda ya da vanınızda boşluk varsa ağ altında uyuyun."
+            "Healthy WA, tatarcıkların standart sinekliklerden geçebilecek kadar küçük olduğunu söylüyor; bu yüzden karavanları ve çadırları ince ağ ile kapatın ve bir fanın veya hareket eden havanın onları caydırdığını not ediyor. Alacakaranlıktan önce kapatın, yemek yaparken sineklik kapısını kapalı tutun ve çadırınızda ya da vanınızda boşluk varsa ağ altında uyuyun. Yeni Zelanda’ya da mı gidiyorsunuz? KiwiCamping <a data-sister=\"sandflies-new-zealand-camping\">orada hesaba katmanız gereken ısırık olan kum sineklerini</a> ele alıyor."
           ],
           "tips": [
             "Esinti barınaktan iyi",
@@ -26517,7 +26807,7 @@
           "heading": "Sınırın altında sürmek",
           "body": [
             "<a data-guide=\"camping-rules-queensland\">Queensland</a>'in pratik kuralı her yerde geçerlidir: işaretli sınır iyi koşullarda azamidir ve yağmur, karanlık veya bir tehlike daha azını gerektirir. Aynısı Tasmania'nın varsayılan olarak 80 km/sa ile sınırladığı çakıl için ve yan rüzgârda uzun bir karavan için de geçerlidir.",
-            "Eğer <a data-guide=\"towing-caravan-australia-road-rules\">karavan çekiyorsanız</a>, işaretli sınırın üzerine daha düşük araç sınırları uygulanabilir ve eyalete göre değişir. Yol çalışmaları, yanıp sönen ışıklı acil araçlar ve yoldaki hayvanlar için yavaşlayın ve arkanızda kuyruk oluştuğunda trafiğin geçmesine izin vermek için kenara çekin."
+            "Eğer <a data-guide=\"towing-caravan-australia-road-rules\">karavan çekiyorsanız</a>, işaretli sınırın üzerine daha düşük araç sınırları uygulanabilir ve eyalete göre değişir. Yol çalışmaları, yanıp sönen ışıklı acil araçlar ve yoldaki hayvanlar için yavaşlayın ve arkanızda kuyruk oluştuğunda trafiğin geçmesine izin vermek için kenara çekin. Yeni Zelanda’ya da mı gidiyorsunuz? KiwiCamping <a data-sister=\"speed-limits-new-zealand-visitors\">Yeni Zelanda’daki hız sınırlarını</a> ele alıyor."
           ],
           "tips": [
             "Tabelalar azamidir",
@@ -26662,7 +26952,7 @@
           "heading": "İlk günü kısa tutun",
           "body": [
             "Uzun bir uçuş, yeni bir araba ve yolun öbür tarafı birleşir. Aracı sabah, bir gecelik uykudan sonra alın ve ilk günün sürüşünü kısa tutun; ideal olarak havalimanından iki saat içindeki bir kamp alanına veya tatil parkına. Tourism Australia, outback'te ve taşra bölgelerinde geceleri sürmeye karşı uyarır, çünkü <a data-guide=\"australia-road-trip-fatigue-wildlife-safety\">kanguruler</a> ve diğer hayvanlar karanlıkta zor görülür.",
-            "Yorgunluk eski alışkanlıkları güçlendirir; bu yüzden en az iki saatte bir mola verin ve mümkünse sürücü değiştirin. Soldan birkaç gün sürdükten sonra çoğu ziyaretçi alışkanlığın yerleştiğini görür; uyanık kalınacak anlar sessiz olanlardır."
+            "Yorgunluk eski alışkanlıkları güçlendirir; bu yüzden en az iki saatte bir mola verin ve mümkünse sürücü değiştirin. Soldan birkaç gün sürdükten sonra çoğu ziyaretçi alışkanlığın yerleştiğini görür; uyanık kalınacak anlar sessiz olanlardır. Yeni Zelanda’ya da mı gidiyorsunuz? KiwiCamping <a data-sister=\"left-side-driving-new-zealand\">Yeni Zelanda’da soldan sürmeyi</a> ele alıyor."
           ],
           "tips": [
             "Bir gecelik uykudan sonra alın",
@@ -27098,7 +27388,7 @@
           "heading": "Nasıl seçtik",
           "body": [
             "Bir ziyaretçinin yol gezisinin gerektirdiği her iş için bir uygulama seçtik ve her fiyatı, puanı ve güncelleme tarihini 9 Kasım 2026'da Avustralya App Store'da kontrol ettik. Çoğu yolcunun zaten sahip olduğu rezervasyon ve araç paylaşım uygulamalarını ve yalnızca uzak dört çekerli rotalar için önemli olan ücretli çevrimdışı topografik harita uygulamalarını dışarıda bıraktık.",
-            "AussieCamps'i biz yapıyoruz ve onu başa koyduk; buradaki başka hiçbir geliştirici dahil edilmek için ödeme yapmadı. O zamandan beri değişen bir şey mi fark ettiniz? Destek sayfasında bize söyleyin."
+            "AussieCamps'i biz yapıyoruz ve onu başa koyduk; buradaki başka hiçbir geliştirici dahil edilmek için ödeme yapmadı. O zamandan beri değişen bir şey mi fark ettiniz? Destek sayfasında bize söyleyin. Yeni Zelanda’ya da mı gidiyorsunuz? KiwiCamping <a data-sister=\"best-travel-apps-new-zealand\">Yeni Zelanda için en iyi seyahat uygulamalarını</a> listeliyor."
           ],
           "tips": [
             "9 Kasım 2026'da kontrol edildi",
@@ -28090,7 +28380,7 @@
           "heading": "AussieCamps'te ücretsiz alanları bulun",
           "body": [
             "AussieCamps, 372 NSW milli park kamp alanını, 869 yol kenarı dinlenme noktasını ve 347 kamuya açık <a data-guide=\"dump-points-australia-guide\">atık boşaltma noktasını</a> kurumun yayımladığı olanaklar, ücretler ve kurallarla haritalar. Ücretsiz alanlar dahil maliyete göre filtreleyebilir, beğendiklerinizi bir geziye kaydedebilir ve duraklar arasındaki sürüş mesafesini görebilirsiniz.",
-            "Eyalet ormanı kamp alanları henüz uygulamada değil, bu yüzden onlar için Forestry Corporation sayfalarını kullanın. Yer ayrıntıları sinyalsiz kullanım için telefona kaydedilir; harita, rota ve hava durumu için bağlantı gerekir. AussieCamps iPhone'da çalışır."
+            "Eyalet ormanı kamp alanları henüz uygulamada değil, bu yüzden onlar için Forestry Corporation sayfalarını kullanın. Yer ayrıntıları sinyalsiz kullanım için telefona kaydedilir; harita, rota ve hava durumu için bağlantı gerekir. AussieCamps iPhone'da çalışır. WikiCamps ve CAMPS dahil diğer seçenekler için <a data-guide=\"best-camping-app-australia\">en iyi kamp uygulamaları</a> karşılaştırmasına bakın."
           ],
           "tips": [
             "Maliyete göre filtreleyin",
@@ -28442,7 +28732,7 @@
           "heading": "AussieCamps'te ücretsiz kampları bulun",
           "body": [
             "AussieCamps, 517 Queensland park ve orman kamp alanını, 1,688 yol kenarı dinlenme noktasını ve 324 kamuya açık <a data-guide=\"dump-points-australia-guide\">atık boşaltma noktasını</a> kurumun yayımladığı şekliyle her yerin olanakları ve ücretleriyle haritalar. Ücretsiz alanlar dahil maliyete göre filtreleyebilir ve duraklar arasındaki mesafeyi toplayan bir gezi oluşturabilirsiniz; bu uzun outback etaplarında yardımcı olur.",
-            "Yer ayrıntıları sinyalsiz kullanım için telefona kaydedilir. Harita, rota ve hava durumu için bağlantı gerekir ve AussieCamps iPhone'da çalışır."
+            "Yer ayrıntıları sinyalsiz kullanım için telefona kaydedilir. Harita, rota ve hava durumu için bağlantı gerekir ve AussieCamps iPhone'da çalışır. Uzun bir sürüş için Google Maps, Apple Maps ve WikiCamps ile karşılaştırmak için <a data-guide=\"best-road-trip-planner-apps-australia\">yol gezisi planlayıcı uygulamaları</a> karşılaştırmasına bakın."
           ],
           "tips": [
             "1,688 dinlenme noktası",
@@ -29035,7 +29325,7 @@
         {
           "heading": "Planlama ve araçlar",
           "body": [
-            "Ülke turu, onlarca duraklık bir gezidir ve bir planlama uygulaması kâğıt listeden daha çok işe yarar. Avustralya turu için en iyi uygulamalar rehberi sunulanları karşılaştırır; AussieCamps planlama rehberi ise uzun bir gezinin tarihli ve notlu sıralı duraklar olarak nasıl kurulacağını anlatır.",
+            "Ülke turu, onlarca duraklık bir gezidir ve bir planlama uygulaması kâğıt listeden daha çok işe yarar. Avustralya turu için en iyi uygulamalar rehberi sunulanları karşılaştırır; AussieCamps planlama rehberi ise uzun bir gezinin tarihli ve notlu sıralı duraklar olarak nasıl kurulacağını anlatır. Sürüşün kendisi için <a data-guide=\"best-road-trip-planner-apps-australia\">yol gezisi planlayıcı uygulamaları</a> karşılaştırması, uygulamayı Google Maps, Apple Maps ve CAMPS’in yanına koyuyor.",
             "Kurallar ve koşullar eyalete göre çok değişir, bu yüzden her sınırı geçmeden önce kamp kuralları ve <a data-guide=\"interstate-biosecurity-road-trip\">biyogüvenlik</a> rehberlerini okumaya değer."
           ],
           "tips": [
@@ -30509,7 +30799,7 @@
           "heading": "AussieCamps'te Sydney yakınlarında ücretsiz kamplar bulun.",
           "body": [
             "AussieCamps, 372 NSW milli park kamp alanını, 869 yol kenarı dinlenme noktasını ve 347 kamuya açık <a data-guide=\"dump-points-australia-guide\">atık boşaltma noktasını</a> kurumun yayımladığı olanaklar, ücretler ve kurallarla haritalar. Ücretsiz alanlar dahil maliyete göre filtreleyebilir, beğendiklerinizi bir geziye kaydedebilir ve duraklar arasındaki sürüş mesafesini görebilirsiniz.",
-            "Eyalet ormanı kamp alanları henüz uygulamada değil, bu yüzden onlar için Forestry Corporation sayfalarını kullanın. Yer ayrıntıları sinyalsiz kullanım için telefona kaydedilir; harita, rota ve hava durumu için bağlantı gerekir. AussieCamps iPhone'da çalışır."
+            "Eyalet ormanı kamp alanları henüz uygulamada değil, bu yüzden onlar için Forestry Corporation sayfalarını kullanın. Yer ayrıntıları sinyalsiz kullanım için telefona kaydedilir; harita, rota ve hava durumu için bağlantı gerekir. AussieCamps iPhone'da çalışır. WikiCamps ve CAMPS dahil diğer seçenekler için <a data-guide=\"best-camping-app-australia\">en iyi kamp uygulamaları</a> karşılaştırmasına bakın."
           ],
           "tips": [
             "Maliyete göre filtreleyin",
@@ -31521,7 +31811,7 @@
           "heading": "AussieCamps'te Canberra yakınlarındaki kampları bul",
           "body": [
             "AussieCamps, ajansın yayınladığı tesisler, ücretler ve kurallar ile 7 ACT kamp alanını, 372 NSW milli park kamp alanını ve 869 NSW dinlenme alanını haritalandırır. Ücretsiz alanlar dahil maliyetle filtreleme yapabilir, kampları bir geziye kaydedebilir ve duraklar arasındaki sürüş mesafesini görebilirsiniz.",
-            "Eyalet ormanı kamp alanları henüz uygulamada değil, bu yüzden onlar için Forestry Corporation sayfalarını kullanın. Yer ayrıntıları sinyalsiz kullanım için telefona kaydedilir; harita, rota ve hava durumu için bağlantı gerekir. AussieCamps iPhone'da çalışır."
+            "Eyalet ormanı kamp alanları henüz uygulamada değil, bu yüzden onlar için Forestry Corporation sayfalarını kullanın. Yer ayrıntıları sinyalsiz kullanım için telefona kaydedilir; harita, rota ve hava durumu için bağlantı gerekir. AussieCamps iPhone'da çalışır. WikiCamps ve CAMPS dahil diğer seçenekler için <a data-guide=\"best-camping-app-australia\">en iyi kamp uygulamaları</a> karşılaştırmasına bakın."
           ],
           "tips": [
             "Maliyete göre filtreleyin",
@@ -33563,7 +33853,7 @@
           "heading": "AussieCamps'te güney kıyılarını planlayın",
           "body": [
             "AussieCamps, eyalet park ajanslarından 1.838 kamp alanı ve 745 milli park ile yol otoritelerinden 5.552 dinlenme alanını listeler; her yerin olan olan tesisleri, ücretleri ve kuralları ajansın yayınladığı şekildedir. Maliyetle filtreleme yapabilir, yerleri bir geziye kaydedebilir ve duraklar arasındaki sürüş mesafesini görebilirsiniz.",
-            "Tatil parkları ve belediye kampları uygulamanın tamamında yer almıyor, bu yüzden onlar için kendi sayfalarına bakın. AussieCamps iPhone üzerinde çalışıyor."
+            "Tatil parkları ve belediye kampları uygulamanın tamamında yer almıyor, bu yüzden onlar için kendi sayfalarına bakın. AussieCamps iPhone üzerinde çalışıyor. WikiCamps, CAMPS ve CamperMate ile tartmak için <a data-guide=\"best-camping-app-australia\">en iyi kamp uygulamaları</a> karşılaştırmasına bakın."
           ],
           "tips": [
             "Maliyete göre filtreleyin",
@@ -41639,7 +41929,7 @@
         {
           "heading": "AussieCamps'te yedek kamp bulun",
           "body": [
-            "AussieCamps; kamp alanlarını, milli parkları, dinlenme alanlarını, <a data-guide=\"dump-points-australia-guide\">atık boşaltma noktalarını</a>, su noktalarını ve tuvaletleri resmi kaynaklardan listeler. Her yerin olanakları, ücretleri ve kuralları arazi yöneticisinin yayımladığı şekilde yer alır, ayrıca fotoğraflar, hava durumu ve Street View da vardır. Ücrete (Ücretsiz ya da Ücretli), köpeklere izin verilmesine, 4WD erişimine, asgari puana, çevrimiçi rezervasyona ve tuvalet, içme suyu ve duş gibi popüler özelliklere göre filtreleyin, sonra bir eyalet ya da bölgeye daraltın.",
+            "AussieCamps; kamp alanlarını, milli parkları, dinlenme alanlarını, atık boşaltma noktalarını, su noktalarını ve tuvaletleri resmi kaynaklardan listeler. Her yerin olanakları, ücretleri ve kuralları arazi yöneticisinin yayımladığı şekilde yer alır, ayrıca fotoğraflar, hava durumu ve Street View da vardır. Ücrete (Ücretsiz ya da Ücretli), köpeklere izin verilmesine, 4WD erişimine, asgari puana, çevrimiçi rezervasyona ve tuvalet, içme suyu ve duş gibi popüler özelliklere göre filtreleyin, sonra bir eyalet ya da bölgeye daraltın. <a data-guide=\"best-camping-app-australia\">En iyi kamp uygulamaları</a> karşılaştırmamız, WikiCamps, CAMPS ve eyalet park uygulamalarının yanında nerede durduğunu gösteriyor.",
             "İlk tercihinizin yakınındaki kampları bir koleksiyona kaydedin, ardından Durak ekle ile gezinizi kurup her etap arasındaki sürüş mesafesini ve süresini, durak başına tarihler, notlar ve hava durumuyla birlikte görün. Tüm dizin uygulamanın içinde olduğundan arama, filtreler ve yer ayrıntıları <a data-guide=\"camping-without-phone-signal\">sinyal olmadan</a> da çalışır. Hesap yok, reklam yok ve iPhone'da çalışır. Yerleşmeden önce sahadaki tabelaya ve arazi yöneticisinin sayfasına bakın."
           ],
           "tips": [
@@ -42336,7 +42626,7 @@
           "heading": "Yolda sağlıklı kalmak",
           "body": [
             "Sudan bulaşan hastalıklar kamp gezisinin ters gitmesinin en yaygın yollarından biridir ve neredeyse her zaman önlenebilir. Yemekten önce ve tuvaletten sonra ellerinizi yıkayın, <a data-guide=\"camping-water-planning\">içme suyu</a> kaplarını temiz ve kapalı tutun, su kaynağından emin değilseniz dişlerinizi arıtılmış suyla fırçalayın.",
-            "Birinde mide krampları veya ishal olursa az az güvenli su içirmeye devam edin; geçmezse ya da kişi çok küçük, yaşlı veya hastaysa tıbbi tavsiye alın."
+            "Birinde mide krampları veya ishal olursa az az güvenli su içirmeye devam edin; geçmezse ya da kişi çok küçük, yaşlı veya hastaysa tıbbi tavsiye alın. Yeni Zelanda’ya da mı gidiyorsunuz? KiwiCamping <a data-sister=\"can-i-drink-the-water-at-nz-campsites\">Yeni Zelanda kamp alanlarındaki içme suyunu</a> ele alıyor."
           ],
           "tips": [
             "Yemekten önce ellerinizi yıkayın",
@@ -42480,7 +42770,7 @@
           "heading": "Kaset ve taşınabilir tuvaletler",
           "body": [
             "Kaset veya taşınabilir tuvalet bir <a data-guide=\"dump-points-australia-guide\">atık boşaltma noktasında</a> boşaltılmalıdır; asla doğada ve bunun için yapılmamış bir umumi tuvalette değil. Boşaltma noktaları birçok karavan parkında, belediye depolarında, dinlenme alanlarında, fuar alanlarında ve bazı akaryakıt istasyonlarında bulunur; çoğu ücretsizdir ya da birkaç dolara mal olur.",
-            "Kaseti sağlanan musluktan durulayın ve hortumu yalnızca boşaltma noktası için kullanın, <a data-guide=\"camping-water-planning\">içme suyundan</a> uzak tutun. Park isterse kasete doğru kimyasalı ya da biyolojik olarak parçalanabilen bir alternatifi koyun ve bir çift eldiven bulundurun."
+            "Kaseti sağlanan musluktan durulayın ve hortumu yalnızca boşaltma noktası için kullanın, <a data-guide=\"camping-water-planning\">içme suyundan</a> uzak tutun. Park isterse kasete doğru kimyasalı ya da biyolojik olarak parçalanabilen bir alternatifi koyun ve bir çift eldiven bulundurun. Yeni Zelanda’ya da mı gidiyorsunuz? KiwiCamping <a data-sister=\"can-i-go-to-the-toilet-outdoors-camping-nz\">Yeni Zelanda’da kamp yaparken tuvalet kurallarını</a> ele alıyor."
           ],
           "tips": [
             "Yalnızca boşaltma noktasında boşaltın",
@@ -42697,7 +42987,7 @@
         {
           "heading": "Park gecelerinizi AussieCamps'te planlayın",
           "body": [
-            "AussieCamps; kamp alanlarını, milli parkları, dinlenme alanlarını, <a data-guide=\"dump-points-australia-guide\">atık boşaltma noktalarını</a>, su noktalarını ve tuvaletleri resmi kaynaklardan listeler; her yerin olanakları, ücretleri ve kuralları arazi yöneticisinin yayımladığı biçimde yer alır, ayrıca fotoğraflar, hava durumu ve Street View da vardır. Ücrete (Ücretsiz ya da Ücretli), köpeklere izin, 4WD erişimi, asgari puan, çevrimiçi rezervasyon ve tuvalet, içme suyu, duş gibi popüler özelliklere göre filtreleyin, sonra bir eyalete ya da bölgeye daraltın.",
+            "AussieCamps; kamp alanlarını, milli parkları, dinlenme alanlarını, atık boşaltma noktalarını, su noktalarını ve tuvaletleri resmi kaynaklardan listeler; her yerin olanakları, ücretleri ve kuralları arazi yöneticisinin yayımladığı biçimde yer alır, ayrıca fotoğraflar, hava durumu ve Street View da vardır. Ücrete (Ücretsiz ya da Ücretli), köpeklere izin, 4WD erişimi, asgari puan, çevrimiçi rezervasyon ve tuvalet, içme suyu, duş gibi popüler özelliklere göre filtreleyin, sonra bir eyalete ya da bölgeye daraltın. <a data-guide=\"best-camping-app-australia\">En iyi kamp uygulamaları</a> karşılaştırmamız, WikiCamps, CAMPS ve eyalet park uygulamalarının yanında nerede durduğunu gösteriyor.",
             "Ziyaret etmeyi planladığınız parkları bir koleksiyona kaydedin ve Durak ekle ile gezinizi kurun; her etabın sürüş mesafesini ve süresini, durak başına tarihleri, notları ve hava durumunu görürsünüz, böylece kart almadan önce park günlerini sayabilirsiniz. Tüm rehber uygulamanın içindedir, bu yüzden arama, filtreler ve yer ayrıntıları <a data-guide=\"camping-without-phone-signal\">sinyal olmadan</a> da çalışır. Hesap yok, reklam yok ve iPhone'da çalışır. Ödemeden önce güncel kart fiyatı için park kurumunun sayfasına bakın."
           ],
           "tips": [
@@ -43470,8 +43760,8 @@
       "priceTable": null
     },
     "holiday-park-memberships-australia-2027": {
-      "title": "Avustralya'da Tatil Parkları 2027: BIG4, Discovery ve NRMA Üyelikleri, Maliyetler ve Rezervasyon",
-      "description": "BIG4, G'day Rewards (Discovery Parks) ve NRMA Parks and Resorts üyeliklerinin nasıl çalıştığı, ne kadar tasarruf ettirdiği, hangi durumda kendini amorti ettiği ve 2027 için tatil parkı rezervasyonunun nasıl yapılacağı.",
+      "title": "Tatil Parkı Üyelikleri 2027: BIG4, Discovery ve NRMA Değer mi?",
+      "description": "BIG4 Holiday Perks+, G'day Rewards (Discovery Parks) ya da NRMA üyeliğinin ne zaman kendini amorti ettiği, her birinin ne kadar tasarruf ettirdiği ve 2027 için tatil parkı rezervasyonunun nasıl yapılacağı.",
       "region": "Australia",
       "imageAlt": "Hahndorf Caravan Park, South Australia",
       "intro": "Büyük tatil parkı grupları hepsi bir üyelik sunar ve yaygın indirim, konaklamada yaklaşık %10, rezervasyon başına en fazla $50'dır. BIG4'ün Holiday Perks+ üyeliği var, Discovery Parks G'day Rewards programının içinde yer alıyor, NRMA Parks and Resorts'un ise kendi ödül programı var. Üyelik, tek bir grupta yeterince gece rezervasyon yaptığınızda kendini amorti eder; tek bir gezi için nadiren eder. Aşağıda: her birinin sunduğu, ne zaman üye olunacağı ve nasıl rezervasyon yapılacağı.",
@@ -44472,7 +44762,7 @@
         {
           "heading": "Mid North Coast'u AussieCamps ile planlayın",
           "body": [
-            "AussieCamps; kamp alanlarını, milli parkları, dinlenme alanlarını, <a data-guide=\"dump-points-australia-guide\">atık boşaltma noktalarını</a>, su noktalarını ve tuvaletleri resmi kaynaklardan listeler; her yerin olanaklarını, ücretlerini ve kurallarını arazi yöneticisinin yayımladığı biçimde, ayrıca fotoğrafları, hava durumunu ve Street View'u gösterir. Cost için Free veya Paid, Dogs allowed, 4WD access veya Online booking ile eyalete göre filtreleyin.",
+            "AussieCamps; kamp alanlarını, milli parkları, dinlenme alanlarını, atık boşaltma noktalarını, su noktalarını ve tuvaletleri resmi kaynaklardan listeler; her yerin olanaklarını, ücretlerini ve kurallarını arazi yöneticisinin yayımladığı biçimde, ayrıca fotoğrafları, hava durumunu ve Street View'u gösterir. Cost için Free veya Paid, Dogs allowed, 4WD access veya Online booking ile eyalete göre filtreleyin. Hesap ve reklam yok; <a data-guide=\"best-camping-app-australia\">en iyi kamp uygulamaları</a> karşılaştırması onu WikiCamps ve CAMPS ile yan yana koyuyor.",
             "Yerleri bir koleksiyona kaydedin ve Coffs Harbour'dan Port Macquarie'ye rotayı Add stop ile kurun; etap başına sürüş mesafesi ve süresi, tarihler, notlar ve hava durumuyla. Tüm rehber uygulamanın içinde olduğundan <a data-guide=\"camping-without-phone-signal\">sinyal olmadan</a> da çalışır; bu tepelerde önemlidir. Hesap yok, reklam yok ve iPhone'da çalışır. Yerleşmeden önce alandaki tabelaya bakın."
           ],
           "tips": [
@@ -55085,7 +55375,7 @@
           "heading": "Noosa ve Hervey Bay yolculuğunu AussieCamps'te planlayın",
           "body": [
             "Yolculuğu \"Durak ekle\" ile bir gezi olarak oluşturun: Caloundra, Noosa, Rainbow Beach ve Hervey Bay'i girin, her etap sürüş mesafesini ve süresini gösterir. Her durağa tarih ve not ekleyin, varmayı beklediğiniz günün hava durumuyla birlikte, ve rezervasyonlar ile izinler için bir yapılacaklar listesi tutun.",
-            "Kampları daraltmak için \"Maliyet\" (Ücretsiz veya Ücretli), \"Köpeklere izin var\", \"4WD erişimi\" ve \"Çevrimiçi rezervasyon\" gibi filtreleri kullanın; bu gece yakın bir yer istiyorsanız \"En yakın\" ile sıralayın. Tüm dizin uygulamanın içinde, bu yüzden arama, filtreler ve yer ayrıntıları <a data-guide=\"camping-without-phone-signal\">sinyal olmadan</a> da çalışır; \"İşbirliği yap\" ise iki kişinin aynı geziyi iCloud üzerinden canlı düzenlemesini sağlar. AussieCamps hesap gerektirmeyen ve reklamsız bir iPhone uygulamasıdır."
+            "Kampları daraltmak için \"Maliyet\" (Ücretsiz veya Ücretli), \"Köpeklere izin var\", \"4WD erişimi\" ve \"Çevrimiçi rezervasyon\" gibi filtreleri kullanın; bu gece yakın bir yer istiyorsanız \"En yakın\" ile sıralayın. Tüm dizin uygulamanın içinde, bu yüzden arama, filtreler ve yer ayrıntıları sinyal olmadan da çalışır; \"İşbirliği yap\" ise iki kişinin aynı geziyi iCloud üzerinden canlı düzenlemesini sağlar. AussieCamps hesap gerektirmeyen ve reklamsız bir iPhone uygulamasıdır. Hesap gerektirmez ve <a data-guide=\"best-road-trip-planner-apps-australia\">yol gezisi planlayıcı uygulamaları</a> karşılaştırmamız, sürüşün kendisini üstlenen Google Maps ve Apple Maps’in yanında nerede durduğunu gösteriyor."
           ],
           "tips": [
             "Her gece için durak ekleyin",
@@ -55282,7 +55572,7 @@
           "heading": "Cape Tribulation yolculuğunu AussieCamps'te planlayın",
           "body": [
             "Yolculuğu \"Durak ekle\" ile bir gezi olarak oluşturun: Port Douglas, Mossman Gorge, Noah Beach ve Cape Tribulation'ı ekleyin, her etapta sürüş mesafesi ve süresi görünür. Her durağa tarih ve not ekleyin, varmayı beklediğiniz gün için hava durumunu da ekleyin ve durakları gezdikçe işaretleyin.",
-            "Kampları \"Ücret\" (Ücretsiz veya Ücretli), \"Köpeklere izin var\", \"4WD erişimi\", \"Online rezervasyon\" ve tuvalet, içme suyu ve duş gibi \"Popüler özellikler\" ile filtreleyin. Tüm rehber uygulamanın içinde olduğundan arama, filtreler ve yer ayrıntıları feribotun kuzeyinde <a data-guide=\"camping-without-phone-signal\">sinyal olmadan</a> da çalışır. AussieCamps hesap ve reklam olmayan bir iPhone uygulamasıdır."
+            "Kampları \"Ücret\" (Ücretsiz veya Ücretli), \"Köpeklere izin var\", \"4WD erişimi\", \"Online rezervasyon\" ve tuvalet, içme suyu ve duş gibi \"Popüler özellikler\" ile filtreleyin. Tüm rehber uygulamanın içinde olduğundan arama, filtreler ve yer ayrıntıları feribotun kuzeyinde sinyal olmadan da çalışır. AussieCamps hesap ve reklam olmayan bir iPhone uygulamasıdır. Hesap gerektirmez ve <a data-guide=\"best-road-trip-planner-apps-australia\">yol gezisi planlayıcı uygulamaları</a> karşılaştırmamız, sürüşün kendisini üstlenen Google Maps ve Apple Maps’in yanında nerede durduğunu gösteriyor."
           ],
           "tips": [
             "Her gece için Durak ekle",
@@ -55473,7 +55763,7 @@
           "heading": "AussieCamps ile Port Macquarie yolculuğunu planlayın",
           "body": [
             "Yolculuğu \"Durak ekle\" ile bir gezi olarak oluşturun: Newcastle, Port Stephens, Myall Lakes, Forster ve Port Macquarie'yi girin; her etap sürüş mesafesini ve süresini gösterir. Her durağa tarih, not ve hava durumu ekleyin ve rezervasyonlar için bir yapılacaklar listesi tutun.",
-            "Kampları \"Maliyet\" (Ücretsiz veya Ücretli), \"Köpeklere izin var\", \"Çevrimiçi rezervasyon\" ve tuvalet, içme suyu ve duş gibi \"Popüler özellikler\" ile filtreleyin; bulunduğunuz yere yakın bir kamp istediğinizde \"En yakın\"a göre sıralayın. Geziyi ajandanıza koymak için \"Takvimle senkronize et\"i kullanın. Tüm rehber uygulamanın içindedir, bu yüzden arama ve yer ayrıntıları <a data-guide=\"camping-without-phone-signal\">sinyal olmadan</a> çalışır. AussieCamps, hesap ve reklam içermeyen bir iPhone uygulamasıdır."
+            "Kampları \"Maliyet\" (Ücretsiz veya Ücretli), \"Köpeklere izin var\", \"Çevrimiçi rezervasyon\" ve tuvalet, içme suyu ve duş gibi \"Popüler özellikler\" ile filtreleyin; bulunduğunuz yere yakın bir kamp istediğinizde \"En yakın\"a göre sıralayın. Geziyi ajandanıza koymak için \"Takvimle senkronize et\"i kullanın. Tüm rehber uygulamanın içindedir, bu yüzden arama ve yer ayrıntıları sinyal olmadan çalışır. AussieCamps, hesap ve reklam içermeyen bir iPhone uygulamasıdır. Hesap gerektirmez ve <a data-guide=\"best-road-trip-planner-apps-australia\">yol gezisi planlayıcı uygulamaları</a> karşılaştırmamız, sürüşün kendisini üstlenen Google Maps ve Apple Maps’in yanında nerede durduğunu gösteriyor."
           ],
           "tips": [
             "Her gece için Durak ekle",
@@ -55664,7 +55954,7 @@
           "heading": "Freycinet ve Port Arthur sürüşünü AussieCamps'te planlayın",
           "body": [
             "Sürüşü \"Durak ekle\" ile bir gezi olarak oluşturun: Sorell, Port Arthur, Fortescue Bay, Swansea ve Coles Bay'i ekleyin; her etap sürüş mesafesi ve süresini gösterir. Her durağa tarihler ve notlar, varmayı beklediğiniz günün hava durumuyla birlikte ekleyin ve durakları ziyaret ettikçe işaretleyin.",
-            "Kampları \"Maliyet\" (Ücretsiz ya da Ücretli), \"Köpeklere izin verilen\", \"Online rezervasyon\" ve tuvalet, içme suyu, duş ve <a data-guide=\"campfires-camping-australia\">kamp ateşi</a> gibi \"Popüler özellikler\" ile filtreleyin. Yerleri Gidilecekler gibi koleksiyonlara kaydedin ve tur için \"Evde başla\" ile \"Evde bitir\" seçeneklerini kullanın. Tüm rehber uygulamanın içindedir, bu yüzden arama ve yer ayrıntıları sinyal olmadan da çalışır. AussieCamps, hesap ve reklam olmayan bir iPhone uygulamasıdır."
+            "Kampları \"Maliyet\" (Ücretsiz ya da Ücretli), \"Köpeklere izin verilen\", \"Online rezervasyon\" ve tuvalet, içme suyu, duş ve kamp ateşi gibi \"Popüler özellikler\" ile filtreleyin. Yerleri Gidilecekler gibi koleksiyonlara kaydedin ve tur için \"Evde başla\" ile \"Evde bitir\" seçeneklerini kullanın. Tüm rehber uygulamanın içindedir, bu yüzden arama ve yer ayrıntıları sinyal olmadan da çalışır. AussieCamps, hesap ve reklam olmayan bir iPhone uygulamasıdır. Hesap gerektirmez ve <a data-guide=\"best-road-trip-planner-apps-australia\">yol gezisi planlayıcı uygulamaları</a> karşılaştırmamız, sürüşün kendisini üstlenen Google Maps ve Apple Maps’in yanında nerede durduğunu gösteriyor."
           ],
           "tips": [
             "Her gece için durak ekleyin",
@@ -55855,7 +56145,7 @@
           "heading": "Kalbarri yolculuğunu AussieCamps'te planlayın",
           "body": [
             "Yolculuğu \"Durak ekle\" ile bir gezi olarak oluşturun: Lancelin, Cervantes, Jurien Bay, Geraldton ve Kalbarri'yi girin, her etap sürüş mesafesini ve süresini gösterir. Her durağa tarih ve not ekleyin, varmayı beklediğiniz günün hava durumuyla birlikte, ve ziyaret ettikçe durakları işaretleyin.",
-            "Kampları \"Maliyet\" (Ücretsiz veya Ücretli), \"Köpeklere izin var\", tuvalet, içme suyu ve duş gibi \"Popüler özellikler\" ile filtreleyin, bulunduğunuz yere yakın kamp için \"En yakın\" sıralamasını kullanın. Geziyi web bağlantısı olarak paylaşmak için \"Kopya gönder\"i kullanın. Tüm dizin uygulamanın içinde, bu yüzden arama, filtreler ve yer ayrıntıları <a data-guide=\"camping-without-phone-signal\">sinyal olmadan</a> da çalışır. AussieCamps hesap gerektirmeyen ve reklamsız bir iPhone uygulamasıdır."
+            "Kampları \"Maliyet\" (Ücretsiz veya Ücretli), \"Köpeklere izin var\", tuvalet, içme suyu ve duş gibi \"Popüler özellikler\" ile filtreleyin, bulunduğunuz yere yakın kamp için \"En yakın\" sıralamasını kullanın. Geziyi web bağlantısı olarak paylaşmak için \"Kopya gönder\"i kullanın. Tüm dizin uygulamanın içinde, bu yüzden arama, filtreler ve yer ayrıntıları sinyal olmadan da çalışır. AussieCamps hesap gerektirmeyen ve reklamsız bir iPhone uygulamasıdır. Hesap gerektirmez ve <a data-guide=\"best-road-trip-planner-apps-australia\">yol gezisi planlayıcı uygulamaları</a> karşılaştırmamız, sürüşün kendisini üstlenen Google Maps ve Apple Maps’in yanında nerede durduğunu gösteriyor."
           ],
           "tips": [
             "Her gece için durak ekleyin",
@@ -56034,7 +56324,7 @@
           "heading": "Kangaroo Island yolculuğunu AussieCamps'te planlayın",
           "body": [
             "Geziyi AussieCamps'te Durak ekle ile oluşturun: Adelaide, Cape Jervis, Kingscote ve Flinders Chase'i durak olarak ekleyin, her etapta sürüş mesafesi ve süresi görünür. Her durağa tarih, not ve hava durumu ekleyin ve feribot rezervasyonu ile park geçişleri için bir Yapılacaklar listesi tutun.",
-            "Ücret, Köpeklere izin var, Online rezervasyon ve tuvalet ile içme suyu gibi Popüler özellikler için filtreleri kullanın ve beğendiğiniz kampları Gitmek istediklerim gibi bir koleksiyona kaydedin. Tüm rehber uygulamanın içinde olduğundan arama ve yer ayrıntıları <a data-guide=\"camping-without-phone-signal\">sinyal olmadan</a> da çalışır. AussieCamps hesap ve reklam olmayan bir iPhone uygulamasıdır."
+            "Ücret, Köpeklere izin var, Online rezervasyon ve tuvalet ile içme suyu gibi Popüler özellikler için filtreleri kullanın ve beğendiğiniz kampları Gitmek istediklerim gibi bir koleksiyona kaydedin. Tüm rehber uygulamanın içinde olduğundan arama ve yer ayrıntıları sinyal olmadan da çalışır. AussieCamps hesap ve reklam olmayan bir iPhone uygulamasıdır. Hesap gerektirmez ve <a data-guide=\"best-road-trip-planner-apps-australia\">yol gezisi planlayıcı uygulamaları</a> karşılaştırmamız, sürüşün kendisini üstlenen Google Maps ve Apple Maps’in yanında nerede durduğunu gösteriyor."
           ],
           "tips": [
             "Her gece için Durak ekle",
@@ -56216,7 +56506,7 @@
           "heading": "AussieCamps ile Kakadu ve Katherine yolculuğunu planlayın",
           "body": [
             "Yolculuğu AussieCamps'te Durak ekle ile bir gezi olarak oluşturun: Jabiru, Cooinda, Pine Creek ve Katherine'i durak olarak girin; her etap sürüş mesafesini ve süresini gösterir. Her durağa tarih, not ve hava durumu ekleyin, durakları ziyaret edildi diye işaretleyin ve park geçişleri ile rezervasyonlar için bir Yapılacaklar listesi tutun.",
-            "Maliyet, Çevrimiçi rezervasyon, 4WD erişimi ve tuvalet, içme suyu ve duş gibi Popüler özelliklere göre filtreleyin ve beğendiğiniz kampları Gitmek istiyorum gibi bir koleksiyona kaydedin. Tüm rehber uygulamanın içindedir; arama, filtreler ve yer ayrıntıları parkta önemli olan <a data-guide=\"camping-without-phone-signal\">sinyal olmadan</a> çalışır. AussieCamps, hesap ve reklam içermeyen bir iPhone uygulamasıdır."
+            "Maliyet, Çevrimiçi rezervasyon, 4WD erişimi ve tuvalet, içme suyu ve duş gibi Popüler özelliklere göre filtreleyin ve beğendiğiniz kampları Gitmek istiyorum gibi bir koleksiyona kaydedin. Tüm rehber uygulamanın içindedir; arama, filtreler ve yer ayrıntıları parkta önemli olan sinyal olmadan çalışır. AussieCamps, hesap ve reklam içermeyen bir iPhone uygulamasıdır. Hesap gerektirmez ve <a data-guide=\"best-road-trip-planner-apps-australia\">yol gezisi planlayıcı uygulamaları</a> karşılaştırmamız, sürüşün kendisini üstlenen Google Maps ve Apple Maps’in yanında nerede durduğunu gösteriyor."
           ],
           "tips": [
             "Her gece için Durak ekle",
@@ -56386,7 +56676,7 @@
           "heading": "Canberra'dan Jindabyne'a sürüşü AussieCamps'te planlayın",
           "body": [
             "Sürüşü AussieCamps'te Durak ekle ile bir gezi olarak oluşturun: Canberra, Cooma ve Jindabyne'ı durak olarak ekleyin, her etap sürüş mesafesi ve süresini gösterir. Her durağa tarihler, notlar ve hava durumu ekleyin, bu kar mevsiminde yardımcı olur; park geçişi ve zincirler için bir Yapılacaklar listesi tutun.",
-            "Maliyet, Köpeklere izin verilen, Online rezervasyon ve tuvalet ile içme suyu gibi Popüler özellikler filtrelerini kullanın ve kampları Gidilecekler gibi bir koleksiyona kaydedin. Tüm rehber uygulamanın içindedir, bu yüzden arama, filtreler ve yer ayrıntıları dağlarda işe yarayan <a data-guide=\"camping-without-phone-signal\">sinyal olmadan</a> da çalışır. AussieCamps, hesap ve reklam olmayan bir iPhone uygulamasıdır."
+            "Maliyet, Köpeklere izin verilen, Online rezervasyon ve tuvalet ile içme suyu gibi Popüler özellikler filtrelerini kullanın ve kampları Gidilecekler gibi bir koleksiyona kaydedin. Tüm rehber uygulamanın içindedir, bu yüzden arama, filtreler ve yer ayrıntıları dağlarda işe yarayan sinyal olmadan da çalışır. AussieCamps, hesap ve reklam olmayan bir iPhone uygulamasıdır. Hesap gerektirmez ve <a data-guide=\"best-road-trip-planner-apps-australia\">yol gezisi planlayıcı uygulamaları</a> karşılaştırmamız, sürüşün kendisini üstlenen Google Maps ve Apple Maps’in yanında nerede durduğunu gösteriyor."
           ],
           "tips": [
             "Her gece için durak ekleyin",
@@ -56556,7 +56846,7 @@
           "heading": "Cradle Mountain yolculuğunu AussieCamps'te planlayın",
           "body": [
             "Yolculuğu AussieCamps'te Durak ekle ile bir gezi olarak oluşturun: Launceston, Deloraine, Sheffield ve Cradle Mountain'ı durak olarak girin, her etap sürüş mesafesini ve süresini gösterir. Her durağa tarih, not ve hava durumu ekleyin; dağ havası değiştiğinde işe yarar. Parks Pass'iniz için bir Yapılacaklar listesi tutun.",
-            "Maliyet, Köpeklere izin var, Çevrimiçi rezervasyon ve tuvalet, içme suyu ile duş gibi Popüler özelliklere göre filtreleyin; beğendiğiniz kampları Gitmek istediklerim gibi bir koleksiyona kaydedin. Tüm dizin uygulamanın içinde, bu yüzden arama, filtreler ve yer ayrıntıları <a data-guide=\"camping-without-phone-signal\">sinyal olmadan</a> da çalışır. AussieCamps hesap gerektirmeyen ve reklamsız bir iPhone uygulamasıdır."
+            "Maliyet, Köpeklere izin var, Çevrimiçi rezervasyon ve tuvalet, içme suyu ile duş gibi Popüler özelliklere göre filtreleyin; beğendiğiniz kampları Gitmek istediklerim gibi bir koleksiyona kaydedin. Tüm dizin uygulamanın içinde, bu yüzden arama, filtreler ve yer ayrıntıları sinyal olmadan da çalışır. AussieCamps hesap gerektirmeyen ve reklamsız bir iPhone uygulamasıdır. Hesap gerektirmez ve <a data-guide=\"best-road-trip-planner-apps-australia\">yol gezisi planlayıcı uygulamaları</a> karşılaştırmamız, sürüşün kendisini üstlenen Google Maps ve Apple Maps’in yanında nerede durduğunu gösteriyor."
           ],
           "tips": [
             "Her gece için durak ekleyin",
@@ -56745,7 +57035,7 @@
           "heading": "Townsville-Cairns yolculuğunu AussieCamps'te planlayın",
           "body": [
             "Yolculuğu AussieCamps'te bir gezi olarak oluşturun. Ingham, Cardwell, Mission Beach ve Babinda'yı eklemek için Durak ekle'yi kullanın; her etapta sürüş mesafesi ve süresi, notlar, tarihler ve vardığınız gün için hava durumu görünür. Durakları gezdikçe işaretleyin.",
-            "4WD erişimi, köpeklere izin, tuvaletler, içme suyu ve ücrete göre filtreleyin, yoldayken yakında ne olduğunu görmek için En yakın'a göre sıralayın. Tüm rehber uygulamanın içinde olduğundan arama, filtreler ve yer ayrıntıları <a data-guide=\"camping-without-phone-signal\">sinyal olmadan</a> da çalışır. AussieCamps hesap ve reklam olmayan bir iPhone uygulamasıdır ve gezileriniz kendi cihazlarınız arasında iCloud ile eşitlenir."
+            "4WD erişimi, köpeklere izin, tuvaletler, içme suyu ve ücrete göre filtreleyin, yoldayken yakında ne olduğunu görmek için En yakın'a göre sıralayın. Tüm rehber uygulamanın içinde olduğundan arama, filtreler ve yer ayrıntıları sinyal olmadan da çalışır. AussieCamps hesap ve reklam olmayan bir iPhone uygulamasıdır ve gezileriniz kendi cihazlarınız arasında iCloud ile eşitlenir. Hesap gerektirmez ve <a data-guide=\"best-road-trip-planner-apps-australia\">yol gezisi planlayıcı uygulamaları</a> karşılaştırmamız, sürüşün kendisini üstlenen Google Maps ve Apple Maps’in yanında nerede durduğunu gösteriyor."
           ],
           "tips": [
             "Her kasaba için Durak ekle",
@@ -56927,7 +57217,7 @@
           "heading": "AussieCamps ile Melbourne - Lakes Entrance yolculuğunu planlayın",
           "body": [
             "Yolculuğu AussieCamps'te bir gezi olarak oluşturun. Sale, Paynesville, Metung ve Lakes Entrance'ı girmek için Durak ekle'yi kullanın; her etap sürüş mesafesini ve süresini, vardığınız güne ait tarih, not ve hava durumuyla birlikte gösterir. Ziyaret ettikçe durakları işaretleyin.",
-            "Köpeklere izin var, tuvalet, içme suyu, <a data-guide=\"campfires-camping-australia\">kamp ateşi</a> ve maliyete göre filtreleyin; bulunduğunuz yere yakın bir kamp istediğinizde En yakın'a göre sıralayın. Tüm rehber uygulamanın içindedir, bu yüzden arama, filtreler ve yer ayrıntıları sinyal olmadan çalışır. AussieCamps, hesap ve reklam içermeyen bir iPhone uygulamasıdır ve kendi cihazlarınız arasında iCloud ile senkronize olur."
+            "Köpeklere izin var, tuvalet, içme suyu, kamp ateşi ve maliyete göre filtreleyin; bulunduğunuz yere yakın bir kamp istediğinizde En yakın'a göre sıralayın. Tüm rehber uygulamanın içindedir, bu yüzden arama, filtreler ve yer ayrıntıları sinyal olmadan çalışır. AussieCamps, hesap ve reklam içermeyen bir iPhone uygulamasıdır ve kendi cihazlarınız arasında iCloud ile senkronize olur. Hesap gerektirmez ve <a data-guide=\"best-road-trip-planner-apps-australia\">yol gezisi planlayıcı uygulamaları</a> karşılaştırmamız, sürüşün kendisini üstlenen Google Maps ve Apple Maps’in yanında nerede durduğunu gösteriyor."
           ],
           "tips": [
             "Her kasaba için Durak ekle",
@@ -57097,7 +57387,7 @@
           "heading": "Adelaide'den Coober Pedy'ye sürüşü AussieCamps'te planlayın",
           "body": [
             "Sürüşü AussieCamps'te bir gezi olarak oluşturun. Port Augusta, Glendambo ve Coober Pedy'yi eklemek için Durak ekle'yi kullanın; her etap sürüş mesafesi ve süresini, tarihler, notlar ve vardığınız günün hava durumuyla birlikte gösterir. Bir Yapılacaklar listesi yola çıkmadan önce yakıt, su ve erzağı tutar.",
-            "Tuvalet, içme suyu, telefon çekimi ve maliyete göre filtreleyin ve yoldayken yakında ne olduğunu görmek için En yakın ile sıralayın. Tüm rehber uygulamanın içindedir, bu yüzden arama, filtreler ve yer ayrıntıları <a data-guide=\"camping-without-phone-signal\">sinyal olmadan</a> da çalışır. AussieCamps, hesap ve reklam olmayan bir iPhone uygulamasıdır ve kendi cihazlarınız arasında iCloud ile eşitlenir."
+            "Tuvalet, içme suyu, telefon çekimi ve maliyete göre filtreleyin ve yoldayken yakında ne olduğunu görmek için En yakın ile sıralayın. Tüm rehber uygulamanın içindedir, bu yüzden arama, filtreler ve yer ayrıntıları sinyal olmadan da çalışır. AussieCamps, hesap ve reklam olmayan bir iPhone uygulamasıdır ve kendi cihazlarınız arasında iCloud ile eşitlenir. Hesap gerektirmez ve <a data-guide=\"best-road-trip-planner-apps-australia\">yol gezisi planlayıcı uygulamaları</a> karşılaştırmamız, sürüşün kendisini üstlenen Google Maps ve Apple Maps’in yanında nerede durduğunu gösteriyor."
           ],
           "tips": [
             "Her yol kenarı lokantası için durak ekleyin",
