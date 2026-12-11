@@ -1,4 +1,4 @@
-import { answerCtaStrings, consentStrings, guidePitchStrings, introCtaStrings, pitchUiStrings, staticPages, summerStrings, toolStrings, uiStrings } from "@/lib/source-strings";
+import { answerCtaStrings, resultCtaStrings, consentStrings, guidePitchStrings, introCtaStrings, pitchUiStrings, staticPages, summerStrings, toolStrings, uiStrings } from "@/lib/source-strings";
 import { translatableArticles } from "@/lib/localized";
 import { markGuideLinks } from "@/lib/internal-links";
 import type { Article } from "@/lib/site";
@@ -32,6 +32,8 @@ export function translationSource() {
     tools: { common: toolStrings.common, tools: toolStrings.tools },
     // The download line under a page's opening answer (lib/answer-cta.ts). Optional per locale.
     answerCta: answerCtaStrings,
+    // The line and button right under a calculator's result (lib/answer-cta.ts). Optional per locale.
+    resultCta: resultCtaStrings,
     // The app sentence at the end of a guide's first paragraph (lib/intro-cta.ts). Optional per
     // locale; keep the <a>…</a> around the linked words.
     introCta: introCtaStrings,

@@ -550,6 +550,17 @@ export const answerCtaStrings = {
 export type AnswerCtaKey = keyof typeof answerCtaStrings;
 
 /**
+ * The `resultCta` namespace: one sentence and a store button right under a calculator's result, so a
+ * reader who already has the answer sees the next step the app takes (placement `result`). Optional
+ * per locale like `answerCta`: a translated tool page without its line simply leaves it out.
+ */
+export const resultCtaStrings = {
+  "drive-time-calculator": "Got the day's drive time? Add your stops to a trip in AussieCamps to see the distance and drive time for every leg, with rest areas and campgrounds along the route.",
+  "fuel-cost-calculator": "Got the fuel cost? Plan the trip stop by stop in AussieCamps to see the distance of every leg, with rest areas and dump points along the route.",
+};
+export type ResultCtaKey = keyof typeof resultCtaStrings;
+
+/**
  * The `introCta` namespace: one sentence at the end of a guide's first paragraph saying what the app
  * does for that guide's reader, keyed by guide slug and rendered by components/intro-cta.tsx. The
  * words between <a> and </a> become the App Store link (placement `intro`); nothing else may be

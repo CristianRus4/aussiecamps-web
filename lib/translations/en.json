@@ -573,6 +573,10 @@
     "best-camping-app-australia": "Try AussieCamps on iPhone: official campground, rest area and dump point details that stay readable with no signal, and a stop-by-stop trip planner.",
     "drive-guide": "Build this drive as a trip in AussieCamps: each overnight stop shows the distance and drive time from the last one and a forecast for your arrival day."
   },
+  "resultCta": {
+    "drive-time-calculator": "Got the day's drive time? Add your stops to a trip in AussieCamps to see the distance and drive time for every leg, with rest areas and campgrounds along the route.",
+    "fuel-cost-calculator": "Got the fuel cost? Plan the trip stop by stop in AussieCamps to see the distance of every leg, with rest areas and dump points along the route."
+  },
   "introCta": {
     "alcohol-coffee-drink-prices-australia": "To keep the nights cheap as well, the <a>AussieCamps app</a> maps free camping areas and filters campgrounds by fee type across Australia.",
     "sleeping-in-car-australia": "To find a place where an overnight stop is allowed, the <a>AussieCamps app</a> maps rest areas, free camps and campgrounds across Australia, each with its fees, conditions and current alerts.",
@@ -26128,24 +26132,24 @@
     },
     "petrol-diesel-prices-australia-2026": {
       "title": "Petrol and Diesel Prices in Australia 2027: Price per Litre by City",
-      "description": "Petrol averaged $2.34 a litre and diesel $2.77 in the five largest cities on 28 October 2026. Prices for every capital, the outback gap and what a tank costs.",
+      "description": "Petrol averaged $1.89 a litre and diesel $2.44 in the five largest cities on 2 December 2026. Prices for every capital, the outback gap and what a tank costs.",
       "region": "Australia",
       "imageAlt": "A BP service station at Semaphore in Adelaide, South Australia, with a white four-wheel drive at the pumps, photographed during the 2026 fuel crisis",
-      "intro": "On 28 October 2026, regular unleaded petrol averaged $2.34 a litre and diesel $2.77 a litre across Sydney, Melbourne, Brisbane, Adelaide and Perth, from the ACCC's weekly figures published by the Australian Government's Fuel Plan site. Canberra, Hobart and Darwin were dearer, at $2.43 to $2.46 for petrol, and country towns pay more again. Prices are well above where they were before the Middle East conflict began in February 2026, and diesel has risen the most.",
+      "intro": "On 2 December 2026, regular unleaded petrol averaged $1.89 a litre and diesel $2.44 a litre across Sydney, Melbourne, Brisbane, Adelaide and Perth, from the ACCC's weekly figures published by the Australian Government's Fuel Plan site. Canberra and Darwin were the dearest capitals, at $2.09 and $2.17 for petrol, and country towns pay more again. Prices fell through November but are still above where they were before the Middle East conflict began in February 2026, and diesel has stayed the highest.",
       "sections": [
         {
           "heading": "Prices by capital city",
           "body": [
-            "The table gives the average retail price per litre in each capital on 28 October 2026. Adelaide was the cheapest city for petrol and Perth for diesel. Canberra was the dearest for both.",
+            "The table gives the average retail price per litre in each capital on 2 December 2026. Adelaide was the cheapest city for both petrol and diesel. Darwin was the dearest for petrol and Canberra for diesel.",
             "City averages are a guide, not a quote: the price at one station can sit well above or below its city's average, and an app or state price site shows the station you are driving past."
           ],
           "tips": [
-            "Adelaide: cheapest petrol",
-            "Perth: cheapest diesel",
-            "Canberra: dearest for both"
+            "Adelaide: cheapest for both",
+            "Darwin: dearest petrol",
+            "Canberra: dearest diesel"
           ],
           "table": {
-            "caption": "Average retail fuel prices per litre on 28 October 2026, from the ACCC weekly report via the Australian Government's Fuel Plan site.",
+            "caption": "Average retail fuel prices per litre on 2 December 2026, from the ACCC weekly report published on 4 December via the Australian Government's Fuel Plan site.",
             "head": [
               "City",
               "Unleaded petrol",
@@ -26154,48 +26158,48 @@
             "rows": [
               [
                 "Sydney",
-                "$2.36",
-                "$2.78"
+                "$1.91",
+                "$2.47"
               ],
               [
                 "Melbourne",
-                "$2.36",
-                "$2.79"
+                "$1.87",
+                "$2.46"
               ],
               [
                 "Brisbane",
-                "$2.36",
-                "$2.81"
+                "$1.91",
+                "$2.49"
               ],
               [
                 "Adelaide",
-                "$2.28",
-                "$2.76"
+                "$1.84",
+                "$2.38"
               ],
               [
                 "Perth",
-                "$2.34",
-                "$2.69"
+                "$1.94",
+                "$2.41"
               ],
               [
                 "Canberra",
-                "$2.46",
-                "$2.89"
+                "$2.09",
+                "$2.66"
               ],
               [
                 "Hobart",
-                "$2.44",
-                "$2.82"
+                "$1.93",
+                "$2.44"
               ],
               [
                 "Darwin",
-                "$2.43",
-                "$2.84"
+                "$2.17",
+                "$2.49"
               ],
               [
                 "Five largest cities",
-                "$2.34",
-                "$2.77"
+                "$1.89",
+                "$2.44"
               ]
             ]
           }
@@ -26204,12 +26208,12 @@
           "heading": "Why fuel costs more in 2026",
           "body": [
             "Prices jumped after the Middle East conflict began in late February 2026. The Australian Government halved fuel excise in April, cut the discount to 16 cents a litre from 1 July to 2 August, and restored the full rate from 3 August, which pushed pump prices up again.",
-            "By late October prices had eased from their peak: on 28 October the five-city average was 23 cents a litre lower for petrol and 46 cents lower for diesel than on 31 March. They were still well above pre-conflict levels. On 21 October, petrol was 63 cents a litre and diesel 100 cents a litre higher than on 20 February."
+            "Prices have eased a long way from their peak: on 2 December the five-city average was 68 cents a litre lower for petrol and 78 cents lower for diesel than on 31 March. They were still above pre-conflict levels, with petrol 19 cents a litre and diesel 67 cents a litre higher than on 20 February."
           ],
           "tips": [
             "Conflict from late February 2026",
             "Excise back in full from 3 August",
-            "Diesel up a dollar on February"
+            "Diesel still 67 cents above February"
           ]
         },
         {
@@ -26239,13 +26243,13 @@
         {
           "heading": "What a tank costs",
           "body": [
-            "At the October averages, filling a 60-litre petrol tank from empty costs about $140, and an 80-litre diesel tank about $222. A campervan using 12 litres per 100 km on diesel costs about 33 cents a kilometre to fuel, so a 1,000 km week costs about $330.",
+            "At the early December averages, filling a 60-litre petrol tank from empty costs about $113, and an 80-litre diesel tank about $195. A campervan using 12 litres per 100 km on diesel costs about 29 cents a kilometre to fuel, so a 1,000 km week costs about $293.",
             "To cost a whole trip, multiply the distance by the vehicle's consumption and the price per litre, then add a margin for remote fills. The road trip <a data-guide=\"australia-road-trip-fuel-cost-2026\">fuel cost</a> guide and the fuel cost calculator do that from your route."
           ],
           "tips": [
-            "60 L of petrol: about $140",
-            "80 L of diesel: about $222",
-            "Diesel van: about 33 cents a km"
+            "60 L of petrol: about $113",
+            "80 L of diesel: about $195",
+            "Diesel van: about 29 cents a km"
           ]
         },
         {
@@ -26276,11 +26280,11 @@
       "faq": [
         [
           "How much is petrol in Australia right now?",
-          "On 28 October 2026, regular unleaded averaged $2.34 a litre across Sydney, Melbourne, Brisbane, Adelaide and Perth, from $2.28 in Adelaide to $2.46 in Canberra. Diesel averaged $2.77 a litre in the same five cities. Country towns usually pay more."
+          "On 2 December 2026, regular unleaded averaged $1.89 a litre across Sydney, Melbourne, Brisbane, Adelaide and Perth, and the capitals ranged from $1.84 in Adelaide to $2.17 in Darwin. Diesel averaged $2.44 a litre in the same five cities. Country towns usually pay more."
         ],
         [
           "Why is diesel more expensive than petrol in Australia in 2026?",
-          "Diesel rose further after the Middle East conflict that began in late February 2026. On 21 October, the five-city average was 63 cents a litre above its 20 February level for petrol and 100 cents above it for diesel, so diesel now costs about 40 cents a litre more than petrol at the pump."
+          "Diesel rose further after the Middle East conflict that began in late February 2026, and it has come down more slowly. On 2 December, the five-city average was 19 cents a litre above its 20 February level for petrol and 67 cents above it for diesel, so diesel costs about 55 cents a litre more than petrol at the pump."
         ],
         [
           "Is fuel cheaper in the city or the outback?",
@@ -34900,16 +34904,16 @@
     },
     "kgari-fraser-island-camping-permits": {
       "title": "K'gari (Fraser Island) Camping Permits: What You Need and How to Book",
-      "description": "How to camp on K'gari (Fraser Island): vehicle access and camping permits, fenced camps and beach zones, the barge crossings from Hervey Bay and Inskip Point, dingo safety and tide planning.",
+      "description": "K'gari camping permits: a vehicle access permit is $61.80 for up to a month and camping is $7.75 a person or $31.00 a family a night. Zones, barges and dingo rules.",
       "region": "Queensland",
       "imageAlt": "Four-wheel drives parked on the sand and tyre tracks on the beach at K'gari (Fraser Island), Queensland",
-      "intro": "K'gari, the island formerly known as Fraser Island, is the largest sand island in the world, and one of the best places in Australia for a 4WD camping trip. It is also one of the most regulated. You need a camping permit for every night and a vehicle access permit for your 4WD, both booked before you go, and you can only camp in named zones and campgrounds. Book early, plan the tides, and take the dingo rules seriously.",
+      "intro": "To camp on K'gari (Fraser Island) with a 4WD you need two permits, both booked online before you go: a vehicle access permit, $61.80 for up to a month, and a camping permit, $7.75 per person or $31.00 per family per night, at the Queensland parks fees in December 2026. Permits are not sold on the island, and you can only camp in named zones and campgrounds. K'gari is the largest sand island in the world and one of the best places in Australia for a 4WD camping trip, so book early, plan the tides, and take the dingo rules seriously.",
       "sections": [
         {
           "heading": "What permits you need",
           "body": [
-            "You need two permits to camp on K'gari with a vehicle: a camping permit for each night, and a vehicle access permit for the 4WD. Both are booked through the <a data-guide=\"camping-rules-queensland\">Queensland</a> parks booking service and paid in advance, and they cost less if you book online before you arrive.",
-            "Camping outside a zone or campground is not allowed, and rangers check permits on the beach and at the camps."
+            "You need two permits to camp on K'gari with a vehicle: a camping permit for each night, and a vehicle access permit for the 4WD. Both are booked through the <a data-guide=\"camping-rules-queensland\">Queensland</a> parks booking service and paid in advance, and rangers cannot sell them on the island. A family rate covers one or two adults with their children under 18, up to eight people, and children under 5 camp free.",
+            "Camping outside a zone or campground is not allowed, and rangers check permits on the beach and at the camps. Camping bookings open 12 months ahead, which is worth using for the school and public holidays."
           ],
           "tips": [
             "Camping permit each night",
@@ -34917,7 +34921,7 @@
             "No camping outside zones"
           ],
           "table": {
-            "caption": "Permits and camps on K'gari.",
+            "caption": "Permits and camps on K'gari, with Queensland Parks and Wildlife Service fees checked on 11 December 2026. Fees include GST.",
             "head": [
               "What",
               "Where",
@@ -34926,27 +34930,39 @@
             ],
             "rows": [
               [
-                "Vehicle access permit",
+                "Vehicle access permit, up to 1 month",
                 "Online, before you go",
-                "Paid",
-                "Valid for set dates"
+                "$61.80",
+                "Not sold on the island"
+              ],
+              [
+                "Vehicle access permit, up to 1 year",
+                "Online, before you go",
+                "$311.00",
+                "Worth it for six or more trips a year"
+              ],
+              [
+                "K'gari and Cooloola permit, up to 1 month",
+                "Online, before you go",
+                "$99.25",
+                "About 20% less than two permits"
               ],
               [
                 "Camping permit",
                 "Online, per night",
-                "Paid",
+                "$7.75 a person or $31.00 a family",
                 "Sells out in holidays"
               ],
               [
                 "Fenced camps",
                 "Central Station and others",
-                "Paid",
+                "Camping permit rate",
                 "Best for families"
               ],
               [
                 "Beach camping zones",
                 "Along the east coast",
-                "Paid",
+                "Camping permit rate",
                 "Tides and dingoes"
               ]
             ]
@@ -35016,7 +35032,11 @@
       "faq": [
         [
           "Do I need a permit to camp on K'gari (Fraser Island)?",
-          "Yes. You need a camping permit for each night, and a vehicle access permit if you take a vehicle. Book both before you go through the Queensland parks booking service, because camps and permits sell out in the school holidays."
+          "Yes. You need a camping permit for each night, $7.75 per person or $31.00 per family, and a vehicle access permit if you take a vehicle, $61.80 for up to a month. Book both before you go through the Queensland parks booking service, because permits are not sold on the island and camps sell out in the school holidays."
+        ],
+        [
+          "How much does it cost to camp on K'gari?",
+          "Camping is $7.75 per person per night or $31.00 per family per night, and the vehicle access permit is $61.80 for up to a month or $311.00 for up to a year, at the Queensland parks fees in December 2026. A couple camping three nights with a 4WD pays $61.80 + $46.50 = $108.30, before the barge."
         ],
         [
           "Can you camp for free on K'gari?",
@@ -35037,6 +35057,12 @@
         },
         {
           "label": "Queensland Government: camping and vehicle access permits"
+        },
+        {
+          "label": "Queensland Parks and Forests: vehicle access permit fees"
+        },
+        {
+          "label": "Queensland Parks and Forests: camping bookings and fees"
         },
         {
           "label": "Fraser Coast tourism"
@@ -37652,7 +37678,7 @@
         {
           "heading": "Crocodiles in the north",
           "body": [
-            "Saltwater crocodiles live in the rivers, creeks, estuaries and mangroves of tropical <a data-guide=\"camping-rules-queensland\">Queensland</a>, from roughly the central coast up to Cape York, and they move between the sea and the rivers. A waterway with no sign can still hold a crocodile, and a calm creek is not a safe one.",
+            "Saltwater crocodiles live in the rivers, creeks, estuaries and mangroves of tropical <a data-guide=\"camping-rules-queensland\">Queensland</a>, from near Gladstone north to Cape York and the Gulf of Carpentaria, and they move between the sea and the rivers. A waterway with no sign can still hold a crocodile, and a calm creek is not a safe one.",
             "Do not swim in rivers, creeks or the sea in crocodile country unless a sign says swimming is allowed, camp well back from the water's edge and never clean fish or leave food near the water. Never feed or approach a crocodile."
           ],
           "tips": [
@@ -37683,7 +37709,54 @@
             "Netted beaches in summer",
             "Free lagoons at Cairns and Airlie Beach",
             "Tablelands crater lakes"
-          ]
+          ],
+          "table": {
+            "caption": "Swimming hazards along the Queensland coast by region, from the Queensland Government's Be Crocwise pages, Queensland Health and the K'gari park alerts, checked on 11 December 2026. The signs at the water come first.",
+            "head": [
+              "Region",
+              "Crocodiles",
+              "Stingers",
+              "Where to swim"
+            ],
+            "rows": [
+              [
+                "Cape York and the Gulf",
+                "Yes, all year",
+                "Mainly November to May",
+                "Campground pools; stay out of rivers, creeks and the sea"
+              ],
+              [
+                "Cairns, Palm Cove and Port Douglas",
+                "Yes, all year",
+                "Mainly November to May",
+                "Netted, patrolled beaches and the Cairns Esplanade Lagoon"
+              ],
+              [
+                "Mission Beach to the Whitsundays",
+                "Yes, all year",
+                "Mainly November to May",
+                "The Mission Beach stinger net and the Airlie Beach Lagoon"
+              ],
+              [
+                "Atherton Tablelands",
+                "Read the signs",
+                "None in fresh water",
+                "Crater lakes such as Lake Eacham, where signs allow it"
+              ],
+              [
+                "K'gari (Fraser Island)",
+                "Read the park alerts",
+                "Read the park alerts",
+                "Freshwater lakes such as Lake McKenzie, not the ocean"
+              ],
+              [
+                "Sunshine Coast and Gold Coast",
+                "No",
+                "Bluebottles",
+                "Between the red and yellow flags at a patrolled beach"
+              ]
+            ]
+          }
         },
         {
           "heading": "Southern Queensland and K'gari",
@@ -37725,7 +37798,7 @@
       "faq": [
         [
           "Where are there crocodiles in Queensland?",
-          "Saltwater crocodiles live in rivers, creeks, estuaries and some beaches from roughly the central coast north to Cape York, and they can turn up in any waterway in that range, including places with no warning sign. Treat all tropical north Queensland waterways as crocodile habitat unless a sign says otherwise."
+          "Saltwater crocodiles live in rivers, creeks, estuaries and some beaches from near Gladstone north to Cape York and the Gulf of Carpentaria, and they can turn up in any waterway in that range, including places with no warning sign. Treat all tropical north Queensland waterways as crocodile habitat unless a sign says otherwise."
         ],
         [
           "When is stinger season in Queensland?",
@@ -37743,6 +37816,9 @@
       "sources": [
         {
           "label": "Queensland Government: be Crocwise"
+        },
+        {
+          "label": "Queensland Government: where are crocodiles found?"
         },
         {
           "label": "Queensland Health: marine stingers"
@@ -44878,7 +44954,7 @@
                 "Bring water; closures after rain and in fire season"
               ],
               [
-                "National park camps (Yuraygir, Hat Head, Crowdy Bay, Bongil Bongil)",
+                "National park camps (Yuraygir, Hat Head, Crowdy Bay)",
                 "About $10 to $30 a night",
                 "Beaches and walks",
                 "Booked online; busy in holidays"
@@ -44899,9 +44975,21 @@
           }
         },
         {
+          "heading": "Free camping near Coffs Harbour",
+          "body": [
+            "Coffs Harbour itself has no <a data-guide=\"is-free-camping-legal-australia\">free camping</a>. The Jetty Foreshores draw vans every summer, and the City of Coffs Harbour treats camping there as illegal: in its January 2024 release it reported 80 warning notices before Christmas, then 30 verbal and 14 formal warnings and 15 fines over Christmas and New Year on the land it manages. Much of the rest of the foreshore is state land managed by Property and Development NSW.",
+            "The nearest free camping is up in the ranges. Mobong Creek in Wild Cattle Creek State Forest, about 60 minutes west of Coffs Harbour or 30 minutes north of Dorrigo, has toilets, picnic tables, fire pits and a waterhole, and Forestry Corporation welcomes short stays in a limited number of spaces. In town, the council's Coffs Coast Holiday Parks are the dependable paid choice."
+          ],
+          "tips": [
+            "No free camping in town",
+            "Jetty Foreshores: warnings and fines",
+            "Mobong Creek: about an hour west"
+          ]
+        },
+        {
           "heading": "National park camps on the coast",
           "body": [
-            "Yuraygir National Park, north of Coffs, is the long wild beach coast with a string of walk-in and drive-in camps. Hat Head and Crowdy Bay, closer to Kempsey and Port Macquarie, have bush and headland camps, and Bongil Bongil sits just south of Coffs Harbour with a small camp near the beach.",
+            "Yuraygir National Park, north of Coffs, is the long wild beach coast with a string of walk-in and drive-in camps. Hat Head and Crowdy Bay, closer to Kempsey and Port Macquarie, have bush and headland camps, while Bongil Bongil, just south of Coffs Harbour, has beaches and walks but no campground: its only stay is a holiday cottage at Tuckers Rocks.",
             "These camps are not free, but they are cheap for what you get. Book online, and expect a basic setup with toilets and sometimes cold water, and no power."
           ],
           "tips": [
@@ -44966,7 +45054,11 @@
         ],
         [
           "Where are the best national park camps near Coffs Harbour and Port Macquarie?",
-          "Yuraygir, Hat Head, Crowdy Bay and Bongil Bongil national parks have beachside or bush campgrounds, and Dorrigo National Park has a rainforest base up the hill. Most are booked online and cost about $10 to $30 a night, and some close after rain or in fire season."
+          "Yuraygir National Park north of Coffs Harbour, and Hat Head and Crowdy Bay near Kempsey and Port Macquarie, have beachside or bush campgrounds. Most are booked online and cost about $10 to $30 a night, and some close after rain or in fire season."
+        ],
+        [
+          "Where can you free camp near Coffs Harbour?",
+          "Not in town. The City of Coffs Harbour treats camping on the Jetty Foreshores as illegal and its rangers patrol and fine campers on the land it manages. The nearest free camping is Mobong Creek in Wild Cattle Creek State Forest, about 60 minutes west, where Forestry Corporation welcomes short stays in a limited number of spaces."
         ],
         [
           "Can I sleep at a Pacific Highway rest area?",
@@ -44985,7 +45077,13 @@
           "label": "Forestry Corporation NSW: camping"
         },
         {
-          "label": "Coffs Harbour City Council"
+          "label": "City of Coffs Harbour: illegal camping at the Jetty Foreshores"
+        },
+        {
+          "label": "Forestry Corporation NSW: Wild Cattle Creek State Forest and Mobong Creek"
+        },
+        {
+          "label": "NSW National Parks: Bongil Bongil National Park"
         },
         {
           "label": "Port Macquarie-Hastings Council"

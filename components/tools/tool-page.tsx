@@ -22,7 +22,7 @@ import { fillCounts, toolEyebrow, toolGuides, toolPageKey, toolPath, toolSources
 import { toolTables } from "@/lib/tools/tables";
 import { localizedHref } from "@/lib/routes";
 import { AnswerCta } from "@/components/answer-cta";
-import { toolAnswerCta } from "@/lib/answer-cta";
+import { toolAnswerCta, toolResultCta } from "@/lib/answer-cta";
 
 export const calculators: Record<ToolKey, (props: { ui?: UiStrings; output: string; children?: React.ReactNode; locale?: LocaleCode | "en" }) => React.ReactNode> = {
   "fuel-cost-calculator": FuelCalculator,
@@ -52,6 +52,7 @@ export function ToolPage({ tool, locale }: { tool: ToolKey; locale: "en" | Local
   const guides = toolGuides[tool].map((slug) => guideList.find((article) => article.slug === slug)).filter((article) => !!article);
   const sources = toolSources[tool] ?? [];
   const answerCta = toolAnswerCta(tool, locale, native);
+  const resultCta = toolResultCta(tool, locale, native);
   const tables = (copy.tables ?? []).map((table, index) => {
     const rows = toolTables[tool]?.[index] ?? [];
     if (rows.length !== table.rows.length) throw new Error(`${tool}: table ${index} has ${table.rows.length} labels and ${rows.length} rows of figures`);
@@ -87,7 +88,7 @@ export function ToolPage({ tool, locale }: { tool: ToolKey; locale: "en" | Local
           {copy.answer && <div className="tool-answer">{copy.answer.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}</div>}
           {answerCta && <AnswerCta text={answerCta} label={ui.download} locale={locale} />}
         </header>
-        <div className="tool-page-widget"><Widget ui={ui} locale={native ? locale : "en"} output={defaultOutputs(numberLocale, ui)[tool]} /></div>
+        <div className="tool-page-widget"><Widget ui={ui} locale={native ? locale : "en"} output={defaultOutputs(numberLocale, ui)[tool]}>{resultCta && <AnswerCta text={resultCta} label={ui.download} locale={locale} placement="result" />}</Widget></div>
         <div className="article-layout">
           <div className="article-body">
             {tables.map((table, index) => <section key={table.heading} id={`table-${index + 1}`}>
