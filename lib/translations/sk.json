@@ -420,6 +420,10 @@
             "Približne 10 h 15 min jazdy na 865 km po Hume Highway podľa trasovania OSRM alebo približne 11 h 30 min s 15-minútovou prestávkou každé dve hodiny. Väčšina ľudí ju rozdelí na dva dni s nocľahom v jednom z miest na Hume Highway."
           ],
           [
+            "Ako dlho trvá prejazd Austráliou autom?",
+            "Z Sydney do Perthu cez Adelaide a Nullarbor je to podľa trasovania OSRM asi 4,020 km a 47 h 40 min za volantom, teda asi šesť dní po 8 hodín denne bez dní odpočinku. Väčšina ľudí si vyhradí týždeň až desať dní. Samotný úsek Adelaide až Perth má 2,608 km, asi 30 h 25 min jazdy."
+          ],
+          [
             "Ako ďaleko sa dá za deň v Austrálii dojsť autom?",
             "Vláda Queenslandu radí prestávku aspoň 15 minút každé 2 hodiny a nikdy nejazdiť viac ako 10 hodín za deň. Pri priemere hlavnej cesty 70 km/h v tejto kalkulačke pokryje 8 hodín za volantom približne 560 km, čo ešte necháva čas na príchod pred súmrakom."
           ],
@@ -8628,7 +8632,7 @@
           "body": [
             "Mnohé puby majú happy hour v popoludňajších hodinách pracovných dní, často okolo 16.00 až 18.00, so schoonermi za asi $6 až $9. Niektoré pridávajú lacné džbány, pivo k jedlu z denného menu alebo večer so steakom a schoonerom. Berte to ako bonus, nie ako základ rozpočtu: menia sa často a mnohé platia len cez pracovné dni.",
             "Kluby ako RSL, bowls kluby a surf kluby zvyčajne čapujú lacnejšie než puby a návštevníci sú vítaní: pri vchode sa zapíšete s fotografickým dokladom a na ten deň sa stanete dočasným členom.",
-            "Úplne najlacnejší nápoj je kartón alebo vak vína (cask) z bottle shopu, vychladený v chladničke v dodávke alebo v esky a vypitý v kempe. Najprv si skontrolujte pravidlá kempu, pretože niektoré miesta v národných parkoch a pod správou obcí a mnohé pláže a parky v mestách alkohol zakazujú alebo obmedzujú v určitých hodinách."
+            "Úplne najlacnejší nápoj je kartón alebo vak vína (cask) z bottle shopu, vychladený v chladničke v dodávke alebo v esky a vypitý v kempe. Najprv si skontrolujte pravidlá kempu, pretože niektoré miesta v národných parkoch a pod správou obcí a mnohé pláže a parky v mestách alkohol zakazujú alebo obmedzujú v určitých hodinách. Bezplatný kemp nájdený pomocou jednej z <a data-guide=\"best-free-camping-apps-australia\">najlepších bezplatných kempingových aplikácií</a> udrží lacnú aj noc."
           ],
           "tips": [
             "Happy hours cez týždeň: asi 16.00 až 18.00",
@@ -8696,6 +8700,10 @@
         [
           "Koľko stojí pint v Austrálii?",
           "Asi $12 až $18 za 570 ml bežného piva v pube v meste, pričom Perth a vidiecke puby sú na lacnejšom konci a centrum Melbourne a Sydney na vrchu. V South Australia je pint pohár 425 ml, ktorý stojí asi $8.50 až $12; pre 570 ml si pýtajte imperial pint."
+        ],
+        [
+          "Koľko stojí schooner piva?",
+          "Schooner bežného piva, teda 425 ml pohár, stojí v meste v pube v novembri 2026 asi $8 až $13: v Sydney asi $9 až $13, v Perthe $8 až $12 a v pube na vidieku $7 až $10. V South Australia je schooner menší 285 ml pohár a 425 ml pohár sa tam volá pint."
         ],
         [
           "Kde je v Austrálii najlacnejšie pivo?",
@@ -24946,6 +24954,53 @@
           }
         },
         {
+          "heading": "Koľko stojí každé z nich, výhody a nevýhody",
+          "body": [
+            "Požičovne kempervanov denné sadzby nezverejňujú: Maui, Britz, Apollo a ďalšie veľké značky uvedú cenu až po zadaní dátumov a Wicked Campers hovorí o asi $40 na deň v nízkej sezóne. Zverejňujú však príplatky: poistné krytie od $30 do $95 na deň, poplatky za jednosmerný prenájom $200 až $300 a kaucie $500 až $8,000. Pri niekoľkých mesiacoch je kúpa zvyčajne lacnejšia a Travellers Autobarn uvádza prerobenú dodávku v priemere asi za $8,500 a kempervan HiAce za $16,500.",
+            "Karavan stojí na začiatku viac. Cenník Jayco na rok 2026 uvádza základné kempingové prívesy a pop-topy na $35,000 až $55,000 a rodinné karavany strednej triedy na $55,000 až $90,000, a to ešte pred ťažným vozidlom. Použité karavany stoja menej, ale stále kupujete, registrujete, poisťujete a servisujete dve vozidlá a ťahanie zvyšuje spotrebu auta."
+          ],
+          "tips": [
+            "Prenájom: ceny až po zadaní dátumov",
+            "Kúpa dodávky: asi $8,500 až $16,500",
+            "Nové karavany: od $35,000"
+          ],
+          "table": {
+            "caption": "Náklady na kempervan a karavan, výhody a nevýhody. Ceny zo stránok požičovní, Travellers Autobarn a Jayco, prečítané v októbri a decembri 2026.",
+            "head": [
+              "Bod",
+              "Campervan",
+              "Karavan a ťažné vozidlo"
+            ],
+            "rows": [
+              [
+                "Prenájom",
+                "Denná sadzba po zadaní dátumov; poistenie $30 až $95 na deň, jednosmerné poplatky $200 až $300",
+                "Prenajmite si dodávku a používajte vlastné auto, alebo si prenajmite obe"
+              ],
+              [
+                "Kúpa",
+                "Asi $8,500 za prerobenú dodávku a $16,500 za kempervan HiAce, podľa priemerov Travellers Autobarn",
+                "$35,000 až $90,000 nové za väčšinu kempingových prívesov, pop-topov a rodinných karavanov, plus ťažné vozidlo"
+              ],
+              [
+                "Prevádzkové náklady",
+                "Jedna registrácia, jedna poistka, jeden servis",
+                "Dve registrácie, poistenie na obe a dve vozidlá na servis"
+              ],
+              [
+                "Výhody",
+                "Presúvate sa každý deň bez stavania; kratšie na parkovanie a ľahšie na predaj",
+                "Nechajte ho postavený a jazdite autom; viac miesta na dlhý pobyt"
+              ],
+              [
+                "Nevýhody",
+                "Zbalíte sa a môžete ísť kamkoľvek; menej obytného priestoru",
+                "Dlhá súprava na úzkych cestách; pravidlá ťahania a dve vozidlá, o ktoré sa treba starať"
+              ]
+            ]
+          }
+        },
+        {
           "heading": "Pravidlá o preukaze a ťahaní",
           "body": [
             "New South Wales uvádza, že preukaz na auto kryje vozidlá do 4,5 tony celkovej hmotnosti s miestami až pre 12 osôb vrátane vodiča, takže väčšina campervanov nepotrebuje žiadny zvláštny preukaz. <a data-guide=\"towing-caravan-australia-road-rules\">Ťahanie karavanu</a> s preukazom na auto závisí od limitov spoločnej hmotnosti preukazu a ťažného vozidla. Učni v New South Wales ťahať nesmú a držitelia preukazu P1 na auto môžu ťahať do 250 kg nenaložené.",
@@ -25037,6 +25092,15 @@
         ]
       ],
       "sources": [
+        {
+          "label": "Wicked Campers: časté otázky"
+        },
+        {
+          "label": "Travellers Autobarn: kúpa alebo prenájom"
+        },
+        {
+          "label": "Jayco: koľko stojí karavan v Austrálii v roku 2026"
+        },
         {
           "label": "Vláda NSW: triedy a podmienky preukazov"
         },
@@ -30231,7 +30295,8 @@
           "heading": "Rozpočet cesty v AussieCamps",
           "body": [
             "AussieCamps <a data-guide=\"how-to-use-aussiecamps-filters\">filtruje</a> miesta podľa ceny (Cost), zadarmo alebo platené (Free or Paid), aby lacnejšie noci uvoľnili miesto zvyšku rozpočtu. Pridajte každú zastávku do cesty s dátumami, poznámkami a zoznamom úloh, aby bolo doplnenie zásob vo väčších mestách pred odľahlým úsekom súčasťou plánu.",
-            "Detaily miest a filtre fungujú <a data-guide=\"camping-without-phone-signal\">bez signálu</a> a trasa jazdy ukazuje vzdialenosť a čas každého úseku. AussieCamps beží na iPhone."
+            "Detaily miest a filtre fungujú <a data-guide=\"camping-without-phone-signal\">bez signálu</a> a trasa jazdy ukazuje vzdialenosť a čas každého úseku. AussieCamps beží na iPhone.",
+            "Stále vyberáte aplikáciu? <a data-guide=\"best-camping-app-australia\">Najlepšie kempingové aplikácie</a> pre Austráliu sú porovnané vedľa seba aj s cenou každej z nich."
           ],
           "tips": [
             "Filtrujte podľa ceny (Cost)",
@@ -30444,6 +30509,10 @@
         [
           "Môžem priniesť vape do Austrálie?",
           "Len v malých množstvách a len na vlastnú liečbu alebo liečbu osoby, o ktorú sa staráte a ktorá cestuje s vami. Limit sú 2 vapy, 20 doplnkov, ako sú náplne alebo kartridže, a 200 mL tekutiny do vapu. Vapy vám nemožno poslať poštou a v Austrálii ich nekúpite v obchode."
+        ],
+        [
+          "Dá sa v Austrálii vapovať?",
+          "Áno, ak máte 18 rokov alebo viac a vape pochádza z austrálskej lekárne, alebo ste ho priniesli na základe výnimky pre cestujúcich na vlastnú liečbu. Vapovanie je zakázané všade, kde sa nesmie fajčiť, od vonkajších jedální po strážené pláže, a trafiky, obchody s vapmi a servos (čerpacie stanice) nesmú vapy predávať vôbec."
         ],
         [
           "Aký je v Austrálii vek na fajčenie?",
@@ -37734,8 +37803,8 @@
           "Bazén, ihrisko, kempingová kuchyňa a čisté zázemie, plus niečo na robenie v daždivé dni. Najlepšie parky sú aj pri pláži, rieke alebo jazere a počas školských prázdnin ponúkajú aktivity."
         ],
         [
-          "Ktoré siete prevádzkujú rodinné prázdninové parky v Austrálii?",
-          "BIG4, Discovery Parks, G'day Parks a NRMA Parks and Resorts prevádzkujú parky po celej krajine a mnohé samosprávy a miestni prevádzkovatelia vedú nezávislé. Siete zverejňujú svoje parky a vybavenie na svojich stránkach, ale nočné ceny ukážu až po zadaní termínu."
+          "Ktorý reťazec rekreačných parkov je najlepší pre rodiny v Austrálii?",
+          "Jeden najlepší reťazec neexistuje, pretože každý park sa prevádzkuje a vybavuje samostatne. BIG4 má viac ako 300 parkov, väčšinou v New South Wales, Victoria a Queensland, Discovery Parks a širšia sieť G'day Parks majú viac ako 350 parkov a NRMA Parks and Resorts má veľa parkov pri pláži. Vyberajte park, nie značku: hľadajte bazén, ihrisko a spoločnú kuchyňu a na stránke parku reťazca skontrolujte aktivity pre deti počas školských prázdnin."
         ],
         [
           "Kedy mám rezervovať rodinný prázdninový park?",
@@ -43817,6 +43886,65 @@
           ]
         },
         {
+          "heading": "BIG4, Discovery Parks a NRMA vedľa seba",
+          "body": [
+            "BIG4 Holiday Perks+ a G'day Rewards, členstvo pokrývajúce Discovery Parks, stoja každé $50 na dva roky a dávajú asi 10 % zľavu z pobytu, najviac $50 na rezerváciu. NRMA Parks and Resorts nemá osobitný poplatok: členovia NRMA dostanú 10 % zľavu a členovia iných štátnych automotoklubov 10 % v nízkej a strednej sezóne.",
+            "Voľba teda závisí od toho, kde budete bývať. Parky BIG4 sú sústredené v <a data-guide=\"camping-rules-new-south-wales\">New South Wales</a>, Victoria a Queensland, sieť G'day má viac ako 350 parkov a parky NRMA siahajú od Queenslandu po Tasmania, mnohé pri pláži. Ak už platíte automotoklubu za asistenčné služby, pozrite sa najprv na parky NRMA, pretože táto zľava nestojí nič navyše."
+          ],
+          "tips": [
+            "BIG4 a G'day: $50 na dva roky",
+            "NRMA: zľava cez automotoklub",
+            "Vyberte podľa toho, kde budete bývať"
+          ],
+          "table": {
+            "caption": "Porovnanie členstiev BIG4, Discovery Parks a NRMA Parks and Resorts podľa stránok členstva a ponúk pre členov každej skupiny, prečítaných v decembri 2026.",
+            "head": [
+              "Bod",
+              "BIG4",
+              "Discovery Parks (G'day Rewards)",
+              "NRMA Parks and Resorts"
+            ],
+            "rows": [
+              [
+                "Členstvo",
+                "Holiday Perks+",
+                "G'day Rewards",
+                "NRMA alebo iný štátny automotoklub"
+              ],
+              [
+                "Cena",
+                "$50 na dva roky",
+                "$50 na dva roky",
+                "Žiadny príplatok pre členov klubu"
+              ],
+              [
+                "Zľava",
+                "Asi 10 % z pobytu, najviac $50 na rezerváciu",
+                "Asi 10 % z pobytu, najviac $50 na rezerváciu",
+                "10 % pre členov NRMA; 10 % v nízkej a strednej sezóne pre členov iných automotoklubov"
+              ],
+              [
+                "Parky",
+                "Viac ako 300, väčšinou v New South Wales, Victoria a Queensland",
+                "Viac ako 350 v sieti G'day",
+                "Od Queenslandu po Tasmania, mnohé pri pláži"
+              ],
+              [
+                "Výhody",
+                "Výhody pre členov a zľavy partnerov",
+                "Jedno členstvo pre Discovery a ďalšie parky G'day",
+                "Nemusíte sa pripájať, ak už máte asistenčné služby"
+              ],
+              [
+                "Nevýhody",
+                "Pri krátkych pobytoch ušetrí málo",
+                "Pri krátkych pobytoch ušetrí málo",
+                "Zľava klubu sa nevzťahuje na hlavnú sezónu"
+              ]
+            ]
+          }
+        },
+        {
           "heading": "Kedy sa členstvo vyplatí",
           "body": [
             "Výpočet je jednoduchý. Desať percent z pobytu za $200 je $20 a pobyt za $500 dosiahne limit $50. Ak je poplatok $50 alebo menej, môže sa vyplatiť už pri jednom či dvoch dlhších pobytoch. Pri jednonočnej zastávke sa zvyčajne nevyplatí.",
@@ -43896,6 +44024,14 @@
           "Obe uvádzajú 10 % zľavu z pobytu, najviac $50 na rezerváciu, takže sa vyplatia, keď úspora prevýši poplatok. Pri niekoľkých pobytoch ročne v tej istej sieti to zvyčajne vyjde a pri jednom víkende zvyčajne nie."
         ],
         [
+          "Koľko stojí členstvo BIG4?",
+          "BIG4 Holiday Perks+ stojí $50 na dva roky. Dáva asi 10 % zľavu z pobytu, najviac $50 na rezerváciu, takže sa zaplatí pri rezerváciách za $500 v parkoch BIG4 počas dvoch rokov."
+        ],
+        [
+          "Koľko stojí členstvo Discovery Parks?",
+          "G'day Rewards, členstvo pokrývajúce Discovery Parks, stojí $50 na dva roky. Dáva asi 10 % zľavu z pobytu, najviac $50 na rezerváciu, takže jedna rezervácia za $500 alebo viac poplatok vráti."
+        ],
+        [
           "Pokrýva G'day Rewards aj Discovery Parks?",
           "Áno. Discovery Parks je súčasťou siete G'day Parks a G'day Rewards platí vo všetkých parkoch siete. Členstvo si môžete pridať do košíka pri rezervácii."
         ],
@@ -43913,7 +44049,19 @@
           "label": "BIG4 Holiday Parks: Holiday Perks+"
         },
         {
+          "label": "BIG4 Holiday Parks: časté otázky o členstve"
+        },
+        {
           "label": "Discovery Parks"
+        },
+        {
+          "label": "G'day Parks: členstvo G'day Rewards"
+        },
+        {
+          "label": "My NRMA: zľava pre členov NRMA Parks and Resorts"
+        },
+        {
+          "label": "NRMA Parks and Resorts: zľava automotoklubu"
         },
         {
           "label": "NRMA Parks and Resorts"

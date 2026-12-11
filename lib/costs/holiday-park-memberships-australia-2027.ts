@@ -2,6 +2,8 @@ import { article, section } from "@/lib/can-i/helpers";
 
 export const faq = [
   ["Is a BIG4 or G'day Rewards membership worth it?", "Both list 10% off a stay, capped at $50 a booking, so they pay for themselves when the savings beat the fee. For a few stays a year with the same chain it usually works out, and for a single weekend it usually does not."],
+  ["How much does a BIG4 membership cost?", "BIG4 Holiday Perks+ costs $50 for two years. It gives about 10% off a stay, capped at $50 a booking, so it pays for itself on $500 of bookings at BIG4 parks over the two years."],
+  ["How much does a Discovery Parks membership cost?", "G'day Rewards, the membership that covers Discovery Parks, costs $50 for two years. It gives about 10% off a stay, capped at $50 a booking, so a single booking of $500 or more pays the fee back."],
   ["Does G'day Rewards cover Discovery Parks?", "Yes. Discovery Parks is part of the G'day Parks network, and G'day Rewards applies across the network's parks. You can add the membership to your cart when you book."],
   ["What does a BIG4 membership include?", "BIG4 Holiday Perks+ gives 10% off a stay, up to $50 a booking, plus member-only offers and discounts from partner brands. Terms apply, so read the conditions when you join."],
   ["How far ahead should I book a holiday park?", "For school holidays, Christmas, Easter and long weekends, months ahead for coastal parks, and a few weeks ahead for quieter times. Midweek stays outside the holidays can often be booked a few days before."],
@@ -27,6 +29,18 @@ export default article({
       ],
     }),
     section("What each membership gives", ["BIG4 Holiday Perks+ gives about 10% off a stay, capped at $50 a booking, plus member-only deals and early access to offers. It also lists partner brands that give members a discount, including some vehicle hire and caravan businesses.", "G'day Rewards works across the G'day Parks network and includes Discovery Parks. You can add the membership at checkout, and the discount is about 10% a stay, again with a $50 cap per booking.", "NRMA Parks and Resorts has a rewards scheme with booking discounts and benefits across its parks. The amounts vary, so check the current terms before you book. Top Parks is another group of independent parks with its own member offers, worth a look if you travel a lot in the same region."], ["The cap is $50 a booking", "Check partner discounts", "Read current terms before joining"]),
+    section("BIG4 vs Discovery Parks vs NRMA side by side", ["BIG4 Holiday Perks+ and G'day Rewards, the membership that covers Discovery Parks, each cost $50 for two years and give about 10% off a stay, capped at $50 a booking. NRMA Parks and Resorts has no separate fee: NRMA members get 10% off, and members of the other state motoring clubs get 10% in low and mid season.", "So the choice comes down to where you will stay. BIG4 parks are concentrated in New South Wales, Victoria and Queensland, the G'day network has more than 350 parks, and NRMA's parks run from Queensland to Tasmania, many of them on the beach. If you already pay a motoring club for roadside assistance, look at NRMA's parks first, because that discount costs nothing extra."], ["BIG4 and G'day: $50 for two years", "NRMA: discount through a motoring club", "Choose by where you will stay"], {
+      caption: "BIG4, Discovery Parks and NRMA Parks and Resorts memberships compared, from each group's membership and member offer pages, read in December 2026.",
+      head: ["Point", "BIG4", "Discovery Parks (G'day Rewards)", "NRMA Parks and Resorts"],
+      rows: [
+        ["Membership", "Holiday Perks+", "G'day Rewards", "NRMA or another state motoring club"],
+        ["Cost", "$50 for two years", "$50 for two years", "No extra fee for club members"],
+        ["Discount", "About 10% a stay, capped at $50 a booking", "About 10% a stay, capped at $50 a booking", "10% for NRMA members; 10% in low and mid season for other motoring clubs"],
+        ["Parks", "More than 300, mostly in New South Wales, Victoria and Queensland", "More than 350 across the G'day network", "Queensland to Tasmania, many of them beachside"],
+        ["Pros", "Member deals and partner discounts", "One membership across Discovery and other G'day parks", "Nothing to join if you already have roadside cover"],
+        ["Cons", "Saves little on short stays", "Saves little on short stays", "Club discount excluded in peak season"],
+      ],
+    }),
     section("When a membership pays for itself", ["The sum is simple. Ten per cent of a $200 stay is $20, and a $500 stay hits the $50 cap. If the fee is $50 or less, it can pay for itself in one or two longer stays. For a one-night stopover, it usually does not.", "It also helps to be loyal: a membership only saves money if you actually book that chain, so the best use is a long trip where you plan several nights with one group. Check whether the discount applies to peak dates and to cabins as well as sites."], ["Add up the nights you will book", "Worth it on long trips", "Check peak date exclusions"], {
       caption: "A rough guide to when a membership pays back.",
       head: ["Trip", "Likely result"],
@@ -43,7 +57,11 @@ export default article({
   ],
   sources: [
     { label: "BIG4 Holiday Parks: Holiday Perks+", url: "https://www.big4.com.au/loyalty-club/holiday-perks" },
+    { label: "BIG4 Holiday Parks: membership FAQ", url: "https://www.big4.com.au/loyalty-club/faq" },
     { label: "Discovery Parks", url: "https://www.discoveryholidayparks.com.au/" },
+    { label: "G'day Parks: G'day Rewards membership", url: "https://gdayparks.com.au/articles/enhance-your-getaway-with-gday-rewards" },
+    { label: "My NRMA: NRMA Parks and Resorts member discount", url: "https://www.mynrma.com.au/membership/benefits/nrma-parks-and-resorts" },
+    { label: "NRMA Parks and Resorts: auto club discount", url: "https://nrmaparksandresorts.com.au/special-offers/auto-club-discount" },
     { label: "NRMA Parks and Resorts", url: "https://www.nrmaparksandresorts.com.au/" },
     { label: "Australian Competition and Consumer Commission: consumer rights", url: "https://www.accc.gov.au/consumers" },
   ],

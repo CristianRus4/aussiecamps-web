@@ -2,7 +2,7 @@ import { article, section } from "@/lib/can-i/helpers";
 
 export const faq = [
   ["What makes a good family holiday park in Australia?", "A pool, a playground, a camp kitchen and clean amenities, plus something to do on wet days. The best ones also sit by a beach, river or lake, and run holiday activities in school breaks."],
-  ["Which chains run family holiday parks in Australia?", "BIG4, Discovery Parks, G'day Parks and NRMA Parks and Resorts run parks across the country, and many councils and local operators run independent ones. The chains publish their parks and facilities on their sites, but they show nightly prices only once you enter dates."],
+  ["Which holiday park chain is best for families in Australia?", "There is no single best chain, because each park is run and equipped on its own. BIG4 has more than 300 parks, mostly in New South Wales, Victoria and Queensland, Discovery Parks and the wider G'day Parks network have more than 350 parks, and NRMA Parks and Resorts has many beachside parks. Pick the park, not the brand: look for a pool, a playground and a camp kitchen, and check the chain's park page for kids' activities in the school holidays."],
   ["When should I book a family holiday park?", "As early as you can for school holidays, long weekends and summer, because the best parks fill months ahead. A midweek or term-time stay is cheaper and quieter."],
   ["Is a cabin or a powered site better for a family?", "A cabin has beds, a bathroom and cooking, so it suits younger children or bad weather. A powered site is cheaper and works well if you have a campervan or caravan with beds and a fridge."],
 ] as const;

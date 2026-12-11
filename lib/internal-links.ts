@@ -24,6 +24,7 @@ type LinkTarget = { pattern: RegExp; slug: string };
 const targets: LinkTarget[] = [
   // App comparison guides: a distinctive phrase, first, so a paragraph that also names a dump point or a state still links the comparison.
   { pattern: /\broad trip (?:planner |planning )?apps?\b|\btrip (?:planner|planning) apps?\b|\broute planner apps?\b/i, slug: "best-road-trip-planner-apps-australia" },
+  { pattern: /\bbest free camping apps?\b/i, slug: "best-free-camping-apps-australia" },
   { pattern: /\bbest camping apps?\b|\bcomparison of camping apps\b/i, slug: "best-camping-app-australia" },
   // WikiCamps switcher guides with distinctive phrases: first, so "free camps" or "no signal" in the same paragraph does not take the link.
   { pattern: /\bfree camps missing from WikiCamps\b/i, slug: "free-camps-missing-wikicamps" },
