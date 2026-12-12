@@ -256,17 +256,17 @@
     "tools": {
       "fuel-cost-calculator": {
         "metaTitle": "Tính chi phí nhiên liệu tại Úc: xăng và dầu diesel mỗi km",
-        "metaDescription": "Tính chi phí nhiên liệu và chi phí mỗi km của chuyến đi, với giá xăng và dầu diesel tháng 11 năm 2026 theo thành phố thủ phủ và mức tiêu thụ điển hình của ô tô, campervan và 4WD.",
+        "metaDescription": "Tính chi phí nhiên liệu và chi phí mỗi km của chuyến đi, với giá xăng và dầu diesel tháng 12 năm 2026 theo thành phố thủ phủ và mức tiêu thụ điển hình của ô tô, campervan và 4WD.",
         "title": "Công cụ tính chi phí nhiên liệu road trip tại Úc",
         "intro": "Nhập quãng đường, mức tiêu thụ nhiên liệu của xe khi chở tải và giá mỗi lít. Bạn sẽ biết số lít chuyến đi tiêu tốn, tiền nhiên liệu và chi phí mỗi km, để lập ngân sách cho cả lộ trình trước lần đổ xăng đầu tiên.",
         "answer": [
-          "Chi phí nhiên liệu của chuyến đi bằng quãng đường × số lít trên 100 km ÷ 100 × giá mỗi lít. Trong tuần đến ngày 1 tháng 11 năm 2026, giá xăng trung bình là A$2,33 mỗi lít và dầu diesel là A$2,77 tại năm thành phố thủ phủ lớn nhất, theo Australian Institute of Petroleum.",
-          "Với mức giá đó, một chiếc ô tô tiêu thụ 8 L/100 km tốn khoảng A$18,66 mỗi 100 km khi chạy xăng, và một chiếc 4WD kéo caravan ở mức 18 L/100 km tốn khoảng A$49,82 mỗi 100 km khi chạy diesel."
+          "Chi phí nhiên liệu của chuyến đi bằng quãng đường × số lít trên 100 km ÷ 100 × giá mỗi lít. Trong tuần đến ngày 6 tháng 12 năm 2026, giá xăng trung bình là A$1,89 mỗi lít và dầu diesel là A$2,43 tại năm thành phố thủ phủ lớn nhất, theo Australian Institute of Petroleum.",
+          "Với mức giá đó, một chiếc ô tô tiêu thụ 8 L/100 km tốn khoảng A$15,10 mỗi 100 km khi chạy xăng, và một chiếc 4WD kéo caravan ở mức 18 L/100 km tốn khoảng A$43,79 mỗi 100 km khi chạy diesel."
         ],
         "tables": [
           {
             "heading": "Giá nhiên liệu theo thành phố thủ phủ",
-            "caption": "Giá bán lẻ trung bình mỗi lít trong tuần đến ngày 1 tháng 11 năm 2026.",
+            "caption": "Giá bán lẻ trung bình mỗi lít trong tuần đến ngày 6 tháng 12 năm 2026.",
             "head": [
               "Thành phố",
               "Xăng không chì",
@@ -285,7 +285,7 @@
               "Trung bình vùng nông thôn, tất cả các bang",
               "Vùng nông thôn Northern Territory"
             ],
-            "note": "Mức trung bình hằng tuần từ Weekly Petrol and Diesel Prices Reports của Australian Institute of Petroleum cho tuần kết thúc ngày 1 tháng 11 năm 2026, dựa trên dữ liệu bán lẻ của MotorMouth. Năm thành phố lớn nhất là Sydney, Melbourne, Brisbane, Adelaide và Perth. Giá thay đổi mỗi tuần và khác nhau giữa các trạm, và các roadhouse ở vùng xa có thể tính cao hơn nhiều so với mức trung bình vùng."
+            "note": "Mức trung bình hằng tuần từ Weekly Petrol and Diesel Prices Reports của Australian Institute of Petroleum cho tuần kết thúc ngày 6 tháng 12 năm 2026, dựa trên dữ liệu bán lẻ của MotorMouth. Năm thành phố lớn nhất là Sydney, Melbourne, Brisbane, Adelaide và Perth. Giá thay đổi mỗi tuần và khác nhau giữa các trạm, và các roadhouse ở vùng xa có thể tính cao hơn nhiều so với mức trung bình vùng."
           },
           {
             "heading": "Chi phí nhiên liệu mỗi 100 km theo loại xe",
@@ -312,9 +312,9 @@
         ],
         "formulaNote": "Công cụ làm tròn số lít đến một chữ số thập phân và tiền đến từng cent. Không cộng thêm gì khác: phí cầu đường, dầu nhớt và hao mòn lốp là các khoản riêng trong ngân sách.",
         "example": [
-          "Một chuyến lái 1.000 km bằng xe tiêu thụ 12 L/100 km với giá A$2,33 mỗi lít, là giá xăng trung bình của năm thành phố lớn nhất theo số liệu Australian Institute of Petroleum cho tuần kết thúc ngày 1 tháng 11 năm 2026.",
-          "1.000 × 12 ÷ 100 = 120 lít. 120 × A$2,33 = A$279,60. A$279,60 ÷ 1.000 km = khoảng A$0,28 mỗi km.",
-          "Cùng chuyến đó bằng xe chạy diesel ở mức trung bình diesel của tuần đó là A$2,77 mỗi lít tốn 120 × A$2,77 = A$332,40. Bạn cũng sắp đến New Zealand? KiwiCamping có <a data-sister=\"tools/fuel-cost-calculator\">máy tính chi phí nhiên liệu cho các con đường ở New Zealand</a>."
+          "Một chuyến lái 1.000 km bằng xe tiêu thụ 12 L/100 km với giá A$1,89 mỗi lít, là giá xăng trung bình của năm thành phố lớn nhất theo số liệu Australian Institute of Petroleum cho tuần kết thúc ngày 6 tháng 12 năm 2026.",
+          "1.000 × 12 ÷ 100 = 120 lít. 120 × A$1,89 = A$226,80. A$226,80 ÷ 1.000 km = khoảng A$0,23 mỗi km.",
+          "Cùng chuyến đó bằng xe chạy diesel ở mức trung bình diesel của tuần đó là A$2,43 mỗi lít tốn 120 × A$2,43 = A$291,60. Bạn cũng sắp đến New Zealand? KiwiCamping có <a data-sister=\"tools/fuel-cost-calculator\">máy tính chi phí nhiên liệu cho các con đường ở New Zealand</a>."
         ],
         "assumptions": [
           "Mức tiêu thụ là số liệu khi chở tải. Campervan, hành lý trên nóc hay caravan kéo phía sau tiêu thụ nhiều hơn con số trong tờ giới thiệu, nên hãy tự đo nếu có thể.",
@@ -328,19 +328,19 @@
           ],
           [
             "Làm sao tính chi phí nhiên liệu mỗi km?",
-            "Chia L/100 km cho 100 rồi nhân với giá mỗi lít. Ở mức 12 L/100 km và A$2,33 mỗi lít, đó là 0,12 × 2,33, khoảng A$0,28 mỗi km."
+            "Chia L/100 km cho 100 rồi nhân với giá mỗi lít. Ở mức 12 L/100 km và A$1,89 mỗi lít, đó là 0,12 × 1,89, khoảng A$0,23 mỗi km."
           ],
           [
             "Tôi nên dùng giá nhiên liệu nào?",
-            "Dùng loại nhiên liệu xe của bạn chạy và mức giá mới nhất bạn tìm được cho khu vực đó. Trong tuần đến ngày 1 tháng 11 năm 2026, Australian Institute of Petroleum ghi nhận mức trung bình năm thành phố là A$2,33 mỗi lít xăng và A$2,77 diesel, còn mức trung bình vùng nông thôn là A$2,42 và A$2,82; ở các roadhouse vùng xa giá sẽ cao hơn."
+            "Dùng loại nhiên liệu xe của bạn chạy và mức giá mới nhất bạn tìm được cho khu vực đó. Trong tuần đến ngày 6 tháng 12 năm 2026, Australian Institute of Petroleum ghi nhận mức trung bình năm thành phố là A$1,89 mỗi lít xăng và A$2,43 diesel, còn mức trung bình vùng nông thôn là A$2,03 và A$2,52; ở các roadhouse vùng xa giá sẽ cao hơn."
           ],
           [
             "Nhiên liệu tốn bao nhiêu mỗi km ở Úc?",
-            "Khoảng A$0,19 mỗi km với ô tô chạy xăng tiêu thụ 8 L/100 km và A$0,33 với campervan chạy diesel tiêu thụ 12 L/100 km, theo mức trung bình năm thành phố trong tuần đến ngày 1 tháng 11 năm 2026. Để có số liệu của riêng bạn, nhân L/100 km với giá mỗi lít rồi chia cho 100."
+            "Khoảng A$0,15 mỗi km với ô tô chạy xăng tiêu thụ 8 L/100 km và A$0,29 với campervan chạy diesel tiêu thụ 12 L/100 km, theo mức trung bình năm thành phố trong tuần đến ngày 6 tháng 12 năm 2026. Để có số liệu của riêng bạn, nhân L/100 km với giá mỗi lít rồi chia cho 100."
           ],
           [
             "Nhiên liệu từ Sydney đến Melbourne tốn bao nhiêu?",
-            "Khoảng A$161 với ô tô chạy xăng tiêu thụ 8 L/100 km: 865 km × 8 ÷ 100 = 69,2 lít với mức trung bình năm thành phố là A$2,33 mỗi lít. Campervan chạy diesel ở mức 12 L/100 km tiêu thụ 103,8 lít, khoảng A$287 với giá A$2,77."
+            "Khoảng A$131 với ô tô chạy xăng tiêu thụ 8 L/100 km: 865 km × 8 ÷ 100 = 69,2 lít với mức trung bình năm thành phố là A$1,89 mỗi lít. Campervan chạy diesel ở mức 12 L/100 km tiêu thụ 103,8 lít, khoảng A$252 với giá A$2,43."
           ]
         ],
         "ctaTitle": "Lên kế hoạch cho các điểm dừng giữa những lần đổ xăng.",
@@ -9179,7 +9179,7 @@
       "description": "Tính tiền xăng hoặc diesel từ quãng đường và mức tiêu thụ, dùng giá trung bình hiện hành ở các thành phố và một khoản dự phòng cho đường vùng xa.",
       "region": "Úc",
       "imageAlt": "Xe đang đổ xăng trong một chuyến đi đường bộ ở Úc",
-      "intro": "Xăng là nơi quãng đường biến thành tiền. Trong tuần kết thúc ngày 1 tháng 11 năm 2026, Australian Institute of Petroleum đưa mức trung bình của năm thành phố lớn nhất là A$2.33 một lít xăng và A$2.77 diesel, trong khi giá ở vùng xa có thể cao hơn đáng kể.",
+      "intro": "Xăng là nơi quãng đường biến thành tiền. Trong tuần kết thúc ngày 6 tháng 12 năm 2026, Australian Institute of Petroleum đưa mức trung bình của năm thành phố lớn nhất là A$1.89 một lít xăng và A$2.43 diesel, trong khi giá ở vùng xa có thể cao hơn đáng kể.",
       "sections": [
         {
           "heading": "Cách tính",
@@ -9284,7 +9284,7 @@
         }
       ],
       "priceTable": {
-        "note": "Tính từ mức trung bình của năm thành phố lớn nhất theo Australian Institute of Petroleum cho tuần kết thúc ngày 1 tháng 11 năm 2026: A$2.33/L xăng và A$2.77/L diesel.",
+        "note": "Tính từ mức trung bình của năm thành phố lớn nhất theo Australian Institute of Petroleum cho tuần kết thúc ngày 6 tháng 12 năm 2026: A$1.89/L xăng và A$2.43/L diesel.",
         "rows": [
           {
             "label": "Xăng",
@@ -24742,7 +24742,7 @@
         {
           "heading": "Xăng: dòng biến động nhiều nhất",
           "body": [
-            "Trang Fuel Plan của chính phủ cho thấy giá bán lẻ trung bình ở năm thành phố lớn nhất vào ngày 14 tháng 10 năm 2026 là khoảng $2.41 một lít cho xăng và $2.80 cho dầu diesel. Báo cáo hàng tuần của NRMA cho Sydney vào ngày 19 tháng 10 cho thấy xăng không chì thường ở mức 239.8 cent và diesel ở mức 280.1 cent. Các ví dụ trong bài hướng dẫn về <a data-guide=\"australia-road-trip-fuel-cost-2026\">chi phí xăng</a> dùng mức trung bình của Australian Institute of Petroleum cho tuần kết thúc ngày 1 tháng 11 năm 2026, vì vậy hãy dùng các con số có ghi ngày ở đây khi so sánh.",
+            "Trang Fuel Plan của chính phủ cho thấy giá bán lẻ trung bình ở năm thành phố lớn nhất vào ngày 14 tháng 10 năm 2026 là khoảng $2.41 một lít cho xăng và $2.80 cho dầu diesel. Báo cáo hàng tuần của NRMA cho Sydney vào ngày 19 tháng 10 cho thấy xăng không chì thường ở mức 239.8 cent và diesel ở mức 280.1 cent. Giá nhiên liệu đã giảm kể từ đó: mức trung bình của Australian Institute of Petroleum cho tuần kết thúc ngày 6 tháng 12 năm 2026 là $1.89 cho xăng và $2.43 cho dầu diesel, điều này sẽ giảm khoản nhiên liệu cho 1.000 km xuống còn khoảng $227, vì vậy hãy dùng các con số có ghi ngày khi so sánh.",
             "Quãng đường quan trọng hơn giá. Giảm một nửa số km thì giảm một nửa hóa đơn, và các trạm dừng chân ở vùng xa tính giá cao hơn mức trung bình ở thành phố."
           ],
           "tips": [
@@ -39794,7 +39794,7 @@
           "heading": "Chi phí: tiền đi đâu",
           "body": [
             "Chi phí của campervan chủ yếu là chiếc xe, bạn trả mỗi ngày dù có lái hay không, và các khoản bổ sung đi kèm. Chẳng hạn, gói bảo hiểm High Road đã công bố của Apollo và Maui là $67 một ngày, tức $938 cho 14 ngày, chưa kể giá thuê theo ngày, phí một chiều, tài xế thêm hay bộ dụng cụ. Lều không có khoản nào như vậy.",
-            "Nhiên liệu là khoản chiếm ưu thế trên những quãng đường của nước Úc. Australian Institute of Petroleum cho biết mức trung bình của năm thành phố lớn nhất là $2.33 một lít xăng và $2.77 một lít dầu diesel trong tuần kết thúc ngày 1 tháng 11 năm 2026. Với mức giá đó, 1,000 km tốn khoảng $280 với campervan dùng 12 lít trên 100 km chạy xăng, và khoảng $186 với ô tô dùng 8 lít, nên một chiếc van nặng hơn tốn nhiều hơn mỗi ngày nó chạy."
+            "Nhiên liệu là khoản chiếm ưu thế trên những quãng đường của nước Úc. Australian Institute of Petroleum cho biết mức trung bình của năm thành phố lớn nhất là $1.89 một lít xăng và $2.43 một lít dầu diesel trong tuần kết thúc ngày 6 tháng 12 năm 2026. Với mức giá đó, 1,000 km tốn khoảng $227 với campervan dùng 12 lít trên 100 km chạy xăng, và khoảng $151 với ô tô dùng 8 lít, nên một chiếc van nặng hơn tốn nhiều hơn mỗi ngày nó chạy."
           ],
           "tips": [
             "Khoản bổ sung khi thuê có thể thêm hàng trăm",
@@ -39952,8 +39952,8 @@
         {
           "heading": "Thêm nhiên liệu",
           "body": [
-            "Nhiên liệu là khoản tăng theo quãng đường. Nhân số km với số lít trên 100 km, chia cho 100, rồi nhân với giá mỗi lít. Australian Institute of Petroleum cho biết mức trung bình của năm thành phố lớn nhất là $2.33 một lít xăng và $2.77 một lít dầu diesel trong tuần kết thúc ngày 1 tháng 11 năm 2026, và các quán ven đường ở vùng hẻo lánh tính giá cao hơn.",
-            "Một hai tuần đi 2,000 km với 12 lít trên 100 km dùng 240 lít, tức khoảng $559 xăng và $665 diesel theo mức trung bình đó. Cộng thêm 15 phần trăm cho các chặng đường vòng, và dự trù giá cao hơn ở các chặng hẻo lánh."
+            "Nhiên liệu là khoản tăng theo quãng đường. Nhân số km với số lít trên 100 km, chia cho 100, rồi nhân với giá mỗi lít. Australian Institute of Petroleum cho biết mức trung bình của năm thành phố lớn nhất là $1.89 một lít xăng và $2.43 một lít dầu diesel trong tuần kết thúc ngày 6 tháng 12 năm 2026, và các quán ven đường ở vùng hẻo lánh tính giá cao hơn.",
+            "Một hai tuần đi 2,000 km với 12 lít trên 100 km dùng 240 lít, tức khoảng $454 xăng và $583 diesel theo mức trung bình đó. Cộng thêm 15 phần trăm cho các chặng đường vòng, và dự trù giá cao hơn ở các chặng hẻo lánh."
           ],
           "tips": [
             "Số km nhân số lít trên 100 km",
@@ -39988,7 +39988,7 @@
         {
           "heading": "Một ví dụ cụ thể",
           "body": [
-            "Lấy hai người dùng chung một campervan trong 14 ngày với ngân sách kết hợp. Ăn uống, chỗ ngủ và chi phí tại chỗ tốn $2,240 đến $3,640 mỗi người; cộng các khoản bổ sung khi thuê $1,349 cho chiếc van và khoảng $559 đến $665 tiền nhiên liệu cho 2,000 km, cùng giá thuê theo ngày trong báo giá của bạn. Vé bay tính riêng.",
+            "Lấy hai người dùng chung một campervan trong 14 ngày với ngân sách kết hợp. Ăn uống, chỗ ngủ và chi phí tại chỗ tốn $2,240 đến $3,640 mỗi người; cộng các khoản bổ sung khi thuê $1,349 cho chiếc van và khoảng $454 đến $583 tiền nhiên liệu cho 2,000 km, cùng giá thuê theo ngày trong báo giá của bạn. Vé bay tính riêng.",
             "Chi phí chung giảm theo đầu người khi hai người đi cùng nhau, đó là lý do một chiếc van cho hai người thường rẻ hơn hai du khách đi riêng. Hãy giữ một khoản dự phòng vài trăm đô cộng thêm, tách biệt khỏi <a data-guide=\"australia-travel-cost-2026\">ngân sách hằng ngày</a>."
           ],
           "tips": [
@@ -40021,7 +40021,7 @@
         ],
         [
           "Hai tuần lái xe sẽ tốn bao nhiêu nhiên liệu?",
-          "Nhân số km với số lít trên 100 km, chia cho 100 rồi nhân với giá mỗi lít. Một chuyến 2,000 km với 12 lít trên 100 km dùng 240 lít, khoảng $559 theo mức xăng trung bình của các thành phố trong tháng 11 năm 2026."
+          "Nhân số km với số lít trên 100 km, chia cho 100 rồi nhân với giá mỗi lít. Một chuyến 2,000 km với 12 lít trên 100 km dùng 240 lít, khoảng $454 theo mức xăng trung bình của các thành phố trong tháng 12 năm 2026."
         ],
         [
           "Tôi nên giữ bao nhiêu làm khoản dự phòng?",

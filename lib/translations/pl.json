@@ -251,17 +251,17 @@
     "tools": {
       "fuel-cost-calculator": {
         "metaTitle": "Kalkulator kosztów paliwa w Australii: benzyna i diesel na km",
-        "metaDescription": "Policz koszt paliwa na trasie i koszt na kilometr. Ceny benzyny i diesla z listopada 2026 w stolicach stanów oraz typowe spalanie osobówki, kampera i auta 4WD.",
+        "metaDescription": "Policz koszt paliwa na trasie i koszt na kilometr. Ceny benzyny i diesla z grudnia 2026 w stolicach stanów oraz typowe spalanie osobówki, kampera i auta 4WD.",
         "title": "Kalkulator kosztów paliwa na road trip po Australii",
         "intro": "Wpisz dystans, spalanie załadowanego auta i cenę za litr. Dowiesz się, ile litrów spalisz na trasie, ile zapłacisz za paliwo i ile kosztuje kilometr, więc zaplanujesz budżet całej trasy jeszcze przed pierwszym tankowaniem.",
         "answer": [
-          "Koszt paliwa na trasę to odległość × litry na 100 km ÷ 100 × cena za litr. W tygodniu do 1 listopada 2026 roku benzyna kosztowała średnio 2,33 AUD za litr, a olej napędowy 2,77 AUD w pięciu największych stolicach stanów, według Australian Institute of Petroleum.",
-          "Przy tych cenach auto spalające 8 l/100 km kosztuje około 18,66 AUD na 100 km na benzynie, a terenówka z przyczepą kempingową przy 18 l/100 km około 49,82 AUD na 100 km na oleju napędowym."
+          "Koszt paliwa na trasę to odległość × litry na 100 km ÷ 100 × cena za litr. W tygodniu do 6 grudnia 2026 roku benzyna kosztowała średnio 1,89 AUD za litr, a olej napędowy 2,43 AUD w pięciu największych stolicach stanów, według Australian Institute of Petroleum.",
+          "Przy tych cenach auto spalające 8 l/100 km kosztuje około 15,10 AUD na 100 km na benzynie, a terenówka z przyczepą kempingową przy 18 l/100 km około 43,79 AUD na 100 km na oleju napędowym."
         ],
         "tables": [
           {
             "heading": "Ceny paliwa w stolicach stanów",
-            "caption": "Średnia cena litra na stacji w tygodniu do 1 listopada 2026 roku.",
+            "caption": "Średnia cena litra na stacji w tygodniu do 6 grudnia 2026 roku.",
             "head": [
               "Miasto",
               "Benzyna bezołowiowa",
@@ -280,7 +280,7 @@
               "Średnia regionalna, wszystkie stany",
               "Terytorium Północne poza miastami"
             ],
-            "note": "Średnie tygodniowe z raportów Weekly Petrol and Diesel Prices Reports Australian Institute of Petroleum za tydzień do 1 listopada 2026 roku, na podstawie danych cenowych MotorMouth. Pięć największych miast to Sydney, Melbourne, Brisbane, Adelaide i Perth. Ceny zmieniają się co tydzień i różnią się między stacjami, a odludne roadhouse'y potrafią brać znacznie więcej niż średnia regionalna."
+            "note": "Średnie tygodniowe z raportów Weekly Petrol and Diesel Prices Reports Australian Institute of Petroleum za tydzień do 6 grudnia 2026 roku, na podstawie danych cenowych MotorMouth. Pięć największych miast to Sydney, Melbourne, Brisbane, Adelaide i Perth. Ceny zmieniają się co tydzień i różnią się między stacjami, a odludne roadhouse'y potrafią brać znacznie więcej niż średnia regionalna."
           },
           {
             "heading": "Koszt paliwa na 100 km według pojazdu",
@@ -307,9 +307,9 @@
         ],
         "formulaNote": "Kalkulator zaokrągla litry do jednego miejsca po przecinku, a kwoty do centa. Nic więcej nie dolicza: opłaty drogowe, olej i zużycie opon to w budżecie osobne pozycje.",
         "example": [
-          "Trasa 1 000 km autem, które spala 12 l/100 km, przy cenie 2,33 AUD za litr. To średnia cena benzyny w pięciu największych miastach według Australian Institute of Petroleum w tygodniu do 1 listopada 2026 roku.",
-          "1 000 × 12 ÷ 100 = 120 litrów. 120 × 2,33 AUD = 279,60 AUD. 279,60 AUD ÷ 1 000 km = około 0,28 AUD za kilometr.",
-          "Ta sama trasa autem z silnikiem Diesla, przy średniej cenie oleju napędowego z tego tygodnia, 2,77 AUD za litr, kosztuje 120 × 2,77 AUD = 332,40 AUD. Jedziesz też do Nowej Zelandii? KiwiCamping ma <a data-sister=\"tools/fuel-cost-calculator\">kalkulator kosztu paliwa dla dróg Nowej Zelandii</a>."
+          "Trasa 1 000 km autem, które spala 12 l/100 km, przy cenie 1,89 AUD za litr. To średnia cena benzyny w pięciu największych miastach według Australian Institute of Petroleum w tygodniu do 6 grudnia 2026 roku.",
+          "1 000 × 12 ÷ 100 = 120 litrów. 120 × 1,89 AUD = 226,80 AUD. 226,80 AUD ÷ 1 000 km = około 0,23 AUD za kilometr.",
+          "Ta sama trasa autem z silnikiem Diesla, przy średniej cenie oleju napędowego z tego tygodnia, 2,43 AUD za litr, kosztuje 120 × 2,43 AUD = 291,60 AUD. Jedziesz też do Nowej Zelandii? KiwiCamping ma <a data-sister=\"tools/fuel-cost-calculator\">kalkulator kosztu paliwa dla dróg Nowej Zelandii</a>."
         ],
         "assumptions": [
           "Spalanie to wartość dla załadowanego auta. Kamper, bagaż na dachu albo przyczepa z tyłu spalają więcej niż liczba z katalogu, więc jeśli możesz, zmierz własne.",
@@ -323,19 +323,19 @@
           ],
           [
             "Jak policzyć koszt paliwa na kilometr?",
-            "Podziel spalanie w l/100 km przez 100 i pomnóż przez cenę za litr. Przy 12 l/100 km i 2,33 AUD za litr to 0,12 × 2,33, czyli około 0,28 AUD za kilometr."
+            "Podziel spalanie w l/100 km przez 100 i pomnóż przez cenę za litr. Przy 12 l/100 km i 1,89 AUD za litr to 0,12 × 1,89, czyli około 0,23 AUD za kilometr."
           ],
           [
             "Jaką cenę paliwa przyjąć?",
-            "Przyjmij paliwo, na którym jeździ twoje auto, i najświeższą cenę, jaką znajdziesz dla danego regionu. W tygodniu do 1 listopada 2026 roku Australian Institute of Petroleum podawał średnie z pięciu miast: 2,33 AUD za litr benzyny i 2,77 AUD za litr oleju napędowego, a średnie regionalne: 2,42 AUD i 2,82 AUD; w odludnych roadhouse'ach licz się z wyższymi cenami."
+            "Przyjmij paliwo, na którym jeździ twoje auto, i najświeższą cenę, jaką znajdziesz dla danego regionu. W tygodniu do 6 grudnia 2026 roku Australian Institute of Petroleum podawał średnie z pięciu miast: 1,89 AUD za litr benzyny i 2,43 AUD za litr oleju napędowego, a średnie regionalne: 2,03 AUD i 2,52 AUD; w odludnych roadhouse'ach licz się z wyższymi cenami."
           ],
           [
             "Ile kosztuje paliwo na kilometr w Australii?",
-            "Około 0,19 AUD za kilometr w aucie na benzynę spalającym 8 l/100 km i 0,33 AUD w kamperze z dieslem spalającym 12 l/100 km, po średnich cenach z pięciu miast w tygodniu do 1 listopada 2026 roku. Własny wynik policzysz, mnożąc l/100 km przez cenę litra i dzieląc przez 100."
+            "Około 0,15 AUD za kilometr w aucie na benzynę spalającym 8 l/100 km i 0,29 AUD w kamperze z dieslem spalającym 12 l/100 km, po średnich cenach z pięciu miast w tygodniu do 6 grudnia 2026 roku. Własny wynik policzysz, mnożąc l/100 km przez cenę litra i dzieląc przez 100."
           ],
           [
             "Ile kosztuje paliwo z Sydney do Melbourne?",
-            "Około 161 AUD w aucie na benzynę spalającym 8 l/100 km: 865 km × 8 ÷ 100 = 69,2 litra po średniej z pięciu miast 2,33 AUD za litr. Kamper z dieslem przy 12 l/100 km spali 103,8 litra, czyli około 287 AUD przy 2,77 AUD."
+            "Około 131 AUD w aucie na benzynę spalającym 8 l/100 km: 865 km × 8 ÷ 100 = 69,2 litra po średniej z pięciu miast 1,89 AUD za litr. Kamper z dieslem przy 12 l/100 km spali 103,8 litra, czyli około 252 AUD przy 2,43 AUD."
           ]
         ],
         "ctaTitle": "Zaplanuj postoje między tankowaniami.",
@@ -9174,7 +9174,7 @@
       "description": "Policz koszt benzyny lub diesla z dystansu i spalania: aktualne średnie ceny z miast plus zapas na droższe paliwo na odludnych trasach.",
       "region": "Australia",
       "imageAlt": "Tankowanie podczas road tripu po Australii",
-      "intro": "Na paliwie kilometry zamieniają się w pieniądze. W tygodniu do 1 listopada 2026 roku średnia w pięciu największych miastach według Australian Institute of Petroleum wynosiła 2,33 AUD za litr benzyny i 2,77 AUD za litr oleju napędowego. Na odludziu ceny mogą być znacznie wyższe.",
+      "intro": "Na paliwie kilometry zamieniają się w pieniądze. W tygodniu do 6 grudnia 2026 roku średnia w pięciu największych miastach według Australian Institute of Petroleum wynosiła 1,89 AUD za litr benzyny i 2,43 AUD za litr oleju napędowego. Na odludziu ceny mogą być znacznie wyższe.",
       "sections": [
         {
           "heading": "Jak to policzyć",
@@ -9279,7 +9279,7 @@
         }
       ],
       "priceTable": {
-        "note": "Wyliczenia na podstawie średnich Australian Institute of Petroleum dla pięciu największych miast w tygodniu do 1 listopada 2026 roku: benzyna 2,33 AUD/l i olej napędowy 2,77 AUD/l.",
+        "note": "Wyliczenia na podstawie średnich Australian Institute of Petroleum dla pięciu największych miast w tygodniu do 6 grudnia 2026 roku: benzyna 1,89 AUD/l i olej napędowy 2,43 AUD/l.",
         "rows": [
           {
             "label": "Benzyna",
@@ -24737,7 +24737,7 @@
         {
           "heading": "Paliwo: pozycja, która zmienia się najbardziej",
           "body": [
-            "Strona rządowego Fuel Plan pokazywała 14 października 2026 średnie ceny detaliczne w pięciu największych miastach: około 2,41 AUD za litr benzyny i 2,80 AUD za diesla. Cotygodniowy raport NRMA dla Sydney z 19 października pokazywał zwykłą benzynę bezołowiową (regular unleaded) po 239,8 centa i diesla po 280,1 centa. Przykłady w poradniku o <a data-guide=\"australia-road-trip-fuel-cost-2026\">kosztach paliwa</a> opierają się na średnich Australian Institute of Petroleum z tygodnia do 1 listopada 2026, więc przy porównywaniu używaj tu podanych dat.",
+            "Strona rządowego Fuel Plan pokazywała 14 października 2026 średnie ceny detaliczne w pięciu największych miastach: około 2,41 AUD za litr benzyny i 2,80 AUD za diesla. Cotygodniowy raport NRMA dla Sydney z 19 października pokazywał zwykłą benzynę bezołowiową (regular unleaded) po 239,8 centa i diesla po 280,1 centa. Od tego czasu paliwo staniało: średnie Australian Institute of Petroleum z tygodnia do 6 grudnia 2026 wynosiły 1,89 AUD za benzynę i 2,43 AUD za diesla, co obniżyłoby pozycję paliwa na 1 000 km do około 227 AUD, więc przy porównywaniu używaj danych z datami.",
             "Większe znaczenie ma dystans niż cena. Połowa kilometrów to połowa rachunku, a roadhousy na odludziu liczą więcej niż miejskie średnie."
           ],
           "tips": [
@@ -39789,7 +39789,7 @@
           "heading": "Koszt: gdzie idą pieniądze",
           "body": [
             "Koszt kampera to głównie sam pojazd, za który płacisz każdego dnia, jedziesz czy nie, oraz dodatki wokół niego. Na przykład opublikowane ubezpieczenie High Road od Apollo i Maui kosztuje $67 dziennie, co daje $938 za 14 dni, przed stawką dzienną, opłatą za wypożyczenie w jedną stronę, dodatkowymi kierowcami lub zestawem wyposażenia. Namiot nie ma żadnej z tych pozycji.",
-            "Paliwo to pozycja, która dominuje na australijskich dystansach. Australian Institute of Petroleum podał średnią z pięciu największych miast: $2.33 za litr benzyny i $2.77 za litr diesla w tygodniu kończącym się 1 listopada 2026. Przy tych cenach 1,000 km kosztuje około $280 w kamperze zużywającym 12 litrów na 100 km na benzynie i około $186 w samochodzie zużywającym 8, więc cięższy van kosztuje więcej każdego dnia jazdy."
+            "Paliwo to pozycja, która dominuje na australijskich dystansach. Australian Institute of Petroleum podał średnią z pięciu największych miast: $1.89 za litr benzyny i $2.43 za litr diesla w tygodniu kończącym się 6 grudnia 2026. Przy tych cenach 1,000 km kosztuje około $227 w kamperze zużywającym 12 litrów na 100 km na benzynie i około $151 w samochodzie zużywającym 8, więc cięższy van kosztuje więcej każdego dnia jazdy."
           ],
           "tips": [
             "Dodatki do najmu mogą dodać setki",
@@ -39947,8 +39947,8 @@
         {
           "heading": "Dodaj paliwo",
           "body": [
-            "Paliwo to pozycja, która rośnie wraz z dystansem. Pomnóż kilometry przez litry na 100 km, podziel przez 100, a potem przez cenę za litr. Australian Institute of Petroleum podał średnią z pięciu największych miast: $2.33 za litr benzyny i $2.77 za litr diesla w tygodniu kończącym się 1 listopada 2026, a odległe przydrożne stacje liczą więcej.",
-            "Dwa tygodnie na 2,000 km przy 12 litrach na 100 km zużywają 240 litrów, czyli około $559 na benzynie i $665 na dieslu przy tych średnich. Dodaj 15 procent na objazdy i zaplanuj wyższą cenę na odległych odcinkach."
+            "Paliwo to pozycja, która rośnie wraz z dystansem. Pomnóż kilometry przez litry na 100 km, podziel przez 100, a potem przez cenę za litr. Australian Institute of Petroleum podał średnią z pięciu największych miast: $1.89 za litr benzyny i $2.43 za litr diesla w tygodniu kończącym się 6 grudnia 2026, a odległe przydrożne stacje liczą więcej.",
+            "Dwa tygodnie na 2,000 km przy 12 litrach na 100 km zużywają 240 litrów, czyli około $454 na benzynie i $583 na dieslu przy tych średnich. Dodaj 15 procent na objazdy i zaplanuj wyższą cenę na odległych odcinkach."
           ],
           "tips": [
             "Kilometry razy litry na 100 km",
@@ -39983,7 +39983,7 @@
         {
           "heading": "Przykład obliczeń",
           "body": [
-            "Weź dwie osoby dzielące kampera przez 14 dni przy budżecie mieszanym. Jedzenie, noclegi i lokalne koszty to $2,240 do $3,640 na osobę, dodaj dodatki do najmu w wysokości $1,349 za vana i około $559 do $665 za paliwo na 2,000 km, plus dzienną stawkę najmu z Twojej oferty. Loty są osobno.",
+            "Weź dwie osoby dzielące kampera przez 14 dni przy budżecie mieszanym. Jedzenie, noclegi i lokalne koszty to $2,240 do $3,640 na osobę, dodaj dodatki do najmu w wysokości $1,349 za vana i około $454 do $583 za paliwo na 2,000 km, plus dzienną stawkę najmu z Twojej oferty. Loty są osobno.",
             "Koszty wspólne maleją na osobę, gdy podróżują dwie osoby, dlatego van z dwiema osobami jest często tańszy niż dwoje podróżnych solo. Odłóż rezerwę kilkuset dolarów ponad to, osobno od <a data-guide=\"australia-travel-cost-2026\">budżetu dziennego</a>."
           ],
           "tips": [
@@ -40016,7 +40016,7 @@
         ],
         [
           "Ile paliwa zużyją dwa tygodnie jazdy?",
-          "Pomnóż kilometry przez litry na 100 km, podziel przez 100 i pomnóż przez cenę za litr. Wyprawa na 2,000 km przy 12 litrach na 100 km zużywa 240 litrów, około $559 według listopadowej średniej cen benzyny w miastach z 2026."
+          "Pomnóż kilometry przez litry na 100 km, podziel przez 100 i pomnóż przez cenę za litr. Wyprawa na 2,000 km przy 12 litrach na 100 km zużywa 240 litrów, około $454 według grudzieńowej średniej cen benzyny w miastach z 2026."
         ],
         [
           "Ile powinienem zostawić jako rezerwę?",

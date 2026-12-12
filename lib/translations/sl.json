@@ -256,17 +256,17 @@
     "tools": {
       "fuel-cost-calculator": {
         "metaTitle": "Kalkulator stroškov goriva Avstralija: bencin in dizel na km",
-        "metaDescription": "Izračunaj strošek goriva za pot in strošek na km, z novembrskimi cenami bencina in dizla 2026 po prestolnicah ter tipično porabo za avto, kombi in 4WD.",
+        "metaDescription": "Izračunaj strošek goriva za pot in strošek na km, z decembrskimi cenami bencina in dizla 2026 po prestolnicah ter tipično porabo za avto, kombi in 4WD.",
         "title": "Kalkulator stroškov goriva za potovanje po Avstraliji",
         "intro": "Vnesi razdaljo, porabo obremenjenega vozila in ceno na liter. Dobiš litre, ki jih bo vožnja porabila, račun za gorivo in strošek na kilometer, tako da lahko celotno pot vnaprej vključiš v proračun.",
         "answer": [
-          "Strošek goriva za pot je razdalja × litri na 100 km ÷ 100 × cena na liter. V tednu do 1. novembra 2026 je bencin v petih največjih prestolnicah v povprečju stal A$2.33 na liter, dizel pa A$2.77, po podatkih Australian Institute of Petroleum.",
-          "Pri teh cenah avto s porabo 8 L/100 km stane okoli A$18.66 na 100 km na bencin, 4WD z vleko karavana pri 18 L/100 km pa okoli A$49.82 na 100 km na dizel."
+          "Strošek goriva za pot je razdalja × litri na 100 km ÷ 100 × cena na liter. V tednu do 6. decembra 2026 je bencin v petih največjih prestolnicah v povprečju stal A$1.89 na liter, dizel pa A$2.43, po podatkih Australian Institute of Petroleum.",
+          "Pri teh cenah avto s porabo 8 L/100 km stane okoli A$15.10 na 100 km na bencin, 4WD z vleko karavana pri 18 L/100 km pa okoli A$43.79 na 100 km na dizel."
         ],
         "tables": [
           {
             "heading": "Cene goriva po prestolnicah",
-            "caption": "Povprečna maloprodajna cena na liter v tednu do 1. novembra 2026.",
+            "caption": "Povprečna maloprodajna cena na liter v tednu do 6. decembra 2026.",
             "head": [
               "Mesto",
               "Neosvinčen bencin",
@@ -285,7 +285,7 @@
               "Regionalno povprečje, vse države",
               "Regionalni Northern Territory"
             ],
-            "note": "Tedenska povprečja iz poročil Australian Institute of Petroleum Weekly Petrol and Diesel Prices Reports za teden, ki se je končal 1. novembra 2026, na podlagi maloprodajnih podatkov MotorMouth. Pet največjih mest so Sydney, Melbourne, Brisbane, Adelaide in Perth. Cene se vsak teden spreminjajo in se razlikujejo med črpalkami, odročne postojanke pa lahko zaračunajo precej nad regionalnim povprečjem."
+            "note": "Tedenska povprečja iz poročil Australian Institute of Petroleum Weekly Petrol and Diesel Prices Reports za teden, ki se je končal 6. decembra 2026, na podlagi maloprodajnih podatkov MotorMouth. Pet največjih mest so Sydney, Melbourne, Brisbane, Adelaide in Perth. Cene se vsak teden spreminjajo in se razlikujejo med črpalkami, odročne postojanke pa lahko zaračunajo precej nad regionalnim povprečjem."
           },
           {
             "heading": "Strošek goriva na 100 km po vozilu",
@@ -312,9 +312,9 @@
         ],
         "formulaNote": "Kalkulator zaokroži litre na eno decimalko in denar na cent. Nič drugega ni dodano: cestnine, olje in obraba pnevmatik so v proračunu ločene postavke.",
         "example": [
-          "1,000 km vožnje z vozilom s porabo 12 L/100 km po A$2.33 na liter, povprečni ceni bencina v petih največjih mestih po podatkih Australian Institute of Petroleum za teden, ki se je končal 1. novembra 2026.",
-          "1,000 × 12 ÷ 100 = 120 litrov. 120 × A$2.33 = A$279.60. A$279.60 ÷ 1,000 km = okoli A$0.28 na kilometer.",
-          "Ista vožnja z dizelskim vozilom po tedenskem povprečju dizla A$2.77 na liter stane 120 × A$2.77 = A$332.40. Greš tudi na Novo Zelandijo? KiwiCamping ima <a data-sister=\"tools/fuel-cost-calculator\">kalkulator stroška goriva za ceste v Novi Zelandiji</a>."
+          "1,000 km vožnje z vozilom s porabo 12 L/100 km po A$1.89 na liter, povprečni ceni bencina v petih največjih mestih po podatkih Australian Institute of Petroleum za teden, ki se je končal 6. decembra 2026.",
+          "1,000 × 12 ÷ 100 = 120 litrov. 120 × A$1.89 = A$226.80. A$226.80 ÷ 1,000 km = okoli A$0.23 na kilometer.",
+          "Ista vožnja z dizelskim vozilom po tedenskem povprečju dizla A$2.43 na liter stane 120 × A$2.43 = A$291.60. Greš tudi na Novo Zelandijo? KiwiCamping ima <a data-sister=\"tools/fuel-cost-calculator\">kalkulator stroška goriva za ceste v Novi Zelandiji</a>."
         ],
         "assumptions": [
           "Poraba je vrednost z obremenitvijo. Kombi, tovor na strehi ali karavan zadaj porabijo več, kot piše v prospektu, zato izmeri svojo porabo, če lahko.",
@@ -328,19 +328,19 @@
           ],
           [
             "Kako izračunam strošek goriva na km?",
-            "Deli L/100 km s 100 in pomnoži s ceno na liter. Pri 12 L/100 km in A$2.33 na liter je to 0.12 × 2.33, okoli A$0.28 na kilometer."
+            "Deli L/100 km s 100 in pomnoži s ceno na liter. Pri 12 L/100 km in A$1.89 na liter je to 0.12 × 1.89, okoli A$0.23 na kilometer."
           ],
           [
             "Katero ceno goriva naj uporabim?",
-            "Uporabi gorivo, ki ga vozilo porablja, in zadnjo ceno, ki jo najdeš za regijo. V tednu do 1. novembra 2026 je Australian Institute of Petroleum navedel povprečja petih mest A$2.33 na liter za bencin in A$2.77 za dizel ter regionalna povprečja A$2.42 in A$2.82; v odročnih postojankah pričakuj več."
+            "Uporabi gorivo, ki ga vozilo porablja, in zadnjo ceno, ki jo najdeš za regijo. V tednu do 6. decembra 2026 je Australian Institute of Petroleum navedel povprečja petih mest A$1.89 na liter za bencin in A$2.43 za dizel ter regionalna povprečja A$2.03 in A$2.52; v odročnih postojankah pričakuj več."
           ],
           [
             "Koliko stane gorivo na km v Avstraliji?",
-            "Okoli A$0.19 na kilometer za bencinski avto s porabo 8 L/100 km in A$0.33 za dizelski kombi s porabo 12 L/100 km, po povprečjih petih mest za teden do 1. novembra 2026. Za svojo vrednost pomnoži L/100 km s ceno na liter in deli s 100."
+            "Okoli A$0.15 na kilometer za bencinski avto s porabo 8 L/100 km in A$0.29 za dizelski kombi s porabo 12 L/100 km, po povprečjih petih mest za teden do 6. decembra 2026. Za svojo vrednost pomnoži L/100 km s ceno na liter in deli s 100."
           ],
           [
             "Koliko stane gorivo od Sydneyja do Melbourna?",
-            "Okoli A$161 z bencinskim avtom s porabo 8 L/100 km: 865 km × 8 ÷ 100 = 69.2 litra po povprečju petih mest A$2.33 na liter. Dizelski kombi pri 12 L/100 km porabi 103.8 litra, kar je okoli A$287 po A$2.77."
+            "Okoli A$131 z bencinskim avtom s porabo 8 L/100 km: 865 km × 8 ÷ 100 = 69.2 litra po povprečju petih mest A$1.89 na liter. Dizelski kombi pri 12 L/100 km porabi 103.8 litra, kar je okoli A$252 po A$2.43."
           ]
         ],
         "ctaTitle": "Načrtuj postanke med točenji.",
@@ -9179,7 +9179,7 @@
       "description": "Izračunajte porabo bencina ali dizla iz razdalje in porabe ter trenutnih povprečnih cen v mestih, z rezervo za odročne ceste.",
       "region": "Avstralija",
       "imageAlt": "Vozilo pri polnjenju goriva na potovanju po Avstraliji",
-      "intro": "Pri gorivu se razdalja spremeni v denar. V tednu, ki se je končal 1. novembra 2026, je Australian Institute of Petroleum povprečje petih največjih mest ocenil na 2,33 A$ za liter bencina in 2,77 A$ za dizel, cene v odročnih krajih pa so lahko občutno višje.",
+      "intro": "Pri gorivu se razdalja spremeni v denar. V tednu, ki se je končal 6. decembra 2026, je Australian Institute of Petroleum povprečje petih največjih mest ocenil na 1,89 A$ za liter bencina in 2,43 A$ za dizel, cene v odročnih krajih pa so lahko občutno višje.",
       "sections": [
         {
           "heading": "Izračun",
@@ -9284,7 +9284,7 @@
         }
       ],
       "priceTable": {
-        "note": "Izračunano iz povprečij petih največjih mest Australian Institute of Petroleum za teden, ki se je končal 1. novembra 2026: 2,33 A$/L bencin in 2,77 A$/L dizel.",
+        "note": "Izračunano iz povprečij petih največjih mest Australian Institute of Petroleum za teden, ki se je končal 6. decembra 2026: 1,89 A$/L bencin in 2,43 A$/L dizel.",
         "rows": [
           {
             "label": "Bencin",
@@ -24742,7 +24742,7 @@
         {
           "heading": "Gorivo: vrstica, ki se najbolj premika",
           "body": [
-            "Stran Fuel Plan vlade je prikazovala povprečne maloprodajne cene v petih največjih mestih na dan 14. oktobra 2026 približno 2,41 $ na liter za bencin in 2,80 $ za dizel. Tedensko poročilo NRMA za Sydney z dne 19. oktobra je kazalo navaden neosvinčen bencin po 239,8 centa in dizel po 280,1 centa. Primeri v vodniku o <a data-guide=\"australia-road-trip-fuel-cost-2026\">stroških goriva</a> uporabljajo povprečja Australian Institute of Petroleum za teden, ki se konča 1. novembra 2026, zato pri primerjavi tukaj uporabite datirane zneske.",
+            "Stran Fuel Plan vlade je prikazovala povprečne maloprodajne cene v petih največjih mestih na dan 14. oktobra 2026 približno 2,41 $ na liter za bencin in 2,80 $ za dizel. Tedensko poročilo NRMA za Sydney z dne 19. oktobra je kazalo navaden neosvinčen bencin po 239,8 centa in dizel po 280,1 centa. Cene goriva so od takrat padle: povprečja Australian Institute of Petroleum za teden, ki se je končal 6. decembra 2026, so bila 1,89 $ za bencin in 2,43 $ za dizel, kar bi postavko za gorivo za 1,000 km znižalo na približno 227 $, zato pri primerjavi uporabite datirane zneske.",
             "Razdalja šteje več kot cena. Polovica kilometrov pomeni polovico računa, odročni roadhousi pa zaračunajo več kot mestna povprečja."
           ],
           "tips": [
@@ -39794,7 +39794,7 @@
           "heading": "Stroški: kam gre denar",
           "body": [
             "Strošek kamperja je večinoma vozilo, ki ga plačujete vsak dan, ne glede na to, ali vozite, in dodatki okoli njega. Na primer, objavljeno kritje High Road pri Apollo in Maui je 67 $ na dan, kar za 14 dni znese 938 $, še pred dnevno ceno, pristojbino za enosmerni najem, dodatnimi vozniki ali kompletom opreme. Šotor tega nima.",
-            "Gorivo je postavka, ki prevladuje na avstralskih razdaljah. Australian Institute of Petroleum je povprečje petih največjih mest v tednu, ki se je končal 1. novembra 2026, ocenil na 2,33 $ za liter bencina in 2,77 $ za dizel. Pri teh cenah 1.000 km stane približno 280 $ v kamperju s porabo 12 litrov na 100 km na bencin in približno 186 $ v avtu s porabo 8, zato težji kamper stane več vsak dan vožnje."
+            "Gorivo je postavka, ki prevladuje na avstralskih razdaljah. Australian Institute of Petroleum je povprečje petih največjih mest v tednu, ki se je končal 6. decembra 2026, ocenil na 1,89 $ za liter bencina in 2,43 $ za dizel. Pri teh cenah 1.000 km stane približno 227 $ v kamperju s porabo 12 litrov na 100 km na bencin in približno 151 $ v avtu s porabo 8, zato težji kamper stane več vsak dan vožnje."
           ],
           "tips": [
             "Najemni dodatki lahko dodajo stotine",
@@ -39952,8 +39952,8 @@
         {
           "heading": "Dodajte gorivo",
           "body": [
-            "Gorivo je postavka, ki raste z razdaljo. Kilometre pomnožite z litri na 100 km, delite s 100 in nato pomnožite s ceno na liter. Australian Institute of Petroleum je povprečje petih največjih mest v tednu, ki se je končal 1. novembra 2026, ocenil na 2,33 $ za liter bencina in 2,77 $ za dizel, odročne gostilne ob cesti pa zaračunajo več.",
-            "Štirinajst dni z 2.000 km pri 12 litrih na 100 km porabi 240 litrov, kar je pri teh povprečjih približno 559 $ za bencin in 665 $ za dizel. Dodajte 15 odstotkov za obvoze in v proračunu predvidite višjo ceno na odročnih odsekih."
+            "Gorivo je postavka, ki raste z razdaljo. Kilometre pomnožite z litri na 100 km, delite s 100 in nato pomnožite s ceno na liter. Australian Institute of Petroleum je povprečje petih največjih mest v tednu, ki se je končal 6. decembra 2026, ocenil na 1,89 $ za liter bencina in 2,43 $ za dizel, odročne gostilne ob cesti pa zaračunajo več.",
+            "Štirinajst dni z 2.000 km pri 12 litrih na 100 km porabi 240 litrov, kar je pri teh povprečjih približno 454 $ za bencin in 583 $ za dizel. Dodajte 15 odstotkov za obvoze in v proračunu predvidite višjo ceno na odročnih odsekih."
           ],
           "tips": [
             "Kilometri krat litri na 100 km",
@@ -39988,7 +39988,7 @@
         {
           "heading": "Izračunan primer",
           "body": [
-            "Vzemite dve osebi, ki si 14 dni delita kamper, z mešanim proračunom. Hrana, postelje in lokalni stroški znašajo 2.240 do 3.640 $ na osebo; dodajte najemne dodatke v višini 1.349 $ za kamper in približno 559 do 665 $ za gorivo za 2.000 km, plus dnevno najemnino iz vaše ponudbe. Leti so ločeni.",
+            "Vzemite dve osebi, ki si 14 dni delita kamper, z mešanim proračunom. Hrana, postelje in lokalni stroški znašajo 2.240 do 3.640 $ na osebo; dodajte najemne dodatke v višini 1.349 $ za kamper in približno 454 do 583 $ za gorivo za 2.000 km, plus dnevno najemnino iz vaše ponudbe. Leti so ločeni.",
             "Skupni stroški na osebo padejo, ko potujeta dva, zato je kamper z dvema osebama pogosto cenejši od dveh samostojnih popotnikov. Povrh imejte rezervo več sto dolarjev, ločeno od <a data-guide=\"australia-travel-cost-2026\">dnevnega proračuna</a>."
           ],
           "tips": [
@@ -40021,7 +40021,7 @@
         ],
         [
           "Koliko goriva bo porabilo dva tedna vožnje?",
-          "Kilometre pomnožite z litri na 100 km, delite s 100 in pomnožite s ceno na liter. Potovanje na 2.000 km pri 12 litrih na 100 km porabi 240 litrov, kar je približno 559 $ pri povprečni ceni bencina v mestih novembra 2026."
+          "Kilometre pomnožite z litri na 100 km, delite s 100 in pomnožite s ceno na liter. Potovanje na 2.000 km pri 12 litrih na 100 km porabi 240 litrov, kar je približno 454 $ pri povprečni ceni bencina v mestih decembra 2026."
         ],
         [
           "Koliko naj obdržim kot rezervo?",

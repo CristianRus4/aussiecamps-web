@@ -256,17 +256,17 @@
     "tools": {
       "fuel-cost-calculator": {
         "metaTitle": "Kalkulator Biaya BBM Australia: Bensin dan Solar per km",
-        "metaDescription": "Hitung biaya BBM perjalanan dan biaya per km, dengan harga bensin dan solar November 2026 per ibu kota serta konsumsi BBM umum mobil, campervan, dan 4WD.",
+        "metaDescription": "Hitung biaya BBM perjalanan dan biaya per km, dengan harga bensin dan solar Desember 2026 per ibu kota serta konsumsi BBM umum mobil, campervan, dan 4WD.",
         "title": "Kalkulator biaya BBM road trip untuk Australia",
         "intro": "Masukkan jarak, konsumsi BBM kendaraan saat bermuatan, dan harga per liter. Anda mendapat jumlah liter yang akan terpakai, tagihan BBM, dan biaya per kilometer, sehingga seluruh rute bisa dianggarkan sebelum pengisian pertama.",
         "answer": [
-          "Biaya BBM perjalanan adalah jarak × liter per 100 km ÷ 100 × harga per liter. Pada pekan hingga 1 November 2026, bensin rata-rata A$2,33 per liter dan solar A$2,77 di lima ibu kota terbesar, menurut Australian Institute of Petroleum.",
-          "Pada harga tersebut, mobil dengan konsumsi 8 L/100 km menghabiskan sekitar A$18,66 per 100 km untuk bensin, dan 4WD yang menarik karavan dengan 18 L/100 km sekitar A$49,82 per 100 km untuk solar."
+          "Biaya BBM perjalanan adalah jarak × liter per 100 km ÷ 100 × harga per liter. Pada pekan hingga 6 Desember 2026, bensin rata-rata A$1,89 per liter dan solar A$2,43 di lima ibu kota terbesar, menurut Australian Institute of Petroleum.",
+          "Pada harga tersebut, mobil dengan konsumsi 8 L/100 km menghabiskan sekitar A$15,10 per 100 km untuk bensin, dan 4WD yang menarik karavan dengan 18 L/100 km sekitar A$43,79 per 100 km untuk solar."
         ],
         "tables": [
           {
             "heading": "Harga BBM per ibu kota",
-            "caption": "Harga eceran rata-rata per liter pada pekan hingga 1 November 2026.",
+            "caption": "Harga eceran rata-rata per liter pada pekan hingga 6 Desember 2026.",
             "head": [
               "Kota",
               "Bensin tanpa timbal",
@@ -285,7 +285,7 @@
               "Rata-rata daerah, semua negara bagian",
               "Daerah Northern Territory"
             ],
-            "note": "Rata-rata mingguan dari Weekly Petrol and Diesel Prices Reports milik Australian Institute of Petroleum untuk pekan yang berakhir 1 November 2026, berdasarkan data eceran MotorMouth. Lima kota terbesar adalah Sydney, Melbourne, Brisbane, Adelaide, dan Perth. Harga berubah setiap pekan dan berbeda antar SPBU, dan roadhouse terpencil bisa menarik harga jauh di atas rata-rata daerah."
+            "note": "Rata-rata mingguan dari Weekly Petrol and Diesel Prices Reports milik Australian Institute of Petroleum untuk pekan yang berakhir 6 Desember 2026, berdasarkan data eceran MotorMouth. Lima kota terbesar adalah Sydney, Melbourne, Brisbane, Adelaide, dan Perth. Harga berubah setiap pekan dan berbeda antar SPBU, dan roadhouse terpencil bisa menarik harga jauh di atas rata-rata daerah."
           },
           {
             "heading": "Biaya BBM per 100 km menurut kendaraan",
@@ -312,9 +312,9 @@
         ],
         "formulaNote": "Kalkulator membulatkan liter ke satu desimal dan uang ke sen. Tidak ada yang ditambahkan: tol, oli, dan keausan ban adalah pos terpisah dalam anggaran.",
         "example": [
-          "Perjalanan 1.000 km dengan kendaraan berkonsumsi 12 L/100 km pada A$2,33 per liter, rata-rata bensin di lima kota terbesar menurut data Australian Institute of Petroleum untuk pekan yang berakhir 1 November 2026.",
-          "1.000 × 12 ÷ 100 = 120 liter. 120 × A$2,33 = A$279,60. A$279,60 ÷ 1.000 km = sekitar A$0,28 per kilometer.",
-          "Perjalanan yang sama dengan kendaraan solar pada rata-rata solar pekan itu, A$2,77 per liter, menghabiskan 120 × A$2,77 = A$332,40. Berencana ke Selandia Baru juga? KiwiCamping punya <a data-sister=\"tools/fuel-cost-calculator\">kalkulator biaya BBM untuk jalan-jalan di Selandia Baru</a>."
+          "Perjalanan 1.000 km dengan kendaraan berkonsumsi 12 L/100 km pada A$1,89 per liter, rata-rata bensin di lima kota terbesar menurut data Australian Institute of Petroleum untuk pekan yang berakhir 6 Desember 2026.",
+          "1.000 × 12 ÷ 100 = 120 liter. 120 × A$1,89 = A$226,80. A$226,80 ÷ 1.000 km = sekitar A$0,23 per kilometer.",
+          "Perjalanan yang sama dengan kendaraan solar pada rata-rata solar pekan itu, A$2,43 per liter, menghabiskan 120 × A$2,43 = A$291,60. Berencana ke Selandia Baru juga? KiwiCamping punya <a data-sister=\"tools/fuel-cost-calculator\">kalkulator biaya BBM untuk jalan-jalan di Selandia Baru</a>."
         ],
         "assumptions": [
           "Konsumsi BBM adalah angka saat bermuatan. Campervan, beban atap, atau karavan di belakang menghabiskan lebih banyak daripada angka di brosur, jadi ukur sendiri bila bisa.",
@@ -328,19 +328,19 @@
           ],
           [
             "Bagaimana menghitung biaya BBM per km?",
-            "Bagi L/100 km dengan 100 lalu kalikan dengan harga per liter. Pada 12 L/100 km dan A$2,33 per liter, hasilnya 0,12 × 2,33, sekitar A$0,28 per kilometer."
+            "Bagi L/100 km dengan 100 lalu kalikan dengan harga per liter. Pada 12 L/100 km dan A$1,89 per liter, hasilnya 0,12 × 1,89, sekitar A$0,23 per kilometer."
           ],
           [
             "Harga BBM mana yang sebaiknya saya pakai?",
-            "Pakai BBM yang dipakai kendaraan Anda dan harga terbaru yang bisa Anda temukan untuk wilayah itu. Pada pekan hingga 1 November 2026, Australian Institute of Petroleum menetapkan rata-rata lima kota A$2,33 per liter untuk bensin dan A$2,77 untuk solar, serta rata-rata daerah A$2,42 dan A$2,82; harapkan lebih mahal di roadhouse terpencil."
+            "Pakai BBM yang dipakai kendaraan Anda dan harga terbaru yang bisa Anda temukan untuk wilayah itu. Pada pekan hingga 6 Desember 2026, Australian Institute of Petroleum menetapkan rata-rata lima kota A$1,89 per liter untuk bensin dan A$2,43 untuk solar, serta rata-rata daerah A$2,03 dan A$2,52; harapkan lebih mahal di roadhouse terpencil."
           ],
           [
             "Berapa biaya BBM per km di Australia?",
-            "Sekitar A$0,19 per kilometer untuk mobil bensin berkonsumsi 8 L/100 km dan A$0,33 untuk campervan solar berkonsumsi 12 L/100 km, pada rata-rata lima kota untuk pekan hingga 1 November 2026. Untuk angka Anda sendiri, kalikan L/100 km dengan harga per liter lalu bagi 100."
+            "Sekitar A$0,15 per kilometer untuk mobil bensin berkonsumsi 8 L/100 km dan A$0,29 untuk campervan solar berkonsumsi 12 L/100 km, pada rata-rata lima kota untuk pekan hingga 6 Desember 2026. Untuk angka Anda sendiri, kalikan L/100 km dengan harga per liter lalu bagi 100."
           ],
           [
             "Berapa biaya BBM dari Sydney ke Melbourne?",
-            "Sekitar A$161 dengan mobil bensin berkonsumsi 8 L/100 km: 865 km × 8 ÷ 100 = 69,2 liter pada rata-rata lima kota A$2,33 per liter. Campervan solar pada 12 L/100 km menghabiskan 103,8 liter, sekitar A$287 pada A$2,77."
+            "Sekitar A$131 dengan mobil bensin berkonsumsi 8 L/100 km: 865 km × 8 ÷ 100 = 69,2 liter pada rata-rata lima kota A$1,89 per liter. Campervan solar pada 12 L/100 km menghabiskan 103,8 liter, sekitar A$252 pada A$2,43."
           ]
         ],
         "ctaTitle": "Rencanakan perhentian di antara pengisian BBM.",
@@ -9179,7 +9179,7 @@
       "description": "Hitung bensin atau diesel dari jarak dan konsumsi, memakai rata-rata harga kota terkini dan margin jalan terpencil.",
       "region": "Australia",
       "imageAlt": "Kendaraan mengisi bahan bakar saat road trip Australia",
-      "intro": "Bahan bakar adalah tempat jarak menjadi uang. Pada pekan yang berakhir 1 November 2026 Australian Institute of Petroleum menetapkan rata-rata lima kota terbesar A$2.33 per liter untuk bensin dan A$2.77 untuk diesel, sedangkan harga di daerah terpencil bisa jauh lebih tinggi.",
+      "intro": "Bahan bakar adalah tempat jarak menjadi uang. Pada pekan yang berakhir 6 Desember 2026 Australian Institute of Petroleum menetapkan rata-rata lima kota terbesar A$1.89 per liter untuk bensin dan A$2.43 untuk diesel, sedangkan harga di daerah terpencil bisa jauh lebih tinggi.",
       "sections": [
         {
           "heading": "Hitungannya",
@@ -9284,7 +9284,7 @@
         }
       ],
       "priceTable": {
-        "note": "Dihitung dari rata-rata lima kota terbesar Australian Institute of Petroleum untuk pekan yang berakhir 1 November 2026: A$2.33/L bensin dan A$2.77/L diesel.",
+        "note": "Dihitung dari rata-rata lima kota terbesar Australian Institute of Petroleum untuk pekan yang berakhir 6 Desember 2026: A$1.89/L bensin dan A$2.43/L diesel.",
         "rows": [
           {
             "label": "Bensin",
@@ -24742,7 +24742,7 @@
         {
           "heading": "Bahan bakar: baris yang paling bergerak",
           "body": [
-            "Halaman Fuel Plan pemerintah menunjukkan harga eceran rata-rata di lima kota terbesar pada 14 Oktober 2026 sekitar $2.41 per liter untuk bensin dan $2.80 untuk diesel. Laporan mingguan NRMA untuk Sydney pada 19 Oktober menunjukkan bensin reguler tanpa timbal 239.8 sen dan diesel 280.1 sen. Contoh di panduan <a data-guide=\"australia-road-trip-fuel-cost-2026\">biaya bahan bakar</a> memakai rata-rata Australian Institute of Petroleum untuk pekan yang berakhir 1 November 2026, jadi gunakan angka bertanggal di sini saat membandingkan.",
+            "Halaman Fuel Plan pemerintah menunjukkan harga eceran rata-rata di lima kota terbesar pada 14 Oktober 2026 sekitar $2.41 per liter untuk bensin dan $2.80 untuk diesel. Laporan mingguan NRMA untuk Sydney pada 19 Oktober menunjukkan bensin reguler tanpa timbal 239.8 sen dan diesel 280.1 sen. Harga bahan bakar sudah turun sejak itu: rata-rata Australian Institute of Petroleum untuk pekan yang berakhir 6 Desember 2026 adalah $1.89 untuk bensin dan $2.43 untuk diesel, yang akan memangkas biaya bahan bakar untuk 1.000 km menjadi sekitar $227, jadi gunakan angka bertanggal di sini saat membandingkan.",
             "Jarak lebih penting daripada harga. Mengurangi kilometer separuh mengurangi tagihan separuh, dan roadhouse terpencil mengenakan lebih mahal daripada rata-rata kota."
           ],
           "tips": [
@@ -39794,7 +39794,7 @@
           "heading": "Biaya: ke mana uang pergi",
           "body": [
             "Biaya campervan sebagian besar adalah kendaraannya, yang Anda bayar setiap hari baik berkendara maupun tidak, dan tambahan di sekitarnya. Misalnya, cakupan High Road yang dipublikasikan Apollo dan Maui adalah $67 per hari, yang menjadi $938 untuk 14 hari, sebelum tarif harian, biaya sekali jalan, pengemudi tambahan atau perlengkapan. Tenda tidak punya semua itu.",
-            "Bahan bakar adalah pos yang mendominasi untuk jarak Australia. Australian Institute of Petroleum menetapkan rata-rata lima kota terbesar sebesar $2.33 per liter untuk bensin dan $2.77 untuk diesel pada pekan yang berakhir 1 November 2026. Pada harga itu 1,000 km berbiaya sekitar $280 di campervan yang memakai 12 liter per 100 km bensin, dan sekitar $186 di mobil yang memakai 8, jadi van yang lebih berat berbiaya lebih setiap hari berjalan."
+            "Bahan bakar adalah pos yang mendominasi untuk jarak Australia. Australian Institute of Petroleum menetapkan rata-rata lima kota terbesar sebesar $1.89 per liter untuk bensin dan $2.43 untuk diesel pada pekan yang berakhir 6 Desember 2026. Pada harga itu 1,000 km berbiaya sekitar $227 di campervan yang memakai 12 liter per 100 km bensin, dan sekitar $151 di mobil yang memakai 8, jadi van yang lebih berat berbiaya lebih setiap hari berjalan."
           ],
           "tips": [
             "Tambahan sewa bisa menambah ratusan",
@@ -39952,8 +39952,8 @@
         {
           "heading": "Tambahkan bahan bakar",
           "body": [
-            "Bahan bakar adalah pos yang tumbuh seiring jarak. Kalikan kilometer dengan liter per 100 km, bagi 100, lalu bagi dengan harga per liter. Australian Institute of Petroleum menetapkan rata-rata lima kota terbesar sebesar $2.33 per liter untuk bensin dan $2.77 untuk diesel pada pekan yang berakhir 1 November 2026, dan roadhouse terpencil mematok lebih tinggi.",
-            "Dua minggu menempuh 2,000 km dengan 12 liter per 100 km memakai 240 liter, atau sekitar $559 untuk bensin dan $665 untuk diesel pada rata-rata itu. Tambahkan 15 persen untuk jalan memutar, dan anggarkan harga lebih tinggi di ruas terpencil."
+            "Bahan bakar adalah pos yang tumbuh seiring jarak. Kalikan kilometer dengan liter per 100 km, bagi 100, lalu bagi dengan harga per liter. Australian Institute of Petroleum menetapkan rata-rata lima kota terbesar sebesar $1.89 per liter untuk bensin dan $2.43 untuk diesel pada pekan yang berakhir 6 Desember 2026, dan roadhouse terpencil mematok lebih tinggi.",
+            "Dua minggu menempuh 2,000 km dengan 12 liter per 100 km memakai 240 liter, atau sekitar $454 untuk bensin dan $583 untuk diesel pada rata-rata itu. Tambahkan 15 persen untuk jalan memutar, dan anggarkan harga lebih tinggi di ruas terpencil."
           ],
           "tips": [
             "Kilometer kali liter per 100 km",
@@ -39988,7 +39988,7 @@
         {
           "heading": "Contoh perhitungan",
           "body": [
-            "Ambil dua orang berbagi campervan selama 14 hari dengan anggaran campuran. Makanan, tempat tidur dan biaya lokal berkisar $2,240 sampai $3,640 per orang; tambahkan tambahan sewa $1,349 untuk van dan sekitar $559 sampai $665 untuk bahan bakar 2,000 km, plus tarif sewa harian pada penawaran Anda. Tiket pesawat terpisah.",
+            "Ambil dua orang berbagi campervan selama 14 hari dengan anggaran campuran. Makanan, tempat tidur dan biaya lokal berkisar $2,240 sampai $3,640 per orang; tambahkan tambahan sewa $1,349 untuk van dan sekitar $454 sampai $583 untuk bahan bakar 2,000 km, plus tarif sewa harian pada penawaran Anda. Tiket pesawat terpisah.",
             "Biaya bersama turun per orang saat dua orang bepergian bersama, itulah sebabnya van dengan dua orang sering lebih murah daripada dua pelancong solo. Siapkan cadangan beberapa ratus dolar di atasnya, terpisah dari <a data-guide=\"australia-travel-cost-2026\">anggaran harian</a>."
           ],
           "tips": [
@@ -40021,7 +40021,7 @@
         ],
         [
           "Berapa banyak bahan bakar yang dipakai dua minggu berkendara?",
-          "Kalikan kilometer dengan liter per 100 km, bagi 100 dan kalikan dengan harga per liter. Perjalanan 2,000 km dengan 12 liter per 100 km memakai 240 liter, sekitar $559 pada rata-rata bensin kota November 2026."
+          "Kalikan kilometer dengan liter per 100 km, bagi 100 dan kalikan dengan harga per liter. Perjalanan 2,000 km dengan 12 liter per 100 km memakai 240 liter, sekitar $454 pada rata-rata bensin kota Desember 2026."
         ],
         [
           "Berapa yang harus saya simpan sebagai cadangan?",

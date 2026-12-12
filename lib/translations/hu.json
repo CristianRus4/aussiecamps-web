@@ -256,17 +256,17 @@
     "tools": {
       "fuel-cost-calculator": {
         "metaTitle": "Üzemanyagköltség-kalkulátor Ausztrália: benzin és dízel km-enként",
-        "metaDescription": "Számold ki egy út üzemanyagköltségét és a kilométerenkénti költséget, 2026. novemberi benzin- és dízelárakkal fővárosonként, valamint autó, lakóautó és 4WD tipikus fogyasztásával.",
+        "metaDescription": "Számold ki egy út üzemanyagköltségét és a kilométerenkénti költséget, 2026. decemberi benzin- és dízelárakkal fővárosonként, valamint autó, lakóautó és 4WD tipikus fogyasztásával.",
         "title": "Road trip üzemanyagköltség-kalkulátor Ausztráliához",
         "intro": "Add meg a távolságot, a megrakott jármű fogyasztását és a literenkénti árat. Megkapod az út során elégetett literek számát, az üzemanyagszámlát és a kilométerenkénti költséget, így az egész útvonalat be tudod költségvetni az első tankolás előtt.",
         "answer": [
-          "Egy út üzemanyagköltsége a távolság × liter/100 km ÷ 100 × a literenkénti ár. A 2026. november 1-jéig tartó héten a benzin átlagosan A$2.33, a dízel A$2.77 volt literenként az öt legnagyobb fővárosban az Australian Institute of Petroleum szerint.",
-          "Ezeken az árakon egy 8 L/100 km-t fogyasztó autó benzinnel 100 km-en kb. A$18.66-ba kerül, egy lakókocsit vontató, 18 L/100 km-t fogyasztó 4WD dízellel 100 km-en kb. A$49.82-be."
+          "Egy út üzemanyagköltsége a távolság × liter/100 km ÷ 100 × a literenkénti ár. A 2026. december 6-áig tartó héten a benzin átlagosan A$1.89, a dízel A$2.43 volt literenként az öt legnagyobb fővárosban az Australian Institute of Petroleum szerint.",
+          "Ezeken az árakon egy 8 L/100 km-t fogyasztó autó benzinnel 100 km-en kb. A$15.10-ba kerül, egy lakókocsit vontató, 18 L/100 km-t fogyasztó 4WD dízellel 100 km-en kb. A$43.79-be."
         ],
         "tables": [
           {
             "heading": "Üzemanyagárak fővárosonként",
-            "caption": "Átlagos kiskereskedelmi literenkénti ár a 2026. november 1-jéig tartó héten.",
+            "caption": "Átlagos kiskereskedelmi literenkénti ár a 2026. december 6-áig tartó héten.",
             "head": [
               "Város",
               "Ólommentes benzin",
@@ -285,7 +285,7 @@
               "Regionális átlag, minden állam",
               "Regionális Northern Territory"
             ],
-            "note": "Heti átlagok az Australian Institute of Petroleum Weekly Petrol and Diesel Prices Reports jelentéseiből a 2026. november 1-jével záruló hétre, a MotorMouth kiskereskedelmi adatai alapján. Az öt legnagyobb város Sydney, Melbourne, Brisbane, Adelaide és Perth. Az árak hetente változnak, a töltőállomások között eltérnek, és a távoli roadhouse-ok jóval a regionális átlag felett is számolhatnak."
+            "note": "Heti átlagok az Australian Institute of Petroleum Weekly Petrol and Diesel Prices Reports jelentéseiből a 2026. december 6-ával záruló hétre, a MotorMouth kiskereskedelmi adatai alapján. Az öt legnagyobb város Sydney, Melbourne, Brisbane, Adelaide és Perth. Az árak hetente változnak, a töltőállomások között eltérnek, és a távoli roadhouse-ok jóval a regionális átlag felett is számolhatnak."
           },
           {
             "heading": "Üzemanyagköltség 100 km-enként járművenként",
@@ -312,9 +312,9 @@
         ],
         "formulaNote": "A kalkulátor a literszámot egy tizedesre, a pénzösszeget centre kerekíti. Mást nem ad hozzá: az útdíj, az olaj és a gumikopás külön tételek a költségvetésben.",
         "example": [
-          "Egy 1000 km-es út 12 L/100 km-t fogyasztó járművel, literenként A$2.33-ért, ami az öt legnagyobb város benzinátlaga az Australian Institute of Petroleum 2026. november 1-jével záruló heti adatai szerint.",
-          "1000 × 12 ÷ 100 = 120 liter. 120 × A$2.33 = A$279.60. A$279.60 ÷ 1000 km = kb. A$0.28 kilométerenként.",
-          "Ugyanez az út dízeles járművel, az adott hét literenkénti A$2.77-es dízelátlagán: 120 × A$2.77 = A$332.40. Új-Zélandra is mész? A KiwiCamping oldalán van <a data-sister=\"tools/fuel-cost-calculator\">üzemanyagköltség-kalkulátor új-zélandi utakhoz</a>."
+          "Egy 1000 km-es út 12 L/100 km-t fogyasztó járművel, literenként A$1.89-ért, ami az öt legnagyobb város benzinátlaga az Australian Institute of Petroleum 2026. december 6-ával záruló heti adatai szerint.",
+          "1000 × 12 ÷ 100 = 120 liter. 120 × A$1.89 = A$226.80. A$226.80 ÷ 1000 km = kb. A$0.23 kilométerenként.",
+          "Ugyanez az út dízeles járművel, az adott hét literenkénti A$2.43-es dízelátlagán: 120 × A$2.43 = A$291.60. Új-Zélandra is mész? A KiwiCamping oldalán van <a data-sister=\"tools/fuel-cost-calculator\">üzemanyagköltség-kalkulátor új-zélandi utakhoz</a>."
         ],
         "assumptions": [
           "A fogyasztás a megrakott érték. Egy lakóautó, egy tetőcsomag vagy egy vontatott lakókocsi többet fogyaszt a prospektusban szereplő számnál, ezért mérd meg a sajátodat, ha tudod.",
@@ -328,19 +328,19 @@
           ],
           [
             "Hogyan számolom ki az üzemanyagköltséget kilométerenként?",
-            "Oszd el az L/100 km értéket 100-zal, és szorozd meg a literenkénti árral. 12 L/100 km és literenként A$2.33 esetén ez 0.12 × 2.33, kb. A$0.28 kilométerenként."
+            "Oszd el az L/100 km értéket 100-zal, és szorozd meg a literenkénti árral. 12 L/100 km és literenként A$1.89 esetén ez 0.12 × 1.89, kb. A$0.23 kilométerenként."
           ],
           [
             "Melyik üzemanyagárat használjam?",
-            "Azt az üzemanyagot használd, amit a járműved fogyaszt, és a térségre található legfrissebb árat. A 2026. november 1-jéig tartó héten az Australian Institute of Petroleum az ötvárosi átlagot A$2.33-ra állapította meg benzinre és A$2.77-re dízelre literenként, a regionális átlagokat pedig A$2.42-re és A$2.82-re; a távoli roadhouse-oknál számíts többre."
+            "Azt az üzemanyagot használd, amit a járműved fogyaszt, és a térségre található legfrissebb árat. A 2026. december 6-áig tartó héten az Australian Institute of Petroleum az ötvárosi átlagot A$1.89-ra állapította meg benzinre és A$2.43-re dízelre literenként, a regionális átlagokat pedig A$2.03-re és A$2.52-re; a távoli roadhouse-oknál számíts többre."
           ],
           [
             "Mennyibe kerül az üzemanyag kilométerenként Ausztráliában?",
-            "Kb. A$0.19 kilométerenként egy 8 L/100 km-t fogyasztó benzines autónál és A$0.33 egy 12 L/100 km-t fogyasztó dízeles lakóautónál, a 2026. november 1-jéig tartó hét ötvárosi átlagán. A saját értékedhez szorozd meg az L/100 km-t a literenkénti árral, és oszd el 100-zal."
+            "Kb. A$0.15 kilométerenként egy 8 L/100 km-t fogyasztó benzines autónál és A$0.29 egy 12 L/100 km-t fogyasztó dízeles lakóautónál, a 2026. december 6-áig tartó hét ötvárosi átlagán. A saját értékedhez szorozd meg az L/100 km-t a literenkénti árral, és oszd el 100-zal."
           ],
           [
             "Mennyibe kerül az üzemanyag Sydney és Melbourne között?",
-            "Kb. A$161 egy 8 L/100 km-t fogyasztó benzines autóval: 865 km × 8 ÷ 100 = 69.2 liter az ötvárosi átlagon, literenként A$2.33-ért. Egy 12 L/100 km-es dízeles lakóautó 103.8 litert fogyaszt, ami kb. A$287 literenkénti A$2.77-nél."
+            "Kb. A$131 egy 8 L/100 km-t fogyasztó benzines autóval: 865 km × 8 ÷ 100 = 69.2 liter az ötvárosi átlagon, literenként A$1.89-ért. Egy 12 L/100 km-es dízeles lakóautó 103.8 litert fogyaszt, ami kb. A$252 literenkénti A$2.43-nél."
           ]
         ],
         "ctaTitle": "Tervezd meg a megállókat a tankolások között.",
@@ -9179,7 +9179,7 @@
       "description": "Számold ki a benzin- vagy dízelköltséget a távolságból és a fogyasztásból, a városi átlagárak és egy félreeső utakra szánt ráhagyás alapján.",
       "region": "Ausztrália",
       "imageAlt": "Tankoló jármű egy ausztráliai road trip közben",
-      "intro": "Az üzemanyag az a pont, ahol a távolság pénzzé válik. A 2026. november 1-jével záruló héten az Australian Institute of Petroleum szerint az öt legnagyobb város átlagára 2,33 A$ volt literenként benzinre és 2,77 A$ dízelre, a félreeső területeken viszont az árak jelentősen magasabbak lehetnek.",
+      "intro": "Az üzemanyag az a pont, ahol a távolság pénzzé válik. A 2026. december 6-ával záruló héten az Australian Institute of Petroleum szerint az öt legnagyobb város átlagára 1,89 A$ volt literenként benzinre és 2,43 A$ dízelre, a félreeső területeken viszont az árak jelentősen magasabbak lehetnek.",
       "sections": [
         {
           "heading": "A számítás",
@@ -9284,7 +9284,7 @@
         }
       ],
       "priceTable": {
-        "note": "Az Australian Institute of Petroleum öt legnagyobb városra számított átlagai alapján, a 2026. november 1-jével záruló hétre: 2,33 A$/l benzin és 2,77 A$/l dízel.",
+        "note": "Az Australian Institute of Petroleum öt legnagyobb városra számított átlagai alapján, a 2026. december 6-ával záruló hétre: 1,89 A$/l benzin és 2,43 A$/l dízel.",
         "rows": [
           {
             "label": "Benzin",
@@ -24742,7 +24742,7 @@
         {
           "heading": "Üzemanyag: a legtöbbet mozgó tétel",
           "body": [
-            "A kormány Fuel Plan oldala 2026. október 14-én az öt legnagyobb város átlagos kiskereskedelmi árát benzinre literenként körülbelül $2.41-nak, dízelre $2.80-nak mutatta. Az NRMA sydney-i heti jelentése október 19-én a normál ólommentes benzint 239.8 centen, a dízelt 280.1 centen mutatta. Az <a data-guide=\"australia-road-trip-fuel-cost-2026\">üzemanyagköltség</a> útmutató példái az Australian Institute of Petroleum 2026. november 1-jével végződő heti átlagait használják, ezért összehasonlításkor a itteni keltezett számokat használja.",
+            "A kormány Fuel Plan oldala 2026. október 14-én az öt legnagyobb város átlagos kiskereskedelmi árát benzinre literenként körülbelül $2.41-nak, dízelre $2.80-nak mutatta. Az NRMA sydney-i heti jelentése október 19-én a normál ólommentes benzint 239.8 centen, a dízelt 280.1 centen mutatta. Az üzemanyagárak azóta csökkentek: az Australian Institute of Petroleum 2026. december 6-ával végződő heti átlagai benzinre $1.89, dízelre $2.43 voltak, ami az 1000 km üzemanyagköltségét körülbelül $227-ra csökkentené, ezért összehasonlításkor a keltezett számokat használja.",
             "A távolság többet számít, mint az ár. A kilométerek felezése felezi a számlát, és a távoli útmenti vendéglők többet kérnek a városi átlagoknál."
           ],
           "tips": [
@@ -39794,7 +39794,7 @@
           "heading": "Költség: hová megy a pénz",
           "body": [
             "A lakóautó költsége nagyrészt a jármű, amelyet minden nap fizetsz, akár vezetsz, akár nem, plusz a körülötte lévő kiegészítők. Például az Apollo és a Maui közzétett High Road fedezete $67 naponta, ami 14 napra $938, a napi díj, az egyirányú díj, a további sofőrök vagy egy felszerelés előtt. Egy sátornál ezek egyike sincs.",
-            "Az üzemanyag az a tétel, amely az ausztráliai távolságokon dominál. Az Australian Institute of Petroleum szerint az öt legnagyobb város átlaga 2026. november 1-jével záruló héten $2.33 literenként benzinre és $2.77 dízelre. Ezeken az árakon 1,000 km kb. $280 egy 100 km-en 12 litert fogyasztó benzines lakóautóval, és kb. $186 egy 8 litert fogyasztó autóval, így egy nehezebb lakóautó minden üzemnapon többe kerül."
+            "Az üzemanyag az a tétel, amely az ausztráliai távolságokon dominál. Az Australian Institute of Petroleum szerint az öt legnagyobb város átlaga 2026. december 6-ával záruló héten $1.89 literenként benzinre és $2.43 dízelre. Ezeken az árakon 1,000 km kb. $227 egy 100 km-en 12 litert fogyasztó benzines lakóautóval, és kb. $151 egy 8 litert fogyasztó autóval, így egy nehezebb lakóautó minden üzemnapon többe kerül."
           ],
           "tips": [
             "A bérleti kiegészítők több száz dollárt tehetnek ki",
@@ -39952,8 +39952,8 @@
         {
           "heading": "Add hozzá az üzemanyagot",
           "body": [
-            "Az üzemanyag az a tétel, amely a távolsággal nő. Szorozd meg a kilométereket a 100 km-enkénti literekkel, oszd el 100-zal, majd szorozd a literenkénti árral. Az Australian Institute of Petroleum szerint az öt legnagyobb város átlaga 2026. november 1-jével záruló héten $2.33 literenként benzinre és $2.77 dízelre, a távoli útszéli benzinkutak pedig többet kérnek.",
-            "Egy két hét, 2,000 km 100 km-enként 12 literrel 240 litert fogyaszt, ami ezeken az átlagokon kb. $559 benzinen és $665 dízelen. Adj hozzá 15 százalékot a kerülőkre, és számolj a magasabb árral a távoli szakaszokon."
+            "Az üzemanyag az a tétel, amely a távolsággal nő. Szorozd meg a kilométereket a 100 km-enkénti literekkel, oszd el 100-zal, majd szorozd a literenkénti árral. Az Australian Institute of Petroleum szerint az öt legnagyobb város átlaga 2026. december 6-ával záruló héten $1.89 literenként benzinre és $2.43 dízelre, a távoli útszéli benzinkutak pedig többet kérnek.",
+            "Egy két hét, 2,000 km 100 km-enként 12 literrel 240 litert fogyaszt, ami ezeken az átlagokon kb. $454 benzinen és $583 dízelen. Adj hozzá 15 százalékot a kerülőkre, és számolj a magasabb árral a távoli szakaszokon."
           ],
           "tips": [
             "Kilométerek szorozva 100 km-enkénti literekkel",
@@ -39988,7 +39988,7 @@
         {
           "heading": "Egy kidolgozott példa",
           "body": [
-            "Vegyünk két embert, akik 14 napra osztoznak egy lakóautón vegyes költségvetéssel. Az étel, a szállás és a helyi költségek fejenként $2,240 és $3,640 között mozognak; adj hozzá a lakóautó bérleti kiegészítőire $1,349-et, és kb. $559 és $665 közötti összeget 2,000 km üzemanyagra, plusz az árajánlatod szerinti napi bérleti díjat. A repülőjegyek külön vannak.",
+            "Vegyünk két embert, akik 14 napra osztoznak egy lakóautón vegyes költségvetéssel. Az étel, a szállás és a helyi költségek fejenként $2,240 és $3,640 között mozognak; adj hozzá a lakóautó bérleti kiegészítőire $1,349-et, és kb. $454 és $583 közötti összeget 2,000 km üzemanyagra, plusz az árajánlatod szerinti napi bérleti díjat. A repülőjegyek külön vannak.",
             "A közös költségek fejenként csökkennek, ha ketten utaztok, ezért egy két személyes lakóautó gyakran olcsóbb, mint két egyedül utazó. Tarts több száz dollár tartalékot is, a <a data-guide=\"australia-travel-cost-2026\">napi költségvetéstől</a> elkülönítve."
           ],
           "tips": [
@@ -40021,7 +40021,7 @@
         ],
         [
           "Mennyi üzemanyagot használ el két hét vezetés?",
-          "Szorozd meg a kilométereket a 100 km-enkénti literekkel, oszd el 100-zal, és szorozd a literenkénti árral. Egy 2,000 km-es út 100 km-enként 12 literrel 240 litert fogyaszt, a 2026 novemberi városi benzinátlagon kb. $559-ot."
+          "Szorozd meg a kilométereket a 100 km-enkénti literekkel, oszd el 100-zal, és szorozd a literenkénti árral. Egy 2,000 km-es út 100 km-enként 12 literrel 240 litert fogyaszt, a 2026 decemberi városi benzinátlagon kb. $454-ot."
         ],
         [
           "Mennyit tartsak tartalékként?",

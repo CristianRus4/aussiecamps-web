@@ -256,17 +256,17 @@
     "tools": {
       "fuel-cost-calculator": {
         "metaTitle": "Polttoainekulujen laskuri Australia: bensiini ja diesel per km",
-        "metaDescription": "Laske matkan polttoainekulut ja kustannus per km marraskuun 2026 bensiini- ja dieselhinnoilla pääkaupungeittain sekä auton, retkeilyauton ja nelivetoauton tyypillisellä kulutuksella.",
+        "metaDescription": "Laske matkan polttoainekulut ja kustannus per km joulukuun 2026 bensiini- ja dieselhinnoilla pääkaupungeittain sekä auton, retkeilyauton ja nelivetoauton tyypillisellä kulutuksella.",
         "title": "Road trip -polttoainekulujen laskuri Australiaan",
         "intro": "Syötä matka, ajoneuvosi kuormattu kulutus ja litrahinta. Saat ajon kuluttamat litrat, polttoainelaskun ja kustannuksen kilometriä kohden, jolloin koko reitin voi budjetoida ennen ensimmäistä tankkausta.",
         "answer": [
-          "Matkan polttoainekulut ovat matka × litraa per 100 km ÷ 100 × litrahinta. Marraskuun 1. päivään 2026 päättyneellä viikolla bensiinin keskihinta oli A$2,33 litralta ja dieselin A$2,77 viidessä suurimmassa pääkaupungissa Australian Institute of Petroleumin mukaan.",
-          "Näillä hinnoilla autolla, jonka kulutus on 8 l/100 km, bensiini maksaa noin A$18,66 per 100 km, ja asuntovaunua vetävällä nelivetoautolla, jonka kulutus on 18 l/100 km, diesel maksaa noin A$49,82 per 100 km."
+          "Matkan polttoainekulut ovat matka × litraa per 100 km ÷ 100 × litrahinta. Joulukuun 6. päivään 2026 päättyneellä viikolla bensiinin keskihinta oli A$1,89 litralta ja dieselin A$2,43 viidessä suurimmassa pääkaupungissa Australian Institute of Petroleumin mukaan.",
+          "Näillä hinnoilla autolla, jonka kulutus on 8 l/100 km, bensiini maksaa noin A$15,10 per 100 km, ja asuntovaunua vetävällä nelivetoautolla, jonka kulutus on 18 l/100 km, diesel maksaa noin A$43,79 per 100 km."
         ],
         "tables": [
           {
             "heading": "Polttoainehinnat pääkaupungeittain",
-            "caption": "Vähittäishinnan keskiarvo litralta marraskuun 1. päivään 2026 päättyneellä viikolla.",
+            "caption": "Vähittäishinnan keskiarvo litralta joulukuun 6. päivään 2026 päättyneellä viikolla.",
             "head": [
               "Kaupunki",
               "Lyijytön bensiini",
@@ -285,7 +285,7 @@
               "Alueellinen keskiarvo, kaikki osavaltiot",
               "Northern Territoryn alueet"
             ],
-            "note": "Viikkokeskiarvot ovat peräisin Australian Institute of Petroleumin viikoittaisista Petrol and Diesel Prices -raporteista marraskuun 1. päivään 2026 päättyneeltä viikolta, ja ne perustuvat MotorMouthin vähittäismyyntitietoihin. Viisi suurinta kaupunkia ovat Sydney, Melbourne, Brisbane, Adelaide ja Perth. Hinnat muuttuvat joka viikko ja vaihtelevat asemittain, ja syrjäiset tienvarsiasemat voivat veloittaa selvästi alueellista keskiarvoa enemmän."
+            "note": "Viikkokeskiarvot ovat peräisin Australian Institute of Petroleumin viikoittaisista Petrol and Diesel Prices -raporteista joulukuun 6. päivään 2026 päättyneeltä viikolta, ja ne perustuvat MotorMouthin vähittäismyyntitietoihin. Viisi suurinta kaupunkia ovat Sydney, Melbourne, Brisbane, Adelaide ja Perth. Hinnat muuttuvat joka viikko ja vaihtelevat asemittain, ja syrjäiset tienvarsiasemat voivat veloittaa selvästi alueellista keskiarvoa enemmän."
           },
           {
             "heading": "Polttoainekulut per 100 km ajoneuvon mukaan",
@@ -312,9 +312,9 @@
         ],
         "formulaNote": "Laskuri pyöristää litrat yhteen desimaaliin ja rahasummat senttiin. Mitään muuta ei lisätä: tietullit, öljy ja renkaiden kuluminen ovat budjetissa erillisiä rivejä.",
         "example": [
-          "1 000 km ajo ajoneuvolla, jonka kulutus on 12 l/100 km hintaan A$2,33 litralta, eli bensiinin keskihinta viidessä suurimmassa kaupungissa Australian Institute of Petroleumin luvuissa marraskuun 1. päivään 2026 päättyneeltä viikolta.",
-          "1 000 × 12 ÷ 100 = 120 litraa. 120 × A$2,33 = A$279,60. A$279,60 ÷ 1 000 km = noin A$0,28 kilometriltä.",
-          "Sama ajo dieselajoneuvolla kyseisen viikon dieselin keskihinnalla A$2,77 litralta maksaa 120 × A$2,77 = A$332,40. Matkalla myös Uuteen-Seelantiin? KiwiCampingissa on <a data-sister=\"tools/fuel-cost-calculator\">polttoainekustannuslaskuri Uuden-Seelannin teille</a>."
+          "1 000 km ajo ajoneuvolla, jonka kulutus on 12 l/100 km hintaan A$1,89 litralta, eli bensiinin keskihinta viidessä suurimmassa kaupungissa Australian Institute of Petroleumin luvuissa joulukuun 6. päivään 2026 päättyneeltä viikolta.",
+          "1 000 × 12 ÷ 100 = 120 litraa. 120 × A$1,89 = A$226,80. A$226,80 ÷ 1 000 km = noin A$0,23 kilometriltä.",
+          "Sama ajo dieselajoneuvolla kyseisen viikon dieselin keskihinnalla A$2,43 litralta maksaa 120 × A$2,43 = A$291,60. Matkalla myös Uuteen-Seelantiin? KiwiCampingissa on <a data-sister=\"tools/fuel-cost-calculator\">polttoainekustannuslaskuri Uuden-Seelannin teille</a>."
         ],
         "assumptions": [
           "Kulutus on kuormattu luku. Retkeilyauto, kattokuorma tai perässä oleva asuntovaunu kuluttaa enemmän kuin esitteen luku, joten mittaa oma, jos voit.",
@@ -328,19 +328,19 @@
           ],
           [
             "Miten lasken polttoainekulut per km?",
-            "Jaa l/100 km luvulla 100 ja kerro litrahinnalla. Kulutuksella 12 l/100 km ja hinnalla A$2,33 litralta se on 0,12 × 2,33, noin A$0,28 kilometriltä."
+            "Jaa l/100 km luvulla 100 ja kerro litrahinnalla. Kulutuksella 12 l/100 km ja hinnalla A$1,89 litralta se on 0,12 × 1,89, noin A$0,23 kilometriltä."
           ],
           [
             "Mitä polttoaineen hintaa minun pitäisi käyttää?",
-            "Käytä ajoneuvosi käyttämää polttoainetta ja uusinta löytämääsi hintaa alueelta. Marraskuun 1. päivään 2026 päättyneellä viikolla Australian Institute of Petroleum asetti viiden kaupungin keskiarvot A$2,33:een litralta bensiinille ja A$2,77:ään dieselille sekä alueelliset keskiarvot A$2,42:een ja A$2,82:een; odota enemmän syrjäisillä tienvarsiasemilla."
+            "Käytä ajoneuvosi käyttämää polttoainetta ja uusinta löytämääsi hintaa alueelta. Joulukuun 6. päivään 2026 päättyneellä viikolla Australian Institute of Petroleum asetti viiden kaupungin keskiarvot A$1,89:een litralta bensiinille ja A$2,43:ään dieselille sekä alueelliset keskiarvot A$2,03:een ja A$2,52:een; odota enemmän syrjäisillä tienvarsiasemilla."
           ],
           [
             "Paljonko polttoaine maksaa per km Australiassa?",
-            "Noin A$0,19 kilometriltä bensiiniautolla, jonka kulutus on 8 l/100 km, ja A$0,33 dieselretkeilyautolla, jonka kulutus on 12 l/100 km, viiden kaupungin keskiarvoilla marraskuun 1. päivään 2026 päättyneeltä viikolta. Oman lukusi saat kertomalla l/100 km litrahinnalla ja jakamalla 100:lla."
+            "Noin A$0,15 kilometriltä bensiiniautolla, jonka kulutus on 8 l/100 km, ja A$0,29 dieselretkeilyautolla, jonka kulutus on 12 l/100 km, viiden kaupungin keskiarvoilla joulukuun 6. päivään 2026 päättyneeltä viikolta. Oman lukusi saat kertomalla l/100 km litrahinnalla ja jakamalla 100:lla."
           ],
           [
             "Paljonko polttoaine maksaa Sydneystä Melbourneen?",
-            "Noin A$161 bensiiniautolla, jonka kulutus on 8 l/100 km: 865 km × 8 ÷ 100 = 69,2 litraa viiden kaupungin keskihintaan A$2,33 litralta. Dieselretkeilyauto, jonka kulutus on 12 l/100 km, kuluttaa 103,8 litraa, noin A$287 hintaan A$2,77."
+            "Noin A$131 bensiiniautolla, jonka kulutus on 8 l/100 km: 865 km × 8 ÷ 100 = 69,2 litraa viiden kaupungin keskihintaan A$1,89 litralta. Dieselretkeilyauto, jonka kulutus on 12 l/100 km, kuluttaa 103,8 litraa, noin A$252 hintaan A$2,43."
           ]
         ],
         "ctaTitle": "Suunnittele pysähdykset tankkausten välille.",
@@ -9179,7 +9179,7 @@
       "description": "Laske bensiini tai diesel matkasta ja kulutuksesta käyttäen nykyisiä kaupunkien keskihintoja ja syrjäisten teiden marginaalia.",
       "region": "Australia",
       "imageAlt": "Ajoneuvo tankkaamassa Australian road tripillä",
-      "intro": "Polttoaine on se, missä matka muuttuu rahaksi. Viikolla, joka päättyi 1. marraskuuta 2026, Australian Institute of Petroleum asetti viiden suurimman kaupungin keskiarvon 2,33 A$:ksi litralta bensiinille ja 2,77 A$:ksi dieselille, kun taas syrjäiset hinnat voivat olla olennaisesti korkeampia.",
+      "intro": "Polttoaine on se, missä matka muuttuu rahaksi. Viikolla, joka päättyi 6. joulukuuta 2026, Australian Institute of Petroleum asetti viiden suurimman kaupungin keskiarvon 1,89 A$:ksi litralta bensiinille ja 2,43 A$:ksi dieselille, kun taas syrjäiset hinnat voivat olla olennaisesti korkeampia.",
       "sections": [
         {
           "heading": "Laskutoimitus",
@@ -9284,7 +9284,7 @@
         }
       ],
       "priceTable": {
-        "note": "Laskettu Australian Institute of Petroleumin viiden suurimman kaupungin keskiarvoista viikolle, joka päättyi 1. marraskuuta 2026: 2,33 A$/l bensiini ja 2,77 A$/l diesel.",
+        "note": "Laskettu Australian Institute of Petroleumin viiden suurimman kaupungin keskiarvoista viikolle, joka päättyi 6. joulukuuta 2026: 1,89 A$/l bensiini ja 2,43 A$/l diesel.",
         "rows": [
           {
             "label": "Bensiini",
@@ -24742,7 +24742,7 @@
         {
           "heading": "Polttoaine: rivi, joka liikkuu eniten",
           "body": [
-            "Hallituksen Fuel Plan -sivu näytti viiden suurimman kaupungin keskimääräiset vähittäishinnat 14. lokakuuta 2026 olevan noin 2,41 $ litralta bensiinille ja 2,80 $ dieselille. NRMA:n viikkoraportti Sydneystä 19. lokakuuta näytti tavallisen lyijyttömän olevan 239,8 senttiä ja dieselin 280,1 senttiä. <a data-guide=\"australia-road-trip-fuel-cost-2026\">Polttoainekustannusten</a> oppaan esimerkeissä käytetään Australian Institute of Petroleumin keskiarvoja viikolta, joka päättyi 1. marraskuuta 2026, joten käytä päivättyjä lukuja tässä vertaillessasi.",
+            "Hallituksen Fuel Plan -sivu näytti viiden suurimman kaupungin keskimääräiset vähittäishinnat 14. lokakuuta 2026 olevan noin 2,41 $ litralta bensiinille ja 2,80 $ dieselille. NRMA:n viikkoraportti Sydneystä 19. lokakuuta näytti tavallisen lyijyttömän olevan 239,8 senttiä ja dieselin 280,1 senttiä. Polttoaine on sittemmin halventunut: Australian Institute of Petroleumin keskiarvot viikolta, joka päättyi 6. joulukuuta 2026, olivat 1,89 $ bensiinille ja 2,43 $ dieselille, mikä laskisi 1 000 km:n polttoainekulun noin 227 dollariin, joten käytä päivättyjä lukuja vertaillessasi.",
             "Matkalla on enemmän merkitystä kuin hinnalla. Kilometrien puolittaminen puolittaa laskun, ja syrjäiset tienvarsiravintolat veloittavat enemmän kuin kaupunkien keskiarvot."
           ],
           "tips": [
@@ -39794,7 +39794,7 @@
           "heading": "Kustannukset: mihin raha menee",
           "body": [
             "Asuntoauton kustannus on enimmäkseen ajoneuvo, jonka maksat joka päivä ajoit tai et, sekä sen ympärille tulevat lisät. Esimerkiksi Apollon ja Mauin julkaistu High Road -suoja maksaa 67 dollaria päivässä, eli 938 dollaria 14 päivältä, ennen päivähintaa, yhdensuuntaismaksua, lisäkuljettajia tai varustepakettia. Teltassa mitään tällaista ei ole.",
-            "Polttoaine on rivi, joka hallitsee Australian etäisyyksillä. Australian Institute of Petroleum ilmoitti viiden suurimman kaupungin keskiarvoksi 2,33 dollaria litralta bensiinille ja 2,77 dollaria dieselille viikolla, joka päättyi 1.11.2026. Näillä hinnoilla 1 000 km maksaa noin 280 dollaria asuntoautossa, joka kuluttaa bensiiniä 12 litraa 100 km:llä, ja noin 186 dollaria autossa, joka kuluttaa 8, joten painavampi auto maksaa enemmän joka ajopäivä."
+            "Polttoaine on rivi, joka hallitsee Australian etäisyyksillä. Australian Institute of Petroleum ilmoitti viiden suurimman kaupungin keskiarvoksi 1,89 dollaria litralta bensiinille ja 2,43 dollaria dieselille viikolla, joka päättyi 6.12.2026. Näillä hinnoilla 1 000 km maksaa noin 227 dollaria asuntoautossa, joka kuluttaa bensiiniä 12 litraa 100 km:llä, ja noin 151 dollaria autossa, joka kuluttaa 8, joten painavampi auto maksaa enemmän joka ajopäivä."
           ],
           "tips": [
             "Vuokralisät voivat nousta satoihin",
@@ -39952,8 +39952,8 @@
         {
           "heading": "Lisää polttoaine",
           "body": [
-            "Polttoaine on rivi, joka kasvaa matkan mukana. Kerro kilometrit litroilla 100 km:ä kohden, jaa sadalla ja sitten litrahinnalla. Australian Institute of Petroleum ilmoitti viiden suurimman kaupungin keskiarvoksi 2,33 dollaria litralta bensiinille ja 2,77 dollaria dieselille viikolla, joka päättyi 1.11.2026, ja syrjäiset tienvarsiasemat perivät enemmän.",
-            "Kaksi viikkoa 2 000 km:n matkalla 12 litralla 100 km:ä kohden kuluttaa 240 litraa, eli noin 559 dollaria bensiinillä ja 665 dollaria dieselillä näillä keskiarvoilla. Lisää 15 prosenttia kiertoteille ja varaa korkeampi hinta syrjäisille osuuksille."
+            "Polttoaine on rivi, joka kasvaa matkan mukana. Kerro kilometrit litroilla 100 km:ä kohden, jaa sadalla ja sitten litrahinnalla. Australian Institute of Petroleum ilmoitti viiden suurimman kaupungin keskiarvoksi 1,89 dollaria litralta bensiinille ja 2,43 dollaria dieselille viikolla, joka päättyi 6.12.2026, ja syrjäiset tienvarsiasemat perivät enemmän.",
+            "Kaksi viikkoa 2 000 km:n matkalla 12 litralla 100 km:ä kohden kuluttaa 240 litraa, eli noin 454 dollaria bensiinillä ja 583 dollaria dieselillä näillä keskiarvoilla. Lisää 15 prosenttia kiertoteille ja varaa korkeampi hinta syrjäisille osuuksille."
           ],
           "tips": [
             "Kilometrit kertaa litrat 100 km:ä kohden",
@@ -39988,7 +39988,7 @@
         {
           "heading": "Laskettu esimerkki",
           "body": [
-            "Otetaan kaksi ihmistä, jotka jakavat asuntoauton 14 päiväksi sekabudjetilla. Ruoka, sängyt ja paikalliset kulut ovat 2 240-3 640 dollaria kummallekin. Lisää auton vuokralisät 1 349 dollaria ja noin 559-665 dollaria 2 000 km:n polttoaineesta sekä tarjouksesi päivävuokra. Lennot ovat erikseen.",
+            "Otetaan kaksi ihmistä, jotka jakavat asuntoauton 14 päiväksi sekabudjetilla. Ruoka, sängyt ja paikalliset kulut ovat 2 240-3 640 dollaria kummallekin. Lisää auton vuokralisät 1 349 dollaria ja noin 454-583 dollaria 2 000 km:n polttoaineesta sekä tarjouksesi päivävuokra. Lennot ovat erikseen.",
             "Jaetut kulut pienenevät henkeä kohden, kun matkustetaan kahdestaan, minkä vuoksi kahden hengen asuntoauto on usein halvempi kuin kaksi yksin matkustajaa. Pidä varakassa useita satoja dollareita sen päälle, erillään <a data-guide=\"australia-travel-cost-2026\">päiväbudjetista</a>."
           ],
           "tips": [
@@ -40021,7 +40021,7 @@
         ],
         [
           "Paljonko polttoainetta kahden viikon ajo kuluttaa?",
-          "Kerro kilometrit litroilla 100 km:ä kohden, jaa sadalla ja kerro litrahinnalla. 2 000 km:n matka 12 litralla 100 km:ä kohden kuluttaa 240 litraa, noin 559 dollaria marraskuun 2026 kaupunkien bensiinin keskihinnalla."
+          "Kerro kilometrit litroilla 100 km:ä kohden, jaa sadalla ja kerro litrahinnalla. 2 000 km:n matka 12 litralla 100 km:ä kohden kuluttaa 240 litraa, noin 454 dollaria joulukuun 2026 kaupunkien bensiinin keskihinnalla."
         ],
         [
           "Paljonko minun pitäisi pitää varakassana?",

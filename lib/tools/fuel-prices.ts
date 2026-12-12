@@ -1,13 +1,13 @@
 /**
- * Australian Institute of Petroleum weekly averages for the week ending 2026-11-01, in cents per
+ * Australian Institute of Petroleum weekly averages for the week ending 2026-12-06, in cents per
  * litre: [unleaded petrol, diesel]. Row order matches the fuel price table's labels in
  * `toolStrings`: Sydney, Melbourne, Brisbane, Adelaide, Perth, Canberra, Hobart, Darwin, the five
  * largest cities (the unweighted average of Sydney, Melbourne, Brisbane, Adelaide and Perth), the
  * national regional average and regional Northern Territory.
  */
 export const fuelPrices: [number, number][] = [
-  [236.4, 278.2], [236.4, 279.2], [237.3, 281.5], [227.9, 275.6], [228.5, 269.7],
-  [246.6, 288.4], [245.6, 282.7], [245.4, 286.1], [233.3, 276.8], [241.7, 281.6], [287.3, 322.9],
+  [191.6, 245.7], [188.1, 245.9], [191.9, 248.2], [184.1, 236.9], [188.2, 240.0],
+  [209.2, 264.6], [194.3, 243.2], [220.0, 249.9], [188.7, 243.3], [202.7, 252.4], [265.2, 314.1],
 ];
 
 /** The five-city averages in A$ a litre, rounded to the cent: the calculator's default and the worked example. */

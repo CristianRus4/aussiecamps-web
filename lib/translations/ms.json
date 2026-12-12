@@ -256,17 +256,17 @@
     "tools": {
       "fuel-cost-calculator": {
         "metaTitle": "Kalkulator Kos Bahan Api Australia: Petrol dan Diesel per km",
-        "metaDescription": "Kira kos bahan api perjalanan dan kos per km, dengan harga petrol dan diesel November 2026 mengikut bandar utama dan penggunaan bahan api lazim untuk kereta, campervan dan 4WD.",
+        "metaDescription": "Kira kos bahan api perjalanan dan kos per km, dengan harga petrol dan diesel Disember 2026 mengikut bandar utama dan penggunaan bahan api lazim untuk kereta, campervan dan 4WD.",
         "title": "Kalkulator kos bahan api road trip untuk Australia",
         "intro": "Masukkan jarak, penggunaan bahan api kenderaan anda semasa penuh muatan dan harga seliter. Anda akan mendapat liter yang akan digunakan pemanduan itu, bil bahan api dan kos per kilometer, supaya seluruh laluan boleh dibajetkan sebelum pengisian pertama.",
         "answer": [
-          "Kos bahan api sesuatu perjalanan ialah jarak × liter per 100 km ÷ 100 × harga seliter. Dalam minggu hingga 1 November 2026, petrol purata A$2.33 seliter dan diesel A$2.77 di lima bandar utama terbesar, menurut Australian Institute of Petroleum.",
-          "Pada harga itu, kereta yang menggunakan 8 L/100 km berharga kira-kira A$18.66 per 100 km untuk petrol, dan 4WD yang menunda karavan pada 18 L/100 km kira-kira A$49.82 per 100 km untuk diesel."
+          "Kos bahan api sesuatu perjalanan ialah jarak × liter per 100 km ÷ 100 × harga seliter. Dalam minggu hingga 6 Disember 2026, petrol purata A$1.89 seliter dan diesel A$2.43 di lima bandar utama terbesar, menurut Australian Institute of Petroleum.",
+          "Pada harga itu, kereta yang menggunakan 8 L/100 km berharga kira-kira A$15.10 per 100 km untuk petrol, dan 4WD yang menunda karavan pada 18 L/100 km kira-kira A$43.79 per 100 km untuk diesel."
         ],
         "tables": [
           {
             "heading": "Harga bahan api mengikut bandar utama",
-            "caption": "Harga runcit purata seliter dalam minggu hingga 1 November 2026.",
+            "caption": "Harga runcit purata seliter dalam minggu hingga 6 Disember 2026.",
             "head": [
               "Bandar",
               "Petrol tanpa plumbum",
@@ -285,7 +285,7 @@
               "Purata serantau, semua negeri",
               "Serantau Northern Territory"
             ],
-            "note": "Purata mingguan daripada Weekly Petrol and Diesel Prices Reports Australian Institute of Petroleum untuk minggu berakhir 1 November 2026, berdasarkan data runcit MotorMouth. Lima bandar terbesar ialah Sydney, Melbourne, Brisbane, Adelaide dan Perth. Harga berubah setiap minggu dan berbeza antara stesen, dan roadhouse terpencil boleh mengenakan harga jauh melebihi purata serantau."
+            "note": "Purata mingguan daripada Weekly Petrol and Diesel Prices Reports Australian Institute of Petroleum untuk minggu berakhir 6 Disember 2026, berdasarkan data runcit MotorMouth. Lima bandar terbesar ialah Sydney, Melbourne, Brisbane, Adelaide dan Perth. Harga berubah setiap minggu dan berbeza antara stesen, dan roadhouse terpencil boleh mengenakan harga jauh melebihi purata serantau."
           },
           {
             "heading": "Kos bahan api per 100 km mengikut kenderaan",
@@ -312,9 +312,9 @@
         ],
         "formulaNote": "Kalkulator membundarkan liter kepada satu tempat perpuluhan dan wang kepada sen. Tiada yang lain ditambah: tol, minyak enjin dan kehausan tayar ialah baris berasingan dalam bajet.",
         "example": [
-          "Pemanduan 1,000 km dalam kenderaan yang menggunakan 12 L/100 km pada A$2.33 seliter, purata petrol di lima bandar terbesar dalam angka Australian Institute of Petroleum untuk minggu berakhir 1 November 2026.",
-          "1,000 × 12 ÷ 100 = 120 liter. 120 × A$2.33 = A$279.60. A$279.60 ÷ 1,000 km = kira-kira A$0.28 per kilometer.",
-          "Pemanduan yang sama dalam kenderaan diesel pada purata diesel minggu itu iaitu A$2.77 seliter berharga 120 × A$2.77 = A$332.40. Ke New Zealand juga? KiwiCamping mempunyai <a data-sister=\"tools/fuel-cost-calculator\">kalkulator kos bahan api untuk jalan di New Zealand</a>."
+          "Pemanduan 1,000 km dalam kenderaan yang menggunakan 12 L/100 km pada A$1.89 seliter, purata petrol di lima bandar terbesar dalam angka Australian Institute of Petroleum untuk minggu berakhir 6 Disember 2026.",
+          "1,000 × 12 ÷ 100 = 120 liter. 120 × A$1.89 = A$226.80. A$226.80 ÷ 1,000 km = kira-kira A$0.23 per kilometer.",
+          "Pemanduan yang sama dalam kenderaan diesel pada purata diesel minggu itu iaitu A$2.43 seliter berharga 120 × A$2.43 = A$291.60. Ke New Zealand juga? KiwiCamping mempunyai <a data-sister=\"tools/fuel-cost-calculator\">kalkulator kos bahan api untuk jalan di New Zealand</a>."
         ],
         "assumptions": [
           "Penggunaan bahan api ialah angka semasa penuh muatan. Campervan, muatan bumbung atau karavan di belakang menggunakan lebih banyak daripada angka dalam brosur, jadi ukur sendiri jika boleh.",
@@ -328,19 +328,19 @@
           ],
           [
             "Bagaimana saya mengira kos bahan api per km?",
-            "Bahagikan L/100 km dengan 100 dan darabkan dengan harga seliter. Pada 12 L/100 km dan A$2.33 seliter, itu 0.12 × 2.33, kira-kira A$0.28 per kilometer."
+            "Bahagikan L/100 km dengan 100 dan darabkan dengan harga seliter. Pada 12 L/100 km dan A$1.89 seliter, itu 0.12 × 1.89, kira-kira A$0.23 per kilometer."
           ],
           [
             "Harga bahan api mana yang patut saya gunakan?",
-            "Gunakan bahan api yang diambil kenderaan anda dan harga terkini yang boleh anda temui untuk kawasan itu. Dalam minggu hingga 1 November 2026, Australian Institute of Petroleum meletakkan purata lima bandar pada A$2.33 seliter untuk petrol dan A$2.77 untuk diesel, dan purata serantau pada A$2.42 dan A$2.82; jangkakan lebih tinggi di roadhouse terpencil."
+            "Gunakan bahan api yang diambil kenderaan anda dan harga terkini yang boleh anda temui untuk kawasan itu. Dalam minggu hingga 6 Disember 2026, Australian Institute of Petroleum meletakkan purata lima bandar pada A$1.89 seliter untuk petrol dan A$2.43 untuk diesel, dan purata serantau pada A$2.03 dan A$2.52; jangkakan lebih tinggi di roadhouse terpencil."
           ],
           [
             "Berapakah kos bahan api per km di Australia?",
-            "Kira-kira A$0.19 per kilometer untuk kereta petrol yang menggunakan 8 L/100 km dan A$0.33 untuk campervan diesel yang menggunakan 12 L/100 km, pada purata lima bandar untuk minggu hingga 1 November 2026. Untuk angka anda sendiri, darabkan L/100 km dengan harga seliter dan bahagikan dengan 100."
+            "Kira-kira A$0.15 per kilometer untuk kereta petrol yang menggunakan 8 L/100 km dan A$0.29 untuk campervan diesel yang menggunakan 12 L/100 km, pada purata lima bandar untuk minggu hingga 6 Disember 2026. Untuk angka anda sendiri, darabkan L/100 km dengan harga seliter dan bahagikan dengan 100."
           ],
           [
             "Berapakah kos bahan api dari Sydney ke Melbourne?",
-            "Kira-kira A$161 dalam kereta petrol yang menggunakan 8 L/100 km: 865 km × 8 ÷ 100 = 69.2 liter pada purata lima bandar A$2.33 seliter. Campervan diesel pada 12 L/100 km menggunakan 103.8 liter, kira-kira A$287 pada A$2.77."
+            "Kira-kira A$131 dalam kereta petrol yang menggunakan 8 L/100 km: 865 km × 8 ÷ 100 = 69.2 liter pada purata lima bandar A$1.89 seliter. Campervan diesel pada 12 L/100 km menggunakan 103.8 liter, kira-kira A$252 pada A$2.43."
           ]
         ],
         "ctaTitle": "Rancang hentian di antara pengisian.",
@@ -9179,7 +9179,7 @@
       "description": "Kira petrol atau diesel daripada jarak dan penggunaan, menggunakan purata harga band semasa dan margin jalan jauh.",
       "region": "Australia",
       "imageAlt": "Pengisian bahan api kenderaan semasa perjalanan jalan raya di Australia",
-      "intro": "Bahan api adalah tempat jarak menjadi wang. Dalam minggu berakhir 1 November 2026, Australian Institute of Petroleum meletakkan purata lima bandar terbesar pada A$2.33 per liter untuk petrol dan A$2.77 untuk diesel, manakala harga di kawasan terpencil boleh menjadi lebih tinggi secara ketara.",
+      "intro": "Bahan api adalah tempat jarak menjadi wang. Dalam minggu berakhir 6 Disember 2026, Australian Institute of Petroleum meletakkan purata lima bandar terbesar pada A$1.89 per liter untuk petrol dan A$2.43 untuk diesel, manakala harga di kawasan terpencil boleh menjadi lebih tinggi secara ketara.",
       "sections": [
         {
           "heading": "Pengiraan",
@@ -9284,7 +9284,7 @@
         }
       ],
       "priceTable": {
-        "note": "Dikira daripada purata lima bandar terbesar Institut Petroleum Australia untuk minggu berakhir 1 November 2026: petrol A$2.33/L dan diesel A$2.77/L.",
+        "note": "Dikira daripada purata lima bandar terbesar Institut Petroleum Australia untuk minggu berakhir 6 Disember 2026: petrol A$1.89/L dan diesel A$2.43/L.",
         "rows": [
           {
             "label": "Petrol",
@@ -24742,7 +24742,7 @@
         {
           "heading": "Bahan api: baris yang paling banyak berubah",
           "body": [
-            "Halaman Fuel Plan kerajaan menunjukkan purata harga runcit di lima bandar terbesar pada 14 Oktober 2026 kira-kira $2.41 seliter untuk petrol dan $2.80 untuk diesel. Laporan mingguan NRMA untuk Sydney pada 19 Oktober menunjukkan petrol tanpa plumbum biasa pada 239.8 sen dan diesel pada 280.1 sen. Contoh dalam panduan <a data-guide=\"australia-road-trip-fuel-cost-2026\">kos bahan api</a> menggunakan purata Australian Institute of Petroleum untuk minggu berakhir 1 November 2026, jadi gunakan angka bertarikh di sini apabila anda membandingkan.",
+            "Halaman Fuel Plan kerajaan menunjukkan purata harga runcit di lima bandar terbesar pada 14 Oktober 2026 kira-kira $2.41 seliter untuk petrol dan $2.80 untuk diesel. Laporan mingguan NRMA untuk Sydney pada 19 Oktober menunjukkan petrol tanpa plumbum biasa pada 239.8 sen dan diesel pada 280.1 sen. Harga bahan api sudah turun sejak itu: purata Australian Institute of Petroleum untuk minggu berakhir 6 Disember 2026 ialah $1.89 untuk petrol dan $2.43 untuk diesel, yang akan mengurangkan kos bahan api untuk 1,000 km kepada kira-kira $227, jadi gunakan angka bertarikh apabila anda membandingkan.",
             "Jarak lebih penting daripada harga. Mengurangkan kilometer separuh mengurangkan bil separuh, dan rumah persinggahan terpencil mengenakan lebih daripada purata bandar."
           ],
           "tips": [
@@ -39794,7 +39794,7 @@
           "heading": "Kos: ke mana wang pergi",
           "body": [
             "Kos campervan kebanyakannya ialah kenderaan, yang anda bayar setiap hari sama ada anda memandu atau tidak, dan tambahan di sekelilingnya. Sebagai contoh, perlindungan High Road yang diterbitkan Apollo dan Maui ialah $67 sehari, yang berjumlah $938 untuk 14 hari, sebelum kadar harian, yuran sehala, pemandu tambahan atau kit. Khemah tidak mempunyai semua itu.",
-            "Bahan api ialah item yang paling dominan sepanjang jarak Australia. Australian Institute of Petroleum meletakkan purata lima bandar terbesar pada $2.33 seliter untuk petrol dan $2.77 untuk diesel pada minggu berakhir 1 November 2026. Pada harga tersebut 1,000 km berharga kira-kira $280 dalam campervan yang menggunakan 12 liter setiap 100 km petrol, dan kira-kira $186 dalam kereta yang menggunakan 8, jadi van yang lebih berat berharga lebih setiap hari ia beroperasi."
+            "Bahan api ialah item yang paling dominan sepanjang jarak Australia. Australian Institute of Petroleum meletakkan purata lima bandar terbesar pada $1.89 seliter untuk petrol dan $2.43 untuk diesel pada minggu berakhir 6 Disember 2026. Pada harga tersebut 1,000 km berharga kira-kira $227 dalam campervan yang menggunakan 12 liter setiap 100 km petrol, dan kira-kira $151 dalam kereta yang menggunakan 8, jadi van yang lebih berat berharga lebih setiap hari ia beroperasi."
           ],
           "tips": [
             "Tambahan sewa boleh mencecah ratusan",
@@ -39952,8 +39952,8 @@
         {
           "heading": "Tambah bahan api",
           "body": [
-            "Bahan api ialah item yang bertambah dengan jarak. Darabkan kilometer dengan liter setiap 100 km, bahagi dengan 100, kemudian dengan harga seliter. Australian Institute of Petroleum meletakkan purata lima bandar terbesar pada $2.33 seliter untuk petrol dan $2.77 untuk diesel pada minggu berakhir 1 November 2026, dan roadhouse terpencil mengenakan lebih.",
-            "Dua minggu meliputi 2,000 km pada 12 liter setiap 100 km menggunakan 240 liter, atau kira-kira $559 untuk petrol dan $665 untuk diesel pada purata tersebut. Tambah 15 peratus untuk lencongan, dan bajetkan harga lebih tinggi pada bahagian terpencil."
+            "Bahan api ialah item yang bertambah dengan jarak. Darabkan kilometer dengan liter setiap 100 km, bahagi dengan 100, kemudian dengan harga seliter. Australian Institute of Petroleum meletakkan purata lima bandar terbesar pada $1.89 seliter untuk petrol dan $2.43 untuk diesel pada minggu berakhir 6 Disember 2026, dan roadhouse terpencil mengenakan lebih.",
+            "Dua minggu meliputi 2,000 km pada 12 liter setiap 100 km menggunakan 240 liter, atau kira-kira $454 untuk petrol dan $583 untuk diesel pada purata tersebut. Tambah 15 peratus untuk lencongan, dan bajetkan harga lebih tinggi pada bahagian terpencil."
           ],
           "tips": [
             "Kilometer darab liter setiap 100 km",
@@ -39988,7 +39988,7 @@
         {
           "heading": "Contoh terperinci",
           "body": [
-            "Ambil dua orang berkongsi campervan selama 14 hari dengan bajet campuran. Makanan, katil dan kos tempatan berjumlah $2,240 hingga $3,640 seorang; tambah tambahan sewa $1,349 untuk van dan kira-kira $559 hingga $665 untuk bahan api 2,000 km, ditambah kadar sewa harian pada sebut harga anda. Tiket penerbangan berasingan.",
+            "Ambil dua orang berkongsi campervan selama 14 hari dengan bajet campuran. Makanan, katil dan kos tempatan berjumlah $2,240 hingga $3,640 seorang; tambah tambahan sewa $1,349 untuk van dan kira-kira $454 hingga $583 untuk bahan api 2,000 km, ditambah kadar sewa harian pada sebut harga anda. Tiket penerbangan berasingan.",
             "Kos bersama berkurang bagi setiap orang apabila dua orang mengembara bersama, sebab itu van dengan dua orang sering lebih murah daripada dua pengembara solo. Simpan wang simpanan beberapa ratus dolar di atasnya, berasingan daripada <a data-guide=\"australia-travel-cost-2026\">bajet harian</a>."
           ],
           "tips": [
@@ -40021,7 +40021,7 @@
         ],
         [
           "Berapa banyak bahan api yang akan digunakan dua minggu pemanduan?",
-          "Darabkan kilometer dengan liter setiap 100 km, bahagi dengan 100 dan darab dengan harga seliter. Perjalanan 2,000 km pada 12 liter setiap 100 km menggunakan 240 liter, kira-kira $559 pada purata petrol bandar November 2026."
+          "Darabkan kilometer dengan liter setiap 100 km, bahagi dengan 100 dan darab dengan harga seliter. Perjalanan 2,000 km pada 12 liter setiap 100 km menggunakan 240 liter, kira-kira $454 pada purata petrol bandar Disember 2026."
         ],
         [
           "Berapa banyak yang patut saya simpan sebagai wang simpanan?",

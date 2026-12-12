@@ -256,17 +256,17 @@
     "tools": {
       "fuel-cost-calculator": {
         "metaTitle": "Avustralya Yakıt Maliyeti Hesaplayıcı: km Başına Benzin ve Dizel",
-        "metaDescription": "Bir gezinin yakıt maliyetini ve km başına maliyeti hesaplayın; Kasım 2026 başkent şehir benzin ve dizel fiyatları ile araba, kampervan ve 4WD için tipik yakıt tüketimi dahil.",
+        "metaDescription": "Bir gezinin yakıt maliyetini ve km başına maliyeti hesaplayın; Aralık 2026 başkent şehir benzin ve dizel fiyatları ile araba, kampervan ve 4WD için tipik yakıt tüketimi dahil.",
         "title": "Avustralya için yol gezisi yakıt maliyeti hesaplayıcı",
         "intro": "Mesafeyi, aracınızın yüklü yakıt tüketimini ve litre fiyatını girin. Sürüşün yakacağı litreyi, yakıt faturasını ve kilometre başına maliyeti alırsınız; böylece ilk depodan önce tüm rota bütçelenebilir.",
         "answer": [
-          "Bir gezinin yakıt maliyeti şudur: mesafe × 100 km başına litre ÷ 100 × litre fiyatı. Australian Institute of Petroleum’a göre 1 Kasım 2026’ya kadar olan haftada, en büyük beş başkent şehirde benzin ortalama litre başına A$2.33, dizel A$2.77 oldu.",
-          "Bu fiyatlarla 8 L/100 km tüketen bir araba benzinle 100 km başına yaklaşık A$18.66, karavan çeken 18 L/100 km’lik bir 4WD ise dizelle 100 km başına yaklaşık A$49.82 tutar."
+          "Bir gezinin yakıt maliyeti şudur: mesafe × 100 km başına litre ÷ 100 × litre fiyatı. Australian Institute of Petroleum’a göre 6 Aralık 2026’ya kadar olan haftada, en büyük beş başkent şehirde benzin ortalama litre başına A$1.89, dizel A$2.43 oldu.",
+          "Bu fiyatlarla 8 L/100 km tüketen bir araba benzinle 100 km başına yaklaşık A$15.10, karavan çeken 18 L/100 km’lik bir 4WD ise dizelle 100 km başına yaklaşık A$43.79 tutar."
         ],
         "tables": [
           {
             "heading": "Başkent şehirlere göre yakıt fiyatları",
-            "caption": "1 Kasım 2026’ya kadar olan haftada litre başına ortalama perakende fiyat.",
+            "caption": "6 Aralık 2026’ya kadar olan haftada litre başına ortalama perakende fiyat.",
             "head": [
               "Şehir",
               "Kurşunsuz benzin",
@@ -285,7 +285,7 @@
               "Bölgesel ortalama, tüm eyaletler",
               "Bölgesel Northern Territory"
             ],
-            "note": "Australian Institute of Petroleum’un 1 Kasım 2026’da biten hafta için Weekly Petrol and Diesel Prices Reports raporlarından, MotorMouth perakende verilerine dayanan haftalık ortalamalar. En büyük beş şehir Sydney, Melbourne, Brisbane, Adelaide ve Perth’tür. Fiyatlar her hafta değişir ve istasyonlar arasında farklılık gösterir; uzak yol üstü tesisleri bölgesel ortalamanın çok üzerinde fiyat isteyebilir."
+            "note": "Australian Institute of Petroleum’un 6 Aralık 2026’da biten hafta için Weekly Petrol and Diesel Prices Reports raporlarından, MotorMouth perakende verilerine dayanan haftalık ortalamalar. En büyük beş şehir Sydney, Melbourne, Brisbane, Adelaide ve Perth’tür. Fiyatlar her hafta değişir ve istasyonlar arasında farklılık gösterir; uzak yol üstü tesisleri bölgesel ortalamanın çok üzerinde fiyat isteyebilir."
           },
           {
             "heading": "Araca göre 100 km başına yakıt maliyeti",
@@ -312,9 +312,9 @@
         ],
         "formulaNote": "Hesaplayıcı litreyi bir ondalık basamağa, parayı kuruşa yuvarlar. Başka hiçbir şey eklenmez: ücretli yollar, yağ ve lastik aşınması bütçede ayrı kalemlerdir.",
         "example": [
-          "12 L/100 km tüketen bir araçla 1,000 km sürüş, litre başına A$2.33 ile; bu, Australian Institute of Petroleum’un 1 Kasım 2026’da biten hafta rakamlarında en büyük beş şehrin benzin ortalamasıdır.",
-          "1,000 × 12 ÷ 100 = 120 litre. 120 × A$2.33 = A$279.60. A$279.60 ÷ 1,000 km = kilometre başına yaklaşık A$0.28.",
-          "Aynı sürüş, o haftanın litre başına A$2.77’lik dizel ortalamasıyla dizel bir araçta 120 × A$2.77 = A$332.40 tutar. Yeni Zelanda’ya da mı gidiyorsunuz? KiwiCamping’in <a data-sister=\"tools/fuel-cost-calculator\">Yeni Zelanda yolları için yakıt maliyeti hesaplayıcısı</a> var."
+          "12 L/100 km tüketen bir araçla 1,000 km sürüş, litre başına A$1.89 ile; bu, Australian Institute of Petroleum’un 6 Aralık 2026’da biten hafta rakamlarında en büyük beş şehrin benzin ortalamasıdır.",
+          "1,000 × 12 ÷ 100 = 120 litre. 120 × A$1.89 = A$226.80. A$226.80 ÷ 1,000 km = kilometre başına yaklaşık A$0.23.",
+          "Aynı sürüş, o haftanın litre başına A$2.43’lik dizel ortalamasıyla dizel bir araçta 120 × A$2.43 = A$291.60 tutar. Yeni Zelanda’ya da mı gidiyorsunuz? KiwiCamping’in <a data-sister=\"tools/fuel-cost-calculator\">Yeni Zelanda yolları için yakıt maliyeti hesaplayıcısı</a> var."
         ],
         "assumptions": [
           "Yakıt tüketimi yüklü rakamdır. Kampervan, tavan yükü ya da arkadaki karavan broşürdeki rakamdan fazla yakar; mümkünse kendi değerinizi ölçün.",
@@ -328,19 +328,19 @@
           ],
           [
             "Kilometre başına yakıt maliyetini nasıl hesaplarım?",
-            "L/100 km değerini 100’e bölüp litre fiyatıyla çarpın. 12 L/100 km ve litre başına A$2.33’te bu 0.12 × 2.33, yani kilometre başına yaklaşık A$0.28 eder."
+            "L/100 km değerini 100’e bölüp litre fiyatıyla çarpın. 12 L/100 km ve litre başına A$1.89’te bu 0.12 × 1.89, yani kilometre başına yaklaşık A$0.23 eder."
           ],
           [
             "Hangi yakıt fiyatını kullanmalıyım?",
-            "Aracınızın kullandığı yakıtı ve bölge için bulabildiğiniz en güncel fiyatı kullanın. 1 Kasım 2026’ya kadar olan haftada Australian Institute of Petroleum, beş şehir ortalamalarını benzin için litre başına A$2.33, dizel için A$2.77, bölgesel ortalamaları ise A$2.42 ve A$2.82 olarak verdi; uzak yol üstü tesislerinde daha fazlasını bekleyin."
+            "Aracınızın kullandığı yakıtı ve bölge için bulabildiğiniz en güncel fiyatı kullanın. 6 Aralık 2026’ya kadar olan haftada Australian Institute of Petroleum, beş şehir ortalamalarını benzin için litre başına A$1.89, dizel için A$2.43, bölgesel ortalamaları ise A$2.03 ve A$2.52 olarak verdi; uzak yol üstü tesislerinde daha fazlasını bekleyin."
           ],
           [
             "Avustralya’da kilometre başına yakıt ne kadar tutar?",
-            "1 Kasım 2026’ya kadar olan haftanın beş şehir ortalamalarıyla, 8 L/100 km tüketen benzinli bir arabada kilometre başına yaklaşık A$0.19 ve 12 L/100 km tüketen dizel bir kampervanda A$0.33. Kendi rakamınız için L/100 km değerini litre fiyatıyla çarpıp 100’e bölün."
+            "6 Aralık 2026’ya kadar olan haftanın beş şehir ortalamalarıyla, 8 L/100 km tüketen benzinli bir arabada kilometre başına yaklaşık A$0.15 ve 12 L/100 km tüketen dizel bir kampervanda A$0.29. Kendi rakamınız için L/100 km değerini litre fiyatıyla çarpıp 100’e bölün."
           ],
           [
             "Sydney’den Melbourne’a yakıt ne kadar tutar?",
-            "8 L/100 km tüketen benzinli bir arabada yaklaşık A$161: 865 km × 8 ÷ 100 = 69.2 litre, litre başına A$2.33’lük beş şehir ortalamasıyla. 12 L/100 km tüketen dizel bir kampervan 103.8 litre yakar, A$2.77 ile yaklaşık A$287."
+            "8 L/100 km tüketen benzinli bir arabada yaklaşık A$131: 865 km × 8 ÷ 100 = 69.2 litre, litre başına A$1.89’lük beş şehir ortalamasıyla. 12 L/100 km tüketen dizel bir kampervan 103.8 litre yakar, A$2.43 ile yaklaşık A$252."
           ]
         ],
         "ctaTitle": "Depo doldurmalar arasındaki durakları planlayın.",
@@ -9179,7 +9179,7 @@
       "description": "Mevcut şehir fiyat ortalamalarını ve uzak yol marjını kullanarak mesafe ve tüketimden benzin veya dizel hesaplayın.",
       "region": "Avustralya",
       "imageAlt": "Avustralya yolculuğu sırasında araç yakıtı doldurma",
-      "intro": "Yakıt, mesafenin paraya dönüştüğü yerdir. 1 Kasım 2026 tarihinde sona eren haftada Australian Institute of Petroleum, petrol için beş büyük şehrin ortalamasını litre başına 2,33 AUD ve dizel için 2,77 AUD olarak belirledi; uzak bölgelerdeki fiyatlar önemli ölçüde daha yüksek olabilir.",
+      "intro": "Yakıt, mesafenin paraya dönüştüğü yerdir. 6 Aralık 2026 tarihinde sona eren haftada Australian Institute of Petroleum, petrol için beş büyük şehrin ortalamasını litre başına 1,89 AUD ve dizel için 2,43 AUD olarak belirledi; uzak bölgelerdeki fiyatlar önemli ölçüde daha yüksek olabilir.",
       "sections": [
         {
           "heading": "Hesaplama",
@@ -9284,7 +9284,7 @@
         }
       ],
       "priceTable": {
-        "note": "Avustralya Petrol Enstitüsü'nün 1 Kasım 2026 haftası için beş büyük şehrin ortalamalarına göre: 2,33 A$ petrol ve 2,77 A$ dizel.",
+        "note": "Avustralya Petrol Enstitüsü'nün 6 Aralık 2026 haftası için beş büyük şehrin ortalamalarına göre: 1,89 A$ petrol ve 2,43 A$ dizel.",
         "rows": [
           {
             "label": "Petrol",
@@ -24742,7 +24742,7 @@
         {
           "heading": "Yakıt: en çok değişen kalem",
           "body": [
-            "Devletin Fuel Plan sayfası, 14 Ekim 2026'da beş büyük şehirdeki ortalama perakende fiyatları benzin için litresi yaklaşık $2.41, dizel için $2.80 olarak gösterdi. NRMA'nın 19 Ekim tarihli Sydney haftalık raporu normal kurşunsuzu 239.8 sent, dizeli 280.1 sent gösterdi. <a data-guide=\"australia-road-trip-fuel-cost-2026\">Yakıt maliyeti</a> rehberinin örnekleri, 1 Kasım 2026'da biten hafta için Australian Institute of Petroleum ortalamalarını kullanıyor; bu yüzden karşılaştırırken buradaki tarihli rakamları kullanın.",
+            "Devletin Fuel Plan sayfası, 14 Ekim 2026'da beş büyük şehirdeki ortalama perakende fiyatları benzin için litresi yaklaşık $2.41, dizel için $2.80 olarak gösterdi. NRMA'nın 19 Ekim tarihli Sydney haftalık raporu normal kurşunsuzu 239.8 sent, dizeli 280.1 sent gösterdi. Yakıt fiyatları o tarihten sonra düştü: Australian Institute of Petroleum'un 6 Aralık 2026'da biten hafta için ortalamaları benzinde $1.89, dizelde $2.43 idi; bu, 1,000 km için yakıt kalemini yaklaşık $227'ye düşürürdü, bu yüzden karşılaştırırken tarihli rakamları kullanın.",
             "Mesafe fiyattan daha önemli. Kilometreleri yarıya indirmek faturayı yarıya indirir ve uzak yol kenarı lokantaları şehir ortalamalarından fazla ücret alır."
           ],
           "tips": [
@@ -39794,7 +39794,7 @@
           "heading": "Maliyet: para nereye gider",
           "body": [
             "Bir karavanın maliyeti çoğunlukla araçtır; sürseniz de sürmeseniz de her gün ödersiniz, ayrıca çevresindeki ek ürünler. Örneğin Apollo ve Maui'nin yayımlanmış High Road teminatı günlüğü $67'dır; bu 14 gün için $938 eder, günlük kira bedeli, tek yön ücreti, ek sürücüler veya bir set dahil değildir. Çadırda bunların hiçbiri yok.",
-            "Avustralya mesafelerinde baskın olan kalem yakıttır. Australian Institute of Petroleum, 1 Kasım 2026'da biten haftada en büyük beş şehir ortalamasını benzin için litre başına $2.33 ve dizel için $2.77 olarak açıkladı. Bu fiyatlarla 1,000 km, 100 km'de 12 litre benzin yakan bir karavanda yaklaşık $280; 8 litre yakan bir arabada yaklaşık $186 tutar; yani daha ağır bir karavan çalıştığı her gün daha pahalıya gelir."
+            "Avustralya mesafelerinde baskın olan kalem yakıttır. Australian Institute of Petroleum, 6 Aralık 2026'da biten haftada en büyük beş şehir ortalamasını benzin için litre başına $1.89 ve dizel için $2.43 olarak açıkladı. Bu fiyatlarla 1,000 km, 100 km'de 12 litre benzin yakan bir karavanda yaklaşık $227; 8 litre yakan bir arabada yaklaşık $151 tutar; yani daha ağır bir karavan çalıştığı her gün daha pahalıya gelir."
           ],
           "tips": [
             "Kiralama ek ürünleri yüzlerce dolar ekleyebilir",
@@ -39952,8 +39952,8 @@
         {
           "heading": "Yakıtı ekleyin",
           "body": [
-            "Yakıt, mesafeyle büyüyen kalemdir. Kilometreyi 100 km başına litreyle çarpın, 100'e bölün, sonra litre fiyatıyla çarpın. Australian Institute of Petroleum, 1 Kasım 2026'da biten haftada en büyük beş şehir ortalamasını benzin için litre başına $2.33 ve dizel için $2.77 olarak açıkladı ve ıssız yol kenarı tesisleri daha fazla ücret alır.",
-            "100 km'de 12 litreyle 2,000 km'yi kapsayan bir iki hafta 240 litre kullanır; bu ortalamalarla benzinde yaklaşık $559, dizelde $665 eder. Dolambaçlar için yüzde 15 ekleyin ve ıssız etaplardaki daha yüksek fiyatı bütçeleyin."
+            "Yakıt, mesafeyle büyüyen kalemdir. Kilometreyi 100 km başına litreyle çarpın, 100'e bölün, sonra litre fiyatıyla çarpın. Australian Institute of Petroleum, 6 Aralık 2026'da biten haftada en büyük beş şehir ortalamasını benzin için litre başına $1.89 ve dizel için $2.43 olarak açıkladı ve ıssız yol kenarı tesisleri daha fazla ücret alır.",
+            "100 km'de 12 litreyle 2,000 km'yi kapsayan bir iki hafta 240 litre kullanır; bu ortalamalarla benzinde yaklaşık $454, dizelde $583 eder. Dolambaçlar için yüzde 15 ekleyin ve ıssız etaplardaki daha yüksek fiyatı bütçeleyin."
           ],
           "tips": [
             "Kilometre çarpı 100 km başına litre",
@@ -39988,7 +39988,7 @@
         {
           "heading": "Hesaplanmış bir örnek",
           "body": [
-            "Karma bir bütçeyle 14 gün boyunca bir karavanı paylaşan iki kişiyi ele alın. Yiyecek, yatak ve yerel maliyetler kişi başı $2,240 ile $3,640 arasındadır; karavan için $1,349'lık kiralama ek ürünlerini ve 2,000 km yakıt için yaklaşık $559 ile $665'i ekleyin, ayrıca teklifinizdeki günlük kiralama fiyatını. Uçak biletleri ayrıdır.",
+            "Karma bir bütçeyle 14 gün boyunca bir karavanı paylaşan iki kişiyi ele alın. Yiyecek, yatak ve yerel maliyetler kişi başı $2,240 ile $3,640 arasındadır; karavan için $1,349'lık kiralama ek ürünlerini ve 2,000 km yakıt için yaklaşık $454 ile $583'i ekleyin, ayrıca teklifinizdeki günlük kiralama fiyatını. Uçak biletleri ayrıdır.",
             "Ortak maliyetler iki kişi seyahat ettiğinde kişi başı düşer; bu yüzden iki kişilik bir karavan çoğu zaman iki yalnız yolcudan daha ucuzdur. Üstüne, <a data-guide=\"australia-travel-cost-2026\">günlük bütçeden</a> ayrı olarak birkaç yüz dolarlık bir yedek bulundurun."
           ],
           "tips": [
@@ -40021,7 +40021,7 @@
         ],
         [
           "İki haftalık sürüş ne kadar yakıt kullanır?",
-          "Kilometreyi 100 km başına litreyle çarpın, 100'e bölün ve litre fiyatıyla çarpın. 100 km'de 12 litreyle 2,000 km'lik bir gezi 240 litre kullanır, Kasım 2026 şehir benzin ortalamasıyla yaklaşık $559."
+          "Kilometreyi 100 km başına litreyle çarpın, 100'e bölün ve litre fiyatıyla çarpın. 100 km'de 12 litreyle 2,000 km'lik bir gezi 240 litre kullanır, Aralık 2026 şehir benzin ortalamasıyla yaklaşık $454."
         ],
         [
           "Yedek olarak ne kadar ayırmalıyım?",

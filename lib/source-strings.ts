@@ -373,19 +373,19 @@ export const toolStrings = {
   tools: {
     "fuel-cost-calculator": {
       metaTitle: "Fuel Cost Calculator Australia: Petrol and Diesel per km",
-      metaDescription: "Work out a trip’s fuel cost and cost per km, with November 2026 petrol and diesel prices by capital city and typical fuel use for a car, campervan and 4WD.",
+      metaDescription: "Work out a trip’s fuel cost and cost per km, with December 2026 petrol and diesel prices by capital city and typical fuel use for a car, campervan and 4WD.",
       title: "Road trip fuel cost calculator for Australia",
       intro: "Enter the distance, your vehicle’s loaded fuel use and the price per litre. You get the litres the drive will burn, the fuel bill and the cost per kilometre, so the whole route can be budgeted before the first fill.",
       answer: [
-        "A trip’s fuel cost is the distance × litres per 100 km ÷ 100 × the price per litre. In the week to 1 November 2026, petrol averaged A$2.33 a litre and diesel A$2.77 across the five largest capital cities, according to the Australian Institute of Petroleum.",
-        "At those prices a car using 8 L/100 km costs about A$18.66 per 100 km on petrol, and a 4WD towing a caravan at 18 L/100 km about A$49.82 per 100 km on diesel.",
+        "A trip’s fuel cost is the distance × litres per 100 km ÷ 100 × the price per litre. In the week to 6 December 2026, petrol averaged A$1.89 a litre and diesel A$2.43 across the five largest capital cities, according to the Australian Institute of Petroleum.",
+        "At those prices a car using 8 L/100 km costs about A$15.10 per 100 km on petrol, and a 4WD towing a caravan at 18 L/100 km about A$43.79 per 100 km on diesel.",
       ],
       tables: [{
         heading: "Fuel prices by capital city",
-        caption: "Average retail price per litre in the week to 1 November 2026.",
+        caption: "Average retail price per litre in the week to 6 December 2026.",
         head: ["City", "Unleaded petrol", "Diesel"],
         rows: ["Sydney", "Melbourne", "Brisbane", "Adelaide", "Perth", "Canberra", "Hobart", "Darwin", "Five largest cities", "Regional average, all states", "Regional Northern Territory"],
-        note: "Weekly averages from the Australian Institute of Petroleum’s Weekly Petrol and Diesel Prices Reports for the week ending 1 November 2026, based on MotorMouth retail data. The five largest cities are Sydney, Melbourne, Brisbane, Adelaide and Perth. Prices change every week and differ between stations, and remote roadhouses can charge well above the regional average.",
+        note: "Weekly averages from the Australian Institute of Petroleum’s Weekly Petrol and Diesel Prices Reports for the week ending 6 December 2026, based on MotorMouth retail data. The five largest cities are Sydney, Melbourne, Brisbane, Adelaide and Perth. Prices change every week and differ between stations, and remote roadhouses can charge well above the regional average.",
       }, {
         heading: "Fuel cost per 100 km by vehicle",
         caption: "Planning fuel use for a loaded vehicle, priced at the five-city averages above.",
@@ -396,9 +396,9 @@ export const toolStrings = {
       formula: ["Litres = distance (km) × fuel use (L/100 km) ÷ 100", "Fuel cost = litres × price per litre (A$/L)", "Cost per km = fuel cost ÷ distance"],
       formulaNote: "The calculator rounds litres to one decimal place and money to the cent. Nothing else is added: tolls, oil and tyre wear are separate lines in a budget.",
       example: [
-        "A 1,000 km drive in a vehicle using 12 L/100 km at A$2.33 a litre, the petrol average across the five largest cities in Australian Institute of Petroleum figures for the week ending 1 November 2026.",
-        "1,000 × 12 ÷ 100 = 120 litres. 120 × A$2.33 = A$279.60. A$279.60 ÷ 1,000 km = about A$0.28 a kilometre.",
-        "The same drive in a diesel vehicle at that week’s diesel average of A$2.77 a litre costs 120 × A$2.77 = A$332.40. Heading to New Zealand too? KiwiCamping has a <a data-sister=\"tools/fuel-cost-calculator\">fuel cost calculator for New Zealand roads</a>.",
+        "A 1,000 km drive in a vehicle using 12 L/100 km at A$1.89 a litre, the petrol average across the five largest cities in Australian Institute of Petroleum figures for the week ending 6 December 2026.",
+        "1,000 × 12 ÷ 100 = 120 litres. 120 × A$1.89 = A$226.80. A$226.80 ÷ 1,000 km = about A$0.23 a kilometre.",
+        "The same drive in a diesel vehicle at that week’s diesel average of A$2.43 a litre costs 120 × A$2.43 = A$291.60. Heading to New Zealand too? KiwiCamping has a <a data-sister=\"tools/fuel-cost-calculator\">fuel cost calculator for New Zealand roads</a>.",
       ],
       assumptions: [
         "Fuel use is the loaded figure. A campervan, a roof load or a caravan on the back burns more than the brochure number, so measure your own if you can.",
@@ -407,10 +407,10 @@ export const toolStrings = {
       ],
       faq: [
         ["How do I find my vehicle’s real fuel use?", "Fill the tank, reset the trip meter and drive as you normally would. At the next fill, divide the litres added by the kilometres driven and multiply by 100. That is your L/100 km for the vehicle as loaded, which is the number this calculator needs."],
-        ["How do I work out fuel cost per km?", "Divide L/100 km by 100 and multiply by the price per litre. At 12 L/100 km and A$2.33 a litre that is 0.12 × 2.33, about A$0.28 a kilometre."],
-        ["Which fuel price should I use?", "Use the fuel your vehicle takes and the latest price you can find for the region. In the week to 1 November 2026 the Australian Institute of Petroleum put the five-city averages at A$2.33 a litre for petrol and A$2.77 for diesel, and the regional averages at A$2.42 and A$2.82; expect more at remote roadhouses."],
-        ["How much does fuel cost per km in Australia?", "About A$0.19 a kilometre for a petrol car using 8 L/100 km and A$0.33 for a diesel campervan using 12 L/100 km, at the five-city averages for the week to 1 November 2026. For your own figure, multiply L/100 km by the price per litre and divide by 100."],
-        ["How much does fuel cost from Sydney to Melbourne?", "About A$161 in a petrol car using 8 L/100 km: 865 km × 8 ÷ 100 = 69.2 litres at the five-city average of A$2.33 a litre. A diesel campervan at 12 L/100 km burns 103.8 litres, about A$287 at A$2.77."],
+        ["How do I work out fuel cost per km?", "Divide L/100 km by 100 and multiply by the price per litre. At 12 L/100 km and A$1.89 a litre that is 0.12 × 1.89, about A$0.23 a kilometre."],
+        ["Which fuel price should I use?", "Use the fuel your vehicle takes and the latest price you can find for the region. In the week to 6 December 2026 the Australian Institute of Petroleum put the five-city averages at A$1.89 a litre for petrol and A$2.43 for diesel, and the regional averages at A$2.03 and A$2.52; expect more at remote roadhouses."],
+        ["How much does fuel cost per km in Australia?", "About A$0.15 a kilometre for a petrol car using 8 L/100 km and A$0.29 for a diesel campervan using 12 L/100 km, at the five-city averages for the week to 6 December 2026. For your own figure, multiply L/100 km by the price per litre and divide by 100."],
+        ["How much does fuel cost from Sydney to Melbourne?", "About A$131 in a petrol car using 8 L/100 km: 865 km × 8 ÷ 100 = 69.2 litres at the five-city average of A$1.89 a litre. A diesel campervan at 12 L/100 km burns 103.8 litres, about A$252 at A$2.43."],
       ],
       ctaTitle: "Plan the stops between fill-ups.",
       ctaText: "AussieCamps maps {restAreas} rest areas and {dumpPoints} dump points across Australia and turns saved places into a multi-stop route with distances.",

@@ -256,17 +256,17 @@
     "tools": {
       "fuel-cost-calculator": {
         "metaTitle": "Kalkulačka nákladov na palivo Austrália: benzín a nafta na km",
-        "metaDescription": "Vypočítajte náklady na palivo na výlet a cenu za km s cenami benzínu a nafty z novembra 2026 podľa hlavných miest a typickou spotrebou auta, kempervanu a 4WD.",
+        "metaDescription": "Vypočítajte náklady na palivo na výlet a cenu za km s cenami benzínu a nafty z decembra 2026 podľa hlavných miest a typickou spotrebou auta, kempervanu a 4WD.",
         "title": "Kalkulačka nákladov na palivo pre výlet po Austrálii",
         "intro": "Zadajte vzdialenosť, spotrebu naloženého vozidla a cenu za liter. Zistíte, koľko litrov jazda spotrebuje, účet za palivo a cenu za kilometer, takže celú trasu môžete rozpočtovať pred prvým tankovaním.",
         "answer": [
-          "Náklady na palivo na výlet sú vzdialenosť × litre na 100 km ÷ 100 × cena za liter. V týždni do 1. novembra 2026 stál benzín v priemere A$2,33 za liter a nafta A$2,77 v piatich najväčších hlavných mestách podľa Australian Institute of Petroleum.",
-          "Pri týchto cenách stojí auto so spotrebou 8 l/100 km približne A$18,66 na 100 km na benzín a 4WD ťahajúce karavan so spotrebou 18 l/100 km približne A$49,82 na 100 km na naftu."
+          "Náklady na palivo na výlet sú vzdialenosť × litre na 100 km ÷ 100 × cena za liter. V týždni do 6. decembra 2026 stál benzín v priemere A$1,89 za liter a nafta A$2,43 v piatich najväčších hlavných mestách podľa Australian Institute of Petroleum.",
+          "Pri týchto cenách stojí auto so spotrebou 8 l/100 km približne A$15,10 na 100 km na benzín a 4WD ťahajúce karavan so spotrebou 18 l/100 km približne A$43,79 na 100 km na naftu."
         ],
         "tables": [
           {
             "heading": "Ceny paliva podľa hlavných miest",
-            "caption": "Priemerná maloobchodná cena za liter v týždni do 1. novembra 2026.",
+            "caption": "Priemerná maloobchodná cena za liter v týždni do 6. decembra 2026.",
             "head": [
               "Mesto",
               "Bezolovnatý benzín",
@@ -285,7 +285,7 @@
               "Regionálny priemer, všetky štáty",
               "Regionálne Northern Territory"
             ],
-            "note": "Týždenné priemery z Weekly Petrol and Diesel Prices Reports inštitútu Australian Institute of Petroleum za týždeň končiaci 1. novembra 2026, založené na maloobchodných údajoch MotorMouth. Piatimi najväčšími mestami sú Sydney, Melbourne, Brisbane, Adelaide a Perth. Ceny sa menia každý týždeň a líšia sa medzi stanicami a odľahlé roadhousy môžu účtovať výrazne nad regionálnym priemerom."
+            "note": "Týždenné priemery z Weekly Petrol and Diesel Prices Reports inštitútu Australian Institute of Petroleum za týždeň končiaci 6. decembra 2026, založené na maloobchodných údajoch MotorMouth. Piatimi najväčšími mestami sú Sydney, Melbourne, Brisbane, Adelaide a Perth. Ceny sa menia každý týždeň a líšia sa medzi stanicami a odľahlé roadhousy môžu účtovať výrazne nad regionálnym priemerom."
           },
           {
             "heading": "Náklady na palivo na 100 km podľa vozidla",
@@ -312,9 +312,9 @@
         ],
         "formulaNote": "Kalkulačka zaokrúhľuje litre na jedno desatinné miesto a peniaze na cent. Nič iné sa nepridáva: mýto, olej a opotrebenie pneumatík sú samostatné riadky v rozpočte.",
         "example": [
-          "Jazda 1 000 km vozidlom so spotrebou 12 l/100 km pri cene A$2,33 za liter, čo je priemer ceny benzínu v piatich najväčších mestách podľa údajov Australian Institute of Petroleum za týždeň končiaci 1. novembra 2026.",
-          "1 000 × 12 ÷ 100 = 120 litrov. 120 × A$2,33 = A$279,60. A$279,60 ÷ 1 000 km = približne A$0,28 za kilometer.",
-          "Tá istá jazda naftovým vozidlom pri priemere nafty z toho týždňa A$2,77 za liter stojí 120 × A$2,77 = A$332,40. Mierite aj na Nový Zéland? KiwiCamping má <a data-sister=\"tools/fuel-cost-calculator\">kalkulačku nákladov na palivo pre novozélandské cesty</a>."
+          "Jazda 1 000 km vozidlom so spotrebou 12 l/100 km pri cene A$1,89 za liter, čo je priemer ceny benzínu v piatich najväčších mestách podľa údajov Australian Institute of Petroleum za týždeň končiaci 6. decembra 2026.",
+          "1 000 × 12 ÷ 100 = 120 litrov. 120 × A$1,89 = A$226,80. A$226,80 ÷ 1 000 km = približne A$0,23 za kilometer.",
+          "Tá istá jazda naftovým vozidlom pri priemere nafty z toho týždňa A$2,43 za liter stojí 120 × A$2,43 = A$291,60. Mierite aj na Nový Zéland? KiwiCamping má <a data-sister=\"tools/fuel-cost-calculator\">kalkulačku nákladov na palivo pre novozélandské cesty</a>."
         ],
         "assumptions": [
           "Spotreba je hodnota pri naloženom vozidle. Kempervan, náklad na streche alebo karavan vzadu spália viac než číslo z brožúry, preto si zmerajte vlastnú, ak môžete.",
@@ -328,19 +328,19 @@
           ],
           [
             "Ako vypočítam náklady na palivo na km?",
-            "Vydeľte l/100 km číslom 100 a vynásobte cenou za liter. Pri 12 l/100 km a A$2,33 za liter je to 0,12 × 2,33, teda približne A$0,28 za kilometer."
+            "Vydeľte l/100 km číslom 100 a vynásobte cenou za liter. Pri 12 l/100 km a A$1,89 za liter je to 0,12 × 1,89, teda približne A$0,23 za kilometer."
           ],
           [
             "Akú cenu paliva mám použiť?",
-            "Použite palivo, ktoré vaše vozidlo tankuje, a najnovšiu cenu, akú nájdete pre daný región. V týždni do 1. novembra 2026 uviedol Australian Institute of Petroleum priemery piatich miest na A$2,33 za liter benzínu a A$2,77 za naftu a regionálne priemery na A$2,42 a A$2,82; v odľahlých roadhousoch očakávajte viac."
+            "Použite palivo, ktoré vaše vozidlo tankuje, a najnovšiu cenu, akú nájdete pre daný región. V týždni do 6. decembra 2026 uviedol Australian Institute of Petroleum priemery piatich miest na A$1,89 za liter benzínu a A$2,43 za naftu a regionálne priemery na A$2,03 a A$2,52; v odľahlých roadhousoch očakávajte viac."
           ],
           [
             "Koľko stojí palivo na km v Austrálii?",
-            "Približne A$0,19 za kilometer pre benzínové auto so spotrebou 8 l/100 km a A$0,33 pre naftový kempervan so spotrebou 12 l/100 km pri priemeroch piatich miest za týždeň do 1. novembra 2026. Pre vlastné číslo vynásobte l/100 km cenou za liter a vydeľte 100."
+            "Približne A$0,15 za kilometer pre benzínové auto so spotrebou 8 l/100 km a A$0,29 pre naftový kempervan so spotrebou 12 l/100 km pri priemeroch piatich miest za týždeň do 6. decembra 2026. Pre vlastné číslo vynásobte l/100 km cenou za liter a vydeľte 100."
           ],
           [
             "Koľko stojí palivo zo Sydney do Melbourne?",
-            "Približne A$161 v benzínovom aute so spotrebou 8 l/100 km: 865 km × 8 ÷ 100 = 69,2 litra pri priemere piatich miest A$2,33 za liter. Naftový kempervan so spotrebou 12 l/100 km spáli 103,8 litra, čo je približne A$287 pri A$2,77."
+            "Približne A$131 v benzínovom aute so spotrebou 8 l/100 km: 865 km × 8 ÷ 100 = 69,2 litra pri priemere piatich miest A$1,89 za liter. Naftový kempervan so spotrebou 12 l/100 km spáli 103,8 litra, čo je približne A$252 pri A$2,43."
           ]
         ],
         "ctaTitle": "Naplánujte zastávky medzi tankovaniami.",
@@ -9179,7 +9179,7 @@
       "description": "Vypočítajte spotrebu benzínu alebo nafty z vzdialenosti a spotreby, podľa aktuálnych priemerných cien v mestách a s rezervou na odľahlé cesty.",
       "region": "Austrália",
       "imageAlt": "Vozidlo pri tankovaní počas cesty po Austrálii",
-      "intro": "Palivo je miesto, kde sa kilometre menia na peniaze. V týždni končiacom 1. novembra 2026 uvádzal Australian Institute of Petroleum priemer piatich najväčších miest na úrovni 2,33 A$ za liter benzínu a 2,77 A$ za liter nafty, pričom ceny v odľahlých oblastiach môžu byť výrazne vyššie.",
+      "intro": "Palivo je miesto, kde sa kilometre menia na peniaze. V týždni končiacom 6. decembra 2026 uvádzal Australian Institute of Petroleum priemer piatich najväčších miest na úrovni 1,89 A$ za liter benzínu a 2,43 A$ za liter nafty, pričom ceny v odľahlých oblastiach môžu byť výrazne vyššie.",
       "sections": [
         {
           "heading": "Výpočet",
@@ -9284,7 +9284,7 @@
         }
       ],
       "priceTable": {
-        "note": "Vypočítané z priemerov piatich najväčších miest podľa Australian Institute of Petroleum za týždeň končiaci 1. novembra 2026: 2,33 A$/l benzín a 2,77 A$/l nafta.",
+        "note": "Vypočítané z priemerov piatich najväčších miest podľa Australian Institute of Petroleum za týždeň končiaci 6. decembra 2026: 1,89 A$/l benzín a 2,43 A$/l nafta.",
         "rows": [
           {
             "label": "Benzín",
@@ -24742,7 +24742,7 @@
         {
           "heading": "Palivo: riadok, ktorý sa hýbe najviac",
           "body": [
-            "Stránka Fuel Plan vlády ukazovala priemerné maloobchodné ceny v piatich najväčších mestách zo 14. októbra 2026 približne 2,41 $ za liter benzínu a 2,80 $ za naftu. Týždenná správa NRMA pre Sydney z 19. októbra ukazovala bežný bezolovnatý benzín za 239,8 centa a naftu za 280,1 centa. Príklady v sprievodcovi <a data-guide=\"australia-road-trip-fuel-cost-2026\">nákladmi na palivo</a> používajú priemery Australian Institute of Petroleum za týždeň končiaci 1. novembra 2026, preto pri porovnávaní používajte tu datované sumy.",
+            "Stránka Fuel Plan vlády ukazovala priemerné maloobchodné ceny v piatich najväčších mestách zo 14. októbra 2026 približne 2,41 $ za liter benzínu a 2,80 $ za naftu. Týždenná správa NRMA pre Sydney z 19. októbra ukazovala bežný bezolovnatý benzín za 239,8 centa a naftu za 280,1 centa. Ceny paliva odvtedy klesli: priemery Australian Institute of Petroleum za týždeň končiaci 6. decembra 2026 boli 1,89 $ za benzín a 2,43 $ za naftu, čo by znížilo položku za palivo na 1 000 km na približne 227 $, preto pri porovnávaní používajte tu datované sumy.",
             "Vzdialenosť záleží viac než cena. Polovičné kilometre znamenajú polovičný účet a odľahlé roadhouses účtujú viac než mestské priemery."
           ],
           "tips": [
@@ -39794,7 +39794,7 @@
           "heading": "Náklady: kam idú peniaze",
           "body": [
             "Náklady karavanu tvorí najmä vozidlo, ktoré platíte každý deň, či jazdíte, alebo nie, a príslušenstvo okolo neho. Napríklad zverejnené krytie High Road od Apollo a Maui stojí $67 za deň, čo je $938 za 14 dní, pred dennou sadzbou, poplatkom za jednosmerný prenájom, ďalšími vodičmi alebo súpravou. Stan nič z toho nemá.",
-            "Palivo je položka, ktorá dominuje na austrálskych vzdialenostiach. Australian Institute of Petroleum uviedol priemer piatich najväčších miest $2.33 za liter benzínu a $2.77 za diesel v týždni končiacom 1. novembra 2026. Pri týchto cenách stojí 1,000 km asi $280 v karavane so spotrebou 12 litrov na 100 km na benzín a asi $186 v aute so spotrebou 8, takže ťažší karavan stojí viac každý deň jazdy."
+            "Palivo je položka, ktorá dominuje na austrálskych vzdialenostiach. Australian Institute of Petroleum uviedol priemer piatich najväčších miest $1.89 za liter benzínu a $2.43 za diesel v týždni končiacom 6. decembra 2026. Pri týchto cenách stojí 1,000 km asi $227 v karavane so spotrebou 12 litrov na 100 km na benzín a asi $151 v aute so spotrebou 8, takže ťažší karavan stojí viac každý deň jazdy."
           ],
           "tips": [
             "Príslušenstvo prenájmu môže pridať stovky",
@@ -39952,8 +39952,8 @@
         {
           "heading": "Pridajte palivo",
           "body": [
-            "Palivo je položka, ktorá rastie so vzdialenosťou. Vynásobte kilometre litrami na 100 km, vydeľte 100 a potom cenou za liter. Australian Institute of Petroleum uviedol priemer piatich najväčších miest $2.33 za liter benzínu a $2.77 za diesel v týždni končiacom 1. novembra 2026 a odľahlé motorestá si pýtajú viac.",
-            "Dva týždne s 2,000 km pri 12 litroch na 100 km spotrebujú 240 litrov, čo je pri týchto priemeroch asi $559 na benzín a $665 na diesel. Pridajte 15 percent na odbočky a rozpočtujte vyššiu cenu na odľahlých úsekoch."
+            "Palivo je položka, ktorá rastie so vzdialenosťou. Vynásobte kilometre litrami na 100 km, vydeľte 100 a potom cenou za liter. Australian Institute of Petroleum uviedol priemer piatich najväčších miest $1.89 za liter benzínu a $2.43 za diesel v týždni končiacom 6. decembra 2026 a odľahlé motorestá si pýtajú viac.",
+            "Dva týždne s 2,000 km pri 12 litroch na 100 km spotrebujú 240 litrov, čo je pri týchto priemeroch asi $454 na benzín a $583 na diesel. Pridajte 15 percent na odbočky a rozpočtujte vyššiu cenu na odľahlých úsekoch."
           ],
           "tips": [
             "Kilometre krát litre na 100 km",
@@ -39988,7 +39988,7 @@
         {
           "heading": "Prepočítaný príklad",
           "body": [
-            "Vezmite dvoch ľudí, ktorí zdieľajú karavan 14 dní so zmiešaným rozpočtom. Jedlo, postele a miestne náklady vyjdú na $2,240 až $3,640 na osobu; pridajte príslušenstvo prenájmu $1,349 za karavan a asi $559 až $665 za palivo na 2,000 km plus dennú sadzbu prenájmu z vašej ponuky. Letenky sú osobitne.",
+            "Vezmite dvoch ľudí, ktorí zdieľajú karavan 14 dní so zmiešaným rozpočtom. Jedlo, postele a miestne náklady vyjdú na $2,240 až $3,640 na osobu; pridajte príslušenstvo prenájmu $1,349 za karavan a asi $454 až $583 za palivo na 2,000 km plus dennú sadzbu prenájmu z vašej ponuky. Letenky sú osobitne.",
             "Spoločné náklady na osobu klesajú, keď cestujú dvaja, preto je karavan s dvoma ľuďmi často lacnejší než dvaja jednotliví cestovatelia. Majte navyše rezervu niekoľko stoviek dolárov, oddelenú od <a data-guide=\"australia-travel-cost-2026\">denného rozpočtu</a>."
           ],
           "tips": [
@@ -40021,7 +40021,7 @@
         ],
         [
           "Koľko paliva spotrebujú dva týždne jazdy?",
-          "Vynásobte kilometre litrami na 100 km, vydeľte 100 a vynásobte cenou za liter. Cesta 2,000 km pri 12 litroch na 100 km spotrebuje 240 litrov, asi $559 pri novembrovom priemere cien benzínu v mestách z roku 2026."
+          "Vynásobte kilometre litrami na 100 km, vydeľte 100 a vynásobte cenou za liter. Cesta 2,000 km pri 12 litroch na 100 km spotrebuje 240 litrov, asi $454 pri decembrovom priemere cien benzínu v mestách z roku 2026."
         ],
         [
           "Koľko si mám nechať ako rezervu?",
