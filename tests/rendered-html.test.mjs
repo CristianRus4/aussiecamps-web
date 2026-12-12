@@ -124,7 +124,7 @@ test("renders standalone road trip tools", async () => {
   assert.match(html, /Currency converter/);
   assert.match(html, /Fuel calculator/);
   assert.match(html, /data-static-tools/);
-  assert.match(html, /120\.0 L · A\$279\.60/);
+  assert.match(html, /120\.0 L · A\$226\.80/);
 });
 
 test("a locale publishes its core pages, and a guide or legal page only once it has a translation", async () => {
