@@ -9,8 +9,8 @@ export const faq = [
 
 export default article({
   slug: "tanami-track-camping-guide", publishAt: "2026-11-10",
-  title: "Tanami Track Camping Guide: Alice Springs to Halls Creek, Fuel, Camps and Rules",
-  description: "How to drive and camp the Tanami Track between Alice Springs and Halls Creek: distance, road conditions, fuel, camps, Aboriginal land rules, the season and Wolfe Creek Crater.",
+  title: "Tanami Road (Tanami Track) 2027: Road Conditions, Fuel, Camps and Permits",
+  description: "The Tanami Road runs about 1,000 km from near Alice Springs to Halls Creek, part sealed and part gravel. Road conditions, fuel, where to camp, Aboriginal land permits, the season and Wolfe Creek Crater.",
   category: "Camping guides", region: "Northern Territory",
   places: ["Alice Springs", "Tilmouth Well", "Yuendumu", "Rabbit Flat", "Halls Creek"],
   imageAlt: "4WD on the red-dirt Great Central Road near Tjukayirla, Western Australia",

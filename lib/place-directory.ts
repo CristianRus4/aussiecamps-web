@@ -9,12 +9,13 @@
  *
  * `indexed` is the per-type switch for search engines: a listing that is on is indexable and in the
  * sitemap, and so is each of its extra place pages that passes `hasEnoughFacts`. Everything else is
- * noindex. Every type the app has must be in one listing here: the build fails on a new type, so nobody
+ * noindex. `listingIndexed: false` keeps a listing's own page noindex and out of the sitemap while its
+ * place pages stay indexable (dump points: see below). Every type the app has must be in one listing here: the build fails on a new type, so nobody
  * lists data before its source and licence are checked (lib/data/hubs.meta.json, the records' `credit`).
  *
  * No imports: scripts/build-place-directory.ts and scripts/export-place-pages.tsx read this with tsx.
  */
-export type Listing = { slug: string; title: string; types: string[]; indexed: boolean };
+export type Listing = { slug: string; title: string; types: string[]; indexed: boolean; listingIndexed?: boolean };
 
 export const listings: Listing[] = [
   { slug: "campgrounds", title: "Campgrounds", types: ["campground"], indexed: false },
@@ -24,7 +25,11 @@ export const listings: Listing[] = [
   { slug: "walking-tracks", title: "Walking tracks", types: ["walking_track"], indexed: false },
   { slug: "historic-sites", title: "Historic sites", types: ["historic_site"], indexed: false },
   { slug: "rest-areas", title: "Rest areas", types: ["roadside_rest_area"], indexed: false },
-  { slug: "dump-points", title: "Dump points", types: ["public_dump_point"], indexed: true },
+  // The dump point listings (/places/<state>/dump-points/, "Dump points in Victoria") went indexable on 18 Nov 2026
+  // and compete with the dump point hubs (/dump-points/<state>/) for the same searches: in the 28 days to 11 Dec the
+  // Victoria hub lost 65% of its impressions and the Western Australia hub 47%. Weekly check 13 Dec 2026 reverted the
+  // listings to noindex; the dump point pages stay indexable. Judge at the 4 Jan 2027 check (docs/growth/changelog.csv).
+  { slug: "dump-points", title: "Dump points", types: ["public_dump_point"], indexed: true, listingIndexed: false },
   { slug: "toilets", title: "Public toilets", types: ["public_facility"], indexed: false },
   { slug: "water", title: "Water filling points", types: ["water_facility"], indexed: false },
   { slug: "stays", title: "Stays", indexed: false, types: ["hotel_resort", "roofed_accommodation", "self_contained", "house", "retreat", "studio_apartment",

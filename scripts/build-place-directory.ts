@@ -35,7 +35,7 @@ if (extra.places.length === 0) {
   const slugs = new Set(all.map((place) => `${place.stateSlug}/${place.slug}`));
   for (const state of states.values()) for (const slug of state.listings) assert.ok(!slugs.has(`${state.slug}/${slug}`), `/places/${state.slug}/${slug}/ is both a place and a listing: give the listing another slug in lib/place-directory.ts`);
   const indexedPlaces = extra.places.filter(isIndexedExtra);
-  const indexedListings = listings.filter((listing) => listing.indexed).flatMap((listing) => [...states.values()]
+  const indexedListings = listings.filter((listing) => listing.indexed && listing.listingIndexed !== false).flatMap((listing) => [...states.values()]
     .filter((state) => indexedPlaces.some((place) => place.stateSlug === state.slug && listing.types.includes(place.type))).map((state) => listingPath(state.slug, listing)));
   const data = {
     asOf: extra.exportedAt,

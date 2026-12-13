@@ -7,6 +7,7 @@ All 28-day figures. Sources:
 - **Search clicks and impressions:** Search Console, Web, last 28 days.
 - **Web installs:** App Store Connect first-time downloads with Web referrer (App Downloads Standard report, read with `asc`). App referrer downloads are not counted.
 - **Clicks per install:** search clicks divided by web installs. Lower is better.
+- **AI impressions and AI clicks:** Search Console, Performance, Generative AI features (AI Overviews and AI Mode), last 28 days. Recorded from 13 Dec 2026.
 
 ## Starting point
 
@@ -26,9 +27,12 @@ How the targets were set:
 - **Web installs:** web installs ran at 10 to 13 a week in late November, about 50 every 28 days. The 2 Dec check set 60 by 15 Dec. The 30-day target is 65, or 16 a week. The 90-day target is 100, or 25 a week. These targets need more installs from each search click, not only more clicks.
 - Propose new targets when one is clearly beaten or missed at a weekly check.
 
+Proposed on 13 Dec 2026, waiting for Cristian (clicks and impressions already beat their 30-day targets): clicks 4,500 by 5 Jan and 6,500 by 6 Mar; impressions 480,000 by 5 Jan and 650,000 by 6 Mar. Installs, clicks per install and indexed pages keep their targets. The table above changes only once Cristian agrees.
+
 ## Weekly rows
 
-| Check | Window | Indexed | Clicks | Impressions | Web installs | Clicks per install | Sitemap URLs | Notes |
-|---|---|---|---|---|---|---|---|---|
-| 2026-12-02 (start) | 3 to 30 Nov | 10,800 | 2,400 | 258,000 | 41 | 59 | 10,926 (18 Nov) | Read in the 2 Dec check. |
-| 2026-12-06 | GSC 7 Nov to 4 Dec; App Store 8 Nov to 5 Dec | 10,900 | 2,907 | 313,920 | 49 | 59 | 13,803 | Clicks +21% and impressions +22% on the start. Web installs 11, 7, 15 and 16 a week. App Store search downloads jumped from about 3 to 22 a day from 27 Nov (not web). Read on 7 Dec through the Mac. |
+| Check | Window | Indexed | Clicks | Impressions | Web installs | Clicks per install | AI impressions | AI clicks | Sitemap URLs | Notes |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-02 (start) | 3 to 30 Nov | 10,800 | 2,400 | 258,000 | 41 | 59 | not read | not read | 10,926 (18 Nov) | Read in the 2 Dec check. |
+| 2026-12-06 | GSC 7 Nov to 4 Dec; App Store 8 Nov to 5 Dec | 10,900 | 2,907 | 313,920 | 49 | 59 | not read | not read | 13,803 | Clicks +21% and impressions +22% on the start. Web installs 11, 7, 15 and 16 a week. App Store search downloads jumped from about 3 to 22 a day from 27 Nov (not web). Read on 7 Dec through the Mac. |
+| 2026-12-13 | GSC 14 Nov to 11 Dec; App Store 15 Nov to 12 Dec | 12,200 | 3,555 | 392,575 | 54 | 66 | 61,816 | 1,186 | 11,203 | Clicks +48% and impressions +52% on the start; both already past the 5 Jan targets. Web installs 7, 15, 16 and 16 a week, so the last three weeks run at about 63 per 28 days. Clicks per install got worse (59 to 66). AI answers 6.7x the 28 days before, CTR 1.9% flat. Indexed from the Pages report of 7 Dec. Read 14 Dec through the Mac. |

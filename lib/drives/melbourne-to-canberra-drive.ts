@@ -9,8 +9,8 @@ export const faq = [
 
 export default article({
   slug: "melbourne-to-canberra-drive", publishAt: "2026-11-11",
-  title: "Melbourne to Canberra Drive 2027: Hume Highway, Alpine and Monaro Routes",
-  description: "Melbourne to Canberra is about 650 km and 8 hours on the Hume and Barton Highways. Routes compared with the alpine and Monaro options, stops, campgrounds, snow chains and dump points.",
+  title: "Melbourne to Canberra Drive 2027 (Both Ways): Hume, Alpine and Monaro Routes",
+  description: "Melbourne to Canberra, or Canberra to Melbourne, is about 650 km and 8 hours on the Hume and Barton Highways. Alpine and Monaro routes compared, stops, campgrounds, snow chains and dump points.",
   category: "Road trips", region: "Victoria, New South Wales and the ACT",
   places: ["Seymour", "Benalla", "Wangaratta", "Albury", "Gundagai", "Yass", "Cotter Campground", "Honeysuckle Campground"],
   imageAlt: "The dual carriageway Hume Highway between Gundagai and Goulburn, with traffic on both carriageways and green hills behind",
