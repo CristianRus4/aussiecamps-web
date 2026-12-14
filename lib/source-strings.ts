@@ -600,6 +600,10 @@ export const introCtaStrings = {
   "free-camps-missing-wikicamps": "To find free stops from official sources, the <a>AussieCamps app</a> maps free rest areas, water points, dump points and toilets with one Free filter.",
   "best-road-trip-planner-apps-australia": "In the <a>AussieCamps app</a> you save campgrounds as stops, drag them into order and see the drive time, date and weather for each one, with no account to set up.",
   "campfires-camping-australia": "Before you light one, the <a>AussieCamps app</a> shows each campground's conditions, current alerts and weather, so you can check the site and the day together.",
+  "kgari-fraser-island-camping-permits": "To plan the drive to the barge, the <a>AussieCamps app</a> maps campgrounds and rest areas on the Fraser Coast and shows the distance of every leg between your stops.",
+  "sydney-to-byron-bay-drive": "To split the drive into easy days, the <a>AussieCamps app</a> saves campgrounds as stops along the Pacific Highway and shows the distance and drive time of every leg.",
+  "brisbane-to-coffs-harbour-drive": "For a night on the way, the <a>AussieCamps app</a> maps campgrounds and rest areas along the Pacific Highway and shows the drive time of every leg.",
+  "tanami-track-camping-guide": "To plan the long gaps, the <a>AussieCamps app</a> maps the campgrounds and rest areas along the way and shows the distance of every leg between your stops.",
 } satisfies Record<string, string>;
 export type IntroCtaSlug = keyof typeof introCtaStrings;
 

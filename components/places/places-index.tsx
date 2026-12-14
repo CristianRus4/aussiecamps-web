@@ -8,6 +8,7 @@ import { Crumbs, LinkList } from "@/components/places/listing";
 import { mainData } from "@/lib/analytics";
 import { builtHubs } from "@/lib/hubs/gate";
 import { hubGuides } from "@/lib/hubs/regions";
+import { hubPath } from "@/lib/hubs/pages";
 import { stateIntros } from "@/lib/hubs/state-intros";
 import { SITE_URL, getArticle, sitePath } from "@/lib/site";
 import { uiStrings } from "@/lib/source-strings";
@@ -138,6 +139,9 @@ export function PlacesListing({ state, listing, places: listed, indexable }: { s
   const title = `${listing.title} in ${state.name}`;
   const sorted = [...listed].sort((a, b) => a.name.localeCompare(b.name) || (a.locality ?? "").localeCompare(b.locality ?? ""));
   const located = sorted.filter((place) => Number.isFinite(place.lat) && Number.isFinite(place.lng));
+  // The dump point listings point to their state's dump point hub, the page meant to rank for "dump points in
+  // <state>" (the listings are noindex since the 13 Dec 2026 weekly check, lib/place-directory.ts).
+  const mainHub = listing.slug === "dump-points" ? builtHubs.find((candidate) => candidate.id === `dump-points/${state.slug}`) : undefined;
   const schema = {
     "@context": "https://schema.org",
     "@graph": [
@@ -152,6 +156,7 @@ export function PlacesListing({ state, listing, places: listed, indexable }: { s
         <Crumbs trail={[{ name: "Home", path: "/" }, { name: "Places", path: placesPath() }, { name: state.name, path: placeStatePath(state) }, { name: listing.title, path }]} />
         <header className="pl-header">
           <h1>{title}</h1>
+          {mainHub && <p>The state&apos;s main dump point page, with its rules, season notes and guides, is <Link href={hubPath(mainHub)}>Dump points in {state.name}</Link>.</p>}
         </header>
         <PlaceMap points={located.map((place) => [place.lng, place.lat] as [number, number])} labels={located.map(mapLabel)} label={title} precision={3} />
         <SearchBox placeholder={`Search ${listing.title.toLowerCase()} in ${state.name}`} />

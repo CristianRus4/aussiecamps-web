@@ -50,7 +50,8 @@ IndexNow tells Bing, Yandex, Seznam (Czech) and Naver (Korean) the moment a URL 
   - `npm run indexnow -- --due YYYY-MM-DD` submits every guide whose `publishAt` is that day, in English and in every locale where it is indexable.
   - `npm run indexnow -- /guides/x/ /de/guides/x/` submits the URLs or paths you give it (this host only).
   - Add `--dry-run` to print the request instead of sending it.
-- **When:** after the deploy is live, never before. The orchestrator runs `--due <today>` after each daily publish, and a URL list after any other change worth recrawling. The script stops if the key file is not live yet.
+- `npm run indexnow -- --changed <commit>` submits every guide whose English source or a translation changed since that commit, in every indexable language.
+- **When:** after the deploy is live, never before. From 14 Dec 2026 the deploy workflow does it: its `indexnow` job runs after every deploy, submits `--due <today>` and, on a push, `--changed <the commit before the push>`. Bing's 13 Dec recommendations said recently published pages were not reaching it through IndexNow. Submit a URL list by hand only for other pages worth recrawling (hubs, tools, place pages). The script stops if the key file is not live yet.
 - **Answers:** 200 or 202 mean accepted. 403 means the key file does not match; 422 means a URL is not on this host. Bing Webmaster Tools shows IndexNow submissions under URL Submission.
 
 ## Weekly loop

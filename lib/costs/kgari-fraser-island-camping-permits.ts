@@ -10,8 +10,8 @@ export const faq = [
 
 export default article({
   slug: "kgari-fraser-island-camping-permits", publishAt: "2026-11-10",
-  title: "K'gari (Fraser Island) Camping Permits: What You Need and How to Book",
-  description: "K'gari camping permits: a vehicle access permit is $61.80 for up to a month and camping is $7.75 a person or $31.00 a family a night. Zones, barges and dingo rules.",
+  title: "K'gari (Fraser Island) Beach and Camping Permits 2027: Prices and How to Book",
+  description: "The K'gari beach (vehicle access) permit is $61.80 for up to a month, and camping is $7.75 a person or $31.00 a family a night. Book both online before the barge. Zones and dingo rules.",
   category: "Camping guides", region: "Queensland",
   places: ["K'gari (Fraser Island)", "Hervey Bay", "Rainbow Beach", "Central Station", "Lake McKenzie"],
   imageAlt: "Four-wheel drives parked on the sand and tyre tracks on the beach at K'gari (Fraser Island), Queensland",

@@ -16,8 +16,8 @@ Set on 6 Dec 2026 from the last full reading, the 2 Dec check (`weekly/2026-12-0
 | Measure | Starting point | 30-day target (5 Jan 2027) | 90-day target (6 Mar 2027) |
 |---|---|---|---|
 | Indexed pages | 10,800 | 12,500 | 13,500 |
-| Search clicks, 28 days | 2,400 | 3,500 | 5,000 |
-| Impressions, 28 days | 258,000 | 350,000 | 450,000 |
+| Search clicks, 28 days | 2,400 | 4,500 (was 3,500) | 6,500 (was 5,000) |
+| Impressions, 28 days | 258,000 | 480,000 (was 350,000) | 650,000 (was 450,000) |
 | Web installs, 28 days | 41 | 65 | 100 |
 | Search clicks per web install | 59 | 54 | 50 |
 
@@ -27,7 +27,7 @@ How the targets were set:
 - **Web installs:** web installs ran at 10 to 13 a week in late November, about 50 every 28 days. The 2 Dec check set 60 by 15 Dec. The 30-day target is 65, or 16 a week. The 90-day target is 100, or 25 a week. These targets need more installs from each search click, not only more clicks.
 - Propose new targets when one is clearly beaten or missed at a weekly check.
 
-Proposed on 13 Dec 2026, waiting for Cristian (clicks and impressions already beat their 30-day targets): clicks 4,500 by 5 Jan and 6,500 by 6 Mar; impressions 480,000 by 5 Jan and 650,000 by 6 Mar. Installs, clicks per install and indexed pages keep their targets. The table above changes only once Cristian agrees.
+Raised on 14 Dec 2026, approved by Cristian: the 13 Dec check found clicks (3,555) and impressions (392,575) already past their 30-day targets. Clicks now 4,500 by 5 Jan and 6,500 by 6 Mar; impressions 480,000 by 5 Jan and 650,000 by 6 Mar. Installs, clicks per install and indexed pages keep their targets.
 
 ## Weekly rows
 

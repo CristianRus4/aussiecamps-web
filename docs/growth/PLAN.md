@@ -37,6 +37,11 @@ This session orchestrates. T3 Code threads in the Kai, Ava and Max accounts do t
   - Disk at peak is about 12 GB against 65 GB free. RAM (24 GB) and account usage limits are the real caps.
   - Cloud runners can't reach the app repo, the translation engine, the T3 accounts or the signed-in browser.
 
+## Owner decision (2026-12-14): where new writing goes
+- New guides and rewrites go to drive guides and app comparisons, not to more price or rules guides.
+- Why: in the 13 Dec check the app comparison guides earned 29 App Store clicks per 100 views and the Melbourne to Perth drive 21, while the price and rules guides (cigarettes, drinks, groceries, petrol, speed limits) brought 600+ search clicks and almost no App Store clicks. Search clicks per web install rose from 59 to 66 as those guides grew.
+- Existing price and rules guides stay and keep their facts current. Nothing is deleted.
+
 ## What the data says (thesis)
 **Kiwi, last 3 months, by content type** (all locales):
 

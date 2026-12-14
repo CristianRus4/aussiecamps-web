@@ -92,3 +92,33 @@ jobs:
         # action's 10-minute default to sync them, which cancels a deployment that would succeed.
         with:
           timeout: 1800000
+
+  # Tells Bing and the other IndexNow engines (Yandex, Seznam, Naver) what changed, once the new pages are
+  # live: the guides publishing today and, on a push, every guide whose English or translation changed in it
+  # (scripts/indexnow.mjs). Google does not use IndexNow. A failure here never marks the deploy as failed.
+  indexnow:
+    runs-on: ubuntu-latest
+    needs: deploy
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Submit to IndexNow
+        env:
+          # The route manifest reads the place data (scripts/decrypt-places.mjs).
+          PLACES_KEY: ${{ secrets.PLACES_KEY }}
+          BEFORE: ${{ github.event.before }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          node scripts/decrypt-places.mjs
+          export BUILD_DATE=$(TZ=Pacific/Auckland date +%F)
+          npm run indexnow -- --due "$BUILD_DATE"
+          if [ "$EVENT" = "push" ] && [ -n "$BEFORE" ] && git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
+            npm run indexnow -- --changed "$BEFORE"
+          fi
