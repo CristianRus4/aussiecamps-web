@@ -29,7 +29,7 @@ import { PlacePage } from "@/components/places/place-page";
 import { PlacesListing, PlacesState } from "@/components/places/places-index";
 import { placeListingMetadata, placeMetadata, placeStateMetadata } from "@/lib/places-metadata";
 import { directoryStates, indexedWorkerPaths, placeListingPath, placePath, places, placeStatePath, placeStates, stateListings, type Place } from "@/lib/places";
-import { isIndexedExtra, isListed, unlisted as unlistedTypes } from "@/lib/place-directory";
+import { isIndexedExtra, isListed, placeTwins, unlisted as unlistedTypes } from "@/lib/place-directory";
 import { SITE_URL } from "@/lib/site";
 import { smartBannerContent } from "@/lib/app-store";
 import { withR2Stylesheets } from "./r2-stylesheets";
@@ -37,8 +37,11 @@ import { withR2Stylesheets } from "./r2-stylesheets";
 const root = resolve(import.meta.dirname, "..");
 const output = resolve(root, process.env.PAGES_DIST ?? "pages-dist");
 const dataPath = resolve(root, "lib/data/place-stubs.json");
-// An extra place is noindex unless lib/place-directory.ts makes it indexable (its listing on, enough facts).
-const stubs: Place[] = (existsSync(dataPath) ? JSON.parse(readFileSync(dataPath, "utf8")).places as Place[] : []).map((place) => ({ ...place, indexable: isIndexedExtra(place) }));
+// An extra place is noindex unless lib/place-directory.ts makes it indexable (its listing on, enough facts, not a twin).
+const extraPlaces: Place[] = existsSync(dataPath) ? JSON.parse(readFileSync(dataPath, "utf8")).places as Place[] : [];
+// A twin (a second record of one place, lib/place-directory.ts `placeTwins`) is noindex: the Worker redirects it.
+const twins = placeTwins(extraPlaces);
+const stubs: Place[] = extraPlaces.map((place) => ({ ...place, indexable: isIndexedExtra(place) && !twins.has(place) }));
 
 const escape = (value: string) => value.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const fileFor = (path: string) => resolve(output, path.slice(1), "index.html");

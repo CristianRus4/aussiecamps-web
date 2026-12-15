@@ -7,6 +7,8 @@
  *   index.html`: served with GitHub Pages' caching and an ETag, and a slash-less path redirects (301) to its
  *   slash like GitHub Pages. R2 has no file limit.
  * - Without it, the pages are the Worker's static assets, served before this code runs.
+ * - A twin, a second page of one place (lib/data/place-directory.json `redirects`), redirects (301) to the
+ *   place's page.
  * - /places/_assets/<file>.css is the bucket's copy of the build's CSS, which those pages link.
  * - /api/links/* is the links API; /trip/<id> and /collection/<id> (12 letters or digits) are a link's page.
  *   Anything else under /trip/ and /collection/ (the old /trip/#<payload> page) passes through.
@@ -18,6 +20,11 @@
 import { json, linkKey, linksApi } from "./links-api.js";
 import { renderLinkPage } from "./link-page.js";
 import { pickLanguage, usesMiles } from "./labels.js";
+// The twins' redirects (a second record of one place, lib/place-directory.ts `placeTwins`), written before
+// every build by scripts/build-place-directory.ts, so each deploy carries the current list.
+import directory from "../../lib/data/place-directory.json" with { type: "json" };
+
+const TWINS = new Map(Object.entries(directory.redirects ?? {}));
 
 // placeId: the app's place ids that can have a card (scripts/place-links.mjs); other stop ids show as plain rows.
 // support and contactSubject: the site's own contact address (lib/site.ts SUPPORT_MAILTO), for Report and the contact line.
@@ -36,6 +43,8 @@ async function fromBucket(request, bucket) {
   const url = new URL(request.url);
   const match = PAGE.exec(url.pathname);
   if (!match || (request.method !== "GET" && request.method !== "HEAD")) return null;
+  const twinOf = TWINS.get(`/places/${match[1]}/${match[2]}/`);
+  if (twinOf) return Response.redirect(`${url.origin}${twinOf}${url.search}`, 301);
   const key = `places/${match[1]}/${match[2]}/index.html`;
   if (!match[3]) return (await bucket.head(key)) ? Response.redirect(`${url.origin}/places/${match[1]}/${match[2]}/${url.search}`, 301) : null;
   const object = await bucket.get(key, { onlyIf: request.headers });

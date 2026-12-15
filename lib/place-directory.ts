@@ -78,3 +78,41 @@ export function hasEnoughFacts(place: Facts) {
 
 /** Whether an extra place page (lib/data/place-stubs.json) is indexable: its listing is on and it has enough facts. */
 export const isIndexedExtra = (place: Facts) => isListed(place) && Boolean(listingOf(place.type)?.indexed) && hasEnoughFacts(place);
+
+/** How close two records of one name must be to count as one place. */
+export const TWIN_METRES = 300;
+const metresBetween = (a: { lat: number; lng: number }, b: { lat: number; lng: number }) => {
+  const rad = Math.PI / 180, dLat = (b.lat - a.lat) * rad, dLng = (b.lng - a.lng) * rad;
+  const h = Math.sin(dLat / 2) ** 2 + Math.cos(a.lat * rad) * Math.cos(b.lat * rad) * Math.sin(dLng / 2) ** 2;
+  return 2 * 6371000 * Math.asin(Math.sqrt(h));
+};
+
+/**
+ * Two records of one place (SEO audit, 15 Dec 2026): the app has some dump points from two sources, under one
+ * name a few metres apart, and each got its own indexable page with the same text (Gunning, Inglewood, Marla,
+ * Maryborough Showground No 2 and others). Of the places of an indexed listing that share a type, a state and
+ * a name within TWIN_METRES, one page stays: an indexable one first, then the shorter slug (the plain name),
+ * then the lower id. Each other one is a twin: noindex, out of the sitemap, and the Worker sends it to the
+ * page that stays with a 301 (lib/data/place-directory.json `redirects`, scripts/build-place-directory.ts).
+ * Returns each twin with the place it belongs to.
+ */
+export function placeTwins<T extends Facts & { id: string; slug: string; stateSlug: string }>(places: T[]): Map<T, T> {
+  const groups = new Map<string, T[]>();
+  for (const place of places) {
+    if (!listingOf(place.type)?.indexed || !Number.isFinite(place.lat) || !Number.isFinite(place.lng)) continue;
+    const key = `${place.type}|${place.stateSlug}|${place.name.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim()}`;
+    groups.set(key, [...(groups.get(key) ?? []), place]);
+  }
+  const twins = new Map<T, T>();
+  for (const group of groups.values()) {
+    if (group.length < 2) continue;
+    const kept: T[] = [];
+    const order = [...group].sort((a, b) => Number(isIndexedExtra(b)) - Number(isIndexedExtra(a)) || a.slug.length - b.slug.length || a.id.localeCompare(b.id));
+    for (const place of order) {
+      const owner = kept.find((other) => metresBetween(other, place) < TWIN_METRES);
+      if (owner) twins.set(place, owner);
+      else kept.push(place);
+    }
+  }
+  return twins;
+}

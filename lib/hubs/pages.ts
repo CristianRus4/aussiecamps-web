@@ -69,6 +69,10 @@ export function hubSummary(hub: Hub): string {
   const clip = (text: string) => (text.length <= 155 ? text : `${text.slice(0, text.lastIndexOf(" ", 154))}…`);
   if (hub.kind === "camping-state" && stateIntros[hub.state]) return clip(stateIntros[hub.state]);
   if (hub.kind === "camping-park") return clip(`Camping in ${hub.name}, ${hub.stateName}: its campgrounds with photos, facilities and fees, the season, permits and guides for the trip.`);
+  // The dump point and rest area hubs said "campgrounds, holiday parks and national parks" until 15 Dec 2026
+  // (SEO audit); each now says what it lists, as its translations already did (lib/hubs/localized.ts).
+  if (hub.kind === "dump-points-state") return clip(`Dump points in ${hub.stateName} for caravans and motorhomes: which list a rinse tap, drinking water or toilets, with towns, fees and links.`);
+  if (hub.kind === "rest-areas-state") return clip(`Rest areas in ${hub.stateName}: which roadside stops list toilets, drinking water or a heavy vehicle bay, with towns and official links.`);
   return clip(`Camping in ${hub.stateName}: campgrounds, holiday parks and national parks, with the season, permits and guides for the trip.`);
 }
 
