@@ -59,4 +59,4 @@ Each week:
 1. Pull GSC pages and queries, GA4 `app_store_click` by placement, locale and page, and App Store Connect campaigns and web referrer.
 2. Save them to `docs/growth/data/<date>/`.
 3. Rank pages into double down, fix or prune. See `docs/growth/PLAN.md`, "After today: measurement loop".
-4. Refresh the tracked keywords: rewrite the reading columns of `docs/growth/keywords.csv` (position, impressions, clicks, evidence, day) from Search Console's last 28 days, and add any search with 30 or more impressions as a `watch` row. Amply reads the file (its keyword map setting) and keeps each week's readings as history. Added 15 Dec 2026.
+4. Refresh the tracked keywords: rewrite the reading columns of `docs/growth/keywords.csv` (position, impressions, clicks, evidence, day) from Search Console's last 28 days, and add any search with 30 or more impressions as a `watch` row. Then run `python3 scripts/seo/amply_export.py` and commit `docs/growth/amply/`: Amply reads `keywords.json` and `calendar.json` from there (its keyword map and content calendar settings) every day and keeps each week's readings as history. Added 15 Dec 2026.

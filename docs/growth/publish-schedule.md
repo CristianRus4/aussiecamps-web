@@ -30,6 +30,7 @@ From 2026-11-16 (the owner's call) the 101 AussieCamps guides written that day p
 2. Set `publishAt` on the article, run `npm run translations:source`, and commit both.
 3. Add a row here with status `scheduled`.
 4. After the guide is live, change its status to `live`.
+Whenever a date is added or moved, run `python3 scripts/seo/amply_export.py` and commit `docs/growth/amply/` in the same commit, so Amply's content calendar follows.
 
 To preview a site as it will be on a given day: `BUILD_DATE=2026-11-05 npm run build:pages`.
 
