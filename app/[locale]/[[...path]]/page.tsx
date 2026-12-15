@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { SITE_URL, sitePath } from "@/lib/site";
 import { LocalizedArticle, LocalizedGuides, LocalizedHome, LocalizedInformationPage, LocalizedTools } from "@/components/localized-site";
-import { getTranslation, isLocale, localizedArticles } from "@/lib/localized";
+import { getTranslation, isLocale, localizedArticles, getPage } from "@/lib/localized";
 import { localeEntry, localeRoot } from "@/lib/locales";
 import { alternatesFor, articleOgImage, homeOgImage, ogAlternates, ogLocale } from "@/lib/seo";
 import { smartBannerContent } from "@/lib/app-store";
@@ -45,6 +45,8 @@ export async function generateMetadata({params}:{params:Promise<{locale:string;p
     :section==="guides"?ui.metaGuidesDescription
     :section==="tools"?ui.metaToolsDescription
     :section==="support"?ui.metaSupportDescription
+    // The privacy and terms pages describe themselves with their own translated lede, not the home page's text (15 Dec 2026).
+    :section==="privacy"||section==="terms"?getPage(locale,section).lede
     :ui.metaDescription;
   const url=`${SITE_URL}${route.path}`;
   const image={...(article?articleOgImage(article.slug):homeOgImage),alt:article?article.imageAlt:"AussieCamps"};

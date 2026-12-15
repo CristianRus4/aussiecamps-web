@@ -6,7 +6,7 @@ import { staticPages } from "@/lib/source-strings";
 import { mainData } from "@/lib/analytics";
 import { alternatesFor, pageOpenGraph } from "@/lib/seo";
 
-const description = "How AussieCamps handles app and website data, including website analytics and your privacy choices.";
+const description = "How AussieCamps handles app and website data: what stays on your device, what syncs through your own iCloud, the website's analytics and your privacy choices.";
 export const metadata: Metadata = { title: "Privacy policy", description, alternates: { canonical: "/privacy/", languages: alternatesFor("privacy") }, openGraph: pageOpenGraph("Privacy policy", description, "/privacy/") };
 
 /** Rendered from the same source the translations are made from, so English and every locale say the same thing. */
