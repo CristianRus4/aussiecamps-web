@@ -97,6 +97,42 @@ const targets: LinkTarget[] = [
 
 const bySlug = new Map(allArticles.map((article) => [article.slug, article]));
 
+/** A place name as a pattern: any run of spaces or hyphens between its words, apostrophes optional. */
+const placePattern = (place: string) => place.trim().split(/[\s-]+/).map((word) => word.replace(/[.*+?^${}()|[\]\\]/g, "\\$&").replace(/'/g, "'?")).join("[\\s-]+");
+
+/** The other names a state's free camping guide answers to (its title uses one of them). */
+const stateNames: Record<string, string[]> = {
+  "free-camping-new-south-wales": ["NSW", "New South Wales"],
+  "free-camping-western-australia": ["WA", "Western Australia"],
+  "free-camping-south-australia": ["SA", "South Australia"],
+  "free-camping-northern-territory": ["the NT", "NT", "the Northern Territory", "Northern Territory"],
+};
+
+/**
+ * Links to the guides that had none (SEO audit, 15 Dec 2026): 306 of 366 guides had no link inside another
+ * guide's prose, the drive guides and the free camping guides for a state, region or town among them, so
+ * "free camping" in a paragraph about Western Australia always went to the general legality guide.
+ * Built from the guides' own titles, so a new drive or free camping guide is linked without a new rule:
+ *   - "Free Camping in|Near|at|Around|on <Place>" links "free camping (or free camps) in|near|at|around|on <Place>";
+ *   - "<From> to <To> Drive" links "<From> to <To>" (and the reverse for a guide that covers both ways).
+ * They come before the general topics, so the specific guide wins the paragraph.
+ */
+const derivedTargets: LinkTarget[] = allArticles.flatMap((article): LinkTarget[] => {
+  const camping = /^Free Camping (?:in|Near|at|Around|on) (?:the )?([^:,(]+?)(?: \d{4})?(?::|$)/.exec(article.title);
+  if (camping && article.slug.startsWith("free-camping-") && !/with a tent/i.test(article.title)) {
+    const places = stateNames[article.slug] ?? [camping[1].split(/ and /)[0]];
+    return [{ pattern: new RegExp(`\\bfree (?:camping|camps?) (?:in|near|at|around|on|across) (?:the )?(?:${places.map(placePattern).join("|")})\\b`, "i"), slug: article.slug }];
+  }
+  const drive = /^(.+?) to (?:the )?(.+?)(?: and .+?)? Drive\b(.*)$/.exec(article.title);
+  if (drive && article.slug.endsWith("-drive")) {
+    const [from, to] = [placePattern(drive[1]), placePattern(drive[2])];
+    const routes = [`${from} to (?:the )?${to}`, ...(/Both Ways/i.test(drive[3]) ? [`${to} to (?:the )?${from}`] : [])];
+    return [{ pattern: new RegExp(`\\b(?:${routes.join("|")})\\b`, "i"), slug: article.slug }];
+  }
+  return [];
+});
+targets.splice(targets.findIndex((target) => target.slug === "is-free-camping-legal-australia"), 0, ...derivedTargets);
+
 /**
  * A target only counts if the guide it points at actually exists. A scheduled guide counts too, so
  * the choice of links (and the markup in en.json) does not move on its publish day; until then the
