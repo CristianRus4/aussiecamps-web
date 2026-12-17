@@ -1,5 +1,12 @@
 # AussieCamps + KiwiCamping growth plan (execute today)
 
+## Pause on the 30% rule until the core update ends (approved by Cristian, 18 Dec 2026)
+Google's December 2026 core update rolls out from 2 Dec to about 23 Dec. Until it has finished:
+- Revert nothing under the 30% rule, and nothing because of an Amply `loss` verdict. This covers the 28-day verdicts due on 17 Dec.
+- Record each such loss as "held: core update" in the weekly note, with its numbers, and judge it again on or after 24 Dec using complete days only.
+- On 24 Dec, check Google's Search Status Dashboard. If the update is still rolling out, keep the pause until it is marked complete, then delete this section.
+- Broken pages, failing deploys and sitemap problems are still fixed straight away.
+
 ## Context
 Both marketing sites are live but small.
 - **KiwiCamping** (campingapp.nz, live since Sep 2025) is growing: 1,320 clicks and 85k impressions in the last 3 months. Its best month was Sep 2026, with 586 clicks.
