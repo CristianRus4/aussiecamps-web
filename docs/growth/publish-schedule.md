@@ -363,3 +363,8 @@ To preview a site as it will be on a given day: `BUILD_DATE=2026-11-05 npm run b
 | 2027-01-18 | cairns-to-cape-york-camping-route | scheduled |
 | 2027-01-19 | camping-in-broome | scheduled |
 | 2027-01-20 | free-camping-near-broome-kimberley | scheduled |
+| 2026-12-23 | public-holidays-australia-2027 | scheduled |
+| 2026-12-24 | how-long-to-drive-across-australia | scheduled |
+| 2026-12-25 | camping-app-prices-australia-2027 | scheduled |
+| 2026-12-26 | sydney-to-perth-drive | scheduled |
+| 2026-12-27 | adelaide-to-darwin-drive | scheduled |
