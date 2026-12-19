@@ -1,0 +1,81 @@
+import { article, section } from "@/lib/drives/helpers";
+
+export const faq = [
+  ["What are the public holidays in Australia in 2027?", "Every state has New Year's Day (Friday 1 January), Australia Day (Tuesday 26 January), Good Friday (26 March), Easter Monday (29 March), Anzac Day (Sunday 25 April) and Christmas, with Christmas Day and Boxing Day on Saturday 25 and Sunday 26 December and extra days on Monday 27 and Tuesday 28 December. The King's Birthday is Monday 14 June except in Western Australia (27 September) and Queensland (4 October). Each state adds its own days, such as Labour Day."],
+  ["Is there a public holiday on Monday 26 April 2027?", "Yes in New South Wales, the ACT, the Northern Territory, Queensland and Western Australia, because Anzac Day falls on a Sunday. Victoria, South Australia and Tasmania have no extra Monday."],
+  ["Is Australia Day 2027 a long weekend?", "Not officially. Australia Day falls on Tuesday 26 January 2027, so the public holiday is the Tuesday alone. Many people take Monday 25 January off, which makes a four-day weekend, and campgrounds near the cities fill as if it were a long weekend."],
+  ["When is Easter 2027 in Australia?", "Good Friday is 26 March and Easter Monday is 29 March 2027. Easter Saturday and Easter Sunday are public holidays in most states as well, and Tasmania gives its public service Easter Tuesday, 30 March."],
+  ["When does daylight saving end in 2027?", "At 3 am on Sunday 4 April 2027, the weekend after Easter, in New South Wales, Victoria, South Australia, Tasmania and the ACT. Queensland, the Northern Territory and Western Australia do not use daylight saving."],
+] as const;
+
+export default article({
+  slug: "public-holidays-australia-2027", publishAt: "2026-12-23",
+  title: "Public Holidays 2027 Australia by State: Every Date and Long Weekend",
+  description: "Every 2027 public holiday in each Australian state and territory, the long weekends they make, and when campgrounds fill: Easter 26 to 29 March, Anzac Monday, King's Birthday and Christmas.",
+  category: "Trip planning", region: "Australia",
+  places: ["Public holidays", "Long weekends", "Easter 2027", "Anzac Day", "King's Birthday"],
+  imageAlt: "Campervans and tents on a grassy foreshore campground beside a calm bay on a sunny holiday weekend in Australia",
+  intro: "Australia's 2027 public holidays start with New Year's Day on Friday 1 January and Australia Day on Tuesday 26 January. Easter runs from Good Friday 26 March to Easter Monday 29 March, Anzac Day falls on Sunday 25 April with an extra Monday in five states and territories, and Christmas Day and Boxing Day land on a weekend, so 27 and 28 December are holidays too. The tables below list every date for each state and territory, from the Fair Work Ombudsman's 2027 list read on 19 December 2026, and the long weekends when campgrounds fill.",
+  related: ["school-holidays-australia-2027", "easter-long-weekend-camping-australia-2027", "christmas-summer-camping-australia-2026-27", "holiday-park-prices-australia-2026", "best-campsite-booking-apps-australia", "camping-fees-australia-2026"],
+  sections: [
+    section("The holidays every state shares", ["Seven dates are public holidays across Australia in 2027, although a few states treat them differently. New Year's Day is a Friday, so the year opens with a long weekend. Australia Day is a Tuesday, and the holiday is the Tuesday alone: there is no extra Monday. Good Friday and Easter Monday are national, and Easter Saturday and Easter Sunday are holidays in most states too.", "Anzac Day is a Sunday in 2027. New South Wales, the ACT, the Northern Territory, Queensland and Western Australia add a public holiday on Monday 26 April, while Victoria, South Australia and Tasmania do not. Christmas Day and Boxing Day fall on Saturday and Sunday, so every state adds holidays on Monday 27 and Tuesday 28 December, which gives everyone a four-day Christmas weekend."], ["Australia Day: Tuesday 26 January", "Easter: Friday 26 to Monday 29 March", "Christmas: four days, 25 to 28 December"], {
+      caption: "2027 holidays held in every state and territory. From the Fair Work Ombudsman's 2027 list, read 19 December 2026.",
+      head: ["Holiday", "Date", "Notes"],
+      rows: [
+        ["New Year's Day", "Friday 1 January", "Long weekend everywhere"],
+        ["Australia Day", "Tuesday 26 January", "Tuesday only, no extra Monday"],
+        ["Good Friday", "Friday 26 March", "Easter Saturday and Sunday are also holidays in most states"],
+        ["Easter Monday", "Monday 29 March", "Tasmania's public service also has Tuesday 30 March"],
+        ["Anzac Day", "Sunday 25 April", "Extra Monday 26 April in NSW, ACT, NT, Qld and WA"],
+        ["King's Birthday", "Monday 14 June", "WA: Monday 27 September. Queensland: Monday 4 October"],
+        ["Christmas Day and Boxing Day", "Saturday 25 and Sunday 26 December", "Extra holidays on Monday 27 and Tuesday 28 December"],
+      ],
+    }),
+    section("State and territory holidays in 2027", ["On top of the shared dates, each state and territory sets its own holidays, and most of them are Mondays. Labour Day moves around the most: 1 March in Western Australia, 8 March in Victoria, 3 May in Queensland and 4 October in New South Wales, South Australia and the ACT. Tasmania calls its March holiday Eight Hours Day, and the Northern Territory calls its May holiday May Day.", "Some holidays only apply in part of a state. The Royal Queensland Show holiday on Wednesday 11 August is for the Brisbane area, the Royal Hobart Regatta on 8 February and the Royal Hobart Show on 21 October apply in parts of Tasmania, and Melbourne Cup Day on Tuesday 2 November is held on a different date in some regional areas of Victoria. Victoria's Friday before the AFL Grand Final depends on the AFL fixture and is not yet set."], ["Labour Day: four different dates", "Some holidays are regional only", "Victoria's Grand Final Friday is still to be set"], {
+      caption: "Holidays beyond the shared list, by state and territory. From the Fair Work Ombudsman's 2027 list, read 19 December 2026. Check your state government for regional days.",
+      head: ["State or territory", "Its own 2027 holidays"],
+      rows: [
+        ["New South Wales", "Anzac Monday 26 April; Labour Day Monday 4 October"],
+        ["Victoria", "Labour Day Monday 8 March; Friday before the AFL Grand Final (date to be set); Melbourne Cup Tuesday 2 November"],
+        ["Queensland", "Anzac Monday 26 April; Labour Day Monday 3 May; Royal Queensland Show Wednesday 11 August (Brisbane area); King's Birthday Monday 4 October; Christmas Eve from 6 pm"],
+        ["South Australia", "Adelaide Cup Day Monday 8 March; Labour Day Monday 4 October; Christmas Eve and New Year's Eve from 7 pm"],
+        ["Western Australia", "Labour Day Monday 1 March; Anzac Monday 26 April; Western Australia Day Monday 7 June; King's Birthday Monday 27 September"],
+        ["Tasmania", "Royal Hobart Regatta Monday 8 February (some areas); Eight Hours Day Monday 8 March; Royal Hobart Show Thursday 21 October (some areas); Recreation Day Monday 1 November (areas without the Regatta)"],
+        ["Australian Capital Territory", "Canberra Day Monday 8 March; Anzac Monday 26 April; Reconciliation Day Monday 31 May; Labour Day Monday 4 October"],
+        ["Northern Territory", "Anzac Monday 26 April; May Day Monday 3 May; Picnic Day Monday 2 August; Christmas Eve and New Year's Eve from 7 pm"],
+      ],
+    }),
+    section("Every long weekend in 2027", ["A long weekend is when campgrounds within three or four hours of the cities fill, often within days of bookings opening. In 2027 the busiest are Easter, which every state shares, and the Anzac weekend from Saturday 24 to Monday 26 April in the five places that add the Monday. Monday 8 March is a long weekend in Victoria, South Australia, Tasmania and the ACT at the same time, so the Murray, the Grampians and the Limestone Coast all get busy at once.", "Australia Day is the odd one out: it is a Tuesday, so many people take the Monday off and the coast fills from Saturday 23 January. Melbourne Cup works the same way in Victoria, with Monday 1 November the day people take off. The King's Birthday on 14 June is the winter long weekend in most states, and Monday 4 October is a long weekend in New South Wales, the ACT, South Australia and Queensland together."], ["Easter and Anzac weekends fill first", "8 March: four places at once", "Australia Day and Melbourne Cup: take the Monday off"], {
+      caption: "2027 long weekends and the places that have them. Built from the Fair Work Ombudsman's 2027 list.",
+      head: ["Weekend", "Holiday", "Where"],
+      rows: [
+        ["Friday 1 to Sunday 3 January", "New Year's Day", "Everywhere"],
+        ["Saturday 23 to Tuesday 26 January", "Australia Day, with Monday taken off", "Everywhere, unofficially"],
+        ["Saturday 6 to Monday 8 February", "Royal Hobart Regatta", "Southern Tasmania"],
+        ["Saturday 27 February to Monday 1 March", "Labour Day", "Western Australia"],
+        ["Saturday 6 to Monday 8 March", "Labour Day, Adelaide Cup, Eight Hours Day, Canberra Day", "Victoria, South Australia, Tasmania, ACT"],
+        ["Friday 26 to Monday 29 March", "Easter", "Everywhere"],
+        ["Saturday 24 to Monday 26 April", "Anzac Day", "NSW, ACT, NT, Queensland, WA"],
+        ["Saturday 1 to Monday 3 May", "Labour Day, May Day", "Queensland, Northern Territory"],
+        ["Saturday 29 to Monday 31 May", "Reconciliation Day", "ACT"],
+        ["Saturday 5 to Monday 7 June", "Western Australia Day", "Western Australia"],
+        ["Saturday 12 to Monday 14 June", "King's Birthday", "Everywhere except Queensland and WA"],
+        ["Saturday 31 July to Monday 2 August", "Picnic Day", "Northern Territory"],
+        ["Saturday 25 to Monday 27 September", "King's Birthday", "Western Australia"],
+        ["Saturday 2 to Monday 4 October", "Labour Day, King's Birthday", "NSW, ACT, South Australia, Queensland"],
+        ["Saturday 30 October to Tuesday 2 November", "Recreation Day, Melbourne Cup", "Northern Tasmania; Victoria with Monday taken off"],
+        ["Saturday 25 to Tuesday 28 December", "Christmas and Boxing Day", "Everywhere"],
+      ],
+    }),
+    section("How the holidays line up with school holidays", ["Easter 2027 is early. In Victoria and Queensland it falls at the start of the autumn school break, which runs from 26 March, so the Easter crowds stay for two weeks. In New South Wales, South Australia, Western Australia and Tasmania, Easter falls in term time and the school holidays start on Saturday 10 April, which makes late March to late April one long busy stretch across the country.", "The Anzac weekend closes the autumn break in New South Wales, South Australia, Western Australia and Tasmania, so 24 to 26 April is one of the busiest weekends of the year in New South Wales and Western Australia, where the Monday is a holiday too. The school holidays guide has every state's 2027 term dates. Daylight saving ends at 3 am on Sunday 4 April in New South Wales, Victoria, South Australia, Tasmania and the ACT, so evenings get dark an hour earlier the weekend after Easter."], ["Vic and Qld: Easter starts the school break", "Other states: Easter in term time", "Daylight saving ends Sunday 4 April"]),
+    section("Booking a campsite for a long weekend", ["National park campgrounds near the capitals and the popular coastal holiday parks are the first to fill on long weekends. Book on the day bookings open if you can: Parks Victoria releases its campsites in batches months ahead, and its release for stays from 1 March to 30 June 2027, which covers Labour Day, Easter, Anzac Day and the King's Birthday, has already happened. Other agencies open dates on a rolling window, so check how far ahead your park takes bookings.", "Holiday parks often charge their highest rates and set a minimum stay over Easter, Christmas and other long weekends, so read the terms before you book. If the first choice is full, look one valley or one town further from the city, or pick a weekend that is a long weekend somewhere else: on 14 June, for example, Queensland and Western Australia are working as usual."], ["Book the day dates open", "Expect peak rates and minimum stays", "Go further out, or go when it isn't your holiday"]),
+    { ...section("Plan your 2027 long weekends in AussieCamps", ["AussieCamps puts campgrounds, rest areas, holiday parks and dump points on one map, so when your usual spot is booked out for Easter or the Anzac weekend you can look at the next town or the next national park and save the alternatives to a trip. Each place page shows the fees and facilities its source publishes, and holiday parks listed by BookEasy can be booked in the app.", "Add the dates to a trip and it shows the forecast for each day you plan to arrive. Place details are stored on the phone for use without signal, while the map, routing and weather need a connection. AussieCamps runs on iPhone and is free to download, with in-app purchases."], ["See the alternatives on one map", "Forecast for each arrival day", "iPhone, free to download"]), cta: true },
+  ],
+  sources: [
+    { label: "Fair Work Ombudsman: 2027 public holidays", url: "https://www.fairwork.gov.au/employment-conditions/public-holidays/2027-public-holidays" },
+    { label: "NSW Government: public holidays", url: "https://www.nsw.gov.au/about-nsw/public-holidays" },
+    { label: "Queensland Government: public holidays", url: "https://www.qld.gov.au/recreation/travel/holidays/public" },
+    { label: "Business Victoria: Victorian public holidays", url: "https://business.vic.gov.au/business-information/public-holidays/victorian-public-holidays" },
+    { label: "Parks Victoria: bookings release schedule", url: "https://www.parks.vic.gov.au/where-to-stay/booking-information/bookings-release-schedule" },
+  ],
+});
