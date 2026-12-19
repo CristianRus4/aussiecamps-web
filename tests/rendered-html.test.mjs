@@ -409,7 +409,7 @@ test("the QR code is inline SVG and the PNG is gone", async () => {
 });
 
 /** Runs the analytics bootstrap against a minimal fake browser and returns what it did. */
-function runAnalytics({ stored = null, timeZone = "Australia/Sydney" } = {}) {
+function runAnalytics({ stored = null, timeZone = "Australia/Sydney", screen, navigator } = {}) {
   const dataLayer = [];
   const listeners = {};
   const storage = new Map(stored ? [[CONSENT_STORAGE_KEY, stored]] : []);
@@ -425,7 +425,7 @@ function runAnalytics({ stored = null, timeZone = "Australia/Sydney" } = {}) {
     querySelector: (selector) => (selector === "main" ? main : selector === "[data-consent-bar]" ? bar : null),
     addEventListener: (type, listener) => { listeners[type] = listener; },
   };
-  const window = { localStorage: { getItem: (key) => storage.get(key) ?? null, setItem: (key, value) => storage.set(key, value) } };
+  const window = { screen, navigator, localStorage: { getItem: (key) => storage.get(key) ?? null, setItem: (key, value) => storage.set(key, value) } };
   window.dataLayer = dataLayer;
   const context = { window, document, URL, Date, Object, Intl: { DateTimeFormat: () => ({ resolvedOptions: () => ({ timeZone }) }) } };
   vm.runInNewContext(analyticsBootstrap("G-TEST123"), context);
@@ -452,6 +452,28 @@ test("analytics sets Consent Mode defaults before anything else and loads GA4 wi
   assert.equal(config[2].site_locale, "de");
   assert.equal(run.appended[0].src, "https://www.googletagmanager.com/gtag/js?id=G-TEST123");
   assert.equal(run.bar.hidden, true, "no bar outside Europe");
+});
+
+test("automated browsers and the December 2026 Direct bots load no tag", () => {
+  const quiet = (options, label) => {
+    const run = runAnalytics(options);
+    assert.equal(run.appended.length, 0, `${label} loads no tag`);
+    assert.equal(run.calls().length, 0, `${label} sends nothing`);
+    assert.doesNotThrow(() => run.window.acTrack("tool_used", { tool: "fuel" }));
+  };
+  for (const screen of [{ width: 1366, height: 1366 }, { width: 1280, height: 1200 }, { width: 800, height: 600 }, { width: 1600, height: 1200 }]) quiet({ screen }, `${screen.width}x${screen.height}`);
+  quiet({ navigator: { webdriver: true } }, "navigator.webdriver");
+  for (const userAgent of [
+    "Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36",
+    "Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1",
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/131.0.0.0 Safari/537.36",
+  ]) quiet({ navigator: { userAgent } }, userAgent);
+  for (const timeZone of ["Asia/Shanghai", "Asia/Urumqi", "PRC"]) quiet({ timeZone }, timeZone);
+
+  for (const timeZone of ["Asia/Hong_Kong", "Asia/Taipei", "Asia/Singapore", "Australia/Sydney"]) assert.equal(runAnalytics({ timeZone }).appended.length, 1, `${timeZone} still loads the tag`);
+  for (const screen of [{ width: 1920, height: 1080 }, { width: 390, height: 844 }, { width: 800, height: 800 }]) assert.equal(runAnalytics({ screen }).appended.length, 1, `${screen.width}x${screen.height} still loads the tag`);
+  const iphone = "Mozilla/5.0 (iPhone; CPU iPhone OS 18_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.2 Mobile/15E148 Safari/604.1";
+  assert.equal(runAnalytics({ navigator: { userAgent: iphone, webdriver: false } }).appended.length, 1, "a current iPhone still loads the tag");
 });
 
 test("the consent bar shows in Europe until a choice is stored, and the choice sticks", () => {
