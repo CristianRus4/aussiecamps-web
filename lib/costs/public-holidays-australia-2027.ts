@@ -14,7 +14,7 @@ export default article({
   description: "Every 2027 public holiday in each Australian state and territory, the long weekends they make, and when campgrounds fill: Easter 26 to 29 March, Anzac Monday, King's Birthday and Christmas.",
   category: "Trip planning", region: "Australia",
   places: ["Public holidays", "Long weekends", "Easter 2027", "Anzac Day", "King's Birthday"],
-  imageAlt: "Campervans and tents on a grassy foreshore campground beside a calm bay on a sunny holiday weekend in Australia",
+  imageAlt: "Tents, cars and a campervan at the Newnes camping ground below the sandstone cliffs of the Wolgan Valley, New South Wales",
   intro: "Australia's 2027 public holidays start with New Year's Day on Friday 1 January and Australia Day on Tuesday 26 January. Easter runs from Good Friday 26 March to Easter Monday 29 March, Anzac Day falls on Sunday 25 April with an extra Monday in five states and territories, and Christmas Day and Boxing Day land on a weekend, so 27 and 28 December are holidays too. The tables below list every date for each state and territory, from the Fair Work Ombudsman's 2027 list read on 19 December 2026, and the long weekends when campgrounds fill.",
   related: ["school-holidays-australia-2027", "easter-long-weekend-camping-australia-2027", "christmas-summer-camping-australia-2026-27", "holiday-park-prices-australia-2026", "best-campsite-booking-apps-australia", "camping-fees-australia-2026"],
   sections: [

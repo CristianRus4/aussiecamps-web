@@ -13,7 +13,7 @@ export default article({
   description: "Sydney to Perth is about 4,000 km and 48 hours of driving by Broken Hill and the Nullarbor. A seven-day plan, fuel gaps, border fruit checks, time zones, caravan parks and free camps.",
   category: "Road trips", region: "New South Wales, South Australia and Western Australia",
   places: ["Dubbo", "Cobar", "Wilcannia", "Broken Hill", "Port Augusta", "Ceduna", "Eucla", "Norseman", "Perth"],
-  imageAlt: "The Barrier Highway running west through flat red saltbush country in far western New South Wales",
+  imageAlt: "The Barrier Highway heading west out of Wilcannia through flat saltbush country in far western New South Wales",
   intro: "Sydney to Perth is about 4,000 km, one of the longest drives between two Australian capitals, and the direct route crosses the whole continent: over the Blue Mountains, out through Dubbo and Cobar to Broken Hill, down to Port Augusta and across the Nullarbor. It is about 48 hours of driving, so a week on the road is realistic. Below are the route and the alternative through Adelaide, a seven-day plan with distances from OSRM routing on OpenStreetMap data, the fuel gaps, the border checks and where to sleep.",
   related: ["how-long-to-drive-across-australia", "nullarbor-crossing-camping-guide", "melbourne-to-perth-drive", "sydney-to-dubbo-drive", "interstate-biosecurity-road-trip", "driving-with-road-trains-australia"],
   sections: [

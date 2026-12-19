@@ -13,7 +13,7 @@ export default article({
   description: "What each Australian camping app costs in 2027: WikiCamps A$9.99 once, CAMPS A$14.99 a year after a free trial, CamperMate and Hipcamp free, Full Range and ExplorOz memberships, and AussieCamps.",
   category: "App guides", region: "Australia",
   places: ["WikiCamps", "CAMPS Australia Wide", "CamperMate", "Hipcamp", "Full Range Camping", "ExplorOz", "AussieCamps"],
-  imageAlt: "A phone showing a campsite map resting on a camp table beside a campervan at an Australian campground",
+  imageAlt: "Tents and camp chairs on the Freemans camping ground at Wybung on the New South Wales Central Coast",
   intro: "Australian camping apps cost anything from nothing to about A$100 a year. WikiCamps is A$9.99 once, CAMPS (Camps Australia Wide) is seven days free and then A$14.99 a year, CamperMate and Hipcamp are free to download, and Full Range Camping and ExplorOz sell yearly memberships or upgrades. The table below compares what each app costs, what the money gets you and whether it shows ads, from the App Store and each developer's site, read on 20 October and 19 December 2026. We make AussieCamps, which is in the table too.",
   related: ["best-camping-app-australia", "is-wikicamps-free", "is-wikicamps-worth-it", "wikicamps-alternatives", "best-free-camping-apps-australia", "best-campsite-booking-apps-australia"],
   sections: [

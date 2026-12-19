@@ -13,7 +13,7 @@ export default article({
   description: "Adelaide to Darwin is about 3,030 km and 33 hours on the Stuart Highway. A six-day plan through Coober Pedy, Alice Springs and Katherine, fuel gaps, the Uluṟu detour, seasons and where to camp.",
   category: "Road trips", region: "South Australia and Northern Territory",
   places: ["Port Augusta", "Glendambo", "Coober Pedy", "Marla", "Alice Springs", "Tennant Creek", "Katherine", "Darwin"],
-  imageAlt: "The Stuart Highway running straight through red sand and spinifex country in Central Australia",
+  imageAlt: "The Stuart Highway running straight through low outback scrub in South Australia",
   intro: "Adelaide to Darwin is about 3,030 km, almost all of it on one road, the Stuart Highway, which runs from Port Augusta through Coober Pedy, Alice Springs and Katherine to the Top End. It is about 33 hours of driving, so five or six days is a sensible pace, and a week or more if you take in Uluṟu. Below are the legs with distances from OSRM routing on OpenStreetMap data, the fuel gaps, the speed limits, when to go and where to sleep.",
   related: ["how-long-to-drive-across-australia", "adelaide-to-uluru-road-trip", "darwin-to-alice-springs-drive", "alice-springs-to-uluru-drive", "wet-season-camping-top-end-northern-wa", "driving-with-road-trains-australia"],
   sections: [

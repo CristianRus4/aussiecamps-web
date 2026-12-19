@@ -13,7 +13,7 @@ export default article({
   description: "Sydney to Perth is about 4,000 km and 48 hours of driving, Darwin to Adelaide about 3,030 km and 33 hours. Realistic days for every crossing, the Big Lap, fuel gaps and where to sleep.",
   category: "Road trips", region: "Australia",
   places: ["Sydney", "Broken Hill", "Port Augusta", "Nullarbor", "Perth", "Adelaide", "Alice Springs", "Darwin"],
-  imageAlt: "A long straight highway running to the horizon across flat red outback plains under a clear sky",
+  imageAlt: "The Eyre Highway running dead straight to the horizon across the flat Nullarbor Plain in South Australia",
   intro: "Driving across Australia from Sydney to Perth is about 4,000 km and takes around 48 hours behind the wheel, so most people allow six to eight days. Crossing from south to north, Adelaide to Darwin on the Stuart Highway, is about 3,030 km and 33 hours of driving, or four to five days. The table below gives the distance, driving hours and a realistic number of days for every common crossing, worked out with OSRM routing on OpenStreetMap data on 19 December 2026, and the sections after it cover fuel, time zones and where to sleep.",
   related: ["sydney-to-perth-drive", "adelaide-to-darwin-drive", "melbourne-to-perth-drive", "nullarbor-crossing-camping-guide", "big-lap-of-australia-guide", "road-trip-fuel-planning-australia"],
   sections: [
