@@ -100,6 +100,16 @@ npx tsx scripts/audit-content.mjs --strict --locale de
 which fails on any guide in `de.json` that is not complete. Re-run `npm run translations:source`
 and re-translate the listed guides.
 
+### Small batches for a few changed guides
+
+When only a few guides change, `scripts/translation-todo.mjs` saves reading or rewriting whole locale
+files. A batch folder holds `<code>.todo.json` per locale with only the new or changed strings (and
+the old translation of an edited string as `previous`). The translator writes `<code>.done.json`
+(`{ "<key>": "<translation>" }`) and runs `node scripts/translation-todo.mjs apply <code> <folder>`,
+which checks links, product name, money amounts and em dashes before writing, then
+`node scripts/translations-stamp.mjs --locale <code>`. Neither needs `npm install`. The strict audit
+still runs before the merge to main. Remove the batch folder once every locale is merged.
+
 ### Stale translations: stamps
 
 Structure alone cannot tell that a paragraph's English was reworded. After each batch, stamp your
