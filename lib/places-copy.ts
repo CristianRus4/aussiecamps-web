@@ -1,4 +1,5 @@
 import { feeLabel, isCampingType, nearbyPlaces, typeLabel, type Place } from "@/lib/places";
+import { priceLines } from "@/lib/place-facts";
 import { isDumpPoint, kmText, nearbyDumpPoints, nearestWater, type NearbyPoint } from "@/lib/place-points";
 
 /**
@@ -59,7 +60,10 @@ export function placeQuestions(place: Place): PlaceQuestion[] {
   const fee = feeLabel(place.fee);
   if (place.type === "holiday_park" && place.booking) questions.push({ question: `How do I book ${place.name}?`, answer: `Use the Book now button on this page to see live prices and availability for your dates and book with the park.` });
   else if (fee === "Free") questions.push({ question: `Is ${place.name} free?`, answer: `Yes. ${place.name} is listed as free. Conditions can change, so check the latest details in AussieCamps before you go.` });
-  else if (fee) questions.push({ question: `How much does it cost to stay at ${place.name}?`, answer: `Fees apply and change with the season and the site. AussieCamps shows the current fee and how to book.` });
+  else if (fee || priceLines(place).length) {
+    const price = place.type === "holiday_park" ? [] : priceLines(place);
+    questions.push({ question: `How much does it cost to stay at ${place.name}?`, answer: price.length ? `${price.join(" ")} Fees change each July, so check before you go.` : `Fees apply and change with the season and the site. AussieCamps shows the current fee and how to book.` });
+  }
   if (place.bookingRequired) questions.push({ question: `Do you need to book ${place.name}?`, answer: `Yes. Sites at ${place.name} must be booked ahead.` });
   if (place.pets === 1 || place.pets === 0) questions.push({ question: `Are dogs allowed at ${place.name}?`, answer: place.pets === 1 ? `Yes, dogs are allowed at ${place.name}.` : `No, dogs are not allowed at ${place.name}.` });
   if (place.vehicle) {

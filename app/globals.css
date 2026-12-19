@@ -925,3 +925,19 @@ a.trip-stop-title:hover { text-decoration: underline; }
   .sl-num { background: var(--ink); color: var(--deep); }
 }
 .store-button:focus-visible { outline: 2px solid var(--eucalyptus); outline-offset: 2px; }
+/* Place pages: at a glance and pros and cons (lib/place-facts.ts, 19 Dec 2026) */
+.pl-glance dl { margin: 0; border-top: 1px solid var(--line); }
+.pl-glance dl > div { display: grid; grid-template-columns: minmax(130px, 200px) 1fr; gap: 6px 20px; padding: 13px 0; border-bottom: 1px solid var(--line); }
+.pl-glance dt { color: var(--muted); font-size: 14px; font-weight: 650; }
+.pl-glance dd { margin: 0; font-size: 16px; }
+.pl-glance dd small { display: block; margin-top: 6px; color: var(--muted); font-size: 13px; }
+.pl-glance dd small a { color: inherit; }
+.pl-main .pl-glance-note { margin-top: 10px; color: var(--muted); font-size: 13px; }
+.pl-proscons > div { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px 28px; }
+.pl-proscons h3 { margin: 0 0 10px; font-size: 16px; }
+.pl-proscons ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 9px; }
+.pl-proscons li { display: flex; gap: 9px; align-items: flex-start; font-size: 16px; }
+.pl-proscons li svg { flex: none; width: 18px; height: 18px; margin-top: 3px; }
+.pl-pros li svg { color: var(--green, #2f7d4f); }
+.pl-cons li svg { color: var(--muted); }
+@media (max-width: 560px) { .pl-glance dl > div { grid-template-columns: 1fr; } }

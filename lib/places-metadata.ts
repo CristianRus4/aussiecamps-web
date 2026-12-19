@@ -1,3 +1,4 @@
+import { pageIndexable } from "@/lib/place-facts";
 import type { Metadata } from "next";
 import { SITE_URL } from "@/lib/site";
 import { smartBannerContent } from "@/lib/app-store";
@@ -6,7 +7,7 @@ import { isCampingType, photoUrl, placeListingPath, placePath, placesPath, place
 import type { Listing } from "@/lib/place-directory";
 import { placeDescription } from "@/lib/places-copy";
 
-/** English only, so no hreflang; every place page in the export is indexable (lib/routes/places.ts). */
+/** English only, so no hreflang. A place page with too few facts of its own is noindex (lib/place-facts.ts). */
 const robots = { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large" as const, "max-snippet": -1 } };
 /** The places without a full listing (rest areas, dump points, stays, tours, thin pages): noindex, out of the sitemaps. */
 const noindex = { index: false, follow: true };
@@ -47,7 +48,7 @@ export function placeMetadata(place: Place): Metadata {
   const description = placeDescription(place);
   // The banner hands the app this page's URL, which it opens as the place (Universal Links).
   const other = { "apple-itunes-app": smartBannerContent("en", `${SITE_URL}${placePath(place)}`) };
-  return { title, description, alternates: { canonical: placePath(place) }, ...social(og(title, description, placePath(place), previewPhoto(place))), robots: place.indexable === false ? noindex : robots, other };
+  return { title, description, alternates: { canonical: placePath(place) }, ...social(og(title, description, placePath(place), previewPhoto(place))), robots: pageIndexable(place) ? robots : noindex, other };
 }
 
 export function placeStateMetadata(state: PlaceState): Metadata {

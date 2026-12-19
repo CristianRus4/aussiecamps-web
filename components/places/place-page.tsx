@@ -10,8 +10,10 @@ import { uiStrings } from "@/lib/source-strings";
 import { mapLabel, feeLabel, isCampingType, nearbyPlaces, parkHubPath, photoUrl, placePath, placesPath, placeStatePath, stateHubPath, typeLabel, type Place } from "@/lib/places";
 import { placeQuestions, placeSummary } from "@/lib/places-copy";
 import { placeGuides, rulesGuideFor } from "@/lib/place-guides";
-import { isDumpPoint, kmText, nearbyDumpPoints } from "@/lib/place-points";
+import { isDumpPoint, kmText, nearbyDumpPoints, nearestWater } from "@/lib/place-points";
 import { LinkList } from "@/components/places/listing";
+import { kmText as factKm, nearestTown, pageIndexable, priceLines, priceSource, prosAndCons } from "@/lib/place-facts";
+import { Check, X } from "lucide-react";
 import { appStoreUrl } from "@/lib/app-store";
 import { appLink, openAppScript } from "@/lib/open-app";
 import { articles, getArticle, sitePath } from "@/lib/site";
@@ -63,6 +65,16 @@ export function PlacePage({ place }: { place: Place }) {
   // A few places have no coordinates (the app still opens them by id): their page has no map.
   const located = Number.isFinite(place.lat) && Number.isFinite(place.lng);
   const morePhotos = place.photoCount - shown;
+  const price = priceLines(place);
+  const source = priceSource(place);
+  const priceGuide = place.type === "holiday_park" ? getArticle("holiday-park-prices-australia-2026") : undefined;
+  const town = located ? nearestTown(place) : undefined;
+  const water = located && place.type === "campground" && !place.amenities.some((amenity) => /drinking water/i.test(amenity)) ? nearestWater(place, 50) : undefined;
+  const { pros, cons } = prosAndCons(place);
+  const gettingThere = [place.road && { sealed: "Sealed road", unsealed: "Unsealed road", mixed: "Sealed and unsealed road" }[place.road],
+    place.vehicle && { "2wd": "fine for 2WD vehicles", "4wd": "4WD only", "high-clearance-4wd": "high-clearance 4WD only", "walk-in": "walk-in only" }[place.vehicle],
+    place.weather && { "all-weather": "open in all weather", "dry-only": "dry weather only", "4wd-when-wet": "4WD needed after rain", "snow-chains": "snow chains after snow" }[place.weather],
+    place.maxVehicleLength && `vehicles up to ${place.maxVehicleLength} m`].filter(Boolean).join(", ");
 
   const schema = {
     "@context": "https://schema.org",
@@ -114,6 +126,24 @@ export function PlacePage({ place }: { place: Place }) {
                 {place.description ? <Faded openApp={openApp} qr={url}><p>{place.description}</p></Faded>
                   : <div className="pl-fade-cta"><StoreWithQr locale="en" placement="place" label={uiStrings.download} openApp={openApp} qr={url} reuse /></div>}
               </section>
+              <section className="pl-glance">
+                <h2>{place.name} at a glance</h2>
+                <dl>
+                  {price.length > 0 && <div><dt>Price</dt><dd>{price.join(" ")}{priceGuide && <> Our <Link href={sitePath(`/guides/${priceGuide.slug}`)}>holiday park price guide</Link> lists what parks charge by state.</>}{source && <small>{source.href ? <a href={source.href} rel="nofollow noopener" target="_blank">{source.text}</a> : source.text}</small>}</dd></div>}
+                  {town && <div><dt>Nearest town</dt><dd>{town.name} (about {town.population.toLocaleString("en-AU")} people), {factKm(town.km)} in a straight line</dd></div>}
+                  {water && <div><dt>Nearest water refill</dt><dd>{water.name}{water.locality && !water.name.includes(water.locality) ? `, ${water.locality}` : ""}, {factKm(water.km)}</dd></div>}
+                  {gettingThere && <div><dt>Getting there</dt><dd>{gettingThere[0].toUpperCase()}{gettingThere.slice(1)}.</dd></div>}
+                  {(place.checkIn || place.checkOut) && <div><dt>Check-in</dt><dd>{[place.checkIn && `From ${place.checkIn}`, place.checkOut && `check-out by ${place.checkOut}`].filter(Boolean).join(", ")}</dd></div>}
+                </dl>
+                <p className="pl-glance-note">Distances are straight-line from the map pin; by road they are longer. Towns are places of over 1,000 people (GeoNames).</p>
+              </section>
+              {(pros.length > 0 || cons.length > 0) && <section className="pl-proscons">
+                <h2>Pros and cons</h2>
+                <div>
+                  {pros.length > 0 && <div className="pl-pros"><h3>Good</h3><ul>{pros.map((entry) => <li key={entry.text}><Check aria-hidden="true" />{entry.text}</li>)}</ul></div>}
+                  {cons.length > 0 && <div className="pl-cons"><h3>Watch out for</h3><ul>{cons.map((entry) => <li key={entry.text}><X aria-hidden="true" />{entry.text}</li>)}</ul></div>}
+                </div>
+              </section>}
               {place.amenities.length > 0 && <section>
                 <h2>Facilities</h2>
                 <Faded><ul className="pl-amenities">{place.amenities.map((amenity) => <li key={amenity}>{amenity}</li>)}</ul></Faded>
@@ -122,7 +152,7 @@ export function PlacePage({ place }: { place: Place }) {
                 <h2>Things to do</h2>
                 <Faded><ul className="pl-amenities">{place.activities.map((activity) => <li key={activity}>{activity}</li>)}</ul></Faded>
               </section>}
-              {!place.booking && (camping || fee) && <section>
+              {!place.booking && price.length === 0 && (camping || fee) && <section>
                 <h2>Fees</h2>
                 <Faded><p>{fee ? `${fee}. ` : ""}{camping ? "Fees change with the season and the site, and some sites must be booked ahead. AussieCamps shows the current fee, how to book and what each site offers." : ""}</p></Faded>
               </section>}
@@ -155,7 +185,7 @@ export function PlacePage({ place }: { place: Place }) {
       </article>
     </main>
     <Footer pageKey={`place:${place.stateSlug}/${place.slug}`} openApp={openApp} />
-    {place.indexable !== false && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />}
+    {pageIndexable(place) && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />}
     <script data-static-tools dangerouslySetInnerHTML={{ __html: mapsScript }} />
     <script data-static-tools dangerouslySetInnerHTML={{ __html: openAppScript }} />
   </>;
