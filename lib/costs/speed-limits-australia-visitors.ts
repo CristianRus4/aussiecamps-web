@@ -12,9 +12,22 @@ export default article({
   category: "Rules & safety", region: "Australia",
   places: ["Northern Territory", "Western Australia", "School zones", "Hire cars"],
   imageAlt: "A 130 km/h speed limit sign beside a highway in the Northern Territory, with dry grass and scrub behind it",
-  intro: "Where there is no sign, Australia's default speed limit is 50 km/h in a built-up area and 100 km/h outside one. Western Australia and the Northern Territory set the open-road default at 110 km/h, and the Northern Territory's built-up default is 60 km/h unless a town signs it lower. Signs override every default, school zones drop to 40 km/h or less at set times, and cameras are common, including average speed cameras that time you between two points. In a hire car the fine goes to the company, which passes it on to you. We read each state's road authority page on 9 November 2026.",
+  intro: "Where there is no sign, Australia's default speed limit is 50 km/h in a built-up area and 100 km/h outside one. Western Australia and the Northern Territory set the open-road default at 110 km/h, and the Northern Territory's built-up default is 60 km/h unless a town signs it lower. Signs override every default, school zones drop to 40 km/h or less at set times, and cameras are common, including average speed cameras that time you between two points. In a hire car the fine goes to the company, which passes it on to you. We checked each state's road authority page again on 19 December 2026.",
   related: ["australia-road-rules-state-differences", "driving-in-australia-road-rules-visitors", "australian-road-signs-visitors-guide", "campervan-driving-australia-safety-guide"],
   sections: [
+    section("Speed limits and fines: 2026 and 2027 at a glance", ["The default limits did not change in 2026, and none is due to change in 2027. A national plan to cut the default on unsigned country roads from 100 km/h was dropped by the state, territory and federal transport ministers on 21 November 2025, who said no further work would be done on it. We checked every row below against the source named in it on 19 December 2026.", "What does change each year is the size of the fines. Several states set them in penalty units that rise every 1 July, so the same offence costs a little more in 2027 than in 2026. A long driving day also adds fuel and camping fees to the trip budget, and shorter legs keep both down."], ["Checked 19 December 2026", "Defaults unchanged into 2027", "Fines rise each 1 July"], {
+      caption: "Speed limits and rules for visitors to Australia, checked 19 December 2026 against the source named in each row.",
+      head: ["Rule", "In 2026", "In 2027", "Source"],
+      rows: [
+        ["Default in a built-up area", "50 km/h; 60 km/h in the Northern Territory unless a town signs it lower", "No change announced", "State and territory road authorities"],
+        ["Default outside built-up areas", "100 km/h; 110 km/h in Western Australia and the Northern Territory", "No change: the national plan to lower it was dropped in November 2025", "State road authorities; transport ministers' meeting of 21 November 2025"],
+        ["Highest posted limit", "130 km/h on signed parts of the Stuart, Barkly, Victoria and Arnhem highways", "No change announced", "NT Government"],
+        ["School zones", "40 km/h at the signed times in most states; 25 km/h in South Australia when children are present", "No change announced", "Transport for NSW; My Licence SA"],
+        ["Average speed cameras for cars", "Every mainland state and the ACT, except New South Wales, which uses them for cars only at its trial sites", "No change announced", "Transport for NSW"],
+        ["Camera fine in a hire car", "Sent to the hire company and passed on to you, usually with an admin fee", "No change announced", "Tourism Australia"],
+        ["Queensland penalty unit", "$172.70 since 1 July 2026", "Rises on 1 July 2027", "Queensland Government"],
+      ],
+    }),
     section("Default limits by state", ["A default limit applies on a road with no speed sign, or after an end speed limit sign. In New South Wales, a built-up area is one with street lights and buildings beside the road less than 100 m apart; most states use the same idea. The table sets out each default, with the limits that apply to learner and provisional drivers where a state publishes them.", "Visitors on a full overseas licence follow the same limits as local drivers. The lower learner and provisional limits apply to drivers on local L or P plates."], ["50 km/h in town, by default", "100 km/h outside, 110 in WA and the NT", "A sign always overrides"], {
       caption: "Default speed limits where no sign is posted. From each state and territory road authority, read 9 November 2026.",
       head: ["State", "Built-up area", "Outside built-up areas", "Also note"],
@@ -48,6 +61,7 @@ export default article({
     { label: "Main Roads WA: speed zones and default limits", url: "https://www.mainroads.wa.gov.au/technical-commercial/technical-library/road-traffic-engineering/traffic-management/speed-zones/" },
     { label: "Department of State Growth Tasmania: speed limits", url: "https://www.transport.tas.gov.au/managing_the_roads/speed_limits_in_tasmania/about_speed_limits" },
     { label: "NT Government: speed limits", url: "https://nt.gov.au/driving/safety/speed-limits" },
+    { label: "Queensland Government: penalty unit value from 1 July 2026, on its smoke-free laws page", url: "https://www.qld.gov.au/health/staying-healthy/smoking/laws/new-smoke-free-public-places" },
     { label: "ACT Policing: speed limits", url: "https://police.act.gov.au/node/343" },
     { label: "Tourism Australia: driving in Australia", url: "https://www.australia.com/en/facts-and-planning/getting-around/driving-in-australia.html" },
   ],
