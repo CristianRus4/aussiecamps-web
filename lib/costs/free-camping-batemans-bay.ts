@@ -9,8 +9,8 @@ export const faq = [
 
 export default article({
   slug: "free-camping-batemans-bay", publishAt: "2026-11-10",
-  title: "Free Camping Around Batemans Bay: Forests, Beaches and Cheap Stays",
-  description: "Where to camp near Batemans Bay: why the town is off limits, Murramarang campgrounds, inland state forests, holiday parks and rest areas on the Princes and Kings highways.",
+  title: "Batemans Bay Free Camping: Where You Can and Can't Stay",
+  description: "Batemans Bay town and its beaches ban free camping. Free or low-cost nights are in some state forests inland and at highway rest areas; Murramarang's beach camps are booked.",
   category: "Camping guides", region: "New South Wales",
   places: ["Batemans Bay", "Murramarang National Park", "Pebbly Beach", "Mogo", "Kings Highway"],
   imageAlt: "The Federal Highway curving above the green Lake George basin in New South Wales, with a few cars on the road and low cloud over the hills",
