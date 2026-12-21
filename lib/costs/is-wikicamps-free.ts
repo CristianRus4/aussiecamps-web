@@ -11,8 +11,8 @@ export const faq = [
 
 export default article({
   slug: "is-wikicamps-free", publishAt: "2026-11-14",
-  title: "Is WikiCamps Free? Price, Ads and Subscription in 2027",
-  description: "WikiCamps isn't free: it costs A$9.99 once per platform, with no subscription, but it shows ads and needs a login. Meet the camping app with neither.",
+  title: "Is WikiCamps Free? How Much WikiCamps Costs in 2027",
+  description: "How much is WikiCamps? A$9.99 once per platform in 2027, not free and not a subscription, and it still shows ads and needs a login. Here is what you get for the price.",
   category: "App guides", region: "Australia",
   places: ["Pricing", "Ads", "Sign-in", "Switching apps"],
   imageAlt: "Tent, sleeping bag and backpack at an Australian campground",

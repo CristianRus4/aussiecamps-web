@@ -9,8 +9,8 @@ export const faq = [
 
 export default article({
   slug: "hipcamp-in-australia",
-  title: "Hipcamp in Australia 2027: How It Works, What It Covers and When to Use It",
-  description: "Hipcamp lists private land and campgrounds you book in Australia. How it works, where it fits beside a camping directory, and what to use for free camps, rest areas and dump points.",
+  title: "What Is Hipcamp? How It Works in Australia in 2027",
+  description: "Hipcamp is a booking app for camping on private land, farms and some campgrounds in Australia. How it works, what it does not cover, and what to use for free camps and rest areas.",
   category: "App guides", region: "Australia",
   places: ["Private land", "Farm stays", "National parks", "Campgrounds"],
   imageAlt: "A tent pitched on a quiet farm paddock in the Australian countryside at dawn",

@@ -368,3 +368,8 @@ To preview a site as it will be on a given day: `BUILD_DATE=2026-11-05 npm run b
 | 2026-12-25 | camping-app-prices-australia-2027 | scheduled |
 | 2026-12-26 | sydney-to-perth-drive | scheduled |
 | 2026-12-27 | adelaide-to-darwin-drive | scheduled |
+| 2026-12-29 | best-offline-map-navigation-apps-australia | scheduled |
+| 2026-12-30 | best-campervan-hire-apps-australia | scheduled |
+| 2026-12-31 | hema-vs-exploroz | scheduled |
+| 2027-01-01 | big4-vs-discovery-parks-vs-nrma | scheduled |
+| 2027-01-02 | bcf-vs-anaconda | scheduled |
