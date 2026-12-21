@@ -611,7 +611,9 @@
     "best-apps-tasmania-road-trip": "Untuk malam-malam di pulau itu, <a>aplikasi AussieCamps</a> memetakan campground dan rest area Tasmania beserta biaya dan peringatannya, serta menyimpan detail tempat di ponsel Anda untuk ruas tanpa sinyal.",
     "overland-three-capes-booked-out-alternatives": "Sambil menunggu pembatalan, <a>aplikasi AussieCamps</a> memetakan campground dan rest area di seluruh Tasmania beserta biaya dan fasilitasnya, sehingga rencana cadangan siap disimpan.",
     "east-coast-vs-west-coast-australia-campervan": "Untuk merencanakan pantai mana pun, <a>aplikasi AussieCamps</a> menyimpan campground dan rest area sebagai perhentian serta menampilkan jarak dan waktu tempuh setiap ruas, yang membantu saat jarak antar-pengisian bahan bakar dan air panjang.",
-    "cooloola-teewah-beach-camping": "Untuk memesan zona yang tepat dan menyimpan izin serta rute dalam satu tempat, <a>aplikasi AussieCamps</a> menampilkan biaya, ketentuan, dan peringatan setiap zona Teewah Beach, lalu menyimpan area kemah Anda ke perjalanan beserta jarak setiap ruasnya."
+    "cooloola-teewah-beach-camping": "Untuk memesan zona yang tepat dan menyimpan izin serta rute dalam satu tempat, <a>aplikasi AussieCamps</a> menampilkan biaya, ketentuan, dan peringatan setiap zona Teewah Beach, lalu menyimpan area kemah Anda ke perjalanan beserta jarak setiap ruasnya.",
+    "camping-in-yamba": "Untuk membandingkan camp Yuraygir dan holiday park Yamba secara berdampingan, simpan semuanya ke sebuah perjalanan di <a>aplikasi AussieCamps</a> dan lihat jarak tempuh antar tempat.",
+    "bribie-island-camping": "Untuk menyusun Ocean Beach atau Bongaree bersama pemberhentian bahan bakar dan camp berikutnya, simpan ke sebuah perjalanan di <a>aplikasi AussieCamps</a> dan lihat rute berkendara di antaranya."
   },
   "pitchUi": {
     "eyebrow": "AussieCamps untuk iPhone",
@@ -62954,6 +62956,540 @@
         }
       ],
       "priceTable": null
+    },
+    "camping-in-yamba": {
+      "title": "Camping di Yamba 2027: Angourie, Iluka, dan Yuraygir",
+      "description": "Camping di Yamba mulai dari $24 per malam untuk dua orang di Yuraygir National Park (ditambah $8 tiket masuk taman) atau mulai dari $49 di holiday park. Tidak ada camping gratis.",
+      "region": "New South Wales",
+      "imageAlt": "Dua peselancar membawa papan di pasir Angourie Point, dengan ombak pecah di batu karang dan semak belukar di belakang pantai",
+      "intro": "Menginaplah di holiday park di Yamba jika Anda ingin berjalan kaki ke pantai, dan pesan lokasi kemah tepi pantai di Lake Arragan atau Red Cliff di Yuraygir National Park jika Anda ingin suasana hutan dan ombak, karena tidak ada camping gratis di dalam maupun di sekitar Yamba. Untuk dua orang, satu malam mulai dari $24 di camp taman nasional, ditambah $8 per kendaraan per hari untuk masuk taman, dan mulai dari $49 di holiday park pada musim sepi. Yamba adalah kota nelayan dan selancar di muara Clarence River, sekitar 280 km dan 3,5 jam berkendara dari Brisbane. Anjing hanya diizinkan di holiday park.",
+      "sections": [
+        {
+          "heading": "Tempat camping di sekitar Yamba",
+          "body": [
+            "Pilih holiday park di kota untuk kenyamanan, taman nasional untuk pantai, dan Iluka untuk desa tepi sungai yang tenang. Yamba sendiri hanya punya holiday park dan hampir tidak ada yang lain, jadi pilihannya adalah berkendara singkat ke selatan menuju Yuraygir National Park, atau menyeberangi Clarence River ke Iluka dan Bundjalung National Park di utara.",
+            "Camp taman nasional dipesan online lewat NSW National Parks, dan masing-masing memungut $8 per kendaraan per hari untuk masuk taman di luar biaya camping. Itu menambah $16 untuk menginap dua malam dengan satu mobil. Harga di tabel adalah yang terendah untuk dua orang dewasa pada akhir pekan biasa seperti tercantum pada Desember 2026, dan holiday park lebih mahal pada minggu-minggu ramai."
+          ],
+          "tips": [
+            "Kota: Calypso atau Blue Dolphin",
+            "Pantai dan hutan: Lake Arragan, Red Cliff",
+            "Desa tepi sungai yang tenang: Iluka"
+          ],
+          "table": {
+            "caption": "Harga mulai dari per malam untuk dua orang dewasa, dari halaman pemesanan masing-masing taman untuk tanggal Februari dan Mei 2027. Camp taman nasional menambah $8 per kendaraan per hari untuk masuk taman dan biaya pemesanan 2,5%.",
+            "head": [
+              "Camp",
+              "Lokasi",
+              "Mulai dari, dua orang",
+              "Cocok untuk"
+            ],
+            "rows": [
+              [
+                "Calypso Yamba Holiday Park",
+                "Dengan listrik dan tanpa listrik",
+                "$49 tanpa listrik, $59 dengan listrik",
+                "Jalan kaki ke kota dan pantai"
+              ],
+              [
+                "NRMA Blue Dolphin, Yamba Road",
+                "Dengan listrik, tanpa listrik, ensuite",
+                "$59 tanpa listrik, $81 dengan listrik",
+                "Taman bergaya resor"
+              ],
+              [
+                "BIG4 Saltwater, Palmers Island",
+                "Dengan listrik dan tanpa listrik",
+                "$57 tanpa listrik, $75 dengan listrik",
+                "Anjing diterima sepanjang tahun"
+              ],
+              [
+                "Fishing Haven, Palmers Island",
+                "Dengan listrik dan tanpa listrik",
+                "$49 tanpa listrik, $59 dengan listrik",
+                "Memancing di sungai"
+              ],
+              [
+                "Lake Arragan dan Red Cliff",
+                "89",
+                "$24",
+                "Camping tepi pantai, tanpa 4WD"
+              ],
+              [
+                "Illaroo",
+                "70",
+                "$24",
+                "Pantai yang lebih tenang dekat Wooli"
+              ],
+              [
+                "Sandon River",
+                "29",
+                "$24",
+                "Memancing dan berkano"
+              ],
+              [
+                "Station Creek",
+                "29",
+                "$24",
+                "Berenang di sungai kecil, khusus 4WD"
+              ],
+              [
+                "Pebbly Beach",
+                "73",
+                "$24",
+                "Pantai terpencil, 4WD saat air surut"
+              ],
+              [
+                "Boorkoom",
+                "11",
+                "$24",
+                "Tepi tebing dan melihat paus"
+              ],
+              [
+                "Shelley Head (jalan kaki)",
+                "10",
+                "Hanya biaya pemesanan $6",
+                "Semalam di tenda yang terpencil"
+              ],
+              [
+                "Iluka Riverside Holiday Park",
+                "Lokasi caravan park",
+                "Di halaman pemesanan taman",
+                "Memancing dari ponton"
+              ],
+              [
+                "Woody Head, Bundjalung",
+                "91",
+                "$34",
+                "Keluarga, dengan kamar mandi dan kios"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Holiday park di Yamba dan Palmers Island",
+          "body": [
+            "Calypso Yamba Holiday Park, di Harbour Street, adalah basis terbaik di kota jika Anda tidak membawa mobil, dan NRMA Blue Dolphin, di Yamba Road, adalah pilihan bergaya resor. Calypso punya lokasi dengan listrik dan tanpa listrik, kabin, kolam renang, dapur camp, BBQ, dan laundry, dan Anda bisa berjalan kaki ke pantai, mercusuar, dan pertokoan. Check in untuk lokasi kemah pukul 11.00, check out pukul 10.00, dan <a data-guide=\"campfires-camping-australia\">api unggun</a> tidak diizinkan. Blue Dolphin mensyaratkan minimal 3 malam pada beberapa akhir pekan.",
+            "BIG4 Saltwater dan Fishing Haven sama-sama di Palmers Island, sekitar 10 km dan 15 menit berkendara dari Yamba, dan cocok untuk Anda yang lebih suka memancing di sungai dan ketenangan daripada pantai. Tarif musim ramai Fishing Haven adalah $82 tanpa listrik dan $108 dengan listrik, dan ada biaya kebersihan hewan peliharaan $30 per menginap. Calypso meminta pembayaran penuh 60 hari sebelumnya pada musim ramai, jadi pesan lebih awal untuk musim panas."
+          ],
+          "tips": [
+            "Calypso untuk jalan kaki ke kota",
+            "Palmers Island untuk memancing",
+            "Anjing hanya di lokasi tertentu"
+          ]
+        },
+        {
+          "heading": "Angourie dan Lake Arragan",
+          "body": [
+            "Angourie adalah tempat berselancar, bukan tempat camping, dan camp taman nasional yang paling mudah adalah Lake Arragan dan Red Cliff, dua area camping berumput yang bersebelahan di pesisir utara Yuraygir. Keduanya bersama punya 89 lokasi mulai dari $24 per malam untuk dua orang, semuanya berjarak jalan kaki singkat ke pantai, dengan toilet, <a data-guide=\"camping-water-planning\">air minum</a>, panggangan barbekyu, dan meja piknik. Lake Arragan adalah laguna pantai kecil yang dikelilingi pohon paperbark dan bagus untuk berkano, berenang, dan mengamati burung. Red Cliff, di selatannya, punya pemandangan pesisir yang luas.",
+            "Untuk ke sana dari Yamba, berkendaralah ke Maclean (19 km, sekitar 25 menit), lalu ambil Brooms Head Road melewati Gulmarrad. Setelah 19 km belok kiri menuju Lake Arragan, Red Cliff, dan Grey Cliff. Tebing di kedua camp tidak stabil, jadi pengelola taman meminta agar tidak duduk atau berdiri di batu atau mendekati tepinya, dan mengawasi anak-anak. Angourie Surfing Reserve berjarak 6 km (sekitar 7 menit) dari Yamba jika Anda hanya ingin sehari di pantai, dan jalur jalan kaki pesisir sepanjang 10 km menghubungkannya dengan Lake Arragan."
+          ],
+          "tips": [
+            "89 lokasi berumput",
+            "Lewat Maclean, bukan Yamba",
+            "Jauhi tepi tebing"
+          ]
+        },
+        {
+          "heading": "Bagian Yuraygir lainnya",
+          "body": [
+            "Yuraygir memiliki garis pantai tak terbangun terpanjang di NSW, dan camp-camp di selatannya cocok bagi yang ingin menjauh dari kota. Sinyal ponsel terbatas. Pantai di Illaroo dan Pebbly Beach tidak dijaga petugas, dengan arus balik yang berbahaya dan dasar laut yang tiba-tiba dalam. Pengelola taman menyebut Minnie Water sebagai pantai berpenjaga terdekat dari Illaroo dan Red Rock South sebagai yang terdekat dari Pebbly Beach, dan dewan kota menyatakan penyelamat sukarela menjaga Minnie Water dan Main Beach di Yamba pada akhir pekan dan hari libur nasional dari September sampai April, dengan petugas penjaga pantai pada libur sekolah.",
+            "Illaroo punya 70 lokasi dan air minum. Sandon River punya 29 lokasi di antara sungai dan laut dengan jalur peluncuran perahu, tetapi jalan kerikilnya bisa kurang cocok untuk sebagian karavan. Station Creek punya 29 lokasi di muara sungai dan populer di kalangan keluarga, tetapi ada penyeberangan air yang berubah saat hujan dan perlu 4WD dengan ground clearance tinggi. Pebbly Beach punya 73 lokasi, aturan 4WD yang sama, dan hanya bisa diakses saat air surut. Boorkoom punya 11 lokasi di tepi tebing untuk karavan kecil dan camper trailer. Semuanya cocok untuk satu atau dua malam dalam perjalanan menyusuri pantai, seperti di panduan kami tentang <a data-guide=\"free-camping-mid-north-coast-nsw\">camping gratis di Mid North Coast</a>."
+          ],
+          "tips": [
+            "Illaroo yang paling mudah",
+            "Station Creek dan Pebbly perlu 4WD",
+            "Berenanglah di pantai yang dijaga"
+          ]
+        },
+        {
+          "heading": "Iluka dan Woody Head",
+          "body": [
+            "Iluka adalah pilihan yang tenang, di seberang Clarence River dari Yamba dan berjarak sekitar 41 km (sekitar 45 menit) berkendara lewat Maclean. Clarence River Ferries juga menjalankan feri penumpang harian antara Yamba dan Iluka, $11,90 per orang dewasa sekali jalan, dengan anjing yang dituntun dan sepeda diizinkan, meski kendaraan tetap harus memutar jauh. Iluka Riverside Holiday Park, di 4 Charles Street, berada di tepi sungai dengan dapur camp, ponton, jalur peluncuran perahu, dan BBQ tepi air, serta mengizinkan tempat api unggun di area dan musim terbatas. Harganya tampil di halaman pemesanan taman setelah Anda memilih tanggal.",
+            "Untuk pantai, area camping Woody Head di Bundjalung National Park punya 91 lokasi mulai dari $34 per malam untuk dua orang, dengan kamar mandi, <a data-guide=\"camping-water-planning\">air minum</a>, kios, jalur peluncuran perahu, dan pantai yang terlindung, dan pengelola taman menyarankan memesan jauh-jauh hari. Check in setelah pukul 14.00 dan check out paling lambat pukul 10.00, dengan jam tenang pukul 22.00 sampai 07.00. Hewan peliharaan tidak diizinkan. Tidak ada camp Yuraygir di atas yang mencantumkan kamar mandi, jadi Woody Head adalah camp yang lebih mudah untuk anak kecil."
+          ],
+          "tips": [
+            "Iluka untuk suasana sungai",
+            "Woody Head punya kamar mandi",
+            "Tanpa hewan peliharaan di taman"
+          ]
+        },
+        {
+          "heading": "Apakah ada camping gratis di dekat Yamba?",
+          "body": [
+            "Tidak, jadi siapkan biaya setiap malam. Situs pariwisata Clarence Valley menyebut <a data-guide=\"is-free-camping-legal-australia\">camping gratis</a> di luar area yang ditentukan dilarang, dan halaman parkir dewan kota menyebut menginap di kendaraan tidak diizinkan di tempat yang memasang rambu No Parking, dengan petugas yang menerbitkan denda. Tidak disebut jalan atau pantai tertentu, jadi anggap setiap tempat parkir atau jalan terlarang kecuali ada rambu yang menyatakan lain.",
+            "Malam legal yang paling murah ada di Shelley Head di Yuraygir, area camping jalan kaki 6 sampai 7 km dari Angourie atau Lake Arragan dengan 10 lokasi tenda tanpa tanda, tanpa biaya camping dan biaya pemesanan $6, ditambah tiket masuk taman. Bawa air sendiri. Untuk tempat yang punya malam gratis di negara bagian ini, lihat panduan kami tentang camping gratis di New South Wales, dan <a data-guide=\"can-i-camp-on-the-beach-in-australia\">panduan aturan camping di pantai</a> menjelaskan mengapa pantai terlarang."
+          ],
+          "tips": [
+            "Tidak ada camping gratis di kota",
+            "Shelley Head $6 ditambah tiket masuk",
+            "Denda untuk tidur di kendaraan"
+          ]
+        },
+        {
+          "heading": "Anjing, api, dan aturan yang sering menjebak",
+          "body": [
+            "Anjing tidak diizinkan di Yuraygir maupun Bundjalung National Park, bahkan tidak di area camping atau di pantai, kecuali hewan pendamping bersertifikat. Pantai <a data-guide=\"camping-with-dogs-australia\">ramah anjing</a> di dekat holiday park meliputi Pippi Beach di Yamba, di selatan Dolphin Park, Whiting Beach dan Wattle Park di Yamba, serta Iluka Beach di utara tempat parkir.",
+            "Di holiday park, periksa aturan api dan anjing sebelum membayar: BIG4 Saltwater menerima anjing sepanjang tahun di lokasi ramah anjing dengan tali, sedangkan Calypso Yamba dan Iluka Riverside menerimanya pada periode sepi yang ditentukan. Periksa peringatan taman sebelum berkendara, karena camp ditutup saat cuaca buruk atau bahaya kebakaran."
+          ],
+          "tips": [
+            "Anjing: hanya holiday park",
+            "Dilarang merokok di taman",
+            "Periksa peringatan sebelum berkendara"
+          ]
+        },
+        {
+          "heading": "Kapan pergi dan cara memesan",
+          "body": [
+            "Pergilah pada musim gugur atau semi untuk camp yang lebih tenang dan pada musim panas untuk berenang, tetapi tetap pesan lebih dulu. NSW National Parks menyebut musim panas cocok untuk pantai dan perairan, dan musim dingin membawa pengamatan paus dari Red Cliffs lookout dan Brooms Head, dari Mei sampai September. Maret adalah bulan terbasah dan September terkering, jadi periksa kondisi jalan untuk penyeberangan air di Station Creek dan Pebbly Beach setelah hujan.",
+            "Minggu libur sekolah memenuhi holiday park dan camp taman nasional yang populer, seperti di panduan kami tentang lokasi kemah taman nasional yang habis terpesan di musim panas. Sydney ke Yamba sekitar 658 km dan 8 jam, jadi sediakan waktu lebih lama dengan campervan, dan panduan <a data-guide=\"brisbane-to-coffs-harbour-drive\">perjalanan Brisbane ke Coffs Harbour</a> kami memuat perhentian di sepanjang jalan ke utara."
+          ],
+          "tips": [
+            "Pesan musim panas lebih awal",
+            "Paus Mei sampai September",
+            "Periksa penyeberangan air setelah hujan"
+          ]
+        },
+        {
+          "heading": "Rencanakan perjalanan Yamba Anda di AussieCamps",
+          "body": [
+            "Yamba, Iluka, dan camp Yuraygir adalah tempat-tempat di AussieCamps, lengkap dengan biaya, kondisi, dan peringatan yang diterbitkan lembaga pengelola taman. Simpan camp yang Anda inginkan ke sebuah perjalanan, urutkan, dan lihat jarak antar perhentian.",
+            "Lokasi di camp taman nasional dipesan lewat NSW National Parks, dan malam di holiday park dipesan langsung ke taman. AussieCamps berjalan di iPhone dan gratis diunduh, dengan pembelian dalam aplikasi."
+          ],
+          "tips": [
+            "Simpan camp ke perjalanan",
+            "Pesan lewat NSW National Parks",
+            "Hanya untuk iPhone"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Apakah ada camping gratis di Yamba?",
+          "Tidak. Situs pariwisata Clarence Valley Council menyebut camping gratis di luar area yang ditentukan dilarang, dan halaman parkir dewan kota menyebut menginap di kendaraan tidak diizinkan di tempat yang memasang rambu No Parking. Malam termurah adalah lokasi jalan kaki di Shelley Head di Yuraygir National Park, yang tanpa biaya camping tetapi ada biaya pemesanan $6, ditambah tiket masuk taman $8 per hari."
+        ],
+        [
+          "Berapa biaya camping di Yamba?",
+          "Untuk dua orang, mulai dari $24 per malam di camp taman nasional Yuraygir, ditambah $8 per kendaraan per hari untuk masuk taman. Holiday park mulai dari $49 per malam untuk lokasi tanpa listrik di Calypso Yamba atau Fishing Haven pada musim sepi, dan $59 per malam untuk yang dengan listrik. Minggu ramai lebih mahal, misalnya $82 tanpa listrik di Fishing Haven."
+        ],
+        [
+          "Bisakah saya camping di Angourie?",
+          "Tidak di desanya. Angourie Surfing Reserve dan area piknik Angourie Bay adalah tempat untuk kunjungan harian, sekitar 6 km dari Yamba. Camp terdekat adalah Lake Arragan dan Red Cliff, yang terhubung ke Angourie lewat jalur jalan kaki pesisir sepanjang 10 km, serta area camping jalan kaki Shelley Head."
+        ],
+        [
+          "Bolehkah saya membawa anjing camping di Yamba?",
+          "Hanya ke holiday park. Anjing tidak diizinkan di Yuraygir maupun Bundjalung National Park, termasuk area campingnya. BIG4 Saltwater, NRMA Blue Dolphin, dan Fishing Haven menerima anjing di lokasi tertentu, Calypso Yamba dan Iluka Riverside hanya pada periode sepi yang ditentukan, jadi periksa jenis lokasi saat memesan."
+        ],
+        [
+          "Apakah saya perlu 4WD untuk camping di Yuraygir?",
+          "Tidak untuk Lake Arragan, Red Cliff, Illaroo, atau Sandon River, yang tidak tercantum khusus 4WD, meski Sandon Road berkerikil dan bisa sulit bagi sebagian karavan. Station Creek dan Pebbly Beach perlu 4WD dengan ground clearance tinggi, dan Pebbly Beach hanya bisa dicapai saat air surut."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "NSW National Parks: Yuraygir National Park"
+        },
+        {
+          "label": "NSW National Parks: info pengunjung Yuraygir National Park"
+        },
+        {
+          "label": "NSW National Parks: area camping Lake Arragan dan Red Cliff"
+        },
+        {
+          "label": "NSW National Parks: area camping Illaroo"
+        },
+        {
+          "label": "NSW National Parks: area camping Station Creek"
+        },
+        {
+          "label": "NSW National Parks: area camping Shelley Head"
+        },
+        {
+          "label": "NSW National Parks: area camping Woody Head"
+        },
+        {
+          "label": "Clarence Coast Holiday Parks: Calypso Yamba Holiday Park"
+        },
+        {
+          "label": "Clarence Coast Holiday Parks: taman dan pantai ramah anjing"
+        },
+        {
+          "label": "My Clarence Valley: panduan Clarence Valley untuk camping yang menyenangkan"
+        },
+        {
+          "label": "Clarence Valley Council: parkir"
+        },
+        {
+          "label": "Clarence Valley Council: pantai Clarence Valley"
+        },
+        {
+          "label": "NRMA Parks and Resorts: Blue Dolphin Yamba"
+        },
+        {
+          "label": "BIG4 Saltwater Yamba Holiday Park"
+        },
+        {
+          "label": "Fishing Haven Holiday Park: tarif"
+        },
+        {
+          "label": "Clarence River Ferries: jadwal"
+        }
+      ]
+    },
+    "bribie-island-camping": {
+      "title": "Camping di Bribie Island 2027: Area, Izin, dan Akses 4WD",
+      "description": "Camping di Bribie Island di dalam taman hanya bisa dengan 4WD atau perahu: Ocean Beach punya 62 lokasi ($7,75 per orang per malam plus izin kendaraan mingguan $59,30). Tanpa 4WD? Coba Bongaree.",
+      "region": "Queensland",
+      "imageAlt": "Pantai lebar yang sepi di Woorim, Bribie Island, dengan jejak ban di pasir di samping barisan pohon casuarina dan ombak kecil yang bergulung",
+      "intro": "Pesan Ocean Beach jika Anda punya 4WD dengan ground clearance tinggi dan ingin camping di pantai, dan pesan Bongaree Caravan Park jika tidak, karena setiap area camping di dalam Bribie Island Recreation Area memerlukan 4WD atau perahu dan taman tidak menerbitkan izin kendaraan untuk 2WD. Ocean Beach punya 62 lokasi, biayanya $7,75 per orang per malam plus izin akses kendaraan $59,30 untuk satu minggu atau kurang, dan berjarak sekitar 75 km atau 75 menit dari Brisbane. Anjing tidak diperbolehkan di mana pun di lahan taman pulau ini. Biaya dan aturan dicek pada 22 Desember 2026.",
+      "sections": [
+        {
+          "heading": "Tempat Anda bisa camping",
+          "body": [
+            "Bribie punya lima area camping taman, dan tiga di antaranya bisa dimasuki 4WD: Ocean Beach, Poverty Creek, dan Gallagher Point. Mission Point dan Lime Pocket hanya bisa dicapai dengan perahu. Tidak ada yang punya <a data-guide=\"camping-water-planning\">air minum</a>, dan menurut taman, anjing tidak diperbolehkan di satu pun dari area tersebut.",
+            "Kebanyakan orang memilih Ocean Beach, di sisi laut, yaitu tempat camping pantai yang lengkap dengan blok toilet dan kamar mandi. Poverty Creek adalah alternatif yang terlindung di sisi Pumicestone Passage."
+          ],
+          "tips": [
+            "Ocean Beach untuk kebanyakan orang",
+            "Poverty Creek untuk tempat terlindung",
+            "Mission Point dan Lime Pocket dengan perahu"
+          ],
+          "table": {
+            "caption": "Area camping Bribie Island, dari halaman Queensland Parks and Forests yang dicek pada 22 Desember 2026. Setiap camp memerlukan izin camping yang sudah dipesan.",
+            "head": [
+              "Area",
+              "Lokasi",
+              "Akses",
+              "Fasilitas"
+            ],
+            "rows": [
+              [
+                "Ocean Beach",
+                "62",
+                "4WD dengan ground clearance tinggi",
+                "Toilet micro-flush, kamar mandi air dingin, dump point, keran (bukan untuk diminum), tempat api unggun"
+              ],
+              [
+                "Poverty Creek",
+                "14 plus area grup dan trailer",
+                "4WD atau perahu",
+                "Toilet micro-flush, kamar mandi air dingin, dump point, meja piknik, tempat api unggun"
+              ],
+              [
+                "Gallagher Point",
+                "6",
+                "4WD dengan ground clearance tinggi, perahu, kano, atau kayak",
+                "Tidak ada, hanya tempat api unggun"
+              ],
+              [
+                "Mission Point",
+                "12",
+                "Hanya perahu",
+                "Toilet micro-flush, kamar mandi air dingin, meja piknik"
+              ],
+              [
+                "Lime Pocket",
+                "6",
+                "Hanya perahu",
+                "Tidak ada"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Izin dan biayanya",
+          "body": [
+            "Anda memerlukan izin camping untuk setiap malam dan izin akses kendaraan untuk 4WD, dan keduanya dipesan online sebelum berangkat. Biaya camping adalah $7,75 per orang atau $31,00 per keluarga per malam, dan satu keluarga terdiri dari satu atau dua orang dewasa dengan anak di bawah 18 tahun, maksimal delapan orang. Pasangan membayar per orang, yaitu $15,50 per malam, dan keluarga beranggotakan tiga orang atau lebih membayar tarif keluarga $31,00 jika itu lebih murah. Izin kendaraan Bribie Island adalah $59,30 untuk satu minggu atau kurang dan $185,20 untuk lebih dari satu minggu hingga satu tahun, dan tidak ada izin harian.",
+            "Pengemudi tanpa izin bisa didenda $518. Tidak ada pendaftaran mandiri di lokasi camp, jadi pesan sebelum berangkat dari rumah. Biaya $59,30 sama untuk satu malam maupun tujuh malam, jadi makin lama menginap makin hemat."
+          ],
+          "tips": [
+            "Izin camping setiap malam",
+            "Izin kendaraan $59,30 untuk satu minggu",
+            "Tidak ada pendaftaran mandiri di lokasi"
+          ],
+          "table": {
+            "caption": "Biaya taman Queensland yang dicek pada 22 Desember 2026, termasuk GST. Contoh perjalanan mengasumsikan 4WD dan izin kendaraan mingguan.",
+            "head": [
+              "Apa",
+              "Biaya",
+              "Catatan"
+            ],
+            "rows": [
+              [
+                "Izin camping",
+                "$7,75 per orang atau $31,00 per keluarga per malam",
+                "Keluarga maksimal 8 orang"
+              ],
+              [
+                "Izin kendaraan Bribie, 1 minggu atau kurang",
+                "$59,30",
+                "Tidak ada izin harian"
+              ],
+              [
+                "Izin kendaraan Bribie, hingga 1 tahun",
+                "$185,20",
+                "Lebih dari seminggu"
+              ],
+              [
+                "Pasangan, 1 malam, Ocean Beach",
+                "$74,80",
+                "Camping $15,50 + izin $59,30"
+              ],
+              [
+                "Pasangan, 3 malam, Ocean Beach",
+                "$105,80",
+                "Camping $46,50 + izin $59,30"
+              ],
+              [
+                "Keluarga 4 orang, 3 malam",
+                "$152,30",
+                "Camping $93,00 + izin $59,30"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Masuk ke pantai",
+          "body": [
+            "Bribie terhubung ke daratan utama dengan jembatan jalan raya, jadi tidak ada tongkang yang perlu dipesan, dan Anda berkendara sekitar 75 km dari Brisbane ke Woorim dalam waktu sekitar 75 menit. Anda masuk ke recreation area dari ujung utara White Patch Esplanade atau dari tempat parkir Eighth Avenue di North Street, Woorim. Ocean Beach Drive dimulai dari ujung North Street dan membentang 23 km ke utara sampai Fort Bribie.",
+            "Batas kecepatan adalah 50 km/jam di pantai, 30 km/jam di dekat area camping Ocean Beach dan di jalur pedalaman, dan 10 km/jam di Poverty Creek. <a data-guide=\"can-i-drive-on-the-beach-in-australia\">Panduan aturan mengemudi di pantai</a> kami membahas aturannya per negara bagian. Beli bahan bakar, makanan, dan air di Woorim atau Bongaree sebelum masuk ke pantai."
+          ],
+          "tips": [
+            "Jembatan jalan raya, tanpa tongkang",
+            "Mulai dari North Street, Woorim",
+            "50 km/jam di pantai"
+          ]
+        },
+        {
+          "heading": "Pasang surut, penyu, dan pasir lunak",
+          "body": [
+            "Mengemudilah di pantai dengan memperhatikan pasang surut: taman menyarankan untuk tidak berkendara tiga jam sebelum dan sesudah air pasang, dan peringatan penyunya meminta Anda merencanakan perjalanan sekitar dua jam sebelum dan sesudah air surut. Ikuti yang lebih ketat dari keduanya, dan periksa jadwal pasang surut yang ditautkan taman sebelum setiap perjalanan. Hindari berkendara di pantai pada malam hari.",
+            "Peringatan musim bertelur penyu laut berlaku dari 1 November 2026 sampai 31 Mei 2027, jadi jika Anda harus berkendara setelah gelap, matikan lampu yang tidak perlu setelah pukul 19.30. Di pasir lunak, kurangi tekanan ban dan bawa pompa, sekop, dan papan recovery."
+          ],
+          "tips": [
+            "Hindari 3 jam sebelum dan sesudah air pasang",
+            "Peringatan penyu sampai 31 Mei 2027",
+            "Lampu mati setelah pukul 19.30"
+          ]
+        },
+        {
+          "heading": "Camping tanpa 4WD di Bongaree",
+          "body": [
+            "Bongaree <a data-guide=\"caravan-park-vs-holiday-park\">Caravan Park</a> adalah cara camping di Bribie tanpa 4WD. Lokasinya di 25-47 Welsby Parade, di sisi barat pulau di Pumicestone Passage, dikelola oleh dewan kota, dengan lokasi berlistrik, lokasi berlistrik dengan pemandangan air, kabin, dan pondok. Untuk dua orang, lokasi berlistrik berharga $46,20 per malam di musim sepi, $57,75 di musim menengah, dan $64,10 di musim puncak, sedangkan lokasi berlistrik dengan pemandangan air berharga $49,80, $61,45, atau $68,80. Tambahan orang $13,65 per malam per orang, dan satu lokasi bisa untuk hingga enam orang.",
+            "Musim puncak berlangsung dari 19 Desember 2026 sampai 2 Januari 2027, dan musim menengah mencakup libur sekolah Januari, 3 sampai 26 Januari 2027. Check-in pukul 13.00 dan check-out pukul 10.00. Jaraknya sekitar 70 km dari Brisbane dan 6 km dari titik awal pantai di Woorim. Generator dan api unggun terbuka tidak diperbolehkan, dan hewan peliharaan tidak diperbolehkan kecuali anjing pendamping terdaftar, jadi tempat ini cocok untuk yang berbujet terbatas dan ingin ke pantai pada siang hari, tanpa anjing atau <a data-guide=\"campfires-camping-australia\">api unggun</a>."
+          ],
+          "tips": [
+            "Hanya lokasi berlistrik",
+            "Tanpa hewan peliharaan dan api",
+            "Mulai $46,20 per malam untuk dua orang"
+          ]
+        },
+        {
+          "heading": "Aturan yang sering terlewat",
+          "body": [
+            "Camping hanya diperbolehkan di lokasi yang ditentukan. Tidak diperbolehkan di pantai, jalur akses, bukit pasir depan, tanjung utara, atau pulau-pulau taman laut, dan Anda harus menjaga kemah minimal 5 m dari vegetasi. Api hanya diperbolehkan di tempat api unggun, tidak pernah di pantai, dan generator tidak diperbolehkan di kelima area camping.",
+            "Anjing, termasuk yang berada di dalam kendaraan, dilarang dengan ancaman denda. Taman juga menyatakan <a data-guide=\"camping-water-planning\">air minum</a> tidak tersedia di area camping atau area kunjungan harian mana pun, dan keran di Ocean Beach, Poverty Creek, dan Mission Point tidak layak diminum. Isi wadah air Anda sendiri sebelum menyeberangi jembatan. Lokasi 54 sampai 64 di Ocean Beach tidak punya toilet di dekatnya, jadi bawa toilet portabel jika Anda memesannya."
+          ],
+          "tips": [
+            "Hanya tempat api unggun",
+            "Tanpa generator",
+            "Bawa semua air minum Anda"
+          ]
+        },
+        {
+          "heading": "Penutupan dan terobosan di utara",
+          "body": [
+            "Periksa peringatan sebelum memesan, karena pasang surut menutup sebagian lokasi Bribie sepanjang sebagian besar tahun. Peringatan taman yang berlaku sampai 10 Desember 2027 menutup lokasi secara berulang akibat genangan pasang: seluruh Lime Pocket dan Gallagher Point, lokasi 1 sampai 6 di Mission Point, dan lokasi 4, 5, dan 7 di Poverty Creek. Ocean Beach tidak termasuk dalam daftar itu.",
+            "Pada awal 2022, sebuah kanal baru memotong pulau sekitar 2 km dari ujung utaranya, membagi kawasan rekreasi menjadi dua bagian. Anjing, api, dan camping dilarang di bagian utara, jadi Anda tidak bisa berkemah di luar celah itu. Jadwal pasang surut untuk camp memakai bagan pasang surut Brisbane Bar, dan taman mencatat hal ini karena adanya terobosan tersebut."
+          ],
+          "tips": [
+            "Peringatan berlaku sampai 10 Des 2027",
+            "Ocean Beach tidak ditutup",
+            "Tidak ada camping di utara celah"
+          ]
+        },
+        {
+          "heading": "Kapan memesan",
+          "body": [
+            "Pesanlah sedini mungkin, karena Queensland menerima pemesanan hingga 12 bulan sebelumnya dan menyarankan minimal enam minggu untuk camp populer. Check-in setelah pukul 14.00 dan Anda harus pergi sebelum pukul 11.00. Tanggal libur sekolah dan akhir pekan panjang habis lebih dulu, dan <a data-guide=\"national-park-campsites-sell-out-summer-australia\">panduan lokasi camp taman nasional yang habis terpesan di musim panas</a> kami membahas jendela pemesanan di berbagai negara bagian.",
+            "Untuk berkendara di pantai lainnya, Moreton Island memerlukan tongkang kendaraan dan Teewah Beach memerlukan feri atau perjalanan panjang menyusuri pantai, seperti dibahas dalam <a data-guide=\"moreton-island-north-stradbroke-island-camping\">panduan Moreton dan Stradbroke</a> dan panduan Cooloola kami. Bribie adalah yang paling mudah dari Brisbane, karena jembatan langsung membawa Anda ke pantai."
+          ],
+          "tips": [
+            "Pesan hingga 12 bulan sebelumnya",
+            "Pergi sebelum pukul 11.00",
+            "Tidak perlu feri"
+          ]
+        },
+        {
+          "heading": "Rencanakan perjalanan Bribie Anda di AussieCamps",
+          "body": [
+            "Area camping Bribie adalah tempat-tempat di AussieCamps, lengkap dengan biaya, ketentuan, dan peringatan yang diterbitkan badan pengelola taman. Simpan area yang Anda pesan ke sebuah perjalanan bersama pemberhentian bahan bakar dan camp berikutnya, lalu lihat jarak berkendara di antaranya.",
+            "Izin camping dan kendaraan dipesan melalui taman <a data-guide=\"camping-rules-queensland\">Queensland</a>, jadi gunakan itu untuk izinnya. AussieCamps berjalan di iPhone dan gratis diunduh, dengan pembelian dalam aplikasi."
+          ],
+          "tips": [
+            "Simpan camp ke perjalanan",
+            "Pesan izin lewat taman Queensland",
+            "Hanya untuk iPhone"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Bisakah camping di Bribie Island tanpa 4WD?",
+          "Bisa, tetapi tidak di taman nasional. Bongaree Caravan Park, yang dikelola Moreton Bay Regional Council di sisi Pumicestone Passage, punya lokasi berlistrik. Setiap area camping di Bribie Island Recreation Area memerlukan 4WD dengan ground clearance tinggi atau perahu, dan kendaraan 2WD tidak bisa mendapatkan izin akses kendaraan."
+        ],
+        [
+          "Berapa biaya camping di Bribie Island?",
+          "Izin camping adalah $7,75 per orang atau $31,00 per keluarga per malam, plus izin akses kendaraan Bribie Island $59,30 untuk satu minggu atau kurang. Pasangan yang camping tiga malam di Ocean Beach membayar $46,50 + $59,30 = $105,80, sesuai biaya taman Queensland yang dicek pada 22 Desember 2026."
+        ],
+        [
+          "Bolehkah membawa anjing camping di Bribie Island?",
+          "Tidak. Hewan peliharaan tidak diperbolehkan di taman nasional atau kawasan rekreasi, termasuk di pantai dan di dalam kendaraan, dan denda berlaku. Bongaree Caravan Park juga tidak mengizinkan hewan peliharaan, kecuali anjing pemandu, anjing pendengar, dan anjing pendamping yang terdaftar."
+        ],
+        [
+          "Apakah ada camping gratis di Bribie Island?",
+          "Tidak. Camping hanya diperbolehkan di lokasi kemah yang ditentukan, dan tidak di pantai, jalur akses, bukit pasir depan, atau tanjung utara. Panduan camping gratis dekat Brisbane kami membahas tempat untuk menginap dengan biaya lebih murah."
+        ],
+        [
+          "Bolehkah membuat api unggun di Bribie Island?",
+          "Hanya di tempat api unggun di area camping. Api tidak diperbolehkan di pantai, dan api, anjing, serta camping semuanya dilarang di bagian utara yang terpisah oleh terobosan 2022. Bongaree Caravan Park tidak mengizinkan api terbuka atau generator."
+        ],
+        [
+          "Apakah ada peta camping Bribie Island?",
+          "Ada, halaman taman Queensland untuk Bribie Island memiliki bagian peta dan sumber daya untuk kawasan rekreasi. Lokasi Ocean Beach bernomor 2 sampai 64 di sepanjang titik akses pantai A sampai V, dan toilet, kamar mandi, serta dump point berada di area camping yang dicapai lewat jalur P."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Queensland Parks and Forests: Taman Nasional dan Area Rekreasi Bribie Island"
+        },
+        {
+          "label": "Queensland Parks and Forests: Bribie Island camping"
+        },
+        {
+          "label": "Queensland Parks and Forests: Ocean Beach camping area"
+        },
+        {
+          "label": "Queensland Parks and Forests: Poverty Creek camping area"
+        },
+        {
+          "label": "Queensland Parks and Forests: Gallagher Point camping area"
+        },
+        {
+          "label": "Queensland Parks and Forests: visiting Bribie Island safely"
+        },
+        {
+          "label": "Queensland Parks and Forests: Ocean Beach drive"
+        },
+        {
+          "label": "Queensland Parks and Forests: vehicle access permits"
+        },
+        {
+          "label": "Queensland Parks and Forests: camping bookings and fees"
+        },
+        {
+          "label": "Moreton Bay Regional Council: Bongaree Caravan Park"
+        }
+      ]
     }
   },
   "resultCta": {

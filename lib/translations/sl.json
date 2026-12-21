@@ -611,7 +611,9 @@
     "best-apps-tasmania-road-trip": "Za noči na otoku <a>aplikacija AussieCamps</a> prikaže tasmanske kampe in počivališča s pristojbinami in opozorili ter podrobnosti krajev hrani v telefonu za odseke brez signala.",
     "overland-three-capes-booked-out-alternatives": "Medtem ko čakaš na odpoved, <a>aplikacija AussieCamps</a> prikaže kampe in počivališča po Tasmaniji s pristojbinami in opremljenostjo, da je rezervni načrt pripravljen za shranjevanje.",
     "east-coast-vs-west-coast-australia-campervan": "Za načrtovanje poti ob kateri koli obali <a>aplikacija AussieCamps</a> shrani kampe in počivališča kot postanke ter pokaže razdaljo in čas vožnje vsakega odseka, kar pomaga, ko so vrzeli za gorivo in vodo dolge.",
-    "cooloola-teewah-beach-camping": "Da rezervirate pravo cono ter imate dovoljenja in vožnjo na enem mestu, <a>aplikacija AussieCamps</a> prikaže pristojbine, pogoje in opozorila vsake cone Teewah Beach in shrani vaš kamp na izlet z razdaljo vsakega odseka."
+    "cooloola-teewah-beach-camping": "Da rezervirate pravo cono ter imate dovoljenja in vožnjo na enem mestu, <a>aplikacija AussieCamps</a> prikaže pristojbine, pogoje in opozorila vsake cone Teewah Beach in shrani vaš kamp na izlet z razdaljo vsakega odseka.",
+    "camping-in-yamba": "Če želite primerjati kampe Yuraygir in počitniške parke v Yambi drugega ob drugem, jih shranite v izlet v <a>aplikaciji AussieCamps</a> in si oglejte vožnjo med posameznimi.",
+    "bribie-island-camping": "Če želite Ocean Beach ali Bongaree povezati s postankom za gorivo in naslednjim kampom, ju shranite v izlet v <a>aplikaciji AussieCamps</a> in si oglejte vožnjo med njima."
   },
   "pitchUi": {
     "eyebrow": "AussieCamps za iPhone",
@@ -62954,6 +62956,540 @@
         }
       ],
       "priceTable": null
+    },
+    "camping-in-yamba": {
+      "title": "Kampiranje v Yambi 2027: Angourie, Iluka in Yuraygir",
+      "description": "Kampiranje v Yambi stane od 24 AUD na noč za dva v narodnem parku Yuraygir (plus 8 AUD vstopnine v park) ali od 49 AUD v počitniškem parku. Brezplačnega kampiranja ni.",
+      "region": "New South Wales",
+      "imageAlt": "Dva deskarja na valovih nosita deske po pesku na Angourie Point, valovi se razbijajo ob skalah, za plažo pa je grmičevje",
+      "intro": "Prenočite v počitniškem parku v Yambi, če želite do plaže peš, in rezervirajte mesto ob plaži v Lake Arragan ali Red Cliff v narodnem parku Yuraygir, če želite grmičevje in valove, saj v Yambi in okolici brezplačnega kampiranja ni. Za dve osebi noč stane od 24 AUD v kampih narodnega parka, plus 8 AUD na vozilo na dan za vstop v park, in od 49 AUD v počitniških parkih v nizki sezoni. Yamba je ribiško in deskarsko mesto ob ustju reke Clarence, približno 280 km in 3,5 ure vožnje od Brisbana. Psi so dovoljeni samo v počitniških parkih.",
+      "sections": [
+        {
+          "heading": "Kje kampirati v okolici Yambe",
+          "body": [
+            "Mestni park izberite zaradi udobja, narodni park zaradi plaže, Iluko pa za miRno rečno vasico. Yamba sama ima le počitniške parke, zato je izbira med kratko vožnjo proti jugu do narodnega parka Yuraygir ali čez reko Clarence do Iluke in narodnega parka Bundjalung na severu.",
+            "Kampe v narodnih parkih rezervirate prek spleta pri NSW National Parks, vsak pa poleg kampirnine zaračuna 8 AUD na vozilo na dan za vstop v park. Pri dvonočnem bivanju z enim avtomobilom to doda 16 AUD. Cene v tabeli so najnižje za dva odrasla na navaden vikend, kot so bile objavljene decembra 2026, v počitniških parkih pa so v konicah višje."
+          ],
+          "tips": [
+            "Mesto: Calypso ali Blue Dolphin",
+            "Plaža in grmičevje: Lake Arragan, Red Cliff",
+            "Mirna rečna vasica: Iluka"
+          ],
+          "table": {
+            "caption": "Cene od, za dva odrasla na noč, s strani za rezervacije posameznega parka za datume februarja in maja 2027. V kampih narodnih parkov se prištejejo vstopnina v park 8 AUD na vozilo na dan in 2,5 % provizije za rezervacijo.",
+            "head": [
+              "Kamp",
+              "Mesta",
+              "Od, dve osebi",
+              "Primerno za"
+            ],
+            "rows": [
+              [
+                "Calypso Yamba Holiday Park",
+                "Z elektriko in brez",
+                "49 AUD brez elektrike, 59 AUD z elektriko",
+                "Sprehode do mesta in plaže"
+              ],
+              [
+                "NRMA Blue Dolphin, Yamba Road",
+                "Z elektriko, brez elektrike, z lastno kopalnico",
+                "59 AUD brez elektrike, 81 AUD z elektriko",
+                "Park v slogu letovišča"
+              ],
+              [
+                "BIG4 Saltwater, Palmers Island",
+                "Z elektriko in brez",
+                "57 AUD brez elektrike, 75 AUD z elektriko",
+                "Psi dobrodošli vse leto"
+              ],
+              [
+                "Fishing Haven, Palmers Island",
+                "Z elektriko in brez",
+                "49 AUD brez elektrike, 59 AUD z elektriko",
+                "Ribolov na reki"
+              ],
+              [
+                "Lake Arragan in Red Cliff",
+                "89",
+                "24 AUD",
+                "Kampiranje ob plaži, brez 4WD"
+              ],
+              [
+                "Illaroo",
+                "70",
+                "24 AUD",
+                "Mirnejša plaža blizu Wooli"
+              ],
+              [
+                "Sandon River",
+                "29",
+                "24 AUD",
+                "Ribolov in kanu"
+              ],
+              [
+                "Station Creek",
+                "29",
+                "24 AUD",
+                "Kopanje v potoku, samo 4WD"
+              ],
+              [
+                "Pebbly Beach",
+                "73",
+                "24 AUD",
+                "Odmaknjena plaža, 4WD ob oseki"
+              ],
+              [
+                "Boorkoom",
+                "11",
+                "24 AUD",
+                "Na robu pečine in opazovanje kitov"
+              ],
+              [
+                "Shelley Head (samo peš)",
+                "10",
+                "Samo 6 AUD provizije za rezervacijo",
+                "Odmaknjena noč v šotoru"
+              ],
+              [
+                "Iluka Riverside Holiday Park",
+                "Mesta za avtodome in prikolice",
+                "Na strani parka za rezervacije",
+                "Ribolov s pontona"
+              ],
+              [
+                "Woody Head, Bundjalung",
+                "91",
+                "34 AUD",
+                "Družine, s prhami in kioskom"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Počitniški parki v Yambi in na Palmers Island",
+          "body": [
+            "Calypso Yamba Holiday Park na Harbour Street je najboljše izhodišče v mestu, če nimate avtomobila, NRMA Blue Dolphin na Yamba Road pa je izbira v slogu letovišča. Calypso ima mesta z elektriko in brez, hišice, bazen, kamp kuhinjo, žare in pralnico, do plaž, svetilnika in trgovin pa lahko pridete peš. Prijava na mesta je ob 11.00, odjava ob 10.00, <a data-guide=\"campfires-camping-australia\">kurjenje ognja</a> pa ni dovoljeno. Blue Dolphin ima ob nekaterih vikendih najmanj 3 noči bivanja.",
+            "BIG4 Saltwater in Fishing Haven sta oba na Palmers Island, približno 10 km in 15 minut vožnje od Yambe, in primerna za tiste, ki želijo ribolov na reki in mir namesto plaže. Konične cene v Fishing Haven so 82 AUD brez elektrike in 108 AUD z elektriko, poleg tega zaračuna 30 AUD za čiščenje po hišnem ljubljenčku na bivanje. Calypso v konicah zahteva plačilo v celoti 60 dni vnaprej, zato za poletje rezervirajte zgodaj."
+          ],
+          "tips": [
+            "Calypso za sprehod do mesta",
+            "Palmers Island za ribolov",
+            "Psi samo na izbranih mestih"
+          ]
+        },
+        {
+          "heading": "Angourie in Lake Arragan",
+          "body": [
+            "Angourie je deskarsko območje, ne kamp, najlažji kamp v narodnem parku pa sta Lake Arragan in Red Cliff, dva travnata kampa drug ob drugem na severni obali Yuraygirja. Skupaj imata 89 mest od 24 AUD na noč za dva, vsa so kratek sprehod od plaže, z stranišči, <a data-guide=\"camping-water-planning\">pitno vodo</a>, žari in mizami za piknik. Lake Arragan je majhna obalna laguna, obrobljena z drevesi paperbark, primerna za kanu, kopanje in opazovanje ptic. Red Cliff južno od nje ponuja široke poglede na obalo.",
+            "Iz Yambe se odpeljite do Macleana (19 km, približno 25 minut), nato po Brooms Head Road skozi Gulmarrad. Po 19 km zavijte levo proti Lake Arragan, Red Cliff in Grey Cliff. Pečine pri obeh kampih so nestabilne, zato park svetuje, naj ne sedite ali stojite na skali in se ne približujete robu ter naj nadzorujete otroke. Angourie Surfing Reserve je od Yambe oddaljen 6 km (približno 7 minut), če želite samo dan na plaži, 10 km dolga obalna pot pa ga povezuje z Lake Arragan."
+          ],
+          "tips": [
+            "89 travnatih mest",
+            "Prek Macleana, ne Yambe",
+            "Ne hodite na rob pečin"
+          ]
+        },
+        {
+          "heading": "Preostali del Yuraygirja",
+          "body": [
+            "Yuraygir ima najdaljši odsek nerazvite obale v NSW, njegovi južni kampi pa so primerni za tiste, ki se želijo umakniti od mesta. Mobilni signal je omejen. Plaži pri Illaroo in Pebbly Beach nista nadzorovani, z nevarnimi tokovi in nenadnimi globelmi. Park navaja Minnie Water kot najbližjo nadzorovano plažo Illaroo in Red Rock South kot najbližjo Pebbly Beach, občina pa pravi, da prostovoljni reševalci nadzorujejo Minnie Water in Main Beach v Yambi ob vikendih in praznikih od septembra do aprila, v šolskih počitnicah pa reševalci.",
+            "Illaroo ima 70 mest in pitno vodo. Sandon River ima 29 mest med reko in oceanom z rampo za čolne, vendar je makadamska cesta lahko neprimerna za nekatere prikolice. Station Creek ima 29 mest ob estuariju in je priljubljen med družinami, vendar ima prehode čez vodo, ki se spreminjajo z dežjem, in zahteva 4WD z visokim podvozjem. Pebbly Beach ima 73 mest, enako pravilo za 4WD in dostop samo ob oseki. Boorkoom ima 11 mest na robu pečine za majhne prikolice in šotorske prikolice. Primerni so za noč ali dve na poti ob obali, kot v našem vodniku o <a data-guide=\"free-camping-mid-north-coast-nsw\">brezplačnem kampiranju na Mid North Coast</a>."
+          ],
+          "tips": [
+            "Illaroo je najlažji",
+            "Station Creek in Pebbly zahtevata 4WD",
+            "Kopajte se na nadzorovanih plažah"
+          ]
+        },
+        {
+          "heading": "Iluka in Woody Head",
+          "body": [
+            "Iluka je mirna izbira, čez reko Clarence od Yambe in približno 41 km (približno 45 minut) vožnje prek Macleana. Clarence River Ferries vozi tudi dnevni potniški trajekt med Yambo in Iluko, 11,90 AUD za odraslega v eno smer, psi na povodcu in kolesa so dovoljeni, vozilo pa še vedno potuje po dolgi poti. Iluka Riverside Holiday Park na 4 Charles Street leži ob reki s kamp kuhinjo, pontonom, rampo za čolne in žari ob obali ter dovoljuje ognjišča na omejenih območjih in v omejenih sezonah. Cene so prikazane na strani parka za rezervacije, ko izberete datume.",
+            "Za plažo ima kamp Woody Head v narodnem parku Bundjalung 91 mest od 34 AUD na noč za dva, s prhami, <a data-guide=\"camping-water-planning\">pitno vodo</a>, kioskom, rampo za čolne in zaščiteno plažo, park pa svetuje rezervacijo dovolj vnaprej. Prijava je po 14.00, odjava do 10.00, čas miru pa od 22.00 do 7.00. Hišni ljubljenčki niso dovoljeni. Noben od zgoraj navedenih kampov v Yuraygirju nima prh, zato je Woody Head lažja izbira za majhne otroke."
+          ],
+          "tips": [
+            "Iluka za reko",
+            "Woody Head ima prhe",
+            "Brez ljubljenčkov v parku"
+          ]
+        },
+        {
+          "heading": "Ali je v bližini Yambe kakšno brezplačno kampiranje?",
+          "body": [
+            "Ne, zato računajte, da boste plačali vsako noč. Turistična stran Clarence Valleyja pravi, da je <a data-guide=\"is-free-camping-legal-australia\">brezplačno kampiranje</a> zunaj določenih območij prepovedano, stran občine o parkiranju pa pravi, da prenočevanje v vozilih ni dovoljeno tam, kjer so postavljeni znaki za prepoved parkiranja, redarji pa izdajajo kazni. Ne navaja nobenih ulic ali plaž, zato vsako parkirišče ali ulico štejte za prepovedano, razen če znak ne pravi drugače.",
+            "Najcenejša zakonita noč je Shelley Head v Yuraygirju, kamp samo za pešce, 6 do 7 km od Angourie ali Lake Arragan, z 10 neoznačenimi mesti za šotore, brez kampirnine in s provizijo za rezervacijo 6 AUD, plus vstopnina v park. Pripeljite svojo vodo. Kje so brezplačne noči v zvezni državi, preberite v našem vodniku o brezplačnem kampiranju v New South Walesu, <a data-guide=\"can-i-camp-on-the-beach-in-australia\">vodnik o pravilih kampiranja na plaži</a> pa pojasnjuje, zakaj so plaže prepovedane."
+          ],
+          "tips": [
+            "V mestu ni brezplačnega kampiranja",
+            "Shelley Head stane 6 AUD plus vstopnina",
+            "Kazni za spanje v vozilu"
+          ]
+        },
+        {
+          "heading": "Psi, ognji in pravila, ki marsikoga presenetijo",
+          "body": [
+            "Psi niso dovoljeni v narodnih parkih Yuraygir in Bundjalung, niti v kampih niti na plaži, razen s potrjenimi pomočniki. Plaže, prijazne do psov, blizu počitniških parkov so <a data-guide=\"camping-with-dogs-australia\">Pippi Beach</a> v Yambi južno od Dolphin Park, Whiting Beach in Wattle Park v Yambi ter Iluka Beach severno od parkirišča.",
+            "V počitniških parkih pred plačilom preverite pravila o ognju in psih: BIG4 Saltwater sprejema pse vse leto na mestih, prijaznih do psov, na povodcu, Calypso Yamba in Iluka Riverside pa jih sprejemata v določenih obdobjih zunaj sezone. Pred vožnjo preverite opozorila parka, saj se kampi zaprejo zaradi slabega vremena ali nevarnosti požara."
+          ],
+          "tips": [
+            "Psi: samo počitniški parki",
+            "Kajenje v parkih ni dovoljeno",
+            "Pred vožnjo preverite opozorila"
+          ]
+        },
+        {
+          "heading": "Kdaj iti in kako rezervirati",
+          "body": [
+            "Pojdite jeseni ali spomladi za mirnejše kampe in poleti za kopanje, a rezervirajte v vsakem primeru. NSW National Parks pravi, da je poletje primerno za plaže in vodne poti, pozimi, od maja do septembra, pa je z razglednega mesta Red Cliffs in Brooms Head mogoče opazovati kite. Marec je najbolj deževen mesec, september pa najbolj suh, zato po dežju preverite stanje prehodov čez vodo pri Station Creek in Pebbly Beach.",
+            "V šolskih počitnicah se počitniški parki in priljubljeni kampi narodnih parkov napolnijo, kot v našem vodniku o kampih narodnih parkov, ki so poleti razprodani. Od Sydneyja do Yambe je približno 658 km in 8 ur, v kombiju računajte več, naš vodnik <a data-guide=\"brisbane-to-coffs-harbour-drive\">vožnja od Brisbana do Coffs Harbour</a> pa ima postanke na poti proti severu."
+          ],
+          "tips": [
+            "Poletje rezervirajte zgodaj",
+            "Kiti od maja do septembra",
+            "Po dežju preverite prehode čez vodo"
+          ]
+        },
+        {
+          "heading": "Načrtujte izlet v Yambo v AussieCamps",
+          "body": [
+            "Yamba, Iluka in kampi Yuraygir so kraji v AussieCamps, s pristojbinami, razmerami in opozorili, ki jih objavljajo upravljavci parkov. Shranite želene kampe v izlet, jih razporedite in si oglejte razdaljo med postanki.",
+            "Mesta v kampih narodnih parkov se rezervirajo pri NSW National Parks, noči v počitniških parkih pa pri parku. AussieCamps deluje na iPhonu in je brezplačen za prenos, z nakupi v aplikaciji."
+          ],
+          "tips": [
+            "Shranite kampe v izlet",
+            "Rezervirajte pri NSW National Parks",
+            "Samo iPhone"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Ali je v Yambi brezplačno kampiranje?",
+          "Ne. Turistična stran občine Clarence Valley pravi, da je brezplačno kampiranje zunaj določenih območij prepovedano, stran občine o parkiranju pa pravi, da prenočevanje v vozilih ni dovoljeno tam, kjer so postavljeni znaki za prepoved parkiranja. Najcenejša noč je mesto za pešce na Shelley Head v narodnem parku Yuraygir, ki nima kampirnine, ima pa provizijo za rezervacijo 6 AUD, plus vstopnino v park 8 AUD na dan."
+        ],
+        [
+          "Koliko stane kampiranje v Yambi?",
+          "Za dve osebi od 24 AUD na noč v kampih narodnega parka Yuraygir, plus 8 AUD na vozilo na dan za vstop v park. Počitniški parki se v nizki sezoni začnejo pri 49 AUD na noč za mesto brez elektrike v Calypso Yamba ali Fishing Haven in 59 AUD na noč za mesto z elektriko. V konicah je dražje, na primer 82 AUD brez elektrike v Fishing Haven."
+        ],
+        [
+          "Ali lahko kampiram v Angourie?",
+          "Ne v vasi. Angourie Surfing Reserve in piknik območje Angourie Bay sta za dnevni obisk, približno 6 km od Yambe. Najbližja kampa sta Lake Arragan in Red Cliff, ki ju z Angourie povezuje 10 km dolga obalna pot, ter kamp za pešce Shelley Head."
+        ],
+        [
+          "Ali lahko vzamem psa na kampiranje v Yambi?",
+          "Samo v počitniški park. Psi niso dovoljeni v narodnih parkih Yuraygir in Bundjalung, vključno z njunimi kampi. BIG4 Saltwater, NRMA Blue Dolphin in Fishing Haven sprejemajo pse na izbranih mestih, Calypso Yamba in Iluka Riverside le v določenih obdobjih zunaj sezone, zato ob rezervaciji preverite vrsto mesta."
+        ],
+        [
+          "Ali potrebujem 4WD za kampiranje v Yuraygirju?",
+          "Ne za Lake Arragan, Red Cliff, Illaroo ali Sandon River, ki niso navedeni kot samo za 4WD, čeprav je Sandon Road makadamska in je lahko za nekatere prikolice slaba. Station Creek in Pebbly Beach zahtevata 4WD z visokim podvozjem, do Pebbly Beach pa se pride samo ob oseki."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "NSW National Parks: narodni park Yuraygir"
+        },
+        {
+          "label": "NSW National Parks: informacije za obiskovalce narodnega parka Yuraygir"
+        },
+        {
+          "label": "NSW National Parks: kampa Lake Arragan in Red Cliff"
+        },
+        {
+          "label": "NSW National Parks: kamp Illaroo"
+        },
+        {
+          "label": "NSW National Parks: kamp Station Creek"
+        },
+        {
+          "label": "NSW National Parks: kamp Shelley Head"
+        },
+        {
+          "label": "NSW National Parks: kamp Woody Head"
+        },
+        {
+          "label": "Clarence Coast Holiday Parks: Calypso Yamba Holiday Park"
+        },
+        {
+          "label": "Clarence Coast Holiday Parks: parki in plaže, prijazni do psov"
+        },
+        {
+          "label": "My Clarence Valley: vodnik Clarence Valleyja za srečno kampiranje"
+        },
+        {
+          "label": "Clarence Valley Council: parkiranje"
+        },
+        {
+          "label": "Clarence Valley Council: plaže Clarence Valleyja"
+        },
+        {
+          "label": "NRMA Parks and Resorts: Blue Dolphin Yamba"
+        },
+        {
+          "label": "BIG4 Saltwater Yamba Holiday Park"
+        },
+        {
+          "label": "Fishing Haven Holiday Park: cene"
+        },
+        {
+          "label": "Clarence River Ferries: vozni red"
+        }
+      ]
+    },
+    "bribie-island-camping": {
+      "title": "Kampiranje na Bribie Island 2027: območja, dovoljenja in dostop s 4WD",
+      "description": "Kampiranje na Bribie Island je v parku mogoče le s 4WD ali s čolnom: Ocean Beach ima 62 mest (7,75 AUD na osebo na noč in 59,30 AUD za tedensko dovoljenje za vozilo). Nimate 4WD? Poskusite Bongaree.",
+      "region": "Queensland",
+      "imageAlt": "Široka, prazna plaža v Woorimu na Bribie Island s sledmi pnevmatik v pesku ob vrsti kazuarin in majhnimi valovi, ki se zlivajo na obalo",
+      "intro": "Rezervirajte Ocean Beach, če imate 4WD z visokim podvozjem in želite kampirati na plaži, in Bongaree Caravan Park, če ga nimate, saj vsako območje za kampiranje v Bribie Island Recreation Area zahteva 4WD ali čoln, park pa za vozila 2WD ne izdaja dovoljenj za vozilo. Ocean Beach ima 62 mest, stane 7,75 AUD na osebo na noč plus 59,30 AUD za dovoljenje za dostop z vozilom za en teden ali manj, od Brisbana pa je oddaljen približno 75 km in 75 minut vožnje. Psi niso dovoljeni nikjer na parkovnih zemljiščih otoka. Pristojbine in pravila so bila preverjena 22. decembra 2026.",
+      "sections": [
+        {
+          "heading": "Kje lahko kampirate",
+          "body": [
+            "Bribie ima pet parkovnih območij za kampiranje, tri od njih pa so dostopna s 4WD: Ocean Beach, Poverty Creek in Gallagher Point. Mission Point in Lime Pocket sta dostopna samo s čolnom. Nobeno nima <a data-guide=\"camping-water-planning\">pitne vode</a>, park pa pri nobenem ne dovoljuje psov.",
+            "Večina ljudi želi Ocean Beach na oceanski strani, ki je pravo kampiranje na plaži s sanitarnim blokom in prhami. Poverty Creek je zavetna alternativa na strani Pumicestone Passage."
+          ],
+          "tips": [
+            "Ocean Beach za večino",
+            "Poverty Creek za zavetje",
+            "Mission Point in Lime Pocket s čolnom"
+          ],
+          "table": {
+            "caption": "Območja za kampiranje na Bribie Island, po straneh Queensland Parks and Forests, preverjenih 22. decembra 2026. Za vsako kampiranje je potrebno rezervirano dovoljenje za kampiranje.",
+            "head": [
+              "Območje",
+              "Mesta",
+              "Dostop",
+              "Oprema"
+            ],
+            "rows": [
+              [
+                "Ocean Beach",
+                "62",
+                "4WD z visokim podvozjem",
+                "Mikro splakovalna stranišča, hladne prhe, odlagališče odpadne vode, pipe (ne za pitje), ognjišča"
+              ],
+              [
+                "Poverty Creek",
+                "14 plus območje za skupine in prikolice",
+                "4WD ali čoln",
+                "Mikro splakovalna stranišča, hladne prhe, odlagališče odpadne vode, mize za piknik, ognjišča"
+              ],
+              [
+                "Gallagher Point",
+                "6",
+                "4WD z visokim podvozjem, čoln, kanu ali kajak",
+                "Brez, samo ognjišča"
+              ],
+              [
+                "Mission Point",
+                "12",
+                "Samo s čolnom",
+                "Mikro splakovalna stranišča, hladne prhe, mize za piknik"
+              ],
+              [
+                "Lime Pocket",
+                "6",
+                "Samo s čolnom",
+                "Brez"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Dovoljenja in cene",
+          "body": [
+            "Potrebujete dovoljenje za kampiranje za vsako noč in dovoljenje za dostop z vozilom za 4WD, oboje pa rezervirate na spletu pred odhodom. Pristojbina za kampiranje je 7,75 AUD na osebo ali 31,00 AUD na družino na noč, družina pa so eden ali dva odrasla z otroki, mlajšimi od 18 let, do osem oseb. Par plača po osebi, to je 15,50 AUD na noč, družina s tremi ali več člani pa plača družinsko ceno 31,00 AUD, kadar je ta ugodnejša. Dovoljenje za vozilo za Bribie Island stane 59,30 AUD za en teden ali manj in 185,20 AUD za več kot en teden do enega leta, dnevnega dovoljenja ni.",
+            "Voznik brez dovoljenja lahko dobi kazen 518 AUD. Samoregistracije v kampih ni, zato rezervirajte, preden odidete z doma. Znesek 59,30 AUD je enak za eno noč ali sedem, zato se bolj splača, čim dlje ostanete."
+          ],
+          "tips": [
+            "Dovoljenje za kampiranje za vsako noč",
+            "Dovoljenje za vozilo 59,30 AUD za teden",
+            "Brez samoregistracije na kraju samem"
+          ],
+          "table": {
+            "caption": "Tarife parkov Queenslanda, preverjene 22. decembra 2026, z GST. Primeri izletov predpostavljajo 4WD in tedensko dovoljenje za vozilo.",
+            "head": [
+              "Kaj",
+              "Cena",
+              "Opombe"
+            ],
+            "rows": [
+              [
+                "Dovoljenje za kampiranje",
+                "7,75 AUD na osebo ali 31,00 AUD na družino na noč",
+                "Družina je do 8 oseb"
+              ],
+              [
+                "Dovoljenje za vozilo za Bribie, 1 teden ali manj",
+                "59,30 AUD",
+                "Dnevnega dovoljenja ni"
+              ],
+              [
+                "Dovoljenje za vozilo za Bribie, do 1 leta",
+                "185,20 AUD",
+                "Več kot teden"
+              ],
+              [
+                "Par, 1 noč, Ocean Beach",
+                "74,80 AUD",
+                "15,50 AUD kampiranje + 59,30 AUD dovoljenje"
+              ],
+              [
+                "Par, 3 noči, Ocean Beach",
+                "105,80 AUD",
+                "46,50 AUD kampiranje + 59,30 AUD dovoljenje"
+              ],
+              [
+                "Družina s 4 člani, 3 noči",
+                "152,30 AUD",
+                "93,00 AUD kampiranje + 59,30 AUD dovoljenje"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Vožnja na plažo",
+          "body": [
+            "Bribie je s kopnim povezan s cestnim mostom, zato trajekta ni treba rezervirati, od Brisbana do Woorima pa se vozite približno 75 km, kar traja okoli 75 minut. V rekreacijsko območje vstopite z severnega konca White Patch Esplanade ali z parkirišča Eighth Avenue ob North Street v Woorimu. Ocean Beach Drive se začne na koncu North Street in poteka 23 km proti severu do Fort Bribie.",
+            "Omejitve hitrosti so 50 km/h na plaži, 30 km/h v bližini območja za kampiranje Ocean Beach in na notranjih poteh ter 10 km/h pri Poverty Creek. Naš <a data-guide=\"can-i-drive-on-the-beach-in-australia\">vodnik po pravilih vožnje po plaži</a> obravnava pravila po zveznih državah. Gorivo, hrano in vodo kupite v Woorimu ali Bongareeju, preden zapeljete na plažo."
+          ],
+          "tips": [
+            "Cestni most, brez trajekta",
+            "Začnite pri North Street, Woorim",
+            "50 km/h na plaži"
+          ]
+        },
+        {
+          "heading": "Plimovanje, želve in mehek pesek",
+          "body": [
+            "Po plaži vozite z mislijo na plimovanje: park svetuje, da se izogibate vožnji tri ure pred visoko plimo in tri ure po njej, opozorilo za želve pa prosi, da vožnjo načrtujete v obdobju dveh ur pred oseko in dveh ur po njej. Upoštevajte strožje od obeh in pred vsako vožnjo preverite čase plimovanja, ki jih park navaja s povezavo. Izogibajte se vožnji po plaži ponoči.",
+            "Opozorilo o gnezdenju morskih želv velja od 1. novembra 2026 do 31. maja 2027, zato po temi, če morate voziti, izklopite nepotrebne luči po 19.30. Na mehkem pesku znižajte tlak v pnevmatikah in imejte s seboj tlačilko, lopato in plošče za reševanje vozila."
+          ],
+          "tips": [
+            "Izogibajte se 3 urama pred visoko plimo in po njej",
+            "Opozorilo za želve do 31. maja 2027",
+            "Luči ugasnite po 19.30"
+          ]
+        },
+        {
+          "heading": "Kampiranje brez 4WD v Bongareeju",
+          "body": [
+            "Bongaree <a data-guide=\"caravan-park-vs-holiday-park\">Caravan Park</a> je način za kampiranje na Bribie brez 4WD. Nahaja se na naslovu 25-47 Welsby Parade, na zahodni strani otoka ob Pumicestone Passage, upravlja ga občina, ponuja pa mesta z elektriko, mesta z elektriko in pogledom na vodo, kabine in hišice. Za dve osebi mesto z elektriko stane 46,20 AUD na noč v nizki sezoni, 57,75 AUD v vmesni in 64,10 AUD v visoki, mesto z elektriko in pogledom na vodo pa 49,80 AUD, 61,45 AUD ali 68,80 AUD. Dodatna oseba plača 13,65 AUD na noč, na mestu pa lahko prenočijo do šest oseb.",
+            "Visoka sezona traja od 19. decembra 2026 do 2. januarja 2027, vmesna sezona pa zajema januarske šolske počitnice, od 3. do 26. januarja 2027. Prijava je ob 13.00, odjava ob 10.00. Od Brisbana je oddaljen približno 70 km, od woorimskega začetka plaže pa 6 km. Generatorji in odprt ogenj niso dovoljeni, hišni ljubljenčki pa tudi ne, razen registriranih psov pomočnikov, zato je primeren za tiste z omejenim proračunom, ki želijo čez dan na plažo, brez psov ali <a data-guide=\"campfires-camping-australia\">tabornih ognjev</a>."
+          ],
+          "tips": [
+            "Samo mesta z elektriko",
+            "Brez ljubljenčkov in ognja",
+            "Od 46,20 AUD na noč za dva"
+          ]
+        },
+        {
+          "heading": "Pravila, ki marsikoga presenetijo",
+          "body": [
+            "Kampiranje je dovoljeno samo na določenih mestih. Ni dovoljeno na plaži, dostopnih poteh, sprednjih sipinah, severnem rtu ali otokih morskega parka, tabor pa mora biti vsaj 5 m od rastja. Ogenj je dovoljen samo v ognjiščih, nikoli na plaži, generatorji pa niso dovoljeni na nobenem od petih območij za kampiranje.",
+            "Psi, tudi v vozilih, so prepovedani, za kršitve pa so predvidene kazni. Park navaja tudi, da <a data-guide=\"camping-water-planning\">pitna voda</a> ni na voljo na nobenem območju za kampiranje ali dnevni obisk, pipe na Ocean Beach, Poverty Creek in Mission Point pa niso primerne za pitje. Svoje posode napolnite, preden prečkate most. Pri mestih od 54 do 64 na Ocean Beach v bližini ni stranišča, zato jih ob rezervaciji prinesite s seboj v prenosni obliki."
+          ],
+          "tips": [
+            "Samo ognjišča",
+            "Brez generatorjev",
+            "Prinesite vso pitno vodo"
+          ]
+        },
+        {
+          "heading": "Zapore in preboj na severu",
+          "body": [
+            "Pred rezervacijo preverite opozorila, saj plima večji del leta zapre nekatera mesta na Bribie. Opozorilo parka, ki velja do 10. decembra 2027, redno zapira mesta zaradi poplavljanja ob plimi: celoten Lime Pocket in Gallagher Point, mesta od 1 do 6 pri Mission Point ter mesta 4, 5 in 7 pri Poverty Creek. Ocean Beach ni na tem seznamu.",
+            "V začetku leta 2022 se je približno 2 km od severnega konca otoka skozenj prebil nov kanal in rekreacijsko območje razdelil na dva dela. Psi, ogenj in kampiranje so na severnem delu prepovedani, zato za prelomom ne morete kampirati. Časi plimovanja za kampe uporabljajo tabelo plimovanja Brisbane Bar, park pa to navaja zaradi preboja."
+          ],
+          "tips": [
+            "Opozorilo velja do 10. decembra 2027",
+            "Ocean Beach ni zaprt",
+            "Brez kampiranja severno od preloma"
+          ]
+        },
+        {
+          "heading": "Kdaj rezervirati",
+          "body": [
+            "Rezervirajte čim prej, saj Queensland sprejema rezervacije do 12 mesecev vnaprej in za priljubljene kampe priporoča vsaj šest tednov. Prijava je po 14.00, odjaviti pa se morate do 11.00. Termini šolskih počitnic in podaljšanih vikendov so prvi zasedeni, naš <a data-guide=\"national-park-campsites-sell-out-summer-australia\">vodnik po kampih v narodnih parkih, ki so poleti razprodani</a> pa obravnava okna za rezervacije po zveznih državah.",
+            "Za več vožnje po plaži: na Moreton Island potrebujete trajekt za vozila, na Teewah Beach pa trajekt ali dolgo vožnjo po plaži, kot opisujeta naš <a data-guide=\"moreton-island-north-stradbroke-island-camping\">vodnik po Moretonu in Stradbroku</a> in vodnik po Cooloola. Bribie je od Brisbana najlažji, saj vas most pripelje do plaže."
+          ],
+          "tips": [
+            "Rezervirajte do 12 mesecev vnaprej",
+            "Odjava do 11.00",
+            "Trajekt ni potreben"
+          ]
+        },
+        {
+          "heading": "Načrtujte izlet na Bribie v AussieCamps",
+          "body": [
+            "Območja za kampiranje na Bribie so v AussieCamps zapisana kot kraji s pristojbinami, pogoji in opozorili, ki jih objavlja parkovna agencija. Območje, ki ga rezervirate, shranite v izlet skupaj z ustavitvijo za gorivo in naslednjim kampom ter si oglejte razdaljo vožnje med njimi.",
+            "Dovoljenja za kampiranje in vozilo se rezervirajo pri parkih <a data-guide=\"camping-rules-queensland\">Queenslanda</a>, zato jih uredite tam. AussieCamps deluje na iPhonu in ga lahko brezplačno prenesete, z nakupi v aplikaciji."
+          ],
+          "tips": [
+            "Shranite kampe v izlet",
+            "Dovoljenja rezervirajte pri parkih Queenslanda",
+            "Samo za iPhone"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Ali lahko kampirate na Bribie Island brez 4WD?",
+          "Da, vendar ne v narodnem parku. Bongaree Caravan Park, ki ga upravlja Moreton Bay Regional Council na strani Pumicestone Passage, ima mesta z elektriko. Vsako območje za kampiranje v Bribie Island Recreation Area zahteva 4WD z visokim podvozjem ali čoln, vozila 2WD pa ne morejo dobiti dovoljenja za dostop z vozilom."
+        ],
+        [
+          "Koliko stane kampiranje na Bribie Island?",
+          "Dovoljenje za kampiranje stane 7,75 AUD na osebo ali 31,00 AUD na družino na noč, poleg tega pa dovoljenje za dostop z vozilom za Bribie Island 59,30 AUD za en teden ali manj. Par, ki kampira tri noči na Ocean Beach, plača 46,50 + 59,30 = 105,80 AUD, po tarifah parkov Queenslanda, preverjenih 22. decembra 2026."
+        ],
+        [
+          "Ali lahko na kampiranje na Bribie Island vzamem psa?",
+          "Ne. Domače živali niso dovoljene v narodnem parku ali rekreacijskem območju, tudi na plaži in v vozilih, za kršitve pa so predvidene kazni. Tudi Bongaree Caravan Park ne dovoljuje ljubljenčkov, razen registriranih psov vodnikov, psov za gluhe in psov pomočnikov."
+        ],
+        [
+          "Ali je na Bribie Island mogoče brezplačno kampirati?",
+          "Ne. Kampiranje je dovoljeno samo na določenih mestih, ne pa na plaži, dostopnih poteh, sprednjih sipinah ali severnem rtu. Naš vodnik po brezplačnem kampiranju v bližini Brisbana obravnava, kam iti za cenejše noči."
+        ],
+        [
+          "Ali lahko na Bribie Island zakurim taborni ogenj?",
+          "Samo v ognjiščih na območjih za kampiranje. Ogenj na plaži ni dovoljen, ogenj, psi in kampiranje pa so prepovedani na severnem delu, ki ga je odrezal preboj iz leta 2022. Bongaree Caravan Park ne dovoljuje odprtega ognja ali generatorjev."
+        ],
+        [
+          "Ali obstaja zemljevid kampov na Bribie Island?",
+          "Da, stran Queensland parks za Bribie Island ima razdelek z zemljevidi in viri za rekreacijsko območje. Mesta na Ocean Beach so oštevilčena od 2 do 64 vzdolž dostopov na plažo od A do V, stranišča, prhe in odlagališče odpadne vode pa so na območju za kampiranje, do katerega pridete po poti P."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Queensland Parks and Forests: nacionalni park in rekreacijsko območje Bribie Island"
+        },
+        {
+          "label": "Queensland Parks and Forests: kampiranje na Bribie Island"
+        },
+        {
+          "label": "Queensland Parks and Forests: območje za kampiranje Ocean Beach"
+        },
+        {
+          "label": "Queensland Parks and Forests: območje za kampiranje Poverty Creek"
+        },
+        {
+          "label": "Queensland Parks and Forests: območje za kampiranje Gallagher Point"
+        },
+        {
+          "label": "Queensland Parks and Forests: varen obisk Bribie Island"
+        },
+        {
+          "label": "Queensland Parks and Forests: vožnja po Ocean Beach"
+        },
+        {
+          "label": "Queensland Parks and Forests: dovoljenja za dostop z vozilom"
+        },
+        {
+          "label": "Queensland Parks and Forests: rezervacije in pristojbine za kampiranje"
+        },
+        {
+          "label": "Moreton Bay Regional Council: Bongaree Caravan Park"
+        }
+      ]
     }
   },
   "resultCta": {

@@ -611,7 +611,9 @@
     "best-apps-tasmania-road-trip": "Saaren öihin <a>AussieCamps-sovellus</a> näyttää Tasmanian leirintäalueet ja levähdysalueet maksuineen ja tiedotteineen ja säilyttää paikkojen tiedot puhelimessasi osuuksille, joilla ei ole kenttää.",
     "overland-three-capes-booked-out-alternatives": "Odottaessasi peruutusta <a>AussieCamps-sovellus</a> näyttää Tasmanian leirintäalueet ja levähdysalueet maksuineen ja varusteineen, joten varasuunnitelma on valmis tallennettavaksi.",
     "east-coast-vs-west-coast-australia-campervan": "Kumpaakin rannikkoa varten <a>AussieCamps-sovellus</a> tallentaa leirintäalueet ja levähdysalueet pysäkeiksi ja näyttää jokaisen osuuden pituuden, mikä auttaa, kun polttoaine- ja vesivälit ovat pitkiä.",
-    "cooloola-teewah-beach-camping": "Jotta varaat oikean vyöhykkeen ja pidät luvat ja ajon samassa paikassa, <a>AussieCamps-sovellus</a> näyttää jokaisen Teewah Beachin vyöhykkeen maksut, ehdot ja varoitukset ja tallentaa leirisi matkaan jokaisen osuuden pituuden kanssa."
+    "cooloola-teewah-beach-camping": "Jotta varaat oikean vyöhykkeen ja pidät luvat ja ajon samassa paikassa, <a>AussieCamps-sovellus</a> näyttää jokaisen Teewah Beachin vyöhykkeen maksut, ehdot ja varoitukset ja tallentaa leirisi matkaan jokaisen osuuden pituuden kanssa.",
+    "camping-in-yamba": "Jos haluat vertailla Yuraygirin leirintäalueita ja Yamban lomapuistoja rinnakkain, tallenna ne matkaan <a>AussieCamps-sovelluksessa</a> ja katso ajomatka jokaisen välillä.",
+    "bribie-island-camping": "Jos haluat yhdistää Ocean Beachin tai Bongaree-leirin polttoaineasemaasi ja seuraavaan leiriisi, tallenna ne matkalle <a>AussieCamps-sovelluksessa</a> ja katso niiden välinen ajomatka."
   },
   "pitchUi": {
     "eyebrow": "AussieCamps iPhonelle",
@@ -62954,6 +62956,540 @@
         }
       ],
       "priceTable": null
+    },
+    "camping-in-yamba": {
+      "title": "Leirintä Yambassa 2027: Angourie, Iluka ja Yuraygir",
+      "description": "Leirintä Yambassa maksaa kahdelta alkaen 24 AUD yöltä Yuraygir National Parkissa (lisäksi 8 AUD puistomaksu) tai alkaen 49 AUD lomapuistossa. Ilmaisleirintää ei ole.",
+      "region": "New South Wales",
+      "imageAlt": "Kaksi surffaajaa kantamassa lautoja hiekalla Angourie Pointilla, aallot murtuvat kallioihin ja rannan takana on pensaikkoa",
+      "intro": "Majoitu Yambassa lomapuistossa, jos haluat kävellä rannalle, ja varaa rantapaikka Lake Arraganilta tai Red Cliffiltä Yuraygir National Parkissa, jos haluat pensaikkoa ja aaltoja, sillä Yambassa tai sen ympäristössä ei voi leiriytyä ilmaiseksi. Kahdelta yö maksaa kansallispuiston leirintäalueilla alkaen 24 AUD sekä lisäksi 8 AUD ajoneuvolta päivässä puistoon pääsystä, ja lomapuistoissa alkaen 49 AUD matalan sesongin aikaan. Yamba on kalastus- ja surffauskaupunki Clarence Riverin suulla, noin 280 km ja 3,5 tunnin ajomatkan päässä Brisbanesta. Koirat ovat sallittuja vain lomapuistoissa.",
+      "sections": [
+        {
+          "heading": "Minne leiriytyä Yambassa ja sen ympäristössä",
+          "body": [
+            "Valitse kaupungin lomapuisto helppouden vuoksi, kansallispuisto rannan takia ja Iluka, jos haluat rauhallisen jokikylän. Yambassa itsessään on lähinnä lomapuistoja, joten vaihtoehtoina ovat lyhyt ajomatka etelään Yuraygir National Parkiin tai Clarence Riverin yli Ilukaan ja Bundjalung National Parkiin pohjoiseen.",
+            "Kansallispuistojen leirintäalueet varataan verkossa NSW National Parksin kautta, ja jokaisesta peritään leirintämaksun lisäksi 8 AUD ajoneuvolta päivässä puistoon pääsystä. Kahden yön oleskelussa yhdellä autolla se lisää 16 AUD. Taulukon hinnat ovat edullisimmat kahdelle aikuiselle tavallisena viikonloppuna joulukuussa 2026 ilmoitettuina, ja lomapuistot maksavat enemmän ruuhkaviikkoina."
+          ],
+          "tips": [
+            "Kaupunki: Calypso tai Blue Dolphin",
+            "Ranta ja pensaikko: Lake Arragan, Red Cliff",
+            "Rauhallinen jokikylä: Iluka"
+          ],
+          "table": {
+            "caption": "Alkaen-hinnat kahdelle aikuiselle yöltä kunkin puiston oman varaussivun mukaan helmikuun ja toukokuun 2027 päivämäärille. Kansallispuistojen leirintäalueilla lisäksi 8 AUD ajoneuvolta päivässä puistoon pääsystä ja 2,5 %:n varausmaksu.",
+            "head": [
+              "Leirintäalue",
+              "Paikkoja",
+              "Alkaen, kaksi henkilöä",
+              "Valitse, jos haluat"
+            ],
+            "rows": [
+              [
+                "Calypso Yamba Holiday Park",
+                "Sähköpaikkoja ja paikkoja ilman sähköä",
+                "49 AUD ilman sähköä, 59 AUD sähköpaikka",
+                "Kävelymatka kaupunkiin ja rannalle"
+              ],
+              [
+                "NRMA Blue Dolphin, Yamba Road",
+                "Sähköpaikkoja, paikkoja ilman sähköä, omalla kylpyhuoneella varustettuja",
+                "59 AUD ilman sähköä, 81 AUD sähköpaikka",
+                "Lomakeskusmainen puisto"
+              ],
+              [
+                "BIG4 Saltwater, Palmers Island",
+                "Sähköpaikkoja ja paikkoja ilman sähköä",
+                "57 AUD ilman sähköä, 75 AUD sähköpaikka",
+                "Koirat tervetulleita ympäri vuoden"
+              ],
+              [
+                "Fishing Haven, Palmers Island",
+                "Sähköpaikkoja ja paikkoja ilman sähköä",
+                "49 AUD ilman sähköä, 59 AUD sähköpaikka",
+                "Jokikalastus"
+              ],
+              [
+                "Lake Arragan ja Red Cliff",
+                "89",
+                "24 AUD",
+                "Rantaleirintä ilman nelivetoa"
+              ],
+              [
+                "Illaroo",
+                "70",
+                "24 AUD",
+                "Rauhallisempi ranta Woolin lähellä"
+              ],
+              [
+                "Sandon River",
+                "29",
+                "24 AUD",
+                "Kalastus ja melonta"
+              ],
+              [
+                "Station Creek",
+                "29",
+                "24 AUD",
+                "Uimista purossa, vain nelivetoautoille"
+              ],
+              [
+                "Pebbly Beach",
+                "73",
+                "24 AUD",
+                "Syrjäinen ranta, nelivetoauto laskuvedellä"
+              ],
+              [
+                "Boorkoom",
+                "11",
+                "24 AUD",
+                "Jyrkänteen reuna ja valaiden katselu"
+              ],
+              [
+                "Shelley Head (kävellen)",
+                "10",
+                "Vain 6 AUD varausmaksu",
+                "Yö syrjäisessä teltassa"
+              ],
+              [
+                "Iluka Riverside Holiday Park",
+                "Asuntovaunupuiston paikat",
+                "Puiston varaussivulla",
+                "Kalastus laiturilta"
+              ],
+              [
+                "Woody Head, Bundjalung",
+                "91",
+                "34 AUD",
+                "Lapsiperheet, suihkut ja kioski"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Yamban ja Palmers Islandin lomapuistot",
+          "body": [
+            "Calypso Yamba Holiday Park Harbour Streetillä on kaupungin paras tukikohta, jos sinulla ei ole autoa, ja NRMA Blue Dolphin Yamba Roadilla on lomakeskusmainen valinta. Calypsossa on sähköpaikkoja ja paikkoja ilman sähköä, mökkejä, uima-allas, leirikeittiö, grillejä ja pyykinpesu, ja rannoille, majakalle ja kauppoihin pääsee kävellen. Paikoille saapuminen on klo 11 ja lähtö klo 10, eikä <a data-guide=\"campfires-camping-australia\">nuotioita</a> saa sytyttää. Blue Dolphinissa on joinakin viikonloppuina vähintään 3 yön vähimmäisvaraus.",
+            "BIG4 Saltwater ja Fishing Haven sijaitsevat molemmat Palmers Islandilla, noin 10 km ja 15 minuutin ajomatkan päässä Yambasta, ja ne sopivat niille, jotka haluavat jokikalastusta ja rauhaa rannan sijaan. Fishing Havenin huippusesongin hinnat ovat 82 AUD ilman sähköä ja 108 AUD sähköpaikalta, ja siellä peritään lisäksi 30 AUD lemmikin siivousmaksu oleskelua kohden. Calypso perii koko maksun 60 päivää etukäteen ruuhka-aikoina, joten varaa kesäksi ajoissa."
+          ],
+          "tips": [
+            "Calypso, jos haluat kävellä kaupunkiin",
+            "Palmers Island kalastukseen",
+            "Koirat vain tietyillä paikoilla"
+          ]
+        },
+        {
+          "heading": "Angourie ja Lake Arragan",
+          "body": [
+            "Angourie on surffauspaikka, ei leirintäalue, ja helpoin kansallispuiston leirintäalue on Lake Arragan ja Red Cliff, kaksi nurmikenttäistä leirintäaluetta vierekkäin Yuraygirin pohjoisrannikolla. Yhdessä niissä on 89 paikkaa alkaen 24 AUD yöltä kahdelle, kaikki lyhyen kävelymatkan päässä rannasta, ja alueilla on vessat, <a data-guide=\"camping-water-planning\">juomavesi</a>, grillit ja piknikpöydät. Lake Arragan on pieni rannikon laguuni, jota reunustavat paperipuut ja joka sopii melontaan, uimiseen ja lintujen katseluun. Sen eteläpuolella Red Cliffiltä avautuvat leveät rannikkomaisemat.",
+            "Yambasta pääset ajamalla Macleaniin (19 km, noin 25 minuuttia) ja jatkamalla Brooms Head Roadia Gulmaradin kautta. 19 km:n jälkeen käänny vasemmalle kohti Lake Arragania, Red Cliffiä ja Grey Cliffiä. Molempien leirintäalueiden jyrkänteet ovat epävakaita, joten puiston mukaan kalliolla ei saa istua tai seistä eikä reunan lähelle saa mennä, ja lapsia pitää valvoa. Angourie Surfing Reserve on 6 km:n (noin 7 minuutin) päässä Yambasta, jos haluat vain päiväksi rannalle, ja 10 km:n rannikkopolku yhdistää sen Lake Arraganiin."
+          ],
+          "tips": [
+            "89 nurmikenttäpaikkaa",
+            "Macleanin kautta, ei Yambasta",
+            "Pysy poissa jyrkänteiden reunoilta"
+          ]
+        },
+        {
+          "heading": "Muu Yuraygir",
+          "body": [
+            "Yuraygirilla on NSW:n pisin rakentamaton rannikkojakso, ja sen eteläiset leirintäalueet sopivat niille, jotka haluavat pois kaupungista. Matkapuhelinverkon kuuluvuus on rajallinen. Illaroon ja Pebbly Beachin rannoilla ei ole valvontaa, ja niillä on vaarallisia virtauksia ja äkillisiä syvänteitä. Puisto mainitsee Minnie Waterin lähimmäksi valvotuksi rannaksi Illaroon osalta ja Red Rock Southin lähimmäksi Pebbly Beachin osalta, ja kunnan mukaan vapaaehtoiset hengenpelastajat valvovat Minnie Wateria ja Yamban Main Beachia viikonloppuisin ja yleisinä vapaapäivinä syyskuusta huhtikuuhun sekä uimavalvojat koulujen loma-aikoina.",
+            "Illaroossa on 70 paikkaa ja juomavesi. Sandon Riverillä on 29 paikkaa joen ja meren välissä sekä veneluiska, mutta sorapäällysteinen tie voi olla joillekin asuntovaunuille sopimaton. Station Creekillä on 29 paikkaa suistossa ja se on suosittu lapsiperheiden keskuudessa, mutta siellä on sateen mukana vaihtuvia vesiylityksiä ja tarvitaan maavaraltaan korkea nelivetoauto. Pebbly Beachilla on 73 paikkaa, sama nelivetovaatimus ja pääsy vain laskuvedellä. Boorkoomissa on 11 jyrkänteen reunan paikkaa pienille asuntovaunuille ja telttaperäkärryille. Ne sopivat yhden tai kahden yön pysähdykseen matkalla rannikkoa alas, kuten oppaassamme <a data-guide=\"free-camping-mid-north-coast-nsw\">ilmaisleirintä Mid North Coastilla</a>."
+          ],
+          "tips": [
+            "Illaroo on helppo valinta",
+            "Station Creek ja Pebbly vaativat nelivedon",
+            "Uiminen valvotuilla rannoilla"
+          ]
+        },
+        {
+          "heading": "Iluka ja Woody Head",
+          "body": [
+            "Iluka on rauhallinen vaihtoehto Clarence Riverin toisella puolella Yambasta, noin 41 km:n (noin 45 minuutin) ajomatkan päässä Macleanin kautta. Clarence River Ferries liikennöi myös päivittäistä matkustajalauttaa Yamban ja Ilukan välillä, 11,90 AUD aikuiselta suuntaansa, ja mukaan sallitaan hihnassa pidettävät koirat ja pyörät, mutta auto kulkee yhä pitkän kierroksen. Iluka Riverside Holiday Park osoitteessa 4 Charles Street sijaitsee joen rannalla, ja siellä on leirikeittiö, ponttonilaituri, veneluiska ja rantagrillit, ja tulisijat sallitaan rajatuilla alueilla ja kausina. Hinnat näkyvät puiston varaussivulla, kun valitset päivämäärät.",
+            "Jos haluat rannalle, Bundjalung National Parkin Woody Headin leirintäalueella on 91 paikkaa alkaen 34 AUD yöltä kahdelle, ja siellä on suihkut, <a data-guide=\"camping-water-planning\">juomavesi</a>, kioski, veneluiska ja suojaisa ranta, ja puiston mukaan varaa hyvissä ajoin. Saapuminen on klo 14 jälkeen ja lähtö klo 10 mennessä, ja hiljaiset tunnit ovat klo 22-7. Lemmikit eivät ole sallittuja. Yksikään yllä mainituista Yuraygirin leirintäalueista ei ilmoita suihkuja, joten Woody Head on helpompi valinta pienten lasten kanssa."
+          ],
+          "tips": [
+            "Iluka jokimaisemaan",
+            "Woody Headilla on suihkut",
+            "Ei lemmikkejä puistossa"
+          ]
+        },
+        {
+          "heading": "Onko Yamban lähellä ilmaisleirintää?",
+          "body": [
+            "Ei, joten varaudu maksamaan joka yö. Clarence Valleyn matkailusivuston mukaan <a data-guide=\"is-free-camping-legal-australia\">ilmaisleirintä</a> nimettyjen alueiden ulkopuolella on kielletty, ja kunnan pysäköintisivun mukaan yöpyminen ajoneuvossa ei ole sallittua paikoissa, joissa on pysäköintikieltomerkit, ja puistonvartijat antavat sakkoja. Sivu ei mainitse yhtään katua tai rantaa, joten pidä jokaista parkkipaikkaa ja katua kiellettynä, ellei kyltti toisin sano.",
+            "Edullisin laillinen yö on Shelley Head Yuraygirissa, kävellen saavutettava leirintäalue 6-7 km:n päässä Angouriesta tai Lake Arraganilta, jossa on 10 merkitsemätöntä telttapaikkaa, ei leirintämaksua vaan 6 AUD varausmaksu sekä puistomaksu. Ota oma vesi mukaan. Jos haluat tietää, missä osavaltiossa on ilmaisia öitä, lue ilmaisleirintää New South Walesissa käsittelevä oppaamme, ja <a data-guide=\"can-i-camp-on-the-beach-in-australia\">rantaleirinnän sääntöjä käsittelevä opas</a> kertoo, miksi rannat ovat kiellettyjä."
+          ],
+          "tips": [
+            "Ei ilmaisleirintää kaupungissa",
+            "Shelley Head maksaa 6 AUD plus puistomaksu",
+            "Sakkoja ajoneuvossa nukkumisesta"
+          ]
+        },
+        {
+          "heading": "Koirat, tulenteko ja säännöt, jotka yllättävät",
+          "body": [
+            "Koirat eivät ole sallittuja Yuraygirin eivätkä Bundjalungin kansallispuistoissa, eivät edes leirintäalueella tai rannalla, lukuun ottamatta sertifioituja avustajaeläimiä. <a data-guide=\"camping-with-dogs-australia\">Koiraystävällisiä</a> rantoja lomapuistojen lähellä ovat Pippi Beach Yambassa Dolphin Parkin eteläpuolella, Whiting Beach ja Wattle Park Yambassa sekä Iluka Beach parkkipaikan pohjoispuolella.",
+            "Tarkista lomapuistoissa tulenteko- ja koirasäännöt ennen maksamista: BIG4 Saltwater ottaa koirat vastaan ympäri vuoden koiraystävällisillä paikoilla hihnassa, kun taas Calypso Yamba ja Iluka Riverside ottavat ne vastaan vain määrättyinä hiljaisen sesongin aikoina. Tarkista puiston ilmoitukset ennen ajoa, sillä leirintäalueita suljetaan huonon sään tai paloriskin takia."
+          ],
+          "tips": [
+            "Koirat: vain lomapuistoissa",
+            "Tupakointi kielletty puistoissa",
+            "Tarkista ilmoitukset ennen ajoa"
+          ]
+        },
+        {
+          "heading": "Milloin lähteä ja miten varata",
+          "body": [
+            "Lähde syksyllä tai keväällä, jos haluat rauhallisempia leirintäalueita, ja kesällä, jos haluat uida, mutta varaa joka tapauksessa. NSW National Parksin mukaan kesä sopii rannoille ja vesistöihin, ja talvella toukokuusta syyskuuhun valaita voi katsella Red Cliffsin näköalapaikalta ja Brooms Headilta. Maaliskuu on sateisin kuukausi ja syyskuu kuivin, joten tarkista tieolosuhteet Station Creekin ja Pebbly Beachin vesiylityksille sateen jälkeen.",
+            "Koulujen lomaviikot täyttävät lomapuistot ja suositut kansallispuiston leirintäalueet, kuten oppaassamme kansallispuistojen leirintäalueista, jotka varataan täyteen kesällä. Sydneystä Yambaan on noin 658 km ja 8 tuntia, joten matkailuautolla kannattaa varata enemmän aikaa, ja oppaassamme <a data-guide=\"brisbane-to-coffs-harbour-drive\">ajomatka Brisbanesta Coffs Harbouriin</a> on pysähdyspaikat matkalla pohjoiseen."
+          ],
+          "tips": [
+            "Varaa kesä ajoissa",
+            "Valaita toukokuusta syyskuuhun",
+            "Tarkista vesiylitykset sateen jälkeen"
+          ]
+        },
+        {
+          "heading": "Suunnittele Yamban matkasi AussieCampsissa",
+          "body": [
+            "Yamba, Iluka ja Yuraygirin leirintäalueet ovat paikkoja AussieCampsissa, ja mukana ovat maksut, olosuhteet ja ilmoitukset, jotka puistoviranomaiset julkaisevat. Tallenna haluamasi leirintäalueet matkaan, järjestä ne ja katso etäisyys jokaisen pysäkin välillä.",
+            "Kansallispuistojen leirintäalueiden paikat varataan NSW National Parksin kautta, ja lomapuistojen yöt varataan suoraan puistolta. AussieCamps toimii iPhonella ja sen lataus on ilmainen, sovelluksen sisäisillä ostoksilla."
+          ],
+          "tips": [
+            "Tallenna leirintäalueet matkaan",
+            "Varaa NSW National Parksin kautta",
+            "Vain iPhonelle"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Onko Yambassa ilmaisleirintää?",
+          "Ei. Clarence Valley Councilin matkailusivuston mukaan ilmaisleirintä nimettyjen alueiden ulkopuolella on kielletty, ja kunnan pysäköintisivun mukaan yöpyminen ajoneuvossa ei ole sallittua paikoissa, joissa on pysäköintikieltomerkit. Edullisin yö on kävellen saavutettava paikka Shelley Headilla Yuraygir National Parkissa, jossa ei ole leirintämaksua mutta 6 AUD varausmaksu sekä 8 AUD:n päivittäinen puistomaksu."
+        ],
+        [
+          "Paljonko leirintä Yambassa maksaa?",
+          "Kahdelta alkaen 24 AUD yöltä Yuraygirin kansallispuiston leirintäalueilla, lisäksi 8 AUD ajoneuvolta päivässä puistoon pääsystä. Lomapuistoissa hinnat alkavat 49 AUD yöltä paikasta ilman sähköä Calypso Yambassa tai Fishing Havenissa matalan sesongin aikaan, ja sähköpaikka maksaa 59 AUD yöltä. Ruuhkaviikot maksavat enemmän, esimerkiksi 82 AUD ilman sähköä Fishing Havenissa."
+        ],
+        [
+          "Voiko Angouriessa leiriytyä?",
+          "Ei kylässä. Angourie Surfing Reserve ja Angourie Bayn piknikalue ovat päiväkäyttöpaikkoja noin 6 km:n päässä Yambasta. Lähimmät leirintäalueet ovat Lake Arragan ja Red Cliff, jotka yhdistyvät Angourieen 10 km:n rannikkopolulla, sekä kävellen saavutettava Shelley Headin leirintäalue."
+        ],
+        [
+          "Voinko ottaa koiran mukaan leirille Yambassa?",
+          "Vain lomapuistoon. Koirat eivät ole sallittuja Yuraygirin eivätkä Bundjalungin kansallispuistoissa, myöskään niiden leirintäalueilla. BIG4 Saltwater, NRMA Blue Dolphin ja Fishing Haven ottavat koirat vastaan tietyillä paikoilla, Calypso Yamba ja Iluka Riverside vain määrättyinä hiljaisen sesongin aikoina, joten tarkista paikan tyyppi varatessasi."
+        ],
+        [
+          "Tarvitsenko nelivetoauton leiriytyäkseni Yuraygirissa?",
+          "Et Lake Arraganille, Red Cliffille, Illaroolle tai Sandon Riverille, joita ei ole merkitty vain nelivetoautoille, vaikka Sandon Road onkin sorapäällysteinen ja voi olla joillekin asuntovaunuille hankala. Station Creek ja Pebbly Beach vaativat maavaraltaan korkean nelivetoauton, ja Pebbly Beachille pääsee vain laskuvedellä."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "NSW National Parks: Yuraygir National Park"
+        },
+        {
+          "label": "NSW National Parks: Yuraygir National Parkin vierailijatiedot"
+        },
+        {
+          "label": "NSW National Parks: Lake Arraganin ja Red Cliffin leirintäalueet"
+        },
+        {
+          "label": "NSW National Parks: Illaroon leirintäalue"
+        },
+        {
+          "label": "NSW National Parks: Station Creekin leirintäalue"
+        },
+        {
+          "label": "NSW National Parks: Shelley Headin leirintäalue"
+        },
+        {
+          "label": "NSW National Parks: Woody Headin leirintäalue"
+        },
+        {
+          "label": "Clarence Coast Holiday Parks: Calypso Yamba Holiday Park"
+        },
+        {
+          "label": "Clarence Coast Holiday Parks: koiraystävälliset puistot ja rannat"
+        },
+        {
+          "label": "My Clarence Valley: Clarence Valleyn opas onnelliseen leirintään"
+        },
+        {
+          "label": "Clarence Valley Council: pysäköinti"
+        },
+        {
+          "label": "Clarence Valley Council: Clarence Valleyn rannat"
+        },
+        {
+          "label": "NRMA Parks and Resorts: Blue Dolphin Yamba"
+        },
+        {
+          "label": "BIG4 Saltwater Yamba Holiday Park"
+        },
+        {
+          "label": "Fishing Haven Holiday Park: hinnat"
+        },
+        {
+          "label": "Clarence River Ferries: aikataulu"
+        }
+      ]
+    },
+    "bribie-island-camping": {
+      "title": "Leirintä Bribie Islandilla 2027: alueet, luvat ja pääsy nelivedolla",
+      "description": "Bribie Islandin puistossa leiriytyminen onnistuu vain nelivetoautolla tai veneellä: Ocean Beachilla on 62 paikkaa (7,75 AUD henkilöltä yöltä sekä viikon ajoneuvolupa 59,30 AUD). Ei nelivetoa? Kokeile Bongareeta.",
+      "region": "Queensland",
+      "imageAlt": "Leveä, autio ranta Woorimissa Bribie Islandilla, hiekassa renkaanjälkiä kasuariinapuiden rivin vieressä ja pieniä aaltoja vyöryy rantaan",
+      "intro": "Varaa Ocean Beach, jos sinulla on maavaraltaan korkea nelivetoauto ja haluat leiriytyä rannalla, ja Bongaree Caravan Park, jos sinulla ei ole, sillä jokaiselle Bribie Island Recreation Arean (virkistysalueen) leirintäalueelle pääsee vain nelivetoautolla tai veneellä, eikä puisto myönnä ajoneuvolupia kaksivetoautoille. Ocean Beachilla on 62 paikkaa, ja se maksaa 7,75 AUD henkilöltä yöltä sekä enintään viikon ajoneuvon pääsyluvan 59,30 AUD. Matkaa Brisbanesta on noin 75 km ja ajoaikaa noin 75 minuuttia. Koirat eivät ole sallittuja missään saaren puistomaalla. Maksut ja säännöt luimme 22. joulukuuta 2026.",
+      "sections": [
+        {
+          "heading": "Missä voi leiriytyä",
+          "body": [
+            "Bribiellä on viisi puiston leirintäaluetta, ja kolmelle niistä pääsee nelivetoautolla: Ocean Beach, Poverty Creek ja Gallagher Point. Mission Pointiin ja Lime Pocketiin pääsee vain veneellä. Missään ei ole <a data-guide=\"camping-water-planning\">juomavettä</a>, eikä puisto salli koiria yhdelläkään alueella.",
+            "Useimmat haluavat Ocean Beachille valtameren puolelle. Se on kunnollinen rantaleiri, jossa on vessarakennus ja suihkut. Poverty Creek on suojaisa vaihtoehto Pumicestone Passagen puolella."
+          ],
+          "tips": [
+            "Ocean Beach useimmille",
+            "Poverty Creek suojaan",
+            "Mission Point ja Lime Pocket veneellä"
+          ],
+          "table": {
+            "caption": "Bribie Islandin leirintäalueet Queensland Parks and Forestsin sivujen mukaan, luettu 22. joulukuuta 2026. Jokaiselle leirille tarvitaan varattu leirintälupa.",
+            "head": [
+              "Alue",
+              "Paikkoja",
+              "Pääsy",
+              "Palvelut"
+            ],
+            "rows": [
+              [
+                "Ocean Beach",
+                "62",
+                "Maavaraltaan korkea nelivetoauto",
+                "Vähävetiset vessat, kylmät suihkut, jätevesipiste, vesihanat (ei juomavettä), nuotiorenkaat"
+              ],
+              [
+                "Poverty Creek",
+                "14 sekä ryhmä- ja perävaunualue",
+                "Nelivetoauto tai vene",
+                "Vähävetiset vessat, kylmät suihkut, jätevesipiste, piknikpöydät, nuotiorenkaat"
+              ],
+              [
+                "Gallagher Point",
+                "6",
+                "Maavaraltaan korkea nelivetoauto, vene, kanootti tai kajakki",
+                "Ei mitään, vain nuotiorenkaat"
+              ],
+              [
+                "Mission Point",
+                "12",
+                "Vain veneellä",
+                "Vähävetiset vessat, kylmät suihkut, piknikpöydät"
+              ],
+              [
+                "Lime Pocket",
+                "6",
+                "Vain veneellä",
+                "Ei mitään"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Luvat ja niiden hinnat",
+          "body": [
+            "Tarvitset leirintäluvan jokaiselle yölle ja ajoneuvon pääsyluvan nelivetoautolle, ja molemmat varataan verkosta ennen matkaa. Leirintämaksu on 7,75 AUD henkilöltä tai 31,00 AUD perheeltä yöltä. Perhe tarkoittaa yhtä tai kahta aikuista ja alle 18-vuotiaita lapsia, enintään kahdeksaa henkilöä. Pariskunta maksaa henkilöä kohden eli 15,50 AUD yöltä, ja vähintään kolmen hengen perhe maksaa perhehinnan 31,00 AUD, kun se on edullisempi. Bribie Islandin ajoneuvolupa maksaa 59,30 AUD enintään viikoksi ja 185,20 AUD yli viikoksi enintään vuodeksi, eikä päivälupaa ole.",
+            "Kuljettajalle, jolla ei ole lupaa, voi tulla 518 AUD:n sakko. Leireillä ei voi rekisteröityä paikan päällä, joten varaa ennen kotoa lähtöä. Hinta 59,30 AUD on sama yhdeltä yöltä tai seitsemältä, joten mitä pidempään viivyt, sitä edullisempi se on."
+          ],
+          "tips": [
+            "Leirintälupa joka yölle",
+            "Viikon ajoneuvolupa 59,30 AUD",
+            "Ei rekisteröitymistä paikan päällä"
+          ],
+          "table": {
+            "caption": "Queenslandin puistomaksut luettu 22. joulukuuta 2026, GST mukaan lukien. Esimerkkimatkoissa oletetaan nelivetoauto ja viikon ajoneuvolupa.",
+            "head": [
+              "Mikä",
+              "Hinta",
+              "Huomioita"
+            ],
+            "rows": [
+              [
+                "Leirintälupa",
+                "7,75 AUD henkilöltä tai 31,00 AUD perheeltä yöltä",
+                "Perhe on enintään 8 henkilöä"
+              ],
+              [
+                "Bribien ajoneuvolupa, enintään 1 viikko",
+                "59,30 AUD",
+                "Ei päivälupaa"
+              ],
+              [
+                "Bribien ajoneuvolupa, enintään 1 vuosi",
+                "185,20 AUD",
+                "Yli viikko"
+              ],
+              [
+                "Pariskunta, 1 yö, Ocean Beach",
+                "74,80 AUD",
+                "15,50 AUD leirintä + 59,30 AUD lupa"
+              ],
+              [
+                "Pariskunta, 3 yötä, Ocean Beach",
+                "105,80 AUD",
+                "46,50 AUD leirintä + 59,30 AUD lupa"
+              ],
+              [
+                "4 hengen perhe, 3 yötä",
+                "152,30 AUD",
+                "93,00 AUD leirintä + 59,30 AUD lupa"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Rannalle pääsy",
+          "body": [
+            "Bribie on yhdistetty mantereeseen siltatiellä, joten lauttaa ei tarvitse varata, ja Brisbanesta Woorimiin ajaa noin 75 km noin 75 minuutissa. Virkistysalueelle ajetaan White Patch Esplanaden pohjoispäästä tai Eighth Avenuen parkkipaikalta North Streetin varrelta Woorimissa. Ocean Beach Drive alkaa North Streetin päästä ja jatkuu 23 km pohjoiseen Fort Bribielle.",
+            "Nopeusrajoitus on rannalla 50 km/h, Ocean Beachin leirintäalueen lähellä ja sisämaan urilla 30 km/h ja Poverty Creekissä 10 km/h. <a data-guide=\"can-i-drive-on-the-beach-in-australia\">Rannalla ajamisen sääntöjen opas</a> kertoo säännöt osavaltioittain. Osta polttoaine, ruoka ja vesi Woorimista tai Bongareesta ennen kuin ajat rannalle."
+          ],
+          "tips": [
+            "Siltatie, ei lauttaa",
+            "Aloita North Streetiltä, Woorim",
+            "50 km/h rannalla"
+          ]
+        },
+        {
+          "heading": "Vuorovesi, kilpikonnat ja pehmeä hiekka",
+          "body": [
+            "Aja rannalla vuoroveden mukaan: puiston mukaan ajoa kannattaa välttää kolme tuntia ennen ja jälkeen korkeanveden, ja sen kilpikonnahälytys pyytää suunnittelemaan liikkumisen kaksi tuntia ennen laskuvettä ja sen jälkeen. Noudata tiukempaa näistä ja tarkista puiston linkittämät vuorovesiajat ennen jokaista ajoa. Vältä rannalla ajamista pimeällä.",
+            "Merikilpikonnien pesintähälytys on voimassa 1. marraskuuta 2026 - 31. toukokuuta 2027, joten jos sinun on ajettava pimeän jälkeen, sammuta tarpeettomat valot klo 19.30 jälkeen. Pehmeällä hiekalla laske rengaspaineita ja pidä mukana pumppu, lapio ja irrotuslevyt."
+          ],
+          "tips": [
+            "Vältä 3 tuntia korkeanveden molemmin puolin",
+            "Kilpikonnahälytys 31. toukokuuta 2027 asti",
+            "Valot pois klo 19.30 jälkeen"
+          ]
+        },
+        {
+          "heading": "Leirintä ilman nelivetoa Bongareessa",
+          "body": [
+            "Bongaree <a data-guide=\"caravan-park-vs-holiday-park\">Caravan Park</a> on tapa leiriytyä Bribiellä ilman nelivetoautoa. Se sijaitsee osoitteessa 25-47 Welsby Parade saaren länsipuolella Pumicestone Passagen rannalla, ja sitä pyörittää kunta. Tarjolla on sähköpaikkoja, vesinäköalalla olevia sähköpaikkoja, mökkejä ja huvilamökkejä. Kahdelle sähköpaikka maksaa 46,20 AUD yöltä sesongin ulkopuolella, 57,75 AUD välikaudella ja 64,10 AUD huippukaudella, ja vesinäköalalla oleva sähköpaikka maksaa 49,80 AUD, 61,45 AUD tai 68,80 AUD. Lisähenkilö maksaa 13,65 AUD yöltä, ja paikalla voi yöpyä enintään kuusi henkeä.",
+            "Huippukausi on 19. joulukuuta 2026 - 2. tammikuuta 2027, ja välikausi kattaa tammikuun koululomat 3.-26. tammikuuta 2027. Sisäänkirjautuminen on klo 13 ja uloskirjautuminen klo 10. Brisbanesta on noin 70 km ja rannan Woorimin päähän noin 6 km. Generaattorit ja avotulet eivät ole sallittuja, eikä lemmikkejä saa tuoda muita kuin rekisteröityjä avustajakoiria, joten paikka sopii kukkaroaan katsoville, jotka haluavat rannalle päiväksi mutta eivät tarvitse koiria tai <a data-guide=\"campfires-camping-australia\">nuotioita</a>."
+          ],
+          "tips": [
+            "Vain sähköpaikkoja",
+            "Ei lemmikkejä eikä tulta",
+            "Alkaen 46,20 AUD yöltä kahdelle"
+          ]
+        },
+        {
+          "heading": "Säännöt, jotka yllättävät",
+          "body": [
+            "Leiriytyminen on sallittu vain merkityillä paikoilla. Se ei ole sallittua rannalla, pääsyurilla, rantadyyneillä, pohjoisella hiekkaniemellä eikä merellisen puiston saarilla, ja leirin on oltava vähintään 5 m päässä kasvillisuudesta. Tulta saa pitää vain nuotiorenkaissa, ei koskaan rannalla, eikä generaattoreita saa käyttää yhdelläkään viidestä leirintäalueesta.",
+            "Koirat ovat kiellettyjä myös ajoneuvoissa, ja kiellon rikkomisesta seuraa sakko. Puiston mukaan <a data-guide=\"camping-water-planning\">juomavettä</a> ei ole saatavilla millään leirintä- tai päiväkäyttöalueella, eivätkä Ocean Beachin, Poverty Creekin ja Mission Pointin hanat sovellu juomavedeksi. Täytä omat astiasi ennen siltaa. Ocean Beachin paikkojen 54-64 lähellä ei ole vessaa, joten ota mukaan kannettava vessa, jos varaat ne."
+          ],
+          "tips": [
+            "Vain nuotiorenkaat",
+            "Ei generaattoreita",
+            "Ota kaikki juomavesi mukaan"
+          ]
+        },
+        {
+          "heading": "Sulkemiset ja meren puhkaisema aukko pohjoisessa",
+          "body": [
+            "Tarkista hälytykset ennen varaamista, sillä vuorovesi sulkee osan Bribien paikoista suuren osan vuodesta. Puiston hälytys, joka on voimassa 10. joulukuuta 2027 asti, sulkee paikkoja toistuvasti tulvimisen takia: koko Lime Pocketin ja Gallagher Pointin, Mission Pointin paikat 1-6 sekä Poverty Creekin paikat 4, 5 ja 7. Ocean Beach ei ole tässä luettelossa.",
+            "Alkuvuodesta 2022 uusi kanava puhkaisi saaren noin 2 km:n päässä sen pohjoispäästä ja jakoi virkistysalueen kahteen osaan. Koirat, tulenteko ja leiriytyminen ovat kiellettyjä pohjoisosassa, joten katkoksen toiselle puolelle ei voi leiriytyä. Leirien vuorovesiajat perustuvat Brisbane Barin vuorovesitaulukkoon, ja puisto mainitsee tämän aukon vuoksi."
+          ],
+          "tips": [
+            "Hälytys voimassa 10.12.2027 asti",
+            "Ocean Beach ei ole suljettu",
+            "Ei leiriytymistä katkoksen pohjoispuolella"
+          ]
+        },
+        {
+          "heading": "Milloin varata",
+          "body": [
+            "Varaa mahdollisimman ajoissa, sillä Queensland ottaa varauksia vastaan jopa 12 kuukautta etukäteen ja suosittelee suosituille leireille vähintään kuutta viikkoa. Sisäänkirjautuminen on klo 14 jälkeen, ja lähtö on tehtävä klo 11 mennessä. Koululomien ja pitkien viikonloppujen päivät menevät ensin, ja <a data-guide=\"national-park-campsites-sell-out-summer-australia\">oppaamme kansallispuistojen kesällä täyttyvistä leirintäpaikoista</a> käsittelee varausajat osavaltioittain.",
+            "Jos haluat ajaa muillakin rannoilla, Moreton Islandille tarvitaan ajoneuvolautta ja Teewah Beachille lautta tai pitkä rantaosuus, kuten <a data-guide=\"moreton-island-north-stradbroke-island-camping\">Moreton- ja Stradbroke-oppaamme</a> ja Cooloola-oppaamme kertovat. Bribie on niistä helpoin Brisbanesta, koska silta vie suoraan rannalle."
+          ],
+          "tips": [
+            "Varaa jopa 12 kuukautta etukäteen",
+            "Lähtö klo 11 mennessä",
+            "Lauttaa ei tarvita"
+          ]
+        },
+        {
+          "heading": "Suunnittele Bribie-matkasi AussieCampsissa",
+          "body": [
+            "Bribien leirintäalueet ovat AussieCampsissa paikkoja, joiden maksut, ehdot ja hälytykset tulevat puistoviranomaiselta. Tallenna varaamasi alue matkalle polttoaineasemasi ja seuraavan leirisi rinnalle ja katso niiden välinen ajomatka.",
+            "Leirintä- ja ajoneuvoluvat varataan <a data-guide=\"camping-rules-queensland\">Queenslandin</a> puistojen kautta, joten tee luvat siellä. AussieCamps toimii iPhonella ja on ladattavissa ilmaiseksi, ja sovelluksessa on sovelluksen sisäisiä ostoksia."
+          ],
+          "tips": [
+            "Tallenna leirit matkalle",
+            "Varaa luvat Queenslandin puistojen kautta",
+            "Vain iPhonelle"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Voiko Bribie Islandilla leiriytyä ilman nelivetoautoa?",
+          "Voi, mutta ei kansallispuistossa. Bongaree Caravan Parkissa, jota pyörittää Moreton Bay Regional Council Pumicestone Passagen puolella, on sähköpaikkoja. Jokaiselle Bribie Island Recreation Arean leirintäalueelle tarvitaan maavaraltaan korkea nelivetoauto tai vene, eikä kaksivetoautoille myönnetä ajoneuvon pääsylupaa."
+        ],
+        [
+          "Paljonko leirintä Bribie Islandilla maksaa?",
+          "Leirintälupa maksaa 7,75 AUD henkilöltä tai 31,00 AUD perheeltä yöltä, ja lisäksi tarvitaan Bribie Islandin ajoneuvon pääsylupa 59,30 AUD enintään viikoksi. Pariskunta, joka leiriytyy kolme yötä Ocean Beachilla, maksaa 46,50 + 59,30 = 105,80 AUD, Queenslandin puistomaksujen mukaan sellaisina kuin luimme ne 22. joulukuuta 2026."
+        ],
+        [
+          "Voinko ottaa koiran mukaan leirille Bribie Islandille?",
+          "Et. Kotieläimet eivät ole sallittuja kansallispuistossa tai virkistysalueella, myös rannalla ja ajoneuvoissa, ja rikkomuksista seuraa sakko. Bongaree Caravan Parkkaan ei myöskään saa tuoda lemmikkejä, lukuun ottamatta rekisteröityjä opas-, kuulo- ja avustajakoiria."
+        ],
+        [
+          "Voiko Bribie Islandilla leiriytyä ilmaiseksi?",
+          "Ei voi. Leiriytyminen on sallittu vain merkityillä leiripaikoilla, ei rannalla, pääsyurilla, rantadyyneillä eikä pohjoisella hiekkaniemellä. Brisbanen lähellä ilmaiseksi leiriytymistä käsittelevä oppaamme kertoo, mistä löytyy edullisempia öitä."
+        ],
+        [
+          "Voinko pitää nuotiota Bribie Islandilla?",
+          "Vain leirintäalueiden nuotiorenkaissa. Tuli ei ole sallittu rannalla, ja tulenteko, koirat ja leiriytyminen ovat kaikki kiellettyjä pohjoisosassa, jonka meren vuonna 2022 puhkaisema aukko erottaa muusta saaresta. Bongaree Caravan Parkissa ei saa pitää avotulta eikä käyttää generaattoreita."
+        ],
+        [
+          "Onko Bribie Islandista leirintäkarttaa?",
+          "On, Queenslandin puistojen Bribie Islandin sivulla on virkistysalueen kartta- ja materiaaliosio. Ocean Beachin paikat on numeroitu 2-64 rannan pääsypisteiden A-V varrella, ja vessat, suihkut ja jätevesipiste ovat leirintäalueella, jolle pääsee uraa P pitkin."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Queensland Parks and Forests (Queenslandin puisto- ja metsäpalvelu): Bribie Islandin kansallispuisto ja virkistysalue"
+        },
+        {
+          "label": "Queensland Parks and Forests: Bribie Island camping"
+        },
+        {
+          "label": "Queensland Parks and Forests: Ocean Beach camping area"
+        },
+        {
+          "label": "Queensland Parks and Forests: Poverty Creek camping area"
+        },
+        {
+          "label": "Queensland Parks and Forests: Gallagher Point camping area"
+        },
+        {
+          "label": "Queensland Parks and Forests: visiting Bribie Island safely"
+        },
+        {
+          "label": "Queensland Parks and Forests: Ocean Beach drive"
+        },
+        {
+          "label": "Queensland Parks and Forests: vehicle access permits"
+        },
+        {
+          "label": "Queensland Parks and Forests: camping bookings and fees"
+        },
+        {
+          "label": "Moreton Bay Regional Council: Bongaree Caravan Park"
+        }
+      ]
     }
   },
   "resultCta": {
