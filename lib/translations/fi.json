@@ -818,7 +818,7 @@
       ]
     },
     "privacy": {
-      "effective": "Voimaa 19. lokakuuta 2026",
+      "effective": "Voimaa 21. joulukuuta 2026",
       "title": "Tietosuojakäytäntö",
       "lede": "AussieCamps auttaa sinua suunnittelemaan matkan ilman, että matkasi muuttuu mainosprofiiliksi.",
       "sections": [
@@ -838,6 +838,14 @@
           "heading": "Live Apple-palvelut",
           "paragraphs": [
             "Karttanäkymä, reittiohjeet, Look Around, sää, kalenterintegraatio ja widgetit saattavat käyttää Apple-kehyksiä. Näiden palveluiden pyynnöt ja tiedon käsittely säädellään Apple-tason. Kalenterin käyttö tapahtuu vain luvan myöntämisen jälkeen ja sitä käytetään lisäamaan pyytämäsi matkan aikataulutietoja."
+          ]
+        },
+        {
+          "heading": "Sovelluksen analytiikka ja kaatumisraportit",
+          "paragraphs": [
+            "AussieCamps-sovellus käyttää Google Firebase Analyticsia ja Firebase Crashlyticsia, joita Google tarjoaa käsittelijänämme, jotta ymmärrämme, mitä ominaisuuksia käytetään, ja voimme korjata kaatumisia. Analytics tallentaa nimettömiä, koottuja tapahtumia, kuten mitä näkymiä avataan, mitä suodattimia ja paikkatyyppejä valitaan, miten käyttöönottoa ja Premium-näkymää käytetään ja onnistuiko osto, sekä laitteesi mallin, iOS-version, sovelluksen version, kielen ja likimääräisen maan.",
+            "Crashlytics lähettää kaatumisraportin, kun sovellus kaatuu tai tapahtuu vakava virhe: sovelluksen teknisen tilan sillä hetkellä, laitteesi mallin, iOS-version ja sovelluksen version.",
+            "Molemmat käyttävät satunnaista sovellusasennuksen tunnistetta, joka nollautuu, jos asennat sovelluksen uudelleen. Ne eivät koskaan saa nimeäsi, sähköpostiosoitettasi, tarkkaa sijaintiasi, muistiinpanojasi, hakutekstejäsi tai mitään, mitä tallennat sovellukseen, eikä sovellus käytä mainostunnistetta. Näitä tietoja ei käytetä mainontaan, eikä niiden avulla seurata sinua muiden yritysten sovelluksissa tai verkkosivustoilla, ja analytiikan tiedot poistetaan 14 kuukauden kuluttua."
           ]
         },
         {

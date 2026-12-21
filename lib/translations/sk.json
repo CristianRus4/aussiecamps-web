@@ -818,7 +818,7 @@
       ]
     },
     "privacy": {
-      "effective": "Účinné od 19. októbra 2026",
+      "effective": "Účinné od 21. decembra 2026",
       "title": "Zásady ochrany osobných údajov",
       "lede": "AussieCamps vám pomáha plánovať cestu bez toho, aby sa z vašej cesty stal reklamný profil.",
       "sections": [
@@ -838,6 +838,14 @@
           "heading": "Živé služby Apple",
           "paragraphs": [
             "Zobrazenie máp, navigácia, Look Around, počasie, integrácia kalendára a widgety môžu využívať frameworky Apple. Požiadavky a spracovanie údajov pri týchto službách spravuje Apple. K kalendáru sa pristupuje až po udelení povolenia a používa sa na pridanie informácií o itinerári výletu, o ktoré požiadate."
+          ]
+        },
+        {
+          "heading": "Analytika aplikácie a hlásenia o zlyhaní",
+          "paragraphs": [
+            "Aplikácia AussieCamps používa služby Google Firebase Analytics a Firebase Crashlytics, ktoré poskytuje Google ako náš sprostredkovateľ, aby sme pochopili, ktoré funkcie sa používajú, a mohli opravovať zlyhania. Analytika zaznamenáva anonymné súhrnné udalosti, napríklad ktoré obrazovky sa otvárajú, ktoré filtre a typy miest sa vyberajú, ako sa používa úvodný sprievodca a obrazovka Premium a či bol nákup dokončený, spolu s modelom vášho zariadenia, verziou iOS, verziou aplikácie, jazykom a približnou krajinou.",
+            "Crashlytics odošle hlásenie o zlyhaní, keď aplikácia zlyhá alebo nastane závažná chyba: technický stav aplikácie v danej chvíli, model vášho zariadenia, verziu iOS a verziu aplikácie.",
+            "Obe služby používajú náhodný identifikátor inštancie aplikácie, ktorý sa po preinštalovaní aplikácie zmení. Nikdy nedostanú vaše meno, e-mailovú adresu, presnú polohu, poznámky, hľadaný text ani nič, čo si uložíte v aplikácii, a aplikácia nepoužíva reklamný identifikátor. Tieto údaje sa nepoužívajú na reklamu ani na sledovanie vašej činnosti v aplikáciách a na weboch iných spoločností a analytické údaje sa po 14 mesiacoch vymažú."
           ]
         },
         {

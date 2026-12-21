@@ -818,7 +818,7 @@
       ]
     },
     "privacy": {
-      "effective": "Berlaku 19 Oktober 2026",
+      "effective": "Berlaku 21 Desember 2026",
       "title": "Kebijakan privasi",
       "lede": "AussieCamps membantu Anda merencanakan perjalanan tanpa mengubah perjalanan Anda menjadi profil iklan.",
       "sections": [
@@ -838,6 +838,14 @@
           "heading": "Layanan Apple langsung",
           "paragraphs": [
             "Tampilan peta, petunjuk arah, Look Around, cuaca, integrasi kalender, dan widget dapat menggunakan framework Apple. Permintaan dan penanganan data untuk layanan tersebut diatur oleh Apple. Akses kalender hanya terjadi setelah ada izin dan digunakan untuk menambahkan informasi rencana perjalanan yang Anda minta."
+          ]
+        },
+        {
+          "heading": "Analitik aplikasi dan laporan crash",
+          "paragraphs": [
+            "Aplikasi AussieCamps menggunakan Google Firebase Analytics dan Firebase Crashlytics, yang disediakan oleh Google sebagai pemroses data kami, untuk memahami fitur mana yang digunakan dan untuk memperbaiki crash. Analytics mencatat peristiwa anonim dan agregat, seperti layar mana yang dibuka, filter dan jenis tempat mana yang dipilih, bagaimana orientasi awal dan layar Premium digunakan, serta apakah pembelian selesai, bersama dengan model perangkat, versi iOS, versi aplikasi, bahasa, dan perkiraan negara Anda.",
+            "Crashlytics mengirim laporan crash saat aplikasi mengalami crash atau terjadi kesalahan serius: kondisi teknis aplikasi pada saat itu, model perangkat, versi iOS, dan versi aplikasi Anda.",
+            "Keduanya menggunakan pengenal instans aplikasi acak yang diatur ulang jika Anda menginstal ulang aplikasi. Keduanya tidak pernah menerima nama, alamat email, lokasi akurat, catatan, teks pencarian, atau apa pun yang Anda simpan di aplikasi, dan aplikasi tidak menggunakan pengenal iklan. Data ini tidak digunakan untuk iklan atau untuk melacak Anda di aplikasi atau situs web milik perusahaan lain, dan data analitik dihapus setelah 14 bulan."
           ]
         },
         {

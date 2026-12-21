@@ -286,7 +286,7 @@
       ]
     },
     "privacy": {
-      "effective": "Gäller från 19 oktober 2026",
+      "effective": "Gäller från 21 december 2026",
       "title": "Integritetspolicy",
       "lede": "AussieCamps hjälper dig att planera en resa utan att göra dina resor till en reklamprofil.",
       "sections": [
@@ -306,6 +306,14 @@
           "heading": "Apple-tjänster som kräver uppkoppling",
           "paragraphs": [
             "Kartvisning, vägbeskrivningar, Se dig omkring, väder, kalenderkoppling och widgetar kan använda Apples ramverk. Förfrågningar och datahantering för de tjänsterna styrs av Apple. Appen använder kalendern först när du har gett tillstånd, och bara för att lägga in den information om resplanen som du själv ber om."
+          ]
+        },
+        {
+          "heading": "Appanalys och kraschrapporter",
+          "paragraphs": [
+            "Appen AussieCamps använder Google Firebase Analytics och Firebase Crashlytics, som tillhandahålls av Google som vårt personuppgiftsbiträde, för att förstå vilka funktioner som används och för att åtgärda krascher. Analytics registrerar anonyma, sammanställda händelser, till exempel vilka skärmar som öppnas, vilka filter och platstyper som väljs, hur introduktionen och Premium-skärmen används och om ett köp slutfördes, tillsammans med din enhetsmodell, iOS-version, appversion, ditt språk och ett ungefärligt land.",
+            "Crashlytics skickar en kraschrapport när appen kraschar eller ett allvarligt fel uppstår: appens tekniska tillstånd i det ögonblicket, din enhetsmodell, iOS-version och appversion.",
+            "Båda använder ett slumpmässigt ID för appinstallationen som återställs om du installerar om appen. De får aldrig ditt namn, din e-postadress, din exakta position, anteckningar, söktext eller något som du sparar i appen, och appen använder inte annons-ID:t. Uppgifterna används inte för reklam eller för att spåra dig i andra företags appar eller på deras webbplatser, och analysdata raderas efter 14 månader."
           ]
         },
         {

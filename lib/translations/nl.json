@@ -329,6 +329,14 @@
           ]
         },
         {
+          "heading": "App-statistieken en crashrapporten",
+          "paragraphs": [
+            "De AussieCamps-app gebruikt Google Firebase Analytics en Firebase Crashlytics, geleverd door Google als onze verwerker, om te zien welke functies worden gebruikt en om crashes op te lossen. Analytics registreert anonieme, samengevoegde gebeurtenissen, zoals welke schermen worden geopend, welke filters en soorten plekken worden gekozen, hoe de introductie en het Premium-scherm worden gebruikt en of een aankoop is afgerond, samen met je apparaatmodel, iOS-versie, appversie, taal en het land bij benadering.",
+            "Crashlytics stuurt een crashrapport als de app crasht of als er een ernstige fout optreedt: de technische toestand van de app op dat moment, je apparaatmodel, iOS-versie en appversie.",
+            "Beide gebruiken een willekeurige ID voor de app-installatie, die verandert als je de app opnieuw installeert. Ze krijgen nooit je naam, je e-mailadres, je precieze locatie, notities, zoektekst of iets wat je in de app bewaart, en de app gebruikt de advertentie-ID niet. Deze gegevens worden niet gebruikt voor advertenties of om je te volgen in apps of op websites van andere bedrijven, en statistiekgegevens worden na 14 maanden verwijderd."
+          ]
+        },
+        {
           "heading": "Externe links en websitelogs",
           "paragraphs": [
             "Vanuit de gegevens van een plek kun je boekingssites, websites, sociale profielen, telefoonnummers, e-mailadressen en kaartapps openen. Kies je daarvoor, dan krijgen die diensten gegevens volgens hun eigen beleid.",
@@ -359,7 +367,7 @@
           ]
         }
       ],
-      "effective": "Geldig vanaf 19 oktober 2026"
+      "effective": "Geldig vanaf 21 december 2026"
     },
     "terms": {
       "title": "Gebruiksvoorwaarden",

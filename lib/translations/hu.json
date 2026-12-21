@@ -818,7 +818,7 @@
       ]
     },
     "privacy": {
-      "effective": "Hatályos: 2026. október 19-től",
+      "effective": "Hatályos: 2026. december 21-től",
       "title": "Adatvédelmi irányelvek",
       "lede": "Az AussieCamps segít megtervezni az utazást anélkül, hogy az útjaidból reklámprofil lenne.",
       "sections": [
@@ -838,6 +838,14 @@
           "heading": "Élő Apple-szolgáltatások",
           "paragraphs": [
             "A térképmegjelenítés, az útvonaltervezés, a Look Around, az időjárás, a naptárintegráció és a widgetek Apple-keretrendszereket használhatnak. Ezeknek a szolgáltatásoknak a kéréseit és adatkezelését az Apple szabályozza. A naptárhoz csak engedély után férünk hozzá, és kizárólag az általad kért úti program adatainak hozzáadására használjuk."
+          ]
+        },
+        {
+          "heading": "Alkalmazásanalitika és összeomlási jelentések",
+          "paragraphs": [
+            "Az AussieCamps alkalmazás a Google által adatfeldolgozóként nyújtott Google Firebase Analytics és Firebase Crashlytics szolgáltatásokat használja, hogy megértsük, mely funkciókat használják, és kijavíthassuk az összeomlásokat. Az Analytics névtelen, összesített eseményeket rögzít, például hogy mely képernyőket nyitják meg, mely szűrőket és helytípusokat választják, hogyan használják a bevezetőt és a Premium képernyőt, és sikeres volt-e egy vásárlás, az eszközöd modelljével, az iOS-verzióval, az alkalmazás verziójával, a nyelvvel és a hozzávetőleges országgal együtt.",
+            "A Crashlytics összeomlási jelentést küld, ha az alkalmazás összeomlik vagy súlyos hiba történik: az alkalmazás akkori technikai állapotát, az eszközöd modelljét, az iOS-verziót és az alkalmazás verzióját.",
+            "Mindkettő egy véletlenszerű alkalmazáspéldány-azonosítót használ, amely az alkalmazás újratelepítésekor megváltozik. Soha nem kapják meg a nevedet, az e-mail-címedet, a pontos tartózkodási helyedet, a jegyzeteidet, a keresett szöveget vagy bármit, amit az alkalmazásban mentesz, és az alkalmazás nem használja a hirdetésazonosítót. Ezeket az adatokat nem használjuk hirdetésekhez, sem arra, hogy más cégek alkalmazásaiban vagy weboldalain nyomon kövessünk téged, az analitikai adatokat pedig 14 hónap után töröljük."
           ]
         },
         {

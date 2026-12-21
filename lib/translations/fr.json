@@ -329,6 +329,14 @@
           ]
         },
         {
+          "heading": "Statistiques de l’app et rapports de plantage",
+          "paragraphs": [
+            "L’app AussieCamps utilise Google Firebase Analytics et Firebase Crashlytics, fournis par Google en qualité de sous-traitant, pour savoir quelles fonctionnalités sont utilisées et corriger les plantages. Analytics enregistre des événements anonymes et agrégés, par exemple les écrans ouverts, les filtres et types de lieux choisis, l’utilisation de la présentation initiale et de l’écran Premium, ou la finalisation d’un achat, ainsi que le modèle de votre appareil, la version d’iOS, la version de l’app, la langue et un pays approximatif.",
+            "Crashlytics envoie un rapport de plantage lorsque l’app plante ou qu’une erreur grave survient. Ce rapport contient l’état technique de l’app à ce moment-là, le modèle de votre appareil, la version d’iOS et la version de l’app.",
+            "Ces deux services utilisent un identifiant aléatoire d’installation de l’app, réinitialisé si vous réinstallez l’app. Ils ne reçoivent jamais votre nom, votre adresse e-mail, votre position précise, vos notes, vos recherches ni rien de ce que vous enregistrez dans l’app, et l’app n’utilise pas l’identifiant publicitaire. Ces données ne servent ni à la publicité ni à vous suivre dans les apps ou sur les sites web d’autres sociétés, et les données d’analyse sont supprimées au bout de 14 mois."
+          ]
+        },
+        {
           "heading": "Liens externes et journaux du site",
           "paragraphs": [
             "Depuis la fiche d’un lieu, vous pouvez ouvrir des plateformes de réservation, des sites web, des profils sur les réseaux sociaux, des numéros de téléphone, des adresses e-mail et des apps de cartographie. Quand vous choisissez de les ouvrir, ces services reçoivent des informations selon leurs propres règles.",
@@ -359,7 +367,7 @@
           ]
         }
       ],
-      "effective": "En vigueur depuis le 19 octobre 2026"
+      "effective": "En vigueur depuis le 21 décembre 2026"
     },
     "terms": {
       "title": "Conditions d’utilisation",

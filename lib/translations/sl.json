@@ -818,7 +818,7 @@
       ]
     },
     "privacy": {
-      "effective": "Velja od 19. oktobra 2026",
+      "effective": "Velja od 21. decembra 2026",
       "title": "Pravilnik o zasebnosti",
       "lede": "AussieCamps vam pomaga načrtovati potovanje, ne da bi vaše poti spremenil v oglaševalski profil.",
       "sections": [
@@ -838,6 +838,14 @@
           "heading": "Storitve Apple v živo",
           "paragraphs": [
             "Prikaz zemljevida, navodila za pot, Look Around, vreme, integracija koledarja in pripomočki lahko uporabljajo ogrodja Apple. Zahteve in obdelavo podatkov za te storitve ureja Apple. Do koledarja se dostopa le po vašem dovoljenju, uporablja pa se za dodajanje podatkov o potovalnem načrtu, ki jih zahtevate."
+          ]
+        },
+        {
+          "heading": "Analitika aplikacije in poročila o zrušitvah",
+          "paragraphs": [
+            "Aplikacija AussieCamps uporablja storitvi Google Firebase Analytics in Firebase Crashlytics, ki ju zagotavlja Google kot naš obdelovalec, da razumemo, katere funkcije se uporabljajo, in odpravljamo zrušitve. Analitika beleži anonimne, združene dogodke, na primer kateri zasloni se odpirajo, kateri filtri in vrste krajev se izbirajo, kako se uporabljata uvodni vodnik in zaslon Premium ter ali je bil nakup dokončan, skupaj z modelom vaše naprave, različico sistema iOS, različico aplikacije, jezikom in približno državo.",
+            "Crashlytics pošlje poročilo o zrušitvi, ko se aplikacija zruši ali pride do resne napake: tehnično stanje aplikacije v tistem trenutku, model vaše naprave, različico sistema iOS in različico aplikacije.",
+            "Obe storitvi uporabljata naključni identifikator namestitve aplikacije, ki se ponastavi, če aplikacijo znova namestite. Nikoli ne prejmeta vašega imena, e-poštnega naslova, natančne lokacije, zapiskov, iskalnega besedila ali česar koli, kar shranite v aplikaciji, aplikacija pa ne uporablja oglaševalskega identifikatorja. Ti podatki se ne uporabljajo za oglaševanje ali za sledenje vam v aplikacijah ali na spletnih mestih drugih podjetij, analitični podatki pa se izbrišejo po 14 mesecih."
           ]
         },
         {

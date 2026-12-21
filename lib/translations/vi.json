@@ -818,7 +818,7 @@
       ]
     },
     "privacy": {
-      "effective": "Có hiệu lực từ ngày 19 tháng 10 năm 2026",
+      "effective": "Có hiệu lực từ ngày 21 tháng 12 năm 2026",
       "title": "Chính sách quyền riêng tư",
       "lede": "AussieCamps giúp bạn lên kế hoạch chuyến đi mà không biến hành trình của bạn thành hồ sơ quảng cáo.",
       "sections": [
@@ -838,6 +838,14 @@
           "heading": "Dịch vụ trực tuyến của Apple",
           "paragraphs": [
             "Hiển thị bản đồ, chỉ đường, Look Around, thời tiết, tích hợp lịch và tiện ích có thể sử dụng các framework của Apple. Việc yêu cầu và xử lý dữ liệu cho các dịch vụ đó do Apple quản lý. Quyền truy cập lịch chỉ diễn ra sau khi bạn cho phép và chỉ dùng để thêm thông tin lịch trình chuyến đi mà bạn yêu cầu."
+          ]
+        },
+        {
+          "heading": "Phân tích ứng dụng và báo cáo sự cố",
+          "paragraphs": [
+            "Ứng dụng AussieCamps dùng Google Firebase Analytics và Firebase Crashlytics do Google cung cấp với tư cách là bên xử lý dữ liệu của chúng tôi, để hiểu những tính năng nào được dùng và khắc phục sự cố ứng dụng bị dừng đột ngột. Analytics ghi lại các sự kiện ẩn danh, tổng hợp như màn hình nào được mở, bộ lọc và loại địa điểm nào được chọn, phần giới thiệu ban đầu và màn hình Premium được dùng như thế nào, và giao dịch mua có hoàn tất hay không, cùng với kiểu thiết bị, phiên bản iOS, phiên bản ứng dụng, ngôn ngữ và quốc gia ước tính của bạn.",
+            "Crashlytics gửi báo cáo sự cố khi ứng dụng bị dừng đột ngột hoặc xảy ra lỗi nghiêm trọng: trạng thái kỹ thuật của ứng dụng tại thời điểm đó, kiểu thiết bị, phiên bản iOS và phiên bản ứng dụng của bạn.",
+            "Cả hai dịch vụ dùng một mã định danh ngẫu nhiên cho bản cài đặt ứng dụng, mã này sẽ được đặt lại nếu bạn cài lại ứng dụng. Chúng không bao giờ nhận tên, địa chỉ email, vị trí chính xác, ghi chú, nội dung tìm kiếm của bạn hay bất kỳ nội dung nào bạn lưu trong ứng dụng, và ứng dụng không dùng mã nhận dạng quảng cáo. Dữ liệu này không được dùng cho quảng cáo hay để theo dõi bạn trên ứng dụng hoặc trang web của các công ty khác, và dữ liệu phân tích bị xóa sau 14 tháng."
           ]
         },
         {

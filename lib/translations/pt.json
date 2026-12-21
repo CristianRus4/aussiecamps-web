@@ -329,6 +329,14 @@
           ]
         },
         {
+          "heading": "Estatísticas da app e relatórios de falhas",
+          "paragraphs": [
+            "A app AussieCamps usa o Google Firebase Analytics e o Firebase Crashlytics, fornecidos pela Google como subcontratante, para perceber que funcionalidades são usadas e corrigir falhas. O Analytics regista eventos anónimos e agregados, como os ecrãs que são abertos, os filtros e tipos de local escolhidos, a forma como a apresentação inicial e o ecrã Premium são usados e se uma compra foi concluída, juntamente com o modelo do teu dispositivo, a versão do iOS, a versão da app, o idioma e um país aproximado.",
+            "O Crashlytics envia um relatório de falha quando a app falha ou ocorre um erro grave: o estado técnico da app nesse momento, o modelo do teu dispositivo, a versão do iOS e a versão da app.",
+            "Ambos usam um identificador aleatório da instalação da app, que é reposto se reinstalares a app. Nunca recebem o teu nome, o teu email, a tua localização exata, as tuas notas, o texto das tuas pesquisas nem nada do que guardas na app, e a app não usa o identificador de publicidade. Estes dados não são usados para publicidade nem para te seguir em apps ou sites de outras empresas, e os dados das estatísticas são apagados ao fim de 14 meses."
+          ]
+        },
+        {
           "heading": "Ligações externas e registos do site",
           "paragraphs": [
             "A ficha de um local pode encaminhar-te para operadores de reserva, sites, perfis nas redes sociais, números de telefone, endereços de email e apps de mapas. Quando decides abri-los, esses serviços recebem informação de acordo com as suas próprias políticas.",
@@ -359,7 +367,7 @@
           ]
         }
       ],
-      "effective": "Em vigor a partir de 19 de outubro de 2026"
+      "effective": "Em vigor a partir de 21 de dezembro de 2026"
     },
     "terms": {
       "title": "Termos de utilização",
