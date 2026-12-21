@@ -819,7 +819,7 @@
       ]
     },
     "privacy": {
-      "effective": "Effective 19 October 2026",
+      "effective": "Effective 21 December 2026",
       "title": "Privacy policy",
       "lede": "AussieCamps helps you plan a trip without turning your journey into an advertising profile.",
       "sections": [
@@ -839,6 +839,14 @@
           "heading": "Live Apple services",
           "paragraphs": [
             "Map display, directions, Look Around, weather, calendar integration and widgets may use Apple frameworks. Requests and data handling for those services are governed by Apple. Calendar access occurs only after permission and is used to add trip itinerary information you request."
+          ]
+        },
+        {
+          "heading": "App analytics and crash reports",
+          "paragraphs": [
+            "The AussieCamps app uses Google Firebase Analytics and Firebase Crashlytics, provided by Google as our processor, to understand which features are used and to fix crashes. Analytics records anonymous, aggregated events such as which screens are opened, which filters and place types are chosen, how the onboarding and the Premium screen are used, and whether a purchase completed, together with your device model, iOS version, app version, language and an approximate country.",
+            "Crashlytics sends a crash report when the app crashes or a serious error occurs: the technical state of the app at that moment, your device model, iOS version and app version.",
+            "Both use a random app-instance identifier that is reset if you reinstall the app. They never receive your name, email address, precise location, notes, search text or anything you save in the app, and the app does not use the advertising identifier. This data is not used for advertising or to track you across other companies' apps or websites, and analytics data is deleted after 14 months."
           ]
         },
         {
