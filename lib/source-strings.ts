@@ -642,6 +642,8 @@ export const introCtaStrings = {
   "overland-three-capes-booked-out-alternatives": "While you wait for a cancellation, the <a>AussieCamps app</a> maps campgrounds and rest areas across Tasmania with their fees and facilities, so a back-up plan is ready to save.",
   "east-coast-vs-west-coast-australia-campervan": "To plan either coast, the <a>AussieCamps app</a> saves campgrounds and rest areas as stops and shows the distance and drive time of every leg, which helps when fuel and water gaps are long.",
   "cooloola-teewah-beach-camping": "To book the right zone and keep the permits and the drive in one place, the <a>AussieCamps app</a> shows each Teewah Beach zone's fees, conditions and alerts and saves your camp to a trip with the distance of every leg.",
+  "camping-in-yamba": "To compare the Yuraygir camps and the Yamba holiday parks side by side, save them to a trip in the <a>AussieCamps app</a> and see the drive between each one.",
+  "bribie-island-camping": "To line up Ocean Beach or Bongaree with your fuel stop and your next camp, save them to a trip in the <a>AussieCamps app</a> and see the drive between them.",
 } satisfies Record<string, string>;
 export type IntroCtaSlug = keyof typeof introCtaStrings;
 

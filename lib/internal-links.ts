@@ -27,6 +27,12 @@ const targets: LinkTarget[] = [
   { pattern: /\bK'gari camping permits guide\b/i, slug: "kgari-fraser-island-camping-permits" },
   { pattern: /\bbeach driving rules guide\b/i, slug: "can-i-drive-on-the-beach-in-australia" },
   { pattern: /\bnational park campsites that sell out in summer guide\b/i, slug: "national-park-campsites-sell-out-summer-australia" },
+  // Yamba and Bribie Island guides (Jan 2027): distinctive phrases their own prose uses.
+  { pattern: /\bfree camping on the Mid North Coast\b/i, slug: "free-camping-mid-north-coast-nsw" },
+  { pattern: /\bbeach camping rules guide\b/i, slug: "can-i-camp-on-the-beach-in-australia" },
+  { pattern: /\bBrisbane to Coffs Harbour drive\b/i, slug: "brisbane-to-coffs-harbour-drive" },
+  { pattern: /\bMoreton and Stradbroke guide\b/i, slug: "moreton-island-north-stradbroke-island-camping" },
+  { pattern: /\bCooloola guide\b/i, slug: "cooloola-teewah-beach-camping" },
   // App comparison guides: a distinctive phrase, first, so a paragraph that also names a dump point or a state still links the comparison.
   { pattern: /\broad trip (?:planner |planning )?apps?\b|\btrip (?:planner|planning) apps?\b|\broute planner apps?\b/i, slug: "best-road-trip-planner-apps-australia" },
   { pattern: /\bbest free camping apps?\b/i, slug: "best-free-camping-apps-australia" },
