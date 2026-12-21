@@ -134,9 +134,8 @@ Links: `is-camping-in-australia-dangerous`, `camping-weather-safety-australia`, 
 - Australia Day camping, public holidays and school holidays: the public holidays guide publishes 23 Dec and the school holidays and Easter guides are live. 26 Jan 2027 is a Tuesday (1 Jan 2027 is a Friday), so there is no long weekend to write for; this is a calendar judgement.
 - Werribee Park, Wombeyan Caves, Tanami Road, Oodnadatta Track, road trains: attraction or place intent, noindex place pages, or already covered by a guide.
 - Distance from Poland to Australia ("ile jest kilometrów z polski do australii", 275 impressions at position 44 to 57): a calculator, not a camping guide.
-- More price, cigarette, drink and rules guides: they hold impressions and AI citations (cigarette prices across 14 languages) but turn into almost no App Store clicks, and the 14 Dec decision stops new ones. Brief the owner if that changes for AussieCamps; existing pages could be extended into the languages that already rank (zh-hant, ja, de).
+- More price, cigarette, drink and rules guides: they hold impressions and AI citations (cigarette prices in many languages) but turn into almost no App Store clicks, and the 14 Dec decision stops new ones. Brief the owner if that changes for AussieCamps; existing pages could be extended into the languages that already rank (zh-hant, ja, de).
 - Mobile coverage or eSIM guide, best time to visit Australia: no searches of our own, crowded results.
-- Sun and heat as a fifth item in the ranked table was kept only as optional above.
 
 ## Publish order
 
