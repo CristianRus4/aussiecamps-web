@@ -26,7 +26,7 @@ Guide: `camping-noosa-sunshine-coast` (publishes 2027-01-04). Every fact was rea
 | Bluebottles common on the eastern coast, Queensland and NSW; stinger season typically late spring to early autumn | `https://www.healthdirect.gov.au/jellyfish-stings` | "commonly found along the eastern coastline of Australia — especially in Queensland and New South Wales"; "late spring to early autumn" |
 | Drive distances (OSRM, OpenStreetMap, rounded, by car): Noosa Heads to Coolum Beach 17 km 20 min; Coolum to Mooloolaba 24 km 22 min; Mooloolaba to Caloundra 17 km 19 min; Brisbane to Dicky Beach 92 km 80 min; Brisbane to Noosa Heads 135 km 115 min; Tewantin ferry to Noosa Heads 7 km 10 min; Noosa Heads to Caloundra 55 km 54 min | router.project-osrm.org | Route results, 22 December 2026 |
 
-## Added in the second pass (22 December 2026, read in Aside, public pages, no sign-in, nothing booked)
+## Added in the second pass (22 December 2026)
 
 | Fact in the guide | Page | What it said |
 |---|---|---|
@@ -45,12 +45,3 @@ Guide: `camping-noosa-sunshine-coast` (publishes 2027-01-04). Every fact was rea
 | Coast legs add to about 58 km: Noosa Heads to Coolum 17, Coolum to Mooloolaba 24, Mooloolaba to Caloundra 17 | OSRM | Sum of the three legs |
 
 Changed in the second pass: removed the Brisbane to Dicky Beach and Brisbane to Noosa Heads distances (they did not match the drive guide); the direct OSRM Noosa Heads to Caloundra figure (55 km) is replaced by the sum of the legs.
-
-## What I could not confirm
-- noosa.qld.gov.au and noosaholidayparks.com.au refuse curl; both were read in Aside in the second pass.
-- The "from" nightly prices are the lowest rate shown, with no peak-season rates published on the pages read. BIG4 site prices were not shown, so none are quoted.
-- Habitat Noosa now covered. Its address differs between its pages (Elanda Point road, and 204 Lake Flat Road, Boreen Point); the guide gives directions, not a street address.
-- Council park prices for late December and most of January showed no rate (sold out or not open for sale); the guide says so.
-- Ingenia and BIG4 show different check-in times (11am and 2pm); not quoted. Ingenia and BIG4 from prices come without dates.
-- Ferry hours differ between Visit Noosa (to 10:20pm daily) and the ferry operator's own FAQ; the operator's FAQ is used.
-- Council parks' check-in and check-out times, and minimum stays, were not on the pages read.

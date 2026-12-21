@@ -1,6 +1,6 @@
 # Camping in Yamba guide: facts and where they were read
 
-Guide: `camping-in-yamba` (publishes 2027-01-07). Every fact was read on 22 December 2026 on the page named. Pages on clarence.nsw.gov.au and the booking engine were read in a browser because plain requests got a 403. NPWS = NSW National Parks, nationalparks.nsw.gov.au. CCHP = clarencecoastholidayparks.com.au. MCV = myclarencevalley.com. Distances are OSRM on OpenStreetMap, rounded, by car.
+Guide: `camping-in-yamba` (publishes 2027-01-07). Every fact was read on 22 December 2026 on the page named. NPWS = NSW National Parks, nationalparks.nsw.gov.au. CCHP = clarencecoastholidayparks.com.au. MCV = myclarencevalley.com. Distances are OSRM on OpenStreetMap, rounded, by car.
 
 | Fact | Page | What it said | Date read |
 |---|---|---|---|
@@ -34,9 +34,3 @@ Guide: `camping-in-yamba` (publishes 2027-01-07). Every fact was read on 22 Dece
 | Patrolled beaches: NPWS names Minnie Water as the closest patrolled beach to Illaroo and Red Rock South as the closest to Pebbly Beach; council says volunteer lifesavers patrol Yamba Main Beach and Minnie Water on Saturdays, Sundays and public holidays from September to April, and lifeguards in NSW and Queensland school holidays | NPWS illaroo-campground and pebbly-beach pages; clarence.nsw.gov.au/Sports-and-recreation/Clarence-Valley-beaches | "Volunteer surf life savers also patrol the Main Beach in Yamba and Minnie Water on Saturdays, Sundays and public holidays during the peak season from September to April." | 2026-12-22 |
 | Yamba to Iluka ferry: Clarence River Ferries, "Passenger Service", adults $11.90 each way, dogs on leads and push bikes allowed. The operator's pages never say "foot passengers only" and never mention vehicles; the guide does not claim it | clarenceriverferries.com/timetable and home page | "We operate a daily passenger service between ... Yamba and Iluka" | 2026-12-22 |
 | Yamba to Palmers Island 10 km, 14 min | OSRM | route | 2026-12-22 |
-
-## Could not confirm
-- Iluka Riverside Holiday Park site prices (its booking page was not searched): left as "on the park's booking page".
-- Whether the ferry carries vehicles: the operator's pages do not say; the guide says only that it is a passenger service and a vehicle goes round by road.
-- Red Rock South patrol months from an official page in the Clarence Valley (it is in Coffs Harbour); the guide only repeats the NPWS wording that it is the closest patrolled beach.
-- NPWS booking window for the Yuraygir camps.

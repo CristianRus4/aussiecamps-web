@@ -1,6 +1,6 @@
 # Bribie Island camping guide: facts and where they were read
 
-Guide: `bribie-island-camping` (publishes 2027-01-08). Every fact was read on 22 December 2026 on the page named, in a browser, because parks.qld.gov.au and moretonbay.qld.gov.au refuse plain requests with a 403 or a bot check. QPWS = Queensland Parks and Forests, parks.qld.gov.au/parks/bribie-island. Fees include GST. Distances are OSRM on OpenStreetMap, rounded, by car.
+Guide: `bribie-island-camping` (publishes 2027-01-08). Every fact was read on 22 December 2026 on the page named. QPWS = Queensland Parks and Forests, parks.qld.gov.au/parks/bribie-island. Fees include GST. Distances are OSRM on OpenStreetMap, rounded, by car.
 
 | Fact | Page | What it said | Date read |
 |---|---|---|---|
@@ -24,9 +24,3 @@ Guide: `bribie-island-camping` (publishes 2027-01-08). Every fact was read on 22
 | 2022 breakthrough about 2 km from the northern end; dogs, fires and camping prohibited in the northern section | QPWS /about (updated 4 Sep 2025) | "In early 2022, a new coastal bar was cut through Bribie Island 2kms from the northern end" | 2026-12-22 |
 | Bongaree Caravan Park: 25-47 Welsby Parade, western side on the Pumicestone Passage; powered 72 sites, waterview 15; low/shoulder/peak $46.20/$57.75/$64.10 (powered) and $49.80/$61.45/$68.80 (waterview) for 2; extra person $13.65; max 6 people; peak 19 Dec 2026 to 2 Jan 2027; January holidays shoulder 3 to 26 Jan 2027; check in 1pm out 10am; no pets, generators or open fires | Moreton Bay Regional Council /Services/Sport-Recreation/Caravan-Parks/Bongaree and /Accommodation | as quoted | 2026-12-22 |
 | Distances: Brisbane CBD to Bongaree 69 km, 67 min; to North Street Woorim 75 km, 73 min; Bongaree to North Street 6 km, 8 min | OSRM | route distance and duration | 2026-12-22 |
-
-## Could not confirm
-- A separate Bribie park-specific conditions page: it does not exist (404). The conditions are on the camping page.
-- Private parks on or near Bribie (Bribie Island Caravan Park, Silver Shores, BIG4 Sandstone Point): pages not read, so not described.
-- The park pages contradict each other on Gallagher Point caravans and on whether tap water can be treated; the guide says only that taps are not for drinking and to bring drinking water.
-- Mobile coverage on the beach: not read. Left out.

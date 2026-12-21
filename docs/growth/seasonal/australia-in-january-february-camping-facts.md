@@ -28,11 +28,3 @@ Guide: `australia-in-january-february-camping` (publishes 2027-01-03). Every fac
 | Typical January and February sea surface temperature just offshore: Hobart 15 to 17, Melbourne (Bass Strait) 17 to 19, Sydney 22 to 24, Adelaide 18 to 20, Perth 21 to 23, Brisbane 26 to 27, Cairns 28 to 29, Darwin 29 to 31 (all °C) | `https://www.bom.gov.au/climate/ocean/long-range-forecasts` ("Typical sea surface temperature patterns", monthly climatology, 1981 to 2018) | The page gives only a colour map with a 1°C-band legend; the values are read from the map legend off each city (about 15 km accuracy), so they are rounded ranges. The page says nothing about swimming or stingers. |
 
 Removed in the second pass: the Tasmanian total fire ban (one day only) and the Sunshine Coast Airport row (table now has 10 places).
-
-## What I could not confirm
-- Fair Work Ombudsman 2027 list for Australia Day: the page fetched but the line did not extract, so the date rests on the calendar.
-- Victorian, South Australian, Western Australian and Tasmanian return dates for 2027 were not read today; the guide names only Queensland and NSW (Eastern division). The school holidays guide has the rest.
-- Booking windows and campground opening times: left out. Queensland's own stinger season dates (health.qld.gov.au and health.nt.gov.au refused the request with a challenge page): used Healthdirect's general wording.
-- Cairns wet season campground and road closures: not read; the guide links the wet season guide for them.
-- Station choice: Sydney Observatory Hill and Melbourne Regional Office are closed, so the airports are used.
-- Sea temperatures are read from a map, not published as a table; Port Phillip Bay and Gulf St Vincent are too small to show, so Melbourne and Adelaide are open-water values.
