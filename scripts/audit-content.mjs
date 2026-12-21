@@ -4,7 +4,7 @@ import { resolve } from "node:path";
 
 const root = resolve(import.meta.dirname, "..");
 // Guides that live one module per page (Can I, drive and cost pages) are articles too.
-const moduleDirs = ["lib/can-i", "lib/drives", "lib/costs"];
+const moduleDirs = ["lib/can-i", "lib/drives", "lib/costs", "lib/apps"];
 const moduleFiles = (await Promise.all(moduleDirs.map((dir) => readdir(resolve(root, dir)).then((names) => names.filter((name) => name.endsWith(".ts")).map((name) => `${dir}/${name}`), () => [])))).flat();
 const files = [...moduleFiles, "lib/source-strings.ts", "lib/site.ts", "lib/expanded-articles.ts", "app/page.tsx", "app/guides/page.tsx", "app/tools/page.tsx", "app/support/page.tsx", "components/footer.tsx", "components/guide-article.tsx"];
 const content = (await Promise.all(files.map((file) => readFile(resolve(root, file), "utf8")))).join("\n");
