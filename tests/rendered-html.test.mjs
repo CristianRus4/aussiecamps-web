@@ -308,7 +308,8 @@ test("the top guides end their first paragraph with the app sentence and its int
     assert.equal(unescapeText(links[0][1]), splitIntroCta(expected).link, `${name} intro link text`);
     if (locale === "en") english += 1;
   }
-  assert.equal(english, Object.keys(introCtaStrings).length, "every English guide with a sentence shows it");
+  // A guide whose publishAt is after the build date is not exported yet, so its sentence cannot be on a page.
+  assert.equal(english, Object.keys(introCtaStrings).filter((slug) => !isScheduled(slug)).length, "every published English guide with a sentence shows it");
 });
 
 test("the low-install guides carry their own app box, in their own language, with links to the pages that convert", async () => {

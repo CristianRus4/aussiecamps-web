@@ -339,7 +339,7 @@ To preview a site as it will be on a given day: `BUILD_DATE=2026-11-05 npm run b
 | 2026-12-25 | does-aussiecamps-work-offline | scheduled |
 | 2026-12-26 | aussiecamps-weather-street-view | scheduled |
 | 2026-12-27 | aussiecamps-costs-in-your-currency | scheduled |
-| 2026-12-28 | camping-in-cairns | scheduled |
+| 2026-12-28 | cooloola-teewah-beach-camping | scheduled |
 | 2026-12-29 | cairns-3-days-campervan | scheduled |
 | 2026-12-30 | daintree-cape-tribulation-camping | scheduled |
 | 2026-12-31 | cairns-to-port-douglas-cape-tribulation-drive | scheduled |
@@ -363,6 +363,7 @@ To preview a site as it will be on a given day: `BUILD_DATE=2026-11-05 npm run b
 | 2027-01-18 | cairns-to-cape-york-camping-route | scheduled |
 | 2027-01-19 | camping-in-broome | scheduled |
 | 2027-01-20 | free-camping-near-broome-kimberley | scheduled |
+| 2027-01-21 | camping-in-cairns | scheduled |
 | 2026-12-23 | public-holidays-australia-2027 | scheduled |
 | 2026-12-24 | how-long-to-drive-across-australia | scheduled |
 | 2026-12-25 | camping-app-prices-australia-2027 | scheduled |

@@ -1,0 +1,54 @@
+# Cooloola and Teewah Beach guide: facts and where they were read
+
+Guide: `cooloola-teewah-beach-camping` (publishes 2026-12-28). Every fact below was read on 22 December 2026 on the page named, in a browser (Aside), because parks.qld.gov.au refuses curl and WebFetch with a 403. "Date read" is 2026-12-22 for every row. Page dates are what each page showed. Fees include GST.
+
+Pages: QPWS = Queensland Parks and Wildlife Service, parks.qld.gov.au. Z = `/parks/cooloola/camping/teewah-beach-N` (zones 1 to 7 were each read). FAQ = `/parks/cooloola/about/faq` (updated 21 Sep 2026). PSC = `/parks/cooloola/camping/park-specific-conditions` (updated 1 Jul 2026, reviewed 3 Jul 2026). Safe = `/parks/cooloola/visiting-safely` (updated 12 Jun 2026). Camp = `/parks/cooloola/camping` (updated 14 Jul 2026). VAP = `/management/managed-areas/recreation/vehicle-permits` (updated 21 Sep 2026). Book = `/camping/bookings` (updated 1 Jul 2026). QLD = qld.gov.au pages.
+
+| Fact in the guide | Page | What it said |
+|---|---|---|
+| Camping fee $7.75 per person or $31.00 per family a night; family is one or two adults with children under 18, up to eight; under 5 free | Book | "$7.75 per person per night, or $31.00 per family per night"; "A family group is defined as one or two adults and accompanying children under 18, up to a total of eight people. Children under five years of age camp for free." |
+| Cooloola vehicle permit $15.40 (1 day, online), $39.25 (1 week or less), $61.80 (1 month or less), $311.00 (up to 1 year) | VAP | "1 calendar day obtained via the internet = $15.40 ... 1 week or less = $39.25 ... 1 month or less = $61.80 ... more than 1 month (up to 1 year) = $311.00" |
+| Overnight campers need two daily permits or a weekly one | FAQ | "If camping overnight, campers must purchase two daily vehicle access permits or a weekly vehicle access permit." |
+| $518 fine without a permit, rises each 1 July; permit need not be displayed but must be producible | VAP | "fined $518. This amount increases each financial year from 1 July"; "no longer required to be displayed ... you must still be able to produce a copy of your permit" |
+| Permits booked online first; rangers cannot issue permits in the field | FAQ | "No. Rangers cannot issue permits in the field. Permits are required before setting up camp." |
+| Refunds must be requested more than 2 calendar days before the start | PSC | "if the request is made more than two (2) calendar days prior to the permit start date" |
+| Booking opens 12 months ahead; book at least 6 weeks ahead for popular spots | Book | "recommended that you book well in advance (at least 6 weeks) ... There is a 12 month booking horizon" |
+| Advance bookings required at all Cooloola camps; need the zone name; cannot camp in another zone | FAQ, Z3 | FAQ: "Advance bookings are required at all camping areas in Cooloola". Z3: "You must camp in the zone you have booked"; "you will need to know the name for the camping zone ... You cannot camp elsewhere during that period unless you amend your booking beforehand." |
+| Check in after 2pm, out by 11am; open 24 hours | Z1 to Z7 | "Check in to your camp after 2pm and check out by 11am on the day of departure." |
+| Zone lengths: Z1 1.1 km, Z2 2.4 km, Z3 2.8 km, Z4 1.75 km, Z5 200 m, Z6 340 m, Z7 200 m | Z1 to Z7 | Each page: "Camping zone N is ... long"; Z5, Z6, Z7 "fewer camp sites"/"limited capacity" |
+| Zone descriptions (Z1 near Double Island Point and Freshwater, Z2 short drive, Z3 "centrally-located", Z4 base for a few days, Z5 to Z7 secluded) | Z1 to Z7 | Quoted phrases from each page's opening paragraph |
+| No marked sites; camp behind vegetated foredunes on existing tracks; no vehicles, tents or gear on the foredunes | Z1 to Z7 | "Open area without separately defined sites. Only use existing access tracks and camp behind vegetated foredunes."; "Vehicles, tents and camping equipment are not permitted on the foredunes" |
+| 4WD only; high clearance; Z1 suits camper trailers and campervans with high clearance | Z1, Z3, Safe | "can be reached by 4WD only"; Safe: "suitable for high clearance 4WD vehicles only"; Z1 "camper trailers and campervans with high clearance" |
+| No toilets, showers or bins at the zones; no dogs | Camp, Z pages | Camp lists "No toilets / No showers / No dogs permitted" for zones 1 to 7; Z3 "No rubbish bins provided" |
+| Portable toilet mandatory, even one night; sealed tank; no bag or bucket toilets; disposal points | Z3, PSC | "required to bring and use a portable toilet ... Even if you are only camping for one night"; "sealed waste holding tank"; "Bag and bucket style toilets are not permitted"; sites: Beach Road 2nd cutting, Freshwater day-use area (beach camper service bay), Clarkson Drive Rainbow Beach |
+| Beach camper service facility: portable toilet waste, untreated tap water, cold outdoor showers | Z3 | "offers a portable toilet waste disposal facility, untreated tap water and cold outdoor showers" |
+| Open fires prohibited; permanent fire prohibition 1 Apr 2021 to 3 Jul 2027; gas or manufactured fuel appliance 20 cm off the ground, over 2 m from flammables, self-contained, no braziers | Z3, Cooloola home alerts | "Open fires: Prohibited"; alert "Permanent fire prohibition on Teewah Beach: 1 April 2021 to 3 July 2027" |
+| Generators up to 2.0 kVA, 7am to 9pm | Z3 | "Only low decibel generators up to 2.0Kva are permitted between 7am and 9pm." |
+| Take all rubbish out; transfer stations | Z3 | "Take all rubbish out of the recreation area"; Beach Road 2nd cutting and Freshwater Road |
+| Beach water not drinkable; sand spears an offence; tap water at Freshwater needs treating | Z3, Safe | "not suitable for drinking, cooking, showering or swimming"; "sand spears ... is an offence"; "Obtain fresh water at the nearby Freshwater day-use area, but treat before drinking." |
+| No mobile coverage at the zones; pay phone at Freshwater camping area | Z1 to Z7 | "Mobile phone coverage: Not available. There is a pay phone at Freshwater camping area" |
+| Dogs not allowed anywhere in Cooloola including in vehicles, except a dog-friendly beach stretch from the 1st cutting, reached via the 1st or 3rd cutting | PSC | "Dogs are only permitted on the beach in a designated dog-friendly area" ... "anywhere in the Cooloola Recreation Area, including travelling in vehicles through the area" |
+| Entry: southern ferry from Moorindil Street Tewantin to Noosa North Shore, enter and leave by the 3rd cutting; northern ramp at Rainbow Beach; Freshwater Road; no vehicles between 1st and 3rd cuttings | Z3, Safe | Z3: "You must enter and exit the beach via this track"; Safe: "Vehicles are not permitted on the beach between 1st and 3rd cutting"; "16km sand road from Bymien to Freshwater ... is 4WD only" |
+| Permit and information outlets and hours | Z3 | Rainbow Beach Information Centre, Mantaray Barges office, Shell service station (business hours); Great Sandy Information Centre on Moorindil Street "8am to 3pm daily, except Christmas Day" |
+| Fuel and supplies at Rainbow Beach, Tewantin, Noosa | PSC | "Fuel and supplies are available at Rainbow Beach, Tewantin, Noosa and other nearby towns." |
+| Best time to drive is low tide; avoid 2 hours either side of high tide | FAQ | "The best time to drive is around low tide. Avoid driving during the 2 hours either side of high tide, and often for longer" (qld.gov.au says "low tide or within 2 hours on either side"; the guide follows the park) |
+| Avoid night driving; speed limits 80 / 40 / 30 / 10 to 20 km/h | Safe, FAQ | "Avoid travelling at night"; "80km/hr on beaches, 40km/hr along beach camping areas, 30km/hr on inland roads, 10–20km/hr within camping areas" |
+| Mudlo Rocks often impassable; use Freshwater Road; Leisha Track north entrance low tide only | Safe, FAQ | "Mudlo Rocks ... generally impassable at high tide and often at low tide as well"; "Use Freshwater Road as an alternative route"; "plan to travel at or near low tide" |
+| Normal road rules on the beach; stay on harder sand; pump and shovel | QLD driving-conditions (updated 7 Jun 2023) | "Normal road rules apply"; "stay on the harder sand between the waterline and the high tide mark"; "carry an air pump"; "jack and shovel" |
+| Turtle season: nesting Nov to Apr; alert 1 Nov 2026 to 1 May 2027; avoid night driving, keep to wet sand | Safe, Cooloola home alerts | "Drive with care during marine turtle nesting season: 1 November 2026 to 1 May 2027"; "keep to the wet sand below the high tide mark" |
+| Sand cliff and dune landslide alert to 25 Mar 2027 | Cooloola home alerts, Z pages | "Exposed sand cliff and dune landslide danger: 28 March 2025 to 25 March 2027" |
+| Cyclones and extremely high tides can flood camps quickly | Safe | "Tsunami, cyclones and extremely high tides may occur along coastal areas and quickly inundate the camping areas" |
+| Conditions report updated 4 Dec 2026 | Cooloola home | "Cooloola conditions report (PDF, 1.1 MB) Updated 4 Dec 2026" (the PDF itself was not opened) |
+| Freshwater camp: about 500 m inland, 21 tent and 28 trailer sites, flush toilets, hot showers $2 coins for 4 minutes, no generators, good in strong wind, 8 km south of Double Island Point | Freshwater page (reviewed 3 Jul 2026) | "about 500m inland from the beach"; "21 tent sites and 28 trailer sites"; "$2 coins ... buys 4min of hot water"; "Generators: Prohibited"; "ideal spot when strong winds are forecast"; "8km south of Double Island Point" |
+| Poverty Point: campfires allowed, firewood brought in; Fig Tree Point and Harrys with toilets; Upper Noosa River sites mostly river access; Neebs and Wandi waterholes | Camp, PSC, FAQ | Camp listing flags; PSC "Camp fires are only permitted at Poverty Point"; FAQ "Most sites on the Upper Noosa River have river access only, except for Harrys" |
+| Combined K'gari and Cooloola permit | VAP | Only linked, not repeated: the K'gari camping permits guide holds the price ($99.25 a month, read here too) |
+
+Photo: `File:Teewah_Beach_-_30697248388.jpg` by texaus1, CC BY 2.0, Wikimedia Commons (metadata read from the Commons API on 2026-12-22).
+
+## Not confirmed
+
+- Tide times: the guide gives the park's rule and does not give tide heights or times. The conditions report PDF and tide tables were not opened.
+- Zone distances from the 3rd cutting: the zone pages give figures that do not run in zone order (for example zones 3 and 7 both "20 km"), so none are in the guide.
+- Caravan access: the camping list and the "suitable for" lines disagree by zone, so the guide does not say which zones take caravans.
+- Beach driving fines other than the $518 permit fine, and a Queensland Government beach speed limit: qld.gov.au has no page for them. The guide uses the park's speed limits.
+- The fifth park alert ("Show 1 more") was expanded on the Freshwater and zone pages only: a partial closure of the Cooloola Wilderness Trail at Kin Kin Creek, which the guide does not use.

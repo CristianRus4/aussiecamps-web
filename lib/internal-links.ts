@@ -22,6 +22,10 @@ import { localizedHref } from "@/lib/routes";
 type LinkTarget = { pattern: RegExp; slug: string };
 
 const targets: LinkTarget[] = [
+  // Cooloola and Teewah Beach guide (22 Dec 2026): distinctive phrases the guide's own prose uses, so no other guide's links change.
+  { pattern: /\bK'gari camping permits guide\b/i, slug: "kgari-fraser-island-camping-permits" },
+  { pattern: /\bbeach driving rules guide\b/i, slug: "can-i-drive-on-the-beach-in-australia" },
+  { pattern: /\bnational park campsites that sell out in summer guide\b/i, slug: "national-park-campsites-sell-out-summer-australia" },
   // App comparison guides: a distinctive phrase, first, so a paragraph that also names a dump point or a state still links the comparison.
   { pattern: /\broad trip (?:planner |planning )?apps?\b|\btrip (?:planner|planning) apps?\b|\broute planner apps?\b/i, slug: "best-road-trip-planner-apps-australia" },
   { pattern: /\bbest free camping apps?\b/i, slug: "best-free-camping-apps-australia" },
