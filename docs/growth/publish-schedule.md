@@ -352,6 +352,8 @@ To preview a site as it will be on a given day: `BUILD_DATE=2026-11-05 npm run b
 | 2027-01-07 | camping-in-yamba | scheduled |
 | 2027-01-08 | bribie-island-camping | scheduled |
 | 2027-01-09 | camping-south-west-rocks-crescent-head | scheduled |
+| 2027-01-10 | hot-springs-with-camping-australia | scheduled |
+| 2027-01-11 | great-ocean-road-caravan-parks-torquay-lorne-apollo-bay | scheduled |
 | 2027-01-12 | camping-forster-seal-rocks | scheduled |
 | 2027-02-08 | free-camping-near-townsville-mackay | scheduled |
 | 2027-02-09 | whale-watching-marine-wildlife-camping-australia | scheduled |

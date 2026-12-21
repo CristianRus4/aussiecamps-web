@@ -4,17 +4,21 @@ import campingNoosaSunshineCoast, { faq as faqCampingNoosaSunshineCoast } from "
 import campingInYamba, { faq as faqCampingInYamba } from "@/lib/costs/camping-in-yamba";
 import bribieIslandCamping, { faq as faqBribieIslandCamping } from "@/lib/costs/bribie-island-camping";
 import campingSouthWestRocksCrescentHead, { faq as faqCampingSouthWestRocksCrescentHead } from "@/lib/costs/camping-south-west-rocks-crescent-head";
+import hotSpringsWithCampingAustralia, { faq as faqHotSpringsWithCampingAustralia } from "@/lib/costs/hot-springs-with-camping-australia";
+import greatOceanRoadCaravanParksTorquayLorneApolloBay, { faq as faqGreatOceanRoadCaravanParksTorquayLorneApolloBay } from "@/lib/costs/great-ocean-road-caravan-parks-torquay-lorne-apollo-bay";
 import campingForsterSealRocks, { faq as faqCampingForsterSealRocks } from "@/lib/costs/camping-forster-seal-rocks";
 
 /**
  * Gap guides added from the 22 December 2026 gaps job, in publish-date order.
  */
-export const gapsArticles: Article[] = [australiaInJanuaryFebruaryCamping, campingNoosaSunshineCoast, campingInYamba, bribieIslandCamping, campingSouthWestRocksCrescentHead, campingForsterSealRocks];
+export const gapsArticles: Article[] = [australiaInJanuaryFebruaryCamping, campingNoosaSunshineCoast, campingInYamba, bribieIslandCamping, campingSouthWestRocksCrescentHead, hotSpringsWithCampingAustralia, greatOceanRoadCaravanParksTorquayLorneApolloBay, campingForsterSealRocks];
 export const gapsFaqs: Record<string, readonly (readonly [string, string])[]> = {
   [australiaInJanuaryFebruaryCamping.slug]: faqAustraliaInJanuaryFebruaryCamping,
   [campingNoosaSunshineCoast.slug]: faqCampingNoosaSunshineCoast,
   [campingInYamba.slug]: faqCampingInYamba,
   [bribieIslandCamping.slug]: faqBribieIslandCamping,
   [campingSouthWestRocksCrescentHead.slug]: faqCampingSouthWestRocksCrescentHead,
+  [hotSpringsWithCampingAustralia.slug]: faqHotSpringsWithCampingAustralia,
+  [greatOceanRoadCaravanParksTorquayLorneApolloBay.slug]: faqGreatOceanRoadCaravanParksTorquayLorneApolloBay,
   [campingForsterSealRocks.slug]: faqCampingForsterSealRocks,
 };

@@ -38,6 +38,11 @@ const targets: LinkTarget[] = [
   { pattern: /\bfree camping guide for the Mid North Coast\b/i, slug: "free-camping-mid-north-coast-nsw" },
   { pattern: /\bNewcastle and Hunter free camping guide\b/i, slug: "free-camping-near-newcastle-hunter" },
   { pattern: /\bBIG4, Discovery and NRMA comparison\b/i, slug: "big4-vs-discovery-parks-vs-nrma" },
+  // Hot springs and Great Ocean Road caravan park guides (Jan 2027).
+  { pattern: /\bOodnadatta Track camping guide\b/i, slug: "oodnadatta-track-camping-guide" },
+  { pattern: /\bwhether camping in Australia is dangerous\b/i, slug: "is-camping-in-australia-dangerous" },
+  { pattern: /\bGreat Ocean Walk camping guide\b/i, slug: "great-ocean-walk-camping-2026-27" },
+  { pattern: /\bfree camping guide for Geelong and the Great Ocean Road\b/i, slug: "free-camping-near-geelong-great-ocean-road" },
   // App comparison guides: a distinctive phrase, first, so a paragraph that also names a dump point or a state still links the comparison.
   { pattern: /\broad trip (?:planner |planning )?apps?\b|\btrip (?:planner|planning) apps?\b|\broute planner apps?\b/i, slug: "best-road-trip-planner-apps-australia" },
   { pattern: /\bbest free camping apps?\b/i, slug: "best-free-camping-apps-australia" },

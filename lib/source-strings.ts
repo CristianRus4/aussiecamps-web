@@ -647,6 +647,8 @@ export const introCtaStrings = {
   "camping-in-yamba": "To compare the Yuraygir camps and the Yamba holiday parks side by side, save them to a trip in the <a>AussieCamps app</a> and see the drive between each one.",
   "bribie-island-camping": "To line up Ocean Beach or Bongaree with your fuel stop and your next camp, save them to a trip in the <a>AussieCamps app</a> and see the drive between them.",
   "camping-south-west-rocks-crescent-head": "To compare Trial Bay, Hat Head and Crescent Head side by side, the <a>AussieCamps app</a> shows each camp's fees and facilities and the driving distance between your stops.",
+  "hot-springs-with-camping-australia": "To line up a spring, the camp beside it and the drive between them, the <a>AussieCamps app</a> shows each stop's distance and lets you save the whole run as a trip.",
+  "great-ocean-road-caravan-parks-torquay-lorne-apollo-bay": "Save each night's park to a trip in the <a>AussieCamps app</a> and see the drive from Torquay to Apollo Bay.",
   "camping-forster-seal-rocks": "Plan the Forster to Seal Rocks leg in the <a>AussieCamps app</a> and see the distance between each camp.",
 } satisfies Record<string, string>;
 export type IntroCtaSlug = keyof typeof introCtaStrings;
