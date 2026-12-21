@@ -33,6 +33,11 @@ const targets: LinkTarget[] = [
   { pattern: /\bBrisbane to Coffs Harbour drive\b/i, slug: "brisbane-to-coffs-harbour-drive" },
   { pattern: /\bMoreton and Stradbroke guide\b/i, slug: "moreton-island-north-stradbroke-island-camping" },
   { pattern: /\bCooloola guide\b/i, slug: "cooloola-teewah-beach-camping" },
+  // South West Rocks and Forster guides (Jan 2027).
+  { pattern: /\bfree camping on the NSW Mid North Coast\b/i, slug: "free-camping-mid-north-coast-nsw" },
+  { pattern: /\bfree camping guide for the Mid North Coast\b/i, slug: "free-camping-mid-north-coast-nsw" },
+  { pattern: /\bNewcastle and Hunter free camping guide\b/i, slug: "free-camping-near-newcastle-hunter" },
+  { pattern: /\bBIG4, Discovery and NRMA comparison\b/i, slug: "big4-vs-discovery-parks-vs-nrma" },
   // App comparison guides: a distinctive phrase, first, so a paragraph that also names a dump point or a state still links the comparison.
   { pattern: /\broad trip (?:planner |planning )?apps?\b|\btrip (?:planner|planning) apps?\b|\broute planner apps?\b/i, slug: "best-road-trip-planner-apps-australia" },
   { pattern: /\bbest free camping apps?\b/i, slug: "best-free-camping-apps-australia" },
