@@ -7,11 +7,13 @@ import campingSouthWestRocksCrescentHead, { faq as faqCampingSouthWestRocksCresc
 import hotSpringsWithCampingAustralia, { faq as faqHotSpringsWithCampingAustralia } from "@/lib/costs/hot-springs-with-camping-australia";
 import greatOceanRoadCaravanParksTorquayLorneApolloBay, { faq as faqGreatOceanRoadCaravanParksTorquayLorneApolloBay } from "@/lib/costs/great-ocean-road-caravan-parks-torquay-lorne-apollo-bay";
 import campingForsterSealRocks, { faq as faqCampingForsterSealRocks } from "@/lib/costs/camping-forster-seal-rocks";
+import campingNaroomaMerimbulaEden, { faq as faqCampingNaroomaMerimbulaEden } from "@/lib/costs/camping-narooma-merimbula-eden";
+import campingKiamaWollongong, { faq as faqCampingKiamaWollongong } from "@/lib/costs/camping-kiama-wollongong";
 
 /**
  * Gap guides added from the 22 December 2026 gaps job, in publish-date order.
  */
-export const gapsArticles: Article[] = [australiaInJanuaryFebruaryCamping, campingNoosaSunshineCoast, campingInYamba, bribieIslandCamping, campingSouthWestRocksCrescentHead, hotSpringsWithCampingAustralia, greatOceanRoadCaravanParksTorquayLorneApolloBay, campingForsterSealRocks];
+export const gapsArticles: Article[] = [australiaInJanuaryFebruaryCamping, campingNoosaSunshineCoast, campingInYamba, bribieIslandCamping, campingSouthWestRocksCrescentHead, hotSpringsWithCampingAustralia, greatOceanRoadCaravanParksTorquayLorneApolloBay, campingForsterSealRocks, campingNaroomaMerimbulaEden, campingKiamaWollongong];
 export const gapsFaqs: Record<string, readonly (readonly [string, string])[]> = {
   [australiaInJanuaryFebruaryCamping.slug]: faqAustraliaInJanuaryFebruaryCamping,
   [campingNoosaSunshineCoast.slug]: faqCampingNoosaSunshineCoast,
@@ -21,4 +23,6 @@ export const gapsFaqs: Record<string, readonly (readonly [string, string])[]> = 
   [hotSpringsWithCampingAustralia.slug]: faqHotSpringsWithCampingAustralia,
   [greatOceanRoadCaravanParksTorquayLorneApolloBay.slug]: faqGreatOceanRoadCaravanParksTorquayLorneApolloBay,
   [campingForsterSealRocks.slug]: faqCampingForsterSealRocks,
+  [campingNaroomaMerimbulaEden.slug]: faqCampingNaroomaMerimbulaEden,
+  [campingKiamaWollongong.slug]: faqCampingKiamaWollongong,
 };

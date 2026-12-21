@@ -43,6 +43,14 @@ const targets: LinkTarget[] = [
   { pattern: /\bwhether camping in Australia is dangerous\b/i, slug: "is-camping-in-australia-dangerous" },
   { pattern: /\bGreat Ocean Walk camping guide\b/i, slug: "great-ocean-walk-camping-2026-27" },
   { pattern: /\bfree camping guide for Geelong and the Great Ocean Road\b/i, slug: "free-camping-near-geelong-great-ocean-road" },
+  // South coast guides (Jan 2027).
+  { pattern: /\bSydney to the Sapphire Coast camping guide\b/i, slug: "sydney-south-coast-camping" },
+  { pattern: /\bfree camping near Batemans Bay\b/i, slug: "free-camping-batemans-bay" },
+  { pattern: /\bnational park campsites sell out\b/i, slug: "national-park-campsites-sell-out-summer-australia" },
+  { pattern: /\bSydney to Melbourne drive\b/i, slug: "sydney-to-melbourne-drive" },
+  { pattern: /\bfree camping in New South Wales\b/i, slug: "free-camping-new-south-wales" },
+  { pattern: /\bfree camping in Jervis Bay\b/i, slug: "free-camping-jervis-bay" },
+  { pattern: /\bcamping in Narooma, Merimbula and Eden\b/i, slug: "camping-narooma-merimbula-eden" },
   // App comparison guides: a distinctive phrase, first, so a paragraph that also names a dump point or a state still links the comparison.
   { pattern: /\broad trip (?:planner |planning )?apps?\b|\btrip (?:planner|planning) apps?\b|\broute planner apps?\b/i, slug: "best-road-trip-planner-apps-australia" },
   { pattern: /\bbest free camping apps?\b/i, slug: "best-free-camping-apps-australia" },
