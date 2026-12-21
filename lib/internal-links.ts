@@ -23,6 +23,7 @@ type LinkTarget = { pattern: RegExp; slug: string };
 
 const targets: LinkTarget[] = [
   // Cooloola and Teewah Beach guide (22 Dec 2026): distinctive phrases the guide's own prose uses, so no other guide's links change.
+  { pattern: /\bCooloola and Teewah Beach camping guide\b/i, slug: "cooloola-teewah-beach-camping" },
   { pattern: /\bK'gari camping permits guide\b/i, slug: "kgari-fraser-island-camping-permits" },
   { pattern: /\bbeach driving rules guide\b/i, slug: "can-i-drive-on-the-beach-in-australia" },
   { pattern: /\bnational park campsites that sell out in summer guide\b/i, slug: "national-park-campsites-sell-out-summer-australia" },
