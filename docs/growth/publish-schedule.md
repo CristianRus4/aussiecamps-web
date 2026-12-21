@@ -345,6 +345,8 @@ To preview a site as it will be on a given day: `BUILD_DATE=2026-11-05 npm run b
 | 2026-12-31 | cairns-to-port-douglas-cape-tribulation-drive | scheduled |
 | 2027-01-01 | ten-day-campervan-itinerary-cairns-tropical-north | scheduled |
 | 2027-01-02 | townsville-to-cairns-drive | scheduled |
+| 2027-01-03 | australia-in-january-february-camping | scheduled |
+| 2027-01-04 | camping-noosa-sunshine-coast | scheduled |
 | 2027-01-05 | overland-track-2027-28-bookings | scheduled |
 | 2027-01-06 | aurora-australis-tasmanian-wildflowers-camping | scheduled |
 | 2027-01-07 | camping-in-yamba | scheduled |
