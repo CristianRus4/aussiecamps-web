@@ -363,6 +363,8 @@ To preview a site as it will be on a given day: `BUILD_DATE=2026-11-05 npm run b
 | 2027-01-18 | yorke-peninsula-camping | scheduled |
 | 2027-01-19 | sydney-to-jervis-bay-drive | scheduled |
 | 2027-01-20 | melbourne-to-bright-drive | scheduled |
+| 2027-01-21 | albany-to-esperance-drive | scheduled |
+| 2027-01-22 | hobart-to-cradle-mountain-drive | scheduled |
 | 2027-02-08 | free-camping-near-townsville-mackay | scheduled |
 | 2027-02-09 | whale-watching-marine-wildlife-camping-australia | scheduled |
 | 2027-02-10 | free-camping-port-augusta-flinders-ranges | scheduled |

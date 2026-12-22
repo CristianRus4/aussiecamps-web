@@ -15,11 +15,13 @@ import murrayRiverCampingNswVictoria, { faq as faqMurrayRiverCampingNswVictoria 
 import yorkePeninsulaCamping, { faq as faqYorkePeninsulaCamping } from "@/lib/costs/yorke-peninsula-camping";
 import sydneyToJervisBayDrive, { faq as faqSydneyToJervisBayDrive } from "@/lib/costs/sydney-to-jervis-bay-drive";
 import melbourneToBrightDrive, { faq as faqMelbourneToBrightDrive } from "@/lib/costs/melbourne-to-bright-drive";
+import albanyToEsperanceDrive, { faq as faqAlbanyToEsperanceDrive } from "@/lib/costs/albany-to-esperance-drive";
+import hobartToCradleMountainDrive, { faq as faqHobartToCradleMountainDrive } from "@/lib/costs/hobart-to-cradle-mountain-drive";
 
 /**
  * Gap guides added from the 22 December 2026 gaps job, in publish-date order.
  */
-export const gapsArticles: Article[] = [australiaInJanuaryFebruaryCamping, campingNoosaSunshineCoast, campingInYamba, bribieIslandCamping, campingSouthWestRocksCrescentHead, hotSpringsWithCampingAustralia, greatOceanRoadCaravanParksTorquayLorneApolloBay, campingForsterSealRocks, campingNaroomaMerimbulaEden, campingKiamaWollongong, eastGippslandCoastCamping, campingInverlochSouthGippsland, murrayRiverCampingNswVictoria, yorkePeninsulaCamping, sydneyToJervisBayDrive, melbourneToBrightDrive];
+export const gapsArticles: Article[] = [australiaInJanuaryFebruaryCamping, campingNoosaSunshineCoast, campingInYamba, bribieIslandCamping, campingSouthWestRocksCrescentHead, hotSpringsWithCampingAustralia, greatOceanRoadCaravanParksTorquayLorneApolloBay, campingForsterSealRocks, campingNaroomaMerimbulaEden, campingKiamaWollongong, eastGippslandCoastCamping, campingInverlochSouthGippsland, murrayRiverCampingNswVictoria, yorkePeninsulaCamping, sydneyToJervisBayDrive, melbourneToBrightDrive, albanyToEsperanceDrive, hobartToCradleMountainDrive];
 export const gapsFaqs: Record<string, readonly (readonly [string, string])[]> = {
   [australiaInJanuaryFebruaryCamping.slug]: faqAustraliaInJanuaryFebruaryCamping,
   [campingNoosaSunshineCoast.slug]: faqCampingNoosaSunshineCoast,
@@ -37,4 +39,6 @@ export const gapsFaqs: Record<string, readonly (readonly [string, string])[]> = 
   [yorkePeninsulaCamping.slug]: faqYorkePeninsulaCamping,
   [sydneyToJervisBayDrive.slug]: faqSydneyToJervisBayDrive,
   [melbourneToBrightDrive.slug]: faqMelbourneToBrightDrive,
+  [albanyToEsperanceDrive.slug]: faqAlbanyToEsperanceDrive,
+  [hobartToCradleMountainDrive.slug]: faqHobartToCradleMountainDrive,
 };

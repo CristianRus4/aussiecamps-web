@@ -58,6 +58,11 @@ const targets: LinkTarget[] = [
   // Sydney to Jervis Bay and Melbourne to Bright drives (Jan 2027).
   { pattern: /\bcamping in Kiama and Wollongong\b/i, slug: "camping-kiama-wollongong" },
   { pattern: /\bfree camping at Jervis Bay\b/i, slug: "free-camping-jervis-bay" },
+  // Albany to Esperance and Hobart to Cradle Mountain drives (Jan 2027).
+  { pattern: /\bPerth to Esperance drive\b/i, slug: "perth-to-esperance-drive" },
+  { pattern: /\bEsperance camping guide\b/i, slug: "esperance-camping-guide" },
+  { pattern: /\bLaunceston to Cradle Mountain drive\b/i, slug: "launceston-to-cradle-mountain-drive" },
+  { pattern: /\bwest coast road trip through Strahan and Cradle Mountain\b/i, slug: "tasmania-west-coast-road-trip-strahan-cradle-mountain" },
   // East Gippsland guide (Jan 2027).
   { pattern: /\bMelbourne to Lakes Entrance drive guide\b/i, slug: "melbourne-to-lakes-entrance-gippsland-drive" },
   // App comparison guides: a distinctive phrase, first, so a paragraph that also names a dump point or a state still links the comparison.
@@ -146,6 +151,9 @@ const stateNames: Record<string, string[]> = {
   "free-camping-northern-territory": ["the NT", "NT", "the Northern Territory", "Northern Territory"],
 };
 
+/** Drives whose title would add a link inside a guide that is already live, which would make its translations stale. */
+const noDerivedLink = new Set(["albany-to-esperance-drive"]);
+
 /**
  * Links to the guides that had none (SEO audit, 15 Dec 2026): 306 of 366 guides had no link inside another
  * guide's prose, the drive guides and the free camping guides for a state, region or town among them, so
@@ -162,7 +170,7 @@ const derivedTargets: LinkTarget[] = allArticles.flatMap((article): LinkTarget[]
     return [{ pattern: new RegExp(`\\bfree (?:camping|camps?) (?:in|near|at|around|on|across) (?:the )?(?:${places.map(placePattern).join("|")})\\b`, "i"), slug: article.slug }];
   }
   const drive = /^(.+?) to (?:the )?(.+?)(?: and .+?)? Drive\b(.*)$/.exec(article.title);
-  if (drive && article.slug.endsWith("-drive")) {
+  if (drive && article.slug.endsWith("-drive") && !noDerivedLink.has(article.slug)) {
     const [from, to] = [placePattern(drive[1]), placePattern(drive[2])];
     const routes = [`${from} to (?:the )?${to}`, ...(/Both Ways/i.test(drive[3]) ? [`${to} to (?:the )?${from}`] : [])];
     return [{ pattern: new RegExp(`\\b(?:${routes.join("|")})\\b`, "i"), slug: article.slug }];
