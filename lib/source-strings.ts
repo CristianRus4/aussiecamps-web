@@ -652,6 +652,8 @@ export const introCtaStrings = {
   "camping-forster-seal-rocks": "Plan the Forster to Seal Rocks leg in the <a>AussieCamps app</a> and see the distance between each camp.",
   "camping-narooma-merimbula-eden": "To weigh the Mimosa Rocks and Beowa beach camps against the town holiday parks, open them side by side in the <a>AussieCamps app</a> and save the ones that suit your run down the coast.",
   "camping-kiama-wollongong": "For a weekend that starts after work on Friday, check which Illawarra parks suit your rig in the <a>AussieCamps app</a> and put them on a trip with your Grand Pacific Drive stops.",
+  "east-gippsland-coast-camping": "To line up a Cape Conran beach camp against a Mallacoota or Lakes Entrance park before you drive east, compare them in the <a>AussieCamps app</a> and save your picks to a trip.",
+  "camping-inverloch-south-gippsland": "Before you pick between the Inverloch foreshore, Venus Bay and Walkerville, check which parks take your dog or your van in the <a>AussieCamps app</a>.",
 } satisfies Record<string, string>;
 export type IntroCtaSlug = keyof typeof introCtaStrings;
 

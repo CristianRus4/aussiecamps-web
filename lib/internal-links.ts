@@ -51,6 +51,8 @@ const targets: LinkTarget[] = [
   { pattern: /\bfree camping in New South Wales\b/i, slug: "free-camping-new-south-wales" },
   { pattern: /\bfree camping in Jervis Bay\b/i, slug: "free-camping-jervis-bay" },
   { pattern: /\bcamping in Narooma, Merimbula and Eden\b/i, slug: "camping-narooma-merimbula-eden" },
+  // East Gippsland guide (Jan 2027).
+  { pattern: /\bMelbourne to Lakes Entrance drive guide\b/i, slug: "melbourne-to-lakes-entrance-gippsland-drive" },
   // App comparison guides: a distinctive phrase, first, so a paragraph that also names a dump point or a state still links the comparison.
   { pattern: /\broad trip (?:planner |planning )?apps?\b|\btrip (?:planner|planning) apps?\b|\broute planner apps?\b/i, slug: "best-road-trip-planner-apps-australia" },
   { pattern: /\bbest free camping apps?\b/i, slug: "best-free-camping-apps-australia" },

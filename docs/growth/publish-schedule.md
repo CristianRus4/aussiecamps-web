@@ -357,6 +357,8 @@ To preview a site as it will be on a given day: `BUILD_DATE=2026-11-05 npm run b
 | 2027-01-12 | camping-forster-seal-rocks | scheduled |
 | 2027-01-13 | camping-narooma-merimbula-eden | scheduled |
 | 2027-01-14 | camping-kiama-wollongong | scheduled |
+| 2027-01-15 | east-gippsland-coast-camping | scheduled |
+| 2027-01-16 | camping-inverloch-south-gippsland | scheduled |
 | 2027-02-08 | free-camping-near-townsville-mackay | scheduled |
 | 2027-02-09 | whale-watching-marine-wildlife-camping-australia | scheduled |
 | 2027-02-10 | free-camping-port-augusta-flinders-ranges | scheduled |

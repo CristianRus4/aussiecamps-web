@@ -1,0 +1,27 @@
+# Camping in Inverloch and South Gippsland: facts
+
+| Fact | Page | What it said or note | Read |
+|---|---|---|---|
+| Inverloch Foreshore: powered and unpowered, beside Anderson Inlet on The Esplanade, camp kitchen, laundry, BBQ; pets 1 May to 31 July only, one per booking | https://www.big4.com.au/caravan-parks/vic/gippsland/ingenia-holidays-inverloch-foreshore | As stated; blackout dates may apply | 23 Dec 2026 |
+| Foreshore 9 to 11 Feb 2027: unpowered $94, powered $110 for 2 nights | https://www.big4.com.au/caravan-parks/vic/gippsland/ingenia-holidays-inverloch-foreshore?start=2027-02-09&end=2027-02-11&adults=2 | $47 and $55 a night | 23 Dec 2026 |
+| Inverloch BIG4 holiday park: powered grass $133, drive-through $153 for 2 nights; pets on selected sites and cabins | https://www.big4.com.au/caravan-parks/vic/gippsland/ingenia-holidays-inverloch?start=2027-02-09&end=2027-02-11&adults=2 | $66.50 and $76.50 a night | 23 Dec 2026 |
+| Cape Paterson holiday park: powered $96, ocean view $152 for 2 nights; pets on designated sites | https://www.big4.com.au/caravan-parks/vic/gippsland/ingenia-holidays-cape-paterson?start=2027-02-09&end=2027-02-11&adults=2 | $48 and $76 a night | 23 Dec 2026 |
+| Venus Bay: powered $45/$50/$95, unpowered $35/$40/$50 (off peak, shoulder, peak); pets on sites all year, not cabins; unpowered for small and rooftop tents | https://venusbaycaravanpark.com.au/camping-caravan-sites/ | 2 people; shoulder 1 Sep to 30 Apr outside peak | 22 Dec 2026 |
+| Venus Bay: bore water with drinking water near amenities; 500 m from main surf beach, patrolled daily in summer school holidays; five surf beaches; Point Smythe | https://venusbaycaravanpark.com.au/ | As stated | 22 Dec 2026 |
+| Walkerville: 128 sites, 1 km, 2 bungalows; untreated water; no campfires in fire danger period | https://www.walkervilleforeshore.com.au/campground/ | As stated | 22 Dec 2026 |
+| Walkerville peak (26 Dec to 31 Jan) $53 powered, $49 unpowered; shoulder $49/$44; off peak $44/$38; 2 adults; extra adult $11, child 3 to 16 $6; no pets | https://www.walkervilleforeshore.com.au/rates/ | Page says effective 1 July 2023; booking portal showed $49/$44 by default on 23 Dec 2026 | 23 Dec 2026 |
+| Walkerville bookings 12 months ahead; Boxing Day to end January released in July; max 2 sites at peak | https://www.walkervilleforeshore.com.au/booking-faqs/ | As stated | 22 Dec 2026 |
+| Bear Gully: 32 sites, non-flush toilets, communal fireplaces, no water, no dogs, unpatrolled and not recommended for swimming; nearest patrolled Sandy Point and Venus Bay; closes on Catastrophic days | https://www.parks.vic.gov.au/places-to-see/parks/cape-liptrap-coastal-park/where-to-stay/bear-gully-campground | As stated | 22 Dec 2026 |
+| Bear Gully $17.80 (12 Jan 2027), $16 (15 Jun 2027) | https://bookings.parks.vic.gov.au/bear-gully-campground | Half price | 22 Dec 2026 |
+| Stays to 31 Aug 2027 open 13 Jan 2027; half price to 30 June 2027 | https://www.parks.vic.gov.au/where-to-stay/booking-information | Non Tidal River sites | 22 Dec 2026 |
+| Waratah Bay peak $107 powered, $90 unpowered (up to 6); 26 Jan to 24 Mar 2027 powered $63/$70, unpowered $55/$62 (2 people) | https://waratahbaycaravanpark.com.au/wp-content/uploads/2026/06/Tariff-Rates-2026.png | July 2026 to June 2027 tariff sheet | 23 Dec 2026 |
+| Waratah Bay: dogs on leads on sites, none in cabins; December and January minimum 7 nights | https://waratahbaycaravanpark.com.au/?page_id=145 | Tariff image says minimum may apply | 23 Dec 2026 |
+| Inverloch patrols 2026-27: peak 25 Dec to 31 Jan Sat 1pm to 6pm, Sun and holidays 10am to 6pm; lifeguards weekdays and Sat mornings 29 Dec to 25 Jan; post season 1 Feb to 11 Apr weekends and holidays | https://islsc.org.au/patrols/ | As stated | 23 Dec 2026 |
+| Cape Paterson First Surf Beach listed as a patrolled beach | https://beachsafe.org.au/vic/bass-coast/inverloch | No patrol on the day read | 23 Dec 2026 |
+| Venus Bay No. 1 patrolled in summer; strong currents and rips | https://www.parks.vic.gov.au/places-to-see/parks/cape-liptrap-coastal-park | As stated | 22 Dec 2026 |
+| Lime kilns at Walkerville South; port supplied Melbourne; Cape Liptrap lighthouse | https://www.parks.vic.gov.au/places-to-see/parks/cape-liptrap-coastal-park | As stated | 22 Dec 2026 |
+| Dinosaur fossil finds, Eagles Nest lookout wheelchair access | https://www.parks.vic.gov.au/places-to-see/parks/yallock-bulluk-marine-and-coastal-park | As stated | 23 Dec 2026 |
+| Bunurong rockpooling; average surface water temperature 17.5C; large unexpected waves | https://www.parks.vic.gov.au/places-to-see/parks/bunurong-marine-national-park | As stated | 23 Dec 2026 |
+| Bass Coast: camping allowed in licensed caravan parks or camping grounds, elsewhere may require a permit | https://www.basscoast.vic.gov.au/Living-in-Bass-Coast/Community-Safety/Local-Laws-You-Should-Know | As stated | 23 Dec 2026 |
+| South Gippsland: no camping in a municipal place without a permit unless in a camping area (clause 15) | https://www.southgippsland.vic.gov.au/download/downloads/id/4777/south_gippsland_general_local_law_2024.pdf | General Local Law 2024 | 23 Dec 2026 |
+| Distances: Melbourne to Inverloch 144 km, 1h55; Inverloch to Cape Paterson 14, Venus Bay 30, Walkerville North 44, Waratah Bay 54, Tidal River 93, Wonthaggi 13 km | https://router.project-osrm.org | OSRM, OpenStreetMap | 23 Dec 2026 |
