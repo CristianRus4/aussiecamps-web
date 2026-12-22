@@ -19,11 +19,13 @@ import albanyToEsperanceDrive, { faq as faqAlbanyToEsperanceDrive } from "@/lib/
 import hobartToCradleMountainDrive, { faq as faqHobartToCradleMountainDrive } from "@/lib/costs/hobart-to-cradle-mountain-drive";
 import snakesCampingAustralia, { faq as faqSnakesCampingAustralia } from "@/lib/costs/snakes-camping-australia";
 import swagCampingAustralia, { faq as faqSwagCampingAustralia } from "@/lib/costs/swag-camping-australia";
+import caravanParkCabinsAustralia, { faq as faqCaravanParkCabinsAustralia } from "@/lib/costs/caravan-park-cabins-australia";
+import farmStaysAustralia, { faq as faqFarmStaysAustralia } from "@/lib/costs/farm-stays-australia";
 
 /**
  * Gap guides added from the 22 December 2026 gaps job, in publish-date order.
  */
-export const gapsArticles: Article[] = [australiaInJanuaryFebruaryCamping, campingNoosaSunshineCoast, campingInYamba, bribieIslandCamping, campingSouthWestRocksCrescentHead, hotSpringsWithCampingAustralia, greatOceanRoadCaravanParksTorquayLorneApolloBay, campingForsterSealRocks, campingNaroomaMerimbulaEden, campingKiamaWollongong, eastGippslandCoastCamping, campingInverlochSouthGippsland, murrayRiverCampingNswVictoria, yorkePeninsulaCamping, sydneyToJervisBayDrive, melbourneToBrightDrive, albanyToEsperanceDrive, hobartToCradleMountainDrive, snakesCampingAustralia, swagCampingAustralia];
+export const gapsArticles: Article[] = [australiaInJanuaryFebruaryCamping, campingNoosaSunshineCoast, campingInYamba, bribieIslandCamping, campingSouthWestRocksCrescentHead, hotSpringsWithCampingAustralia, greatOceanRoadCaravanParksTorquayLorneApolloBay, campingForsterSealRocks, campingNaroomaMerimbulaEden, campingKiamaWollongong, eastGippslandCoastCamping, campingInverlochSouthGippsland, murrayRiverCampingNswVictoria, yorkePeninsulaCamping, sydneyToJervisBayDrive, melbourneToBrightDrive, albanyToEsperanceDrive, hobartToCradleMountainDrive, snakesCampingAustralia, swagCampingAustralia, caravanParkCabinsAustralia, farmStaysAustralia];
 export const gapsFaqs: Record<string, readonly (readonly [string, string])[]> = {
   [australiaInJanuaryFebruaryCamping.slug]: faqAustraliaInJanuaryFebruaryCamping,
   [campingNoosaSunshineCoast.slug]: faqCampingNoosaSunshineCoast,
@@ -45,4 +47,6 @@ export const gapsFaqs: Record<string, readonly (readonly [string, string])[]> = 
   [hobartToCradleMountainDrive.slug]: faqHobartToCradleMountainDrive,
   [snakesCampingAustralia.slug]: faqSnakesCampingAustralia,
   [swagCampingAustralia.slug]: faqSwagCampingAustralia,
+  [caravanParkCabinsAustralia.slug]: faqCaravanParkCabinsAustralia,
+  [farmStaysAustralia.slug]: faqFarmStaysAustralia,
 };
