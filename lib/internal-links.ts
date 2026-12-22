@@ -66,6 +66,13 @@ const targets: LinkTarget[] = [
   // Snakes and swag camping guides (Jan 2027).
   { pattern: /\bcamping without phone signal\b/i, slug: "camping-without-phone-signal" },
   { pattern: /\bsnakes and camping guide\b/i, slug: "snakes-camping-australia" },
+  // Pet friendly accommodation and car hire guides (Jan 2027).
+  { pattern: /\bfarm stays guide\b/i, slug: "farm-stays-australia" },
+  { pattern: /\bcampervan versus car and tent guide\b/i, slug: "campervan-vs-car-and-tent-australia" },
+  { pattern: /\bcampervan hire insurance and excess guide\b/i, slug: "campervan-hire-insurance-excess-australia" },
+  { pattern: /\b4WD hire basics guide\b/i, slug: "4wd-basics-hire-vehicles-australia" },
+  { pattern: /\bfree camping with a tent guide\b/i, slug: "free-camping-with-a-tent-australia" },
+  { pattern: /\bdriving in Australia with an overseas licence\b/i, slug: "driving-in-australia-overseas-licence" },
   // East Gippsland guide (Jan 2027).
   { pattern: /\bMelbourne to Lakes Entrance drive guide\b/i, slug: "melbourne-to-lakes-entrance-gippsland-drive" },
   // Cost answers added to the travel cost guides (Dec 2026).
