@@ -63,6 +63,9 @@ const targets: LinkTarget[] = [
   { pattern: /\bEsperance camping guide\b/i, slug: "esperance-camping-guide" },
   { pattern: /\bLaunceston to Cradle Mountain drive\b/i, slug: "launceston-to-cradle-mountain-drive" },
   { pattern: /\bwest coast road trip through Strahan and Cradle Mountain\b/i, slug: "tasmania-west-coast-road-trip-strahan-cradle-mountain" },
+  // Snakes and swag camping guides (Jan 2027).
+  { pattern: /\bcamping without phone signal\b/i, slug: "camping-without-phone-signal" },
+  { pattern: /\bsnakes and camping guide\b/i, slug: "snakes-camping-australia" },
   // East Gippsland guide (Jan 2027).
   { pattern: /\bMelbourne to Lakes Entrance drive guide\b/i, slug: "melbourne-to-lakes-entrance-gippsland-drive" },
   // App comparison guides: a distinctive phrase, first, so a paragraph that also names a dump point or a state still links the comparison.
