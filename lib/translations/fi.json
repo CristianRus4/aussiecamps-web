@@ -615,7 +615,9 @@
     "camping-in-yamba": "Jos haluat vertailla Yuraygirin leirintäalueita ja Yamban lomapuistoja rinnakkain, tallenna ne matkaan <a>AussieCamps-sovelluksessa</a> ja katso ajomatka jokaisen välillä.",
     "bribie-island-camping": "Jos haluat yhdistää Ocean Beachin tai Bongaree-leirin polttoaineasemaasi ja seuraavaan leiriisi, tallenna ne matkalle <a>AussieCamps-sovelluksessa</a> ja katso niiden välinen ajomatka.",
     "australia-in-january-february-camping": "Avaa <a>AussieCamps-sovellus</a>, vertaa 7 päivän ennustetta kunkin paikan sivulla ja tallenna viileimmät leirintäalueet matkalle, jotta keskipäivän ajomatkat pysyvät lyhyinä.",
-    "camping-noosa-sunshine-coast": "Zoomaa kartta <a>AussieCamps-sovelluksessa</a> Noosaan ja Sunshine Coastille, tallenna varaamasi puisto ja lauttayhteys samalle matkalle ja katso ajomatka kunkin pysäkin välillä."
+    "camping-noosa-sunshine-coast": "Zoomaa kartta <a>AussieCamps-sovelluksessa</a> Noosaan ja Sunshine Coastille, tallenna varaamasi puisto ja lauttayhteys samalle matkalle ja katso ajomatka kunkin pysäkin välillä.",
+    "camping-south-west-rocks-crescent-head": "Jos haluat verrata Trial Bayta, Hat Headia ja Crescent Headia rinnakkain, <a>AussieCamps-sovellus</a> näyttää kunkin leirin maksut ja varustuksen sekä pysähdystesi välisen ajomatkan.",
+    "camping-forster-seal-rocks": "Suunnittele Forsterin ja Seal Rocksin välinen osuus <a>AussieCamps-sovelluksessa</a> ja katso leirien välinen etäisyys."
   },
   "pitchUi": {
     "eyebrow": "AussieCamps iPhonelle",
@@ -64036,6 +64038,560 @@
         },
         {
           "label": "Healthdirect: meduusojen polttamat"
+        }
+      ]
+    },
+    "camping-south-west-rocks-crescent-head": {
+      "title": "Leirintä South West Rocksissa ja Crescent Headissa: Trial Bay, Hat Head ja Point Plomer",
+      "description": "Mikä leiri kannattaa varata South West Rocksin ja Crescent Headin lähellä: Trial Bay Gaol alkaen 57 AUD yöltä kahdelle, Hat Headin metsäleirit alkaen 12 AUD ja koiraystävällinen rantaleiri Delicatessa.",
+      "region": "New South Wales",
+      "imageAlt": "Surffaajia odottamassa kullanhohtoisessa iltavalossa aaltoa, joka murtuu kallioniemellä Crescent Headissa, etualalla pandanuksen lehtiä",
+      "intro": "Varaa Trial Bay Gaol -leirintäalue, jos haluat South West Rocksin leirin, jossa on sähkö, suihkut ja ranta ovella, ja jokin Hat Headin tai Goolawahin edullisemmista metsäleireistä, jos haluat rauhaa. Kansallispuistojen leiripaikat maksavat täällä 12 AUD:n ja 24 AUD:n välillä yöltä kahdelta hengeltä Smoky Capessa, Hungry Gatessa, Delicatessa, Racecoursessa, Melaleucassa ja Point Plomerissa, ja Trial Bayssa 57 AUD (sähköttömällä paikalla, maaliskuun 2027 yön normaalihinta). Kansallispuistojen leireistä vain Delicatessa sallitaan koirat. Kaupunkien välillä on tietä pitkin noin 58 km, joten valitse toinen pää sen sijaan, että yrittäisit kattaa molemmat viikonlopun aikana.",
+      "sections": [
+        {
+          "heading": "Minkä leirin valitset",
+          "body": [
+            "Valitse Trial Bay Gaol perhematkalle tai ensimmäiselle vierailulle, Smoky Cape tai Hungry Gate edulliselle metsäviikonlopulle, Delicate, jos koira tulee mukaan, ja Point Plomer, jos tulet surffaamaan etkä pelkää syrjäistä leiriä. Kaikki alla olevat NSW National Parksin leirit varataan verkossa, sisäänkirjautuminen on klo 14 jälkeen ja uloskirjautuminen ennen klo 10, eikä yhdessäkään ole juomavettä Trial Bayta lukuun ottamatta. Yksikään ei ole ilmainen: ilmaisia öitä varten katso oppaamme <a data-guide=\"free-camping-mid-north-coast-nsw\">ilmaisleirintä NSW:n Mid North Coastilla</a>.",
+            "Hinnat ovat kahdelle aikuiselle yhdeltä yöltä 9.-10. maaliskuuta 2027 normaalihintaan, joten koulujen lomat ja pitkät viikonloput voivat maksaa enemmän, ja kassalla lisätään 2,5 %:n varausmaksu. Puistoon pääsy maksetaan erikseen, kun se koskee kohdetta: 8 AUD ajoneuvolta päivässä Hat Headin ja Limeburners Creekin kansallispuistoissa."
+          ],
+          "tips": [
+            "Trial Bay sähköä ja suihkuja varten",
+            "Delicate on ainoa leiri koirille",
+            "Ota vettä mukaan kaikkiin leireihin Trial Bayta lukuun ottamatta"
+          ],
+          "table": {
+            "caption": "Kansallispuistojen leirit South West Rocksin ja Crescent Headin lähellä, NSW National Parksin mukaan. Hinta on kahdelle aikuiselle, yksi yö, sähköton paikka, normaalihinta.",
+            "head": [
+              "Leiri",
+              "Paikkoja",
+              "Hinta kahdelle",
+              "Sopii parhaiten",
+              "Koirat"
+            ],
+            "rows": [
+              [
+                "Trial Bay Gaol (Arakoon NP)",
+                "91",
+                "57 AUD (67 AUD sähköpaikka)",
+                "Perheille, sähköä, leirikeittiö",
+                "Ei"
+              ],
+              [
+                "Smoky Cape (Hat Head NP)",
+                "20",
+                "12 AUD sekä 8 AUD sisäänpääsy",
+                "Rauhallinen metsäleirintä, päällystämätön tie",
+                "Ei"
+              ],
+              [
+                "Hungry Gate (Hat Head NP)",
+                "20",
+                "12 AUD sekä 8 AUD sisäänpääsy",
+                "10 minuutin kävely rannalle",
+                "Ei"
+              ],
+              [
+                "Delicate (Goolawah Regional Park)",
+                "40",
+                "24 AUD",
+                "Rantaleirintä koiran kanssa",
+                "Kyllä, hihnassa"
+              ],
+              [
+                "Racecourse (Goolawah NP)",
+                "20",
+                "24 AUD",
+                "Surffausta ja valaita, pieni ja yksinkertainen",
+                "Ei"
+              ],
+              [
+                "Melaleuca (Limeburners Creek NP)",
+                "50",
+                "24 AUD sekä 8 AUD sisäänpääsy",
+                "Suojaisa, ruohoinen ja rauhallinen",
+                "Ei"
+              ],
+              [
+                "Point Plomer (Limeburners Creek NP)",
+                "84",
+                "24 AUD sekä 8 AUD sisäänpääsy",
+                "Surffaajille ja perheille, syrjäinen",
+                "Ei"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "South West Rocks ja Trial Bay Gaol",
+          "body": [
+            "Trial Bay Gaol -leirintäalue on se, jonka kannattaa varata South West Rocksissa. Se sijaitsee Front Beachin vieressä Arakoon National Parkissa, ja siellä on 91 paikkaa teltoille, telttaperäkärryille, asuntovaunuille ja matkailuautoille, vesihuuhteluvessat, kuumat ja kylmät suihkut, pesutupa, leirikeittiö jääkaapilla ja mikroaaltouunilla sekä <a data-guide=\"camping-water-planning\">juomavettä</a>. Sähköttömät paikat maksoivat 57 AUD yöltä kahdelle ja sähköpaikat 67 AUD maaliskuun 2027 yönä. Paikalla saa olla yksi teltta tai yksi matkailuauto, perävaunu tai asuntovaunu lisäosan kanssa, ja enintään kuusi henkilöä. Kaikkien varusteiden on pysyttävä paikan rajojen sisällä ja 1,5 m:n päässä reunasta.",
+            "South West Rocksista ajetaan Phillip Drivea ja Cardwell Streetiä pitkin päällystettyä tietä, joten perille pääsee mikä tahansa auto tai matkailuauto. Leiristä on lyhyt kävelymatka Trial Bay Gaolin raunioille, ja museo on auki joka päivä klo 9-16.30 joulupäivää lukuun ottamatta, aikuisten pääsylippu 11 AUD (alennettu 8 AUD, perhe 30 AUD). Kaksi varoitusta puistolta: venerampin lähellä olevat paikat voivat olla meluisia jo klo 4 alkaen marliinikauden aikaan tammikuusta huhtikuuhun, eikä läheisissä Mermaid Poolsissa suositella uimista, koska suuret aallot huuhtovat kallioiden yli ja voivat viedä ihmiset mukanaan. Valaat kulkevat Trial Bayn ohi pohjoiseen talvella ja etelään keväällä.",
+            "Jos kansallispuiston leiri on täynnä, kaupungin lomapuistot löytyvät alla olevasta osiosta."
+          ],
+          "tips": [
+            "Päällystettyä tietä koko matkan",
+            "Hiljaiset tunnit ja marliinikauden melu",
+            "Jätä Mermaid Pools uimapaikkana väliin"
+          ]
+        },
+        {
+          "heading": "Hat Head, Smoky Cape ja Hungry Gate",
+          "body": [
+            "Smoky Cape ja Hungry Gate ovat Hat Head National Parkin edullinen ja rauhallinen pari, 12 AUD yöltä kahdelle. Molemmissa on vessat, piknikpöydät ja sähköttömät paikat teltoille, telttaperäkärryille ja autoille, eikä kummassakaan ole <a data-guide=\"camping-water-planning\">juomavettä</a> tai suihkuja, joten tuo mukanasi kaikki tarvitsemasi. Smoky Capessa on 20 merkitsemätöntä paikkaa sademetsäkaistaleissa majakan alla, ja sinne ajetaan päällystämätöntä tietä, joka on avoinna kaksivetoisille kaikissa säissä, ja South West Rocksiin on lyhyt ajomatka. Hungry Gatessa on 20 paikkaa avoimella aukiolla dyynien suojassa, kenguruita laiduntaa viikunapuiden seassa, ja rannalle on 10 minuutin kävely.",
+            "Molemmat leirit pyytävät pitämään tulen irti maasta: tuo oma tulisija tai hiillos-astia. Lisäksi puistoon pääsy maksaa 8 AUD ajoneuvolta päivässä. Autolla Hat Headiin on noin 30 minuuttia South West Rocksista ja 33 minuuttia Kempseystä."
+          ],
+          "tips": [
+            "Tuo kaikki vetesi mukana",
+            "Vain tulisija tai hiillos-astia",
+            "Sisäänpääsy 8 AUD päivältä"
+          ]
+        },
+        {
+          "heading": "Crescent Head ja Goolawahin rantaleirit",
+          "body": [
+            "Crescent Head Holiday Park Pacific Streetillä on helppo vaihtoehto kaupungissa, ja sen hinnat ovat alla lomapuistojen osiossa. Delicate-leirintäalue, 10 km:n päässä Crescent Head Roadilta Goolawah Regional Parkissa, on parempi leiri, jos haluat hiekkaa ja rauhallisen yön. Siellä on 40 merkitsemätöntä sähköttömää paikkaa, vesihuuhteluvessat, kylmät rantasuihkut, piknikpöydät ja myytävänä polttopuita, mutta ei <a data-guide=\"camping-water-planning\">juomavettä</a>, vain porakaivovettä, joka ei ole juomakelpoista. Tie on avoinna vain kuivalla säällä. Racecourse-leirintäalue, vähän matkaa rantaa pitkin Goolawah National Parkissa, tarjoaa 20 paikkaa, vessat ja ulkosuihkun, ja hinta on sama 24 AUD. Racecourse Headland suojaa sitä etelätuulilta, ja se on suosittu surffaajien keskuudessa."
+          ],
+          "tips": [
+            "Delicate on koiraleiri",
+            "Ei juomavettä",
+            "Tie vain kuivalla säällä"
+          ]
+        },
+        {
+          "heading": "Sähköpaikat kaupungissa: lomapuistot",
+          "body": [
+            "Sähköpaikka kaupungissa on kallein South West Rocksissa ja halvin Hat Headissa. Hinnat ovat kahdelle aikuiselle yöltä 9.-10. maaliskuuta 2027, koulujen loma-aikojen ulkopuolella. Horseshoe Bay, Hat Head ja Crescent Head ovat kunnallisia puistoja, joita pyörittää NRMA Parks and Resorts, ja ne löytyvät Macleay Valley Coast Holiday Parksin sivustolta. NRMA South West Rocks Holiday Resortilla on oma varaussivunsa, ja sen jäsenhinta on vielä 10 % alempi.",
+            "Koirat sallitaan joillakin paikoilla kolmessa kunnallisessa puistossa vähäisen ja keskikauden aikana, mutta ei koulujen lomilla talvilomaa lukuun ottamatta, ja yksi koira paikkaa kohden hyväksytään varattaessa. NRMA South West Rocksissa lemmikit sallitaan vain lemmikkiystävällisillä paikoilla. Hat Head Holiday Park sijaitsee kansallispuiston, Korogoro Creekin ja 12 km:n rannan välissä, ja Crescent Head Holiday Park avautuu surffipaikalle."
+          ],
+          "tips": [
+            "Hat Head on halvin",
+            "Koira tarvitsee hyväksytyn paikan",
+            "Sähköpaikat myydään loppuun lomilla"
+          ],
+          "table": {
+            "caption": "Lomapuistojen hinnat kahdelle aikuiselle, yksi yö, 9.-10. maaliskuuta 2027, kunkin puiston varaussivun mukaan. Hinnat nousevat koulujen lomilla.",
+            "head": [
+              "Puisto",
+              "Sähköton",
+              "Sähköpaikka",
+              "Koirat"
+            ],
+            "rows": [
+              [
+                "NRMA South West Rocks Holiday Resort",
+                "46 AUD",
+                "76 AUD",
+                "Vain lemmikkiystävälliset paikat"
+              ],
+              [
+                "Horseshoe Bay Holiday Park, South West Rocks",
+                "Ei näytetty tälle yölle",
+                "69 AUD",
+                "Joitakin paikkoja, ei koulujen lomilla"
+              ],
+              [
+                "Hat Head Holiday Park",
+                "43 AUD",
+                "55 AUD",
+                "Joitakin paikkoja, ei koulujen lomilla"
+              ],
+              [
+                "Crescent Head Holiday Park",
+                "Ei näytetty tälle yölle",
+                "58 AUD (järven rannalla)",
+                "Joitakin paikkoja, ei koulujen lomilla"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Point Plomer ja Melaleuca",
+          "body": [
+            "Point Plomer on surffileiri: 84 merkittyä paikkaa Limeburners Creek National Parkissa, vesihuuhteluvessat, kylmät suihkut, piknikpöydät ja katos näkötasanteella. Crescent Headista ajetaan 12 km päällystettyä tietä Big Hillin sisäänkäynnille ja sitten 5 km soratietä. Crescent Head on Point Plomerin pohjoispuolella, ja puiston mukaan Plomer Road on kaksivetoisille sopiva pohjoisesta ja vain nelivetoisille etelästä, joten kaksivetoinen auto pääsee sisään Crescent Headista, mutta reitti Port Macquarien puolelta on vain nelivetoisille eikä sovellu asuntovaunujen vetämiseen. Soita Kempseyn toimistoon numeroon 02 6561 6700 ennen kuin lähdet vetämään vaunua. Leiri on syrjäinen, joten tule paikalle vesi ja keittimen polttoaine mukanasi: tuli sallitaan vain irti maasta olevissa hiillos-astioissa, jotka voi vuokrata leirin toimistosta, ja matkapuhelinkuuluvuus on rajallinen. Ilmoittaudu toimistossa saapuessasi.",
+            "Melaleuca, 24 AUD ja 50 paikkaa, on rauhallisempi vaihtoehto samassa puistossa, sademetsän ja yksityisen vesireitin reunalla, jossa kukaan ei saa meloa eikä uida. Puisto varoittaa, että varaanit ja dingot etsivät täällä ruokaa, joten pidä ruoka suljettuna. Molemmissa peritään lisäksi puistoon pääsystä 8 AUD ajoneuvolta päivässä."
+          ],
+          "tips": [
+            "Syrjäinen: ota vettä mukaan",
+            "Soratie Big Hillin jälkeen",
+            "Pidä ruoka suljettuna"
+          ]
+        },
+        {
+          "heading": "Koirat, tulet ja säännöt",
+          "body": [
+            "Koirat eivät ole sallittuja kansallispuistoissa, piste: NSW National Parks toteaa, että lemmikit eivät ole sallittuja useimmissa puistoissa ja suojelualueilla, ja Kempsey Shire mainitsee nimeltä Hat Headin, Limeburners Creekin ja Arakoonin. Poikkeus on Delicate Goolawah Regional Parkissa, jossa koirat pidetään hihnassa leirintäalueella ja rantaan johtavilla poluilla ja ne saavat juosta hiekalla ilman hihnaa. Kunta mainitsee myös hihnattomien koirien rannat Crescent Headissa (Delicate Nobby ja Big Hill -rannat sekä Back Beachin ajoneuvopääsyn pohjoispuoli), South West Rocksissa (Back Creek Beach, osa Main Beachistä ja Matty's Flat) ja Hat Headissa, joten tarkista jokainen kyltti. <a data-guide=\"camping-with-dogs-australia\">Leirintä koiran kanssa</a> -oppaamme käsittelee laajempia sääntöjä.",
+            "<a data-guide=\"campfires-camping-australia\">Nuotiosäännöt</a> ovat samat kaikissa näissä leireissä: tuli irti maasta ja hiillos-astiassa, ja melurajoitukset ovat voimassa klo 22 jälkeen Point Plomerissa, Delicatessa, Racecoursessa ja Melaleucassa. Näiden puistojen rannoilla ei ole hengenpelastajia, ja puisto varoittaa voimakkaista virtauksista, joten uida kannattaa lippujen välissä rannalla, jota hengenpelastajat valvovat: South West Rocksin Main Beach, Horseshoe Bay, Hat Head tai Crescent Head. Kunnan hengenpelastajat aloittivat 18. joulukuuta 2026, ja kesän koululomien aikana he valvovat Horseshoe Bayta seitsemänä päivänä viikossa ja muita kolmea maanantaista perjantaihin klo 9-17. Vapaaehtoiset rantapelastajat vastaavat viikonlopuista ja pyhäpäivistä 26. syyskuuta 2026 alkaen 27. huhtikuuta 2027 asti, ja kunta voi muuttaa vuorolistaa ilman ennakkoilmoitusta. Point Plomerissa matkapuhelinkuuluvuus on rajallinen ja Triple Zero -hätänumero tarvitsee kentän, joten kerro jollekulle suunnitelmasi."
+          ],
+          "tips": [
+            "Delicate vain koirille",
+            "Hiillos-astia, ei maassa palava tuli",
+            "Puistojen rannoilla ei ole hengenpelastajia"
+          ]
+        },
+        {
+          "heading": "Perille pääsy ja paras aika matkalle",
+          "body": [
+            "South West Rocks on sivupolku Pacific Highwayn varrella, ja Crescent Head on vielä yksi sivupolku Kempseyn eteläpuolella, joten varaa yksi yö kumpaankin päähän, jos haluat nähdä molemmat. Autolla, pyöristettynä: Sydneystä South West Rocksiin on noin 450 km (5 h 35 min) ja Brisbanesta noin 485 km (5 h 50 min). <a data-guide=\"brisbane-to-coffs-harbour-drive\">Brisbanesta Coffs Harbouriin ajettava reitti</a> käsittelee tietä täältä pohjoiseen.",
+            "Kesä on pääleirintäkausi, ja koulujen lomat täyttävät Trial Bayn ja Point Plomerin leirit, joten varaa ajoissa ja lue varausikkunoista <a data-guide=\"national-park-campsites-sell-out-summer-australia\">kesällä loppuunmyydyt kansallispuistojen leiripaikat</a> -oppaamme. Maaliskuu on Arakoonissa sateisin kuukausi. Talvi on valaiden aikaa, ja Delicate kertoo leirintäalueensa olevan silloin vähemmän täynnä. Keväällä nummella kukkivat luonnonkukat."
+          ],
+          "tips": [
+            "Varaa ajoissa kesäksi",
+            "Maaliskuu on Arakoonissa sateisin",
+            "Talvi on valaiden aikaa"
+          ],
+          "table": {
+            "caption": "Ajoajat autolla, pyöristettynä. Varaa enemmän aikaa matkailuautolla tai vetäessäsi perävaunua.",
+            "head": [
+              "Reitti",
+              "Matka",
+              "Aika"
+            ],
+            "rows": [
+              [
+                "South West Rocks - Kempsey",
+                "Noin 37 km",
+                "Noin 38 min"
+              ],
+              [
+                "Kempsey - Crescent Head",
+                "Noin 21 km",
+                "Noin 21 min"
+              ],
+              [
+                "Crescent Head - Port Macquarie",
+                "Noin 39 km",
+                "Noin 38 min"
+              ],
+              [
+                "South West Rocks - Hat Head",
+                "Noin 29 km",
+                "Noin 31 min"
+              ],
+              [
+                "South West Rocks - Port Macquarie",
+                "Noin 82 km",
+                "Noin 1 h 10 min"
+              ],
+              [
+                "Coffs Harbour - South West Rocks",
+                "Noin 103 km",
+                "Noin 1 h 25 min"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Suunnittele South West Rocksin ja Crescent Headin matka AussieCampsissa",
+          "body": [
+            "Tallenna valitsemasi leirit matkalle, laita ne järjestykseen ja katso niiden välinen ajomatka. Varaa kansallispuistojen paikat NSW National Parksin kautta ja lomapuistot puistoista itsestään.",
+            "AussieCamps toimii iPhonella."
+          ],
+          "tips": [
+            "Tallenna leirit matkalle",
+            "Katso pysähdysten välinen etäisyys",
+            "Vain iPhonelle"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Missä South West Rocksissa on paras leiriytymispaikka?",
+          "Trial Bay Gaol -leirintäalue Arakoon National Parkissa, 5 km:n päässä kaupungista päällystettyä tietä, 91 paikkaa, vesihuuhteluvessat, kuumat suihkut, leirikeittiö ja ranta vieressä. Se on ainoa kansallispuiston leiri täällä, jossa on sähkö. Jos haluat sen sijaan tasaisen, edullisen ja rauhallisen metsäleirin, Hat Head National Parkin Smoky Cape ja Hungry Gate maksavat 12 AUD yöltä kahdelle, mutta vesi tuodaan itse."
+        ],
+        [
+          "Onko Crescent Headissa tai South West Rocksissa ilmaista leirintää?",
+          "Ei. Edullisimmat leirit ovat Smoky Cape ja Hungry Gate Hat Head National Parkissa, 12 AUD yöltä kahdelle, sekä Delicate ja Racecourse Crescent Headin lähellä, 24 AUD. Ilmaisia öitä varten tällä rannikolla on mentävä sisämaahan, ja oppaamme ilmaisleirintä NSW:n Mid North Coastilla käsittelee valtionmetsät."
+        ],
+        [
+          "Voinko leiriytyä koirani kanssa Crescent Headin lähellä?",
+          "Kyllä, Delicate-leirintäalueella Goolawah Regional Parkissa, joka on NSW National Parksin mukaan yksi harvoista rantaleirintäalueista Pohjois-NSW:ssä, joilla koirat sallitaan. Koirat pidetään hihnassa leirintäalueella ja rantaan johtavilla poluilla, ja ne saavat juosta hiekalla ilman hihnaa. Koirat eivät ole sallittuja missään kansallispuistossa, mikä sulkee pois Trial Bayn, Smoky Capen, Hungry Gaten, Point Plomerin, Melaleucan ja Racecoursen."
+        ],
+        [
+          "Tarvitsenko nelivedon Point Plomeriin?",
+          "En Crescent Headista tullessa. Crescent Head on Point Plomerin pohjoispuolella, ja puiston mukaan Plomer Roadille pääsee kaksivetoisella pohjoisesta ja vain nelivetoisella etelästä. Kaksivetoinen auto voi siis ajaa sisään Crescent Headista (12 km päällystettyä tietä ja sitten 5 km soratietä), mutta reitti Port Macquarien puolelta on vain nelivetoisille eikä sovellu asuntovaunujen vetämiseen. Sorakuoppia syntyy sateen jälkeen, joten soita Kempseyn toimistoon numeroon 02 6561 6700 ennen kuin lähdet vetämään vaunua."
+        ],
+        [
+          "Voinko pitää nuotiota täällä kansallispuistojen leireissä?",
+          "Vain joissakin, eikä koskaan maassa. Smoky Cape ja Hungry Gate pyytävät tuomaan oman tulisijan tai hiillos-astian, jotta tuli on irti maasta. Point Plomerissa, Delicatessa, Racecoursessa ja Melaleucassa tuli sallitaan vain irti maasta olevissa hiillos-astioissa, jotka voi vuokrata leirintäalueen hoitajalta. Tarkista, onko voimassa täydellinen tulenteko-kielto, ennen kuin sytytät mitään."
+        ],
+        [
+          "Kuinka kaukana Crescent Head on South West Rocksista?",
+          "Noin 58 km tietä pitkin, ja matka kulkee Kempseyn kautta: South West Rocksista Kempseyyn on noin 37 km (38 minuuttia autolla) ja Kempseystä Crescent Headiin noin 21 km (21 minuuttia). Varaa enemmän aikaa, jos vedät asuntovaunua tai ajat matkailuautolla."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "NSW National Parks: Trial Bay Gaol -leirintäalue"
+        },
+        {
+          "label": "NSW National Parks: Smoky Cape -leirintäalue"
+        },
+        {
+          "label": "NSW National Parks: Hungry Gate -leirintäalue"
+        },
+        {
+          "label": "NSW National Parks: Delicate-leirintäalue"
+        },
+        {
+          "label": "NSW National Parks: Racecourse-leirintäalue"
+        },
+        {
+          "label": "NSW National Parks: Melaleuca-leirintäalue"
+        },
+        {
+          "label": "NSW National Parks: Point Plomer -leirintäalue"
+        },
+        {
+          "label": "NSW National Parks: Trial Bay Gaol"
+        },
+        {
+          "label": "NSW National Parks: lemmikit ja eläimet kansallispuistoissa"
+        },
+        {
+          "label": "Kempsey Shire Council: koirapuistot ja hihnattomien koirien alueet"
+        },
+        {
+          "label": "Kempsey Shire Council: Macleay Valley Coast Holiday Parks"
+        },
+        {
+          "label": "Macleay Valley Coast Holiday Parks"
+        },
+        {
+          "label": "Kempsey Shire Council: rantapelastajien valvonta"
+        },
+        {
+          "label": "NRMA Parks and Resorts: South West Rocks"
+        }
+      ]
+    },
+    "camping-forster-seal-rocks": {
+      "title": "Leirintä Forsterissa ja Seal Rocksissa 2027: puistot, Myall Lakes ja hinnat",
+      "description": "Missä leiriytyä Forsterin, Pacific Palmsin ja Seal Rocksin ympäristössä: lomapuistot alkaen 59 AUD yöltä, Treachery Camp alkaen 44 AUD kahdelle ja kansallispuistojen leirit alkaen 17 AUD.",
+      "region": "New South Wales",
+      "imageAlt": "Pitkä kaari vaaleaa hiekkaa ja vihreää vettä Lighthouse Beachilla Sugarloaf Pointin alla Seal Rocksissa, ja kauempana niemeke",
+      "intro": "Leiriydy Forsterissa tai Tuncurryssa, jos haluat kaupungin ja sähköpaikan, The Ruinsissa Booti Booti National Parkissa, jos haluat metsäleirin suihkuineen, ja Seal Rocksissa, jos haluat pitkän surffirannan eikä juuri muuta. Sähköpaikka maksoi Reflections-puistoissa 59 AUD yöltä kesäkuun 2027 arkiyönä, sähkötön paikka Treachery Campissa maksaa kahdelle 44 AUD:sta 50 AUD:aan, ja kansallispuistojen leirit Myall Lakesissa maksoivat 17 AUD:sta 24 AUD:aan, hintojen mukaan sellaisina kuin luimme ne 22. joulukuuta 2026. Forster on autolla noin 300 km:n päässä Sydneystä ja 166 km:n päässä Newcastlesta.",
+      "sections": [
+        {
+          "heading": "Mikä tukikohta kannattaa valita",
+          "body": [
+            "Valitse sen mukaan, mitä haluat tehdä, sillä alue on pitkä ja leirit ovat hajallaan. Forsterista on autolla noin 16 km ja 17 minuuttia Pacific Palmsin Elizabeth Beachille ja noin 46 km ja 50 minuuttia Seal Rocksiin. Varaa matkailuautolla enemmän aikaa, sillä tiet Seal Rocksiin ja Myall Lakesin leireille ovat kapeita. Sydneystä Forsteriin on noin 300 km ja Newcastlesta noin 166 km.",
+            "Forster ja Tuncurry sopivat perheille, jotka haluavat kaupat, venerampin ja rannat lähelle toisiaan. Pacific Palms on rauhallinen välipysäkki. Seal Rocksissa on majakkakävely, surffausta ja lähes mitään muuta, mikä on juuri sen idea. Myall Lakes National Park sopii melojille ja kaikille, jotka haluavat leiriytyä järven rannalla edullisesti. <a data-guide=\"free-camping-mid-north-coast-nsw\">Mid North Coastin ilmaisleirintäoppaassamme</a> käsitellään ne harvat ilmaiset vaihtoehdot, jotka löytyvät pohjoisempaa."
+          ],
+          "tips": [
+            "Forster kaupunkia ja uima-altaita varten",
+            "Seal Rocks rantaa ja metsää varten",
+            "Myall Lakes järviä varten"
+          ]
+        },
+        {
+          "heading": "Mitä paikka maksaa kahdelle",
+          "body": [
+            "Varaussivuilla näkyi nämä yhden yön hinnat kahdelle aikuiselle, luettu 22. joulukuuta 2026. Tammikuun lauantaiyötä ei voinut varata useimmista lomapuistoista, koska ne myyvät sen vain osana pidempää oleskelua, minkä vuoksi tammikuun sarakkeessa on aukkoja. Varaudu tammikuussa viikon oleskeluun Seal Rocksissa tai Forster Beachilla tai leiriydy kansallispuistossa.",
+            "Alueen edullisin paikka on Myall Lakesin leirintäalue 17 AUD:lla talven arkiyönä, ja kallein on sähköpaikka lomapuistossa koulujen loma-aikaan. Lauantaina 16. tammikuuta yö maksoi Treachery Campissa 50 AUD ja The Ruinsissa 34 AUD, kummassakin sähkötön paikka. Kansallispuistojen <a data-guide=\"camping-fees-australia-2026\">leirintämaksuihin</a> lisätään 2,5 prosentin verkkovarausmaksu, ja puistoon pääsymaksu peritään erikseen."
+          ],
+          "tips": [
+            "Myall Lakes on edullisin",
+            "Lomapuistot myyvät lauantait pitkinä oleskeluina",
+            "Leirintämaksuihin ei sisälly puistoon pääsy"
+          ],
+          "table": {
+            "caption": "Edullisin paikka 2 aikuiselle, 1 yöksi, kunkin puiston omilta varaussivuilta, luettu 22. joulukuuta 2026. Kansallispuistojen hinnoissa ei ole mukana 2,5 prosentin varausmaksua eikä puistoon pääsymaksua, joka on 8 AUD ajoneuvolta päivässä. Treachery Campissa on vain sähköttömiä paikkoja.",
+            "head": [
+              "Leiri",
+              "ti 8. kesäkuuta 2027",
+              "la 16. tammikuuta 2027"
+            ],
+            "rows": [
+              [
+                "Reflections Seal Rocks (sähköpaikka)",
+                "59 AUD",
+                "7 yötä, lauantaista lauantaihin"
+              ],
+              [
+                "Reflections Forster Beach (sähköpaikka)",
+                "59 AUD",
+                "7 yötä, lauantaista lauantaihin"
+              ],
+              [
+                "Reflections Tuncurry (sähköpaikka)",
+                "59 AUD",
+                "vähintään 4 yötä"
+              ],
+              [
+                "Discovery Parks Forster (sähköpaikka)",
+                "35 AUD",
+                "vähintään 2 yötä, alkaen 111 AUD yöltä"
+              ],
+              [
+                "Pacific Palms Caravan Park",
+                "41 AUD",
+                "vähintään 2 yötä, 61 AUD yöltä"
+              ],
+              [
+                "Treachery Camp (sähkötön)",
+                "44 AUD",
+                "50 AUD"
+              ],
+              [
+                "The Ruins, Booti Booti (sähkötön)",
+                "24 AUD",
+                "34 AUD"
+              ],
+              [
+                "Yagon, Neranie, Korsmans Landing, Banksia Green",
+                "17 AUD",
+                "24 AUD"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Forster ja Tuncurry",
+          "body": [
+            "Reflections Forster Beach Holiday and <a data-guide=\"caravan-park-vs-holiday-park\">Caravan Park</a> kannattaa varata, jos haluat kävellä kaupunkiin. Se sijaitsee Main Beachilla meriuima-altaiden vieressä, lyhyen kävelymatkan päässä Wallis Lakesta ja kaupoista, ja siellä on sähköpaikkoja, erityisen suuria paikkoja, leirikeittiö ja yhteinen tulipaikka viileämpinä kuukausina. Koiria saa tuoda ympäri vuoden valituille paikoille ja mökkeihin, enintään kaksi. Sisäänkirjautuminen paikoille on klo 11 alkaen ja uloskirjautuminen klo 10.",
+            "Reflections Tuncurry sijaitsee Nine Mile Beachilla osoitteessa 32 Beach Street, ja siellä on suuria paikkoja, koiranpesupaikka ja koirat sallitaan kaikilla paikoilla ympäri vuoden, enintään kaksi. Yksittäiset nuotiot eivät ole sallittuja. NRMA Forster Tuncurry Holiday Parkissa osoitteessa 1 Baird Street Tuncurryssa on lämmitettyjä uima-altaita, vesipuisto, venerampi ja leirikeittiö, ja lemmikit sallitaan ympäri vuoden. Discovery Parks Forster sijaitsee Wallamba-joen varrella, ja siellä oli sähköpaikkoja alkaen 35 AUD viikolla kesäkuussa. Soita Discoverylle ennen kuin tuot koiran, sillä puiston sivuilla mainitaan koirapuisto ja koiranpesupaikka, mutta varaussivuilla ei ole lemmikkisääntöjä."
+          ],
+          "tips": [
+            "Forster Beach kaupunkia varten",
+            "Tuncurry koirille ja Nine Mile Beachille",
+            "NRMA uima-altaita varten"
+          ]
+        },
+        {
+          "heading": "The Ruins Booti Bootissa",
+          "body": [
+            "The Ruinsin leirintäalue on Forsterin lähin ja paras metsäleiri. Se on 15 km kaupungista etelään The Lakes Wayn varrella rannan ja Wallis Laken välissä, ja siellä on 96 sähköistä paikkaa ei ole, vaan 96 sähköttömää paikkaa teltoille, telttaperäkärryille ja asuntovaunuille sekä vessat, suihkut, juomavesi ja grillit. Yö kahdelle maksoi 24 AUD kesäkuun 2027 arkiyönä ja 34 AUD tammikuun lauantaina, ja päälle tulevat 2,5 prosentin verkkovarausmaksu ja puistoon pääsy, 8 AUD ajoneuvolta päivässä. The Ruinsissa ei sallita lemmikkejä eikä <a data-guide=\"campfires-camping-australia\">nuotioita</a>.",
+            "Tammikuun yönä vain telttapaikat ja isot asuntovaunupaikat olivat loppuunmyytyjä, ja jäljellä oli kaksi paikkatyyppiä, joille voi ajaa autolla, joten varaa ajoissa koulujen loma-ajaksi. NSW National Parks myy paikat verkossa ja ottaa varauksia vastaan puhelimitse numerossa 1300 072 757 päivittäin klo 7-19."
+          ],
+          "tips": [
+            "96 sähkötöntä paikkaa",
+            "Suihkut ja juomavesi",
+            "Ei lemmikkejä, ei nuotioita"
+          ]
+        },
+        {
+          "heading": "Pacific Palms ja Elizabeth Beach",
+          "body": [
+            "Pacific Palms <a data-guide=\"caravan-park-vs-holiday-park\">Caravan Park</a> Elizabeth Beachilla on Pacific Palmsin kylien leirintäpuisto, jossa on varjoisia paikkoja enintään 21 ft:n asuntovaunuille, teltoille ja telttaperäkärryille sekä lähellä palvelurakennus, kaasugrilli ja keittiö. Paikka maksoi 41 AUD kesäkuun arkiyönä. Tammikuussa se vaati kaksi yötä hintaan 61 AUD yöltä, ja hakuhetkellä jäljellä oli yksi paikka.",
+            "Elizabeth Beach on 16 km:n päässä Forsterista ja hyvä välipysäkki kaupungin ja Seal Rocksin välillä. Sen sivuilla ei kerrota lemmikkisäännöistä, joten soita ennen kuin tuot koiran."
+          ],
+          "tips": [
+            "Varjoisia paikkoja rantojen lähellä",
+            "Kaksi yötä tammikuussa",
+            "Soita koirista"
+          ]
+        },
+        {
+          "heading": "Seal Rocks ja Treachery Camp",
+          "body": [
+            "Treachery Camp osoitteessa 166 Thomas Road on leiri, joka kannattaa varata teltoille. Se on sähkötön ja vapaamuotoinen, ilman osoitettuja paikkoja, ja siellä on suuri palvelurakennus kuumine suihkuineen, pesula ja iso leirikeittiö. Leirintä maksaa 22 AUD aikuiselta yöltä matalalla kaudella ja 25 AUD huippukaudella, 5-15-vuotiaat lapset maksavat vähemmän ja alle viisivuotiaat ovat ilmaisia. Pienet <a data-guide=\"campfires-camping-australia\">nuotiot</a> ovat sallittuja palokieltoja noudattaen, ja polttopuuta saa 17 AUD säkki. Lemmikkejä ja generaattoreita ei sallita. Varaukset tehdään sivuston lomakkeella, ryhmän enimmäiskoko on 10, ja pääsiäisen ja lokakuun pitkät viikonloput vaativat kolme yötä.",
+            "Reflections Seal Rocks <a data-guide=\"caravan-park-vs-holiday-park\">Caravan Park</a> tarjoaa sähköpaikkoja, rantatelttoja ja mökkejä luonnonsuojelualueella, ja siellä on leirikeittiö ja kausittain käytössä oleva yhteinen tulipaikka, mutta koiria ei sallita. Sen paikat maksoivat 59 AUD yöltä kesäkuun arkiyönä. Se sijaitsee lähellä Seal Rocksin rantoja, ja majakkakävely ja Treachery Headland ovat helposti ulottuvilla. Lähin iso supermarket on Forsterissa ja IGA Smiths Lakessa, joten tee ostokset etukäteen."
+          ],
+          "tips": [
+            "Treachery Camp teltoille",
+            "Reflections sähköpaikoille",
+            "Ei koiria kummassakaan"
+          ]
+        },
+        {
+          "heading": "Myall Lakes National Parkin leirit",
+          "body": [
+            "Myall Lakesissa on yli 20 leirintäaluetta, ja näistä kannattaa valita. Yagonissa dyynien takana lähellä Seal Rocksia on 33 paikkaa lyhyen kävelymatkan päässä rannasta. Mungo Brushissa joen ja rannan välissä lähellä Hawks Nestiä on 77 paikkaa ja venerampi. Neranielle pohjoisrannalla mahtuu 24 paikkaa, ja siellä on merkitty uima-alue, joka sopii pienille lapsille. Korsmans Landingissa on 24 paikkaa Two Mile Laken rannalla ja venerampi, ja Banksia Greenissä on 15 paikkaa lyhyen kävelymatkan päässä rannasta. Violet Hill, Dees Corner ja Boomeri ovat rauhallisempia järvileirejä.",
+            "Shelly Beachille, Two Mile Sandsille ja Brambles Greenille pääsee vain jalan, pyörällä tai veneellä. Puistoon pääsy maksaa 8 AUD ajoneuvolta päivässä, ja Bombah Pointin lautta perii maksun käteisellä. Nuotiot eivät ole sallittuja Mungo Brushissa, Yagonissa eikä Neranielle, ja puisto voi sulkeutua huonon sään tai palovaaran vuoksi, joten tarkista NSW National Parksin ilmoitukset ennen ajoa. <a data-guide=\"free-camping-near-newcastle-hunter\">Newcastlen ja Hunterin ilmaisleirintäoppaassamme</a> käsitellään myös Myall Lakesia etelästä päin."
+          ],
+          "tips": [
+            "Yagon rannan vuoksi",
+            "Neranie pienille lapsille",
+            "Tarkista ilmoitukset ennen lähtöä"
+          ]
+        },
+        {
+          "heading": "Koirat, nuotiot ja varaaminen",
+          "body": [
+            "Koirien kanssa valitse Tuncurry, Forster Beach tai NRMA Forster Tuncurry. Seal Rocksissa, Treachery Campissa ja The Ruinsissa vastaus on ei. Laajemmat säännöt löydät koirien kanssa leirintää käsittelevästä oppaastamme. Nuotioista: Treachery on tässä ainoa, joka sallii pienet <a data-guide=\"campfires-camping-australia\">nuotiot</a>, ja vain silloin, kun palokieltoa ei ole voimassa.",
+            "Varaa nyt kesäksi ja pääsiäiseksi. Treachery Camp oli 22. joulukuuta 2026 täynnä 26. joulukuuta ja 9. tammikuuta väliseltä ajalta, Australia Dayn viikonlopulta (23.-26. tammikuuta) ja pääsiäiseltä (26.-29. maaliskuuta 2027). Reflections-puistot myyvät tammikuun puolivälin viikot viikon tai neljän yön jaksoina. Talvella varaaminen on helppoa, ja Treacheryn matala kausi kestää 10. toukokuuta 2. syyskuuta 2027. Päivämäärät löydät koulujen loma-aikoja käsittelevästä oppaastamme."
+          ],
+          "tips": [
+            "Koirat vain Forsterissa",
+            "Varaa kesä ja pääsiäinen nyt",
+            "Talvella on rauhallista"
+          ]
+        },
+        {
+          "heading": "Suunnittele Forsterin ja Seal Rocksin matka AussieCampsissa",
+          "body": [
+            "Lomapuistot, The Ruins ja Myall Lakesin leirintäalueet ovat paikkoja AussieCampsissa, ja niistä näkyvät palvelut, maksut ja puistoviranomaisen huomautukset. Tallenna mieleisesi matkalle ja katso ajomatka Forsterin, Pacific Palmsin ja Seal Rocksin välillä.",
+            "Varaa paikkasi suoraan puistosta. AussieCamps toimii iPhonella, ja sen voi ladata ilmaiseksi, sovelluksen sisäisillä ostoilla."
+          ],
+          "tips": [
+            "Tallenna leirit matkalle",
+            "Katso pysäkkien väliset etäisyydet",
+            "Varaa puistosta"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Missä Forsterissa on paras leiriytyä?",
+          "Reflections Forster Beachilla, jos haluat kävellä Main Beachille, meriuima-altaille ja kaupunkiin, ja Reflections Tuncurryssa, jos haluat Nine Mile Beachin ja tilaa koiralle. Metsäleiriä suihkuineen varten The Ruins Booti Booti National Parkissa on 15 km:n päässä Forsterista etelään. Forsterin lomapuistoissa on vähän sähköttömiä paikkoja, joten teltat päätyvät yleensä The Ruinsiin tai Myall Lakesin leireille."
+        ],
+        [
+          "Paljonko leirintä maksaa Seal Rocksissa?",
+          "Treachery Camp perii 22 AUD aikuiselta yöltä matalalla kaudella ja 25 AUD huippukaudella, joten kaksi henkilöä maksaa sähköttömästä paikasta 44 AUD:sta 50 AUD:aan, ja lapset maksavat vähemmän. Reflections Seal Rocks Caravan Parkissa sähköpaikka maksoi 59 AUD yöltä kesäkuun 2027 arkiyönä. Puistoon pääsymaksu 8 AUD ajoneuvolta päivässä peritään, jos leiriydyt Yagonissa Myall Lakes National Parkissa."
+        ],
+        [
+          "Voinko ottaa koiran mukaan leirintään Forsterissa tai Seal Rocksissa?",
+          "Forsterissa voit. Reflections Tuncurry ottaa koirat kaikille paikoille ympäri vuoden, Reflections Forster Beach valituille paikoille ympäri vuoden, ja NRMA Forster Tuncurry sallii lemmikit ympäri vuoden. Seal Rocksissa vastaus on ei: Reflections Seal Rocks ja Treachery Camp kieltävät molemmat lemmikit, eikä The Ruins Booti Booti National Parkissa salli niitä myöskään."
+        ],
+        [
+          "Onko leirintä Myall Lakesissa ilmaista?",
+          "Ei. Myall Lakesin leirintäalueet varataan NSW National Parksin kautta. Leirintä maksoi kahdelle 17 AUD yöltä kesäkuun 2027 arkiyönä ja 24 AUD tammikuun lauantaina Yagonissa, Neraniessa, Korsmans Landingissa ja Banksia Greenissä, ja päälle tulevat 2,5 prosentin verkkovarausmaksu sekä puistoon pääsymaksu 8 AUD ajoneuvolta päivässä."
+        ],
+        [
+          "Saanko sytyttää nuotion Seal Rocksissa?",
+          "Vain Treachery Campissa, joka sallii pienet nuotiot palokieltoja noudattaen ja myy polttopuuta 17 AUD 20 kg:n säkki. Reflections Seal Rocks ei salli tulta leiripaikoilla, koska sitä ympäröi metsä, eikä tuli ole sallittu Mungo Brushissa, Yagonissa, Neraniessa eikä The Ruinsissa."
+        ],
+        [
+          "Milloin Forsterin ja Seal Rocksin leirit täyttyvät?",
+          "Ajoissa. Treachery Camp oli 22. joulukuuta 2026 täysin varattu 26. joulukuuta ja 9. tammikuuta väliseltä ajalta sekä Australia Dayn viikonlopulta, Reflections Seal Rocks ja Forster Beach ottivat lauantaille 16. tammikuuta vain seitsemän yön oleskeluja lauantaista lauantaihin, ja NRMA Forster Tuncurry ei näyttänyt vapaita paikkoja haetuille päiville."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "NSW National Parks: Myall Lakes National Park"
+        },
+        {
+          "label": "NSW National Parks: Yagon campground"
+        },
+        {
+          "label": "NSW National Parks: Mungo Brush campground"
+        },
+        {
+          "label": "NSW National Parks: Neranie campground"
+        },
+        {
+          "label": "NSW National Parks: Booti Booti National Park"
+        },
+        {
+          "label": "NSW National Parks: The Ruins campground"
+        },
+        {
+          "label": "Treachery Camp: hinnat"
+        },
+        {
+          "label": "Treachery Camp: leirintä"
+        },
+        {
+          "label": "Reflections Holidays: Seal Rocks"
+        },
+        {
+          "label": "Reflections Holidays: Forster Beach"
+        },
+        {
+          "label": "Reflections Holidays: Tuncurry"
+        },
+        {
+          "label": "NRMA Parks and Resorts: Forster Tuncurry"
         }
       ]
     }

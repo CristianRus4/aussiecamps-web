@@ -615,7 +615,9 @@
     "camping-in-yamba": "Yuraygir kamplarını ve Yamba tatil parklarını yan yana karşılaştırmak için onları <a>AussieCamps uygulamasında</a> bir geziye kaydedin ve her biri arasındaki sürüşü görün.",
     "bribie-island-camping": "Ocean Beach ya da Bongaree'yi yakıt durağınız ve bir sonraki kampınızla eşleştirmek için, onları <a>AussieCamps uygulamasında</a> bir geziye kaydedin ve aralarındaki sürüşü görün.",
     "australia-in-january-february-camping": "<a>AussieCamps uygulamasını</a> açın, her yer sayfasındaki 7 günlük tahmini karşılaştırın ve en serin kamp alanlarını bir geziye kaydedin, böylece öğle sürüşleri kısa kalır.",
-    "camping-noosa-sunshine-coast": "<a>AussieCamps uygulamasını</a> Noosa ve Sunshine Coast'a yakınlaştırın, ayırttığınız parkı ve feribot geçişini tek bir geziye kaydedin ve duraklar arasındaki sürüşü görün."
+    "camping-noosa-sunshine-coast": "<a>AussieCamps uygulamasını</a> Noosa ve Sunshine Coast'a yakınlaştırın, ayırttığınız parkı ve feribot geçişini tek bir geziye kaydedin ve duraklar arasındaki sürüşü görün.",
+    "camping-south-west-rocks-crescent-head": "Trial Bay, Hat Head ve Crescent Head'i yan yana karşılaştırmak için <a>AussieCamps uygulaması</a> her kampın ücretlerini ve olanaklarını ve duraklarınız arasındaki sürüş mesafesini gösterir.",
+    "camping-forster-seal-rocks": "Forster'dan Seal Rocks'a uzanan bölümü <a>AussieCamps uygulamasında</a> planlayın ve her kamp arasındaki mesafeyi görün."
   },
   "pitchUi": {
     "eyebrow": "iPhone için AussieCamps",
@@ -64036,6 +64038,560 @@
         },
         {
           "label": "Healthdirect: denizanası sokmaları"
+        }
+      ]
+    },
+    "camping-south-west-rocks-crescent-head": {
+      "title": "South West Rocks ve Crescent Head'de Kamp: Trial Bay, Hat Head ve Point Plomer",
+      "description": "South West Rocks ve Crescent Head yakınında hangi kampı ayırtmalı: Trial Bay Gaol iki kişi için geceliği 57$'dan, Hat Head'deki doğa kampları 12$'dan ve Delicate'teki köpek dostu plaj kampı.",
+      "region": "New South Wales",
+      "imageAlt": "Crescent Head'de kayalık bir burnun üzerinde kıran dalgayı altın rengi akşam ışığında bekleyen sörfçüler, ön planda pandanus yaprakları",
+      "intro": "Elektrik, duşlar ve kapıda plaj olan bir South West Rocks kampı istiyorsanız Trial Bay Gaol kamp alanını, sakinlik istiyorsanız Hat Head ya da Goolawah'taki daha ucuz doğa kamplarından birini ayırtın. Buradaki milli park alanları Smoky Cape, Hungry Gate, Delicate, Racecourse, Melaleuca ve Point Plomer'da iki kişi için geceliği 12$ ile 24$ arasındadır, Trial Bay'de ise 57$'dır (elektriksiz alan, Mart 2027'de bir gece için standart tarife). Milli park kamplarından yalnızca Delicate köpeklere izin verir. Kasabalar yolla yaklaşık 58 km arayla yer alır, bu yüzden hafta sonunda ikisini birden gezmeye çalışmak yerine bir ucu seçin.",
+      "sections": [
+        {
+          "heading": "Hangi kampı seçmeli",
+          "body": [
+            "Aile gezisi ya da ilk ziyaret için Trial Bay Gaol'u, ucuz bir doğa hafta sonu için Smoky Cape ya da Hungry Gate'i, köpek de geliyorsa Delicate'i, sörf için geldiyseniz ve ücra bir kamp sorun değilse Point Plomer'ı seçin. Aşağıdaki tüm NSW National Parks kampları internetten ayırtılır, giriş saat 14.00'ten sonra, çıkış saat 10.00'dan önce yapılır ve Trial Bay dışında hiçbirinde içme suyu yoktur. Hiçbiri ücretsiz değildir: ücretsiz geceler için <a data-guide=\"free-camping-mid-north-coast-nsw\">NSW Mid North Coast'ta ücretsiz kamp</a> rehberimize bakın.",
+            "Fiyatlar, 9 ile 10 Mart 2027 arasındaki bir gece için iki yetişkine aittir ve standart tarifedir; bu yüzden okul tatilleri ve uzun hafta sonları daha pahalı olabilir, ödeme sırasında ayrıca %2,5 rezervasyon ücreti eklenir. Geçerli olduğu yerde park girişi ayrıdır: Hat Head ve Limeburners Creek milli parklarında araç başına günlük 8$."
+          ],
+          "tips": [
+            "Elektrik ve duş için Trial Bay",
+            "Köpekli kamp yalnızca Delicate",
+            "Trial Bay dışındaki her kampa su getirin"
+          ],
+          "table": {
+            "caption": "South West Rocks ve Crescent Head yakınındaki milli park kampları, NSW National Parks'tan. Fiyat iki yetişkin, bir gece, elektriksiz alan, standart tarife içindir.",
+            "head": [
+              "Kamp",
+              "Alan sayısı",
+              "İki kişi için fiyat",
+              "Kimin için",
+              "Köpek"
+            ],
+            "rows": [
+              [
+                "Trial Bay Gaol (Arakoon NP)",
+                "91",
+                "57$ (elektrikli alan 67$)",
+                "Aileler, elektrik, kamp mutfağı",
+                "Hayır"
+              ],
+              [
+                "Smoky Cape (Hat Head NP)",
+                "20",
+                "12$ artı 8$ giriş",
+                "Sakin doğa kampı, asfaltsız yol",
+                "Hayır"
+              ],
+              [
+                "Hungry Gate (Hat Head NP)",
+                "20",
+                "12$ artı 8$ giriş",
+                "Plaja 10 dakikalık yürüyüş",
+                "Hayır"
+              ],
+              [
+                "Delicate (Goolawah Regional Park)",
+                "40",
+                "24$",
+                "Köpekle plaj kampı",
+                "Evet, tasmalı"
+              ],
+              [
+                "Racecourse (Goolawah NP)",
+                "20",
+                "24$",
+                "Sörf ve balinalar, küçük ve basit",
+                "Hayır"
+              ],
+              [
+                "Melaleuca (Limeburners Creek NP)",
+                "50",
+                "24$ artı 8$ giriş",
+                "Korunaklı, çimenli ve sakin",
+                "Hayır"
+              ],
+              [
+                "Point Plomer (Limeburners Creek NP)",
+                "84",
+                "24$ artı 8$ giriş",
+                "Sörf ve aileler, ücra",
+                "Hayır"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "South West Rocks ve Trial Bay Gaol",
+          "body": [
+            "South West Rocks'ta ayırtılacak yer Trial Bay Gaol kamp alanıdır. Arakoon National Park içinde Front Beach'in yanındadır; çadır, kamp römorku, çekme karavan ve karavan için 91 alan, sifonlu tuvaletler, sıcak ve soğuk duşlar, çamaşırhane, buzdolabı ve mikrodalgası olan bir kamp mutfağı ve <a data-guide=\"camping-water-planning\">içme suyu</a> vardır. Elektriksiz alanlar Mart 2027'deki gece için iki kişiye 57$, elektrikli alanlar 67$ idi. Her alanda bir çadır ya da ek çadırlı bir karavan, römork veya çekme karavan olabilir ve en fazla altı kişi kalabilir. Tüm ekipman alan sınırlarının içinde ve kenardan 1,5 m geride kalmalıdır.",
+            "South West Rocks'tan asfalt yolda Phillip Drive ve Cardwell Street'i izlersiniz, bu yüzden her otomobil ya da karavan girebilir. Kamp, Trial Bay Gaol kalıntılarına kısa bir yürüyüş mesafesindedir; müze Noel Günü hariç her gün 09.00 ile 16.30 arasında açıktır, yetişkin girişi 11$, indirimli giriş 8$ ve aile girişi 30$'dır. Parktan iki uyarı: tekne rampasına yakın alanlar, Ocak'tan Nisan'a kadar süren marlin sezonunda saat 04.00'ten itibaren gürültülü olabilir ve yakındaki Mermaid Pools'ta yüzmek önerilmez, çünkü büyük dalgalar kayaların üzerinden aşar ve insanları sürükleyebilir. Balinalar kışın kuzeye, ilkbaharda güneye giderken Trial Bay'in açıklarından geçer.",
+            "Milli park kampı doluysa, kasabadaki tatil parkları aşağıdaki bölümdedir."
+          ],
+          "tips": [
+            "Baştan sona asfalt yol",
+            "Sessizlik saatleri ve marlin sezonu gürültüsü",
+            "Mermaid Pools'ta yüzmeyin"
+          ]
+        },
+        {
+          "heading": "Hat Head, Smoky Cape ve Hungry Gate",
+          "body": [
+            "Smoky Cape ve Hungry Gate, Hat Head National Park'taki ucuz ve sakin ikilidir, iki kişi için geceliği 12$. İkisinde de tuvaletler, piknik masaları ve çadır, kamp römorku ve otomobiller için elektriksiz alanlar vardır; hiçbirinde <a data-guide=\"camping-water-planning\">içme suyu</a> ya da duş yoktur, bu yüzden ihtiyacınız olan her şeyi getirin. Smoky Cape'te deniz fenerinin altında yağmur ormanı kesimleri içinde işaretsiz 20 alan vardır, her havada 2WD araçlara açık asfaltsız bir yolla ulaşılır ve South West Rocks'a kısa bir sürüştür. Hungry Gate'te kum tepeleriyle korunan açık bir çayırlıkta 20 alan, incir ağaçları arasında otlayan kangurular ve plaja 10 dakikalık yürüyüş vardır.",
+            "Her iki kamp da ateşin yerde yakılmamasını ister: kendi ateş çukurunuzu ya da mangalınızı getirin. Park girişi için araç başına günlük 8$ ekleyin. Otomobille Hat Head, South West Rocks'a yaklaşık 30 dakika, Kempsey'e 33 dakika uzaklıktadır."
+          ],
+          "tips": [
+            "Tüm suyunuzu getirin",
+            "Yalnızca ateş çukuru ya da mangal",
+            "Günlük 8$ giriş"
+          ]
+        },
+        {
+          "heading": "Crescent Head ve Goolawah plaj kampları",
+          "body": [
+            "Pacific Street'teki Crescent Head Holiday Park kasabadaki kolay seçenektir, fiyatları aşağıdaki tatil parkları bölümündedir. Goolawah Regional Park içinde Crescent Head Road'dan 10 km uzaktaki Delicate kamp alanı, kum ve sakin bir gece istiyorsanız daha iyi kamptır. 40 işaretsiz elektriksiz alan, sifonlu tuvaletler, soğuk plaj duşları, piknik masaları ve satılık odun vardır; <a data-guide=\"camping-water-planning\">içme suyu</a> yoktur, yalnızca içilmesi güvenli olmayan kuyu suyu vardır. Yol yalnızca kuru havada açıktır. Goolawah National Park içinde plajın hemen yukarısındaki Racecourse kamp alanında 20 alan, tuvaletler ve açık hava duşu vardır, fiyat aynı 24$'dır. Racecourse Headland sayesinde güney rüzgarlarından korunur ve sörfçüler arasında popülerdir."
+          ],
+          "tips": [
+            "Köpekli kamp Delicate'tir",
+            "İçme suyu yok",
+            "Yalnızca kuru havada açık yol"
+          ]
+        },
+        {
+          "heading": "Kasabada elektrikli alanlar: tatil parkları",
+          "body": [
+            "Kasabada elektrikli alan için en pahalısı South West Rocks, en ucuzu Hat Head'dir. Fiyatlar okul tatilleri dışında, 9 ile 10 Mart 2027 arasındaki gece için iki yetişkine aittir. Horseshoe Bay, Hat Head ve Crescent Head, Macleay Valley Coast Holiday Parks sitesinde yer alan, NRMA Parks and Resorts tarafından işletilen belediye parklarıdır. NRMA South West Rocks Holiday Resort'un kendi rezervasyon sayfası vardır ve üye fiyatı ayrıca %10 indirimlidir.",
+            "Üç belediye parkında düşük ve orta sezonda bazı alanlarda köpeklere izin verilir, ancak kış dışındaki okul tatillerinde verilmez; rezervasyon sırasında alan başına bir köpek onaylanır. NRMA South West Rocks'ta evcil hayvanlara yalnızca evcil hayvan dostu alanlarda izin verilir. Hat Head Holiday Park milli park, Korogoro Creek ve 12 km'lik plaj arasında yer alır; Crescent Head Holiday Park ise sörf noktasına bakar."
+          ],
+          "tips": [
+            "En ucuzu Hat Head",
+            "Köpekler için onaylı alan gerekir",
+            "Elektrikli alanlar tatillerde dolar"
+          ],
+          "table": {
+            "caption": "Tatil parkı fiyatları, 9 ile 10 Mart 2027 arasındaki gece için iki yetişkine aittir ve her parkın rezervasyon sayfasından alınmıştır. Fiyatlar okul tatillerinde artar.",
+            "head": [
+              "Park",
+              "Elektriksiz",
+              "Elektrikli",
+              "Köpek"
+            ],
+            "rows": [
+              [
+                "NRMA South West Rocks Holiday Resort",
+                "46$",
+                "76$",
+                "Yalnızca evcil hayvan dostu alanlar"
+              ],
+              [
+                "Horseshoe Bay Holiday Park, South West Rocks",
+                "O gece için gösterilmiyor",
+                "69$",
+                "Bazı alanlarda, okul tatillerinde hariç"
+              ],
+              [
+                "Hat Head Holiday Park",
+                "43$",
+                "55$",
+                "Bazı alanlarda, okul tatillerinde hariç"
+              ],
+              [
+                "Crescent Head Holiday Park",
+                "O gece için gösterilmiyor",
+                "58$ (göl kenarı)",
+                "Bazı alanlarda, okul tatillerinde hariç"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Point Plomer ve Melaleuca",
+          "body": [
+            "Point Plomer sörf kampıdır; Limeburners Creek National Park içinde, sifonlu tuvaletler, soğuk duşlar, piknik masaları ve seyir terasılı bir barınağı olan 84 işaretli alan vardır. Crescent Head'den Big Hill girişine kadar 12 km asfalt yol, ardından 5 km çakıl yol sürersiniz. Crescent Head, Point Plomer'ın kuzeyindedir ve park, Plomer Road'un kuzeyden 2WD, güneyden yalnızca 4WD olduğunu söyler; yani 2WD bir otomobil Crescent Head'den girebilir, ancak Port Macquarie tarafındaki yol yalnızca 4WD içindir ve çekme karavan için uygun değildir. Çekme karavanla gitmeden önce Kempsey ofisini 02 6561 6700 numarasından arayın. Ücra bir kamptır, bu yüzden su ve ocak için yakıtla gelin: ateşe yalnızca yerden yüksek mangallarda izin verilir, bunları kamp ofisinden kiralarsınız ve cep telefonu çekimi sınırlıdır. Varışta ofiste giriş yapın.",
+            "Aynı parktaki daha sakin seçenek, 50 alanlı ve 24$ olan Melaleuca'dır; bir yağmur ormanının ve özel bir su yolunun kenarındadır, bu yüzden kimse orada kürek çekemez ya da yüzemez. Park, varanların ve dingoların burada yiyecek aradığı konusunda uyarır, bu yüzden yiyecekleri kapalı tutun. İkisinde de ayrıca park girişi için araç başına günlük 8$ alınır."
+          ],
+          "tips": [
+            "Ücra: su getirin",
+            "Big Hill sonrası çakıl yol",
+            "Yiyecekleri kapalı tutun"
+          ]
+        },
+        {
+          "heading": "Köpekler, ateş ve kurallar",
+          "body": [
+            "Milli parklarda köpek yok, nokta: NSW National Parks, evcil hayvanlara çoğu park ve koruma alanında izin verilmediğini söyler ve Kempsey Shire, Hat Head, Limeburners Creek ve Arakoon'u adıyla sayar. İstisna, Goolawah Regional Park'taki Delicate'tir; burada köpekler kamp alanı içinde ve plaj erişim yollarında tasmalı kalır, kumda ise tasmasız koşabilir. Belediye ayrıca Crescent Head (Delicate Nobby ve Big Hill plajları ile Back Beach'teki araç girişinin kuzeyi), South West Rocks (Back Creek Beach, Main Beach'in bir bölümü ve Matty's Flat) ve Hat Head'de tasmasız plajları sıralar, bu yüzden her tabelayı kontrol edin. <a data-guide=\"camping-with-dogs-australia\">Köpekle kamp</a> rehberimiz daha geniş kuralları anlatır.",
+            "<a data-guide=\"campfires-camping-australia\">Kamp ateşi</a> kuralları bu kamplarda aynıdır: yerden yüksekte ve mangalda. Point Plomer, Delicate, Racecourse ve Melaleuca'da saat 22.00'den sonra gürültü kısıtlamaları geçerlidir. Bu parklardaki plajlarda cankurtaran bulunmaz ve park güçlü akıntılar konusunda uyarır, bu yüzden cankurtaranlı bir plajda bayrakların arasında yüzün: South West Rocks Main Beach, Horseshoe Bay, Hat Head ya da Crescent Head. Belediye cankurtaranları 18 Aralık 2026'da göreve başladı ve yaz okul tatillerinde Horseshoe Bay'de haftanın yedi günü, diğer üçünde pazartesiden cumaya 09.00 ile 17.00 arasında devriye gezer. Sörf cankurtaranları 26 Eylül 2026'dan 27 Nisan 2027'ye kadar hafta sonlarını ve resmi tatilleri kapsar ve belediye çizelgeyi önceden haber vermeden değiştirebilir. Point Plomer'da cep telefonu çekimi sınırlıdır ve Triple Zero için sinyal gerekir, bu yüzden planınızı birine söyleyin."
+          ],
+          "tips": [
+            "Köpek için yalnızca Delicate",
+            "Yerde ateş değil, mangal",
+            "Parklardaki plajlarda cankurtaran yok"
+          ]
+        },
+        {
+          "heading": "Ulaşım ve ne zaman gidilmeli",
+          "body": [
+            "South West Rocks, Pacific Highway'den bir sapaktır ve Crescent Head, Kempsey'in güneyinde bir sapak daha demektir, bu yüzden ikisini de istiyorsanız her uçta bir gece ayırın. Otomobille, yuvarlak rakamlarla: Sydney'den South West Rocks'a yaklaşık 450 km (5 sa 35 dk), Brisbane'den yaklaşık 485 km (5 sa 50 dk). <a data-guide=\"brisbane-to-coffs-harbour-drive\">Brisbane'den Coffs Harbour'a sürüş</a> rehberimiz buranın kuzeyindeki yolu anlatır.",
+            "Yaz ana kamp sezonudur ve okul tatilleri Trial Bay ile Point Plomer kamplarını doldurur, bu yüzden erken ayırtın ve rezervasyon pencereleri için <a data-guide=\"national-park-campsites-sell-out-summer-australia\">yazın dolan milli park kamp alanları rehberimizi</a> okuyun. Mart, Arakoon'da en yağışlı aydır. Kış balina zamanıdır ve Delicate, kamp alanının o zaman daha az kalabalık olduğunu söyler. İlkbahar, fundalıkta yabani çiçekler getirir."
+          ],
+          "tips": [
+            "Yaz için erken ayırtın",
+            "Arakoon'da en yağışlı ay Mart",
+            "Kış balina zamanı"
+          ],
+          "table": {
+            "caption": "Otomobille sürüş süreleri, yuvarlak rakamlarla. Karavanla ya da römork çekerek giderken daha uzun süre ayırın.",
+            "head": [
+              "Güzergah",
+              "Mesafe",
+              "Süre"
+            ],
+            "rows": [
+              [
+                "South West Rocks'tan Kempsey'e",
+                "Yaklaşık 37 km",
+                "Yaklaşık 38 dk"
+              ],
+              [
+                "Kempsey'den Crescent Head'e",
+                "Yaklaşık 21 km",
+                "Yaklaşık 21 dk"
+              ],
+              [
+                "Crescent Head'den Port Macquarie'ye",
+                "Yaklaşık 39 km",
+                "Yaklaşık 38 dk"
+              ],
+              [
+                "South West Rocks'tan Hat Head'e",
+                "Yaklaşık 29 km",
+                "Yaklaşık 31 dk"
+              ],
+              [
+                "South West Rocks'tan Port Macquarie'ye",
+                "Yaklaşık 82 km",
+                "Yaklaşık 1 sa 10 dk"
+              ],
+              [
+                "Coffs Harbour'dan South West Rocks'a",
+                "Yaklaşık 103 km",
+                "Yaklaşık 1 sa 25 dk"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "South West Rocks ve Crescent Head gezinizi AussieCamps'te planlayın",
+          "body": [
+            "Seçtiğiniz kampları bir geziye kaydedin, sıraya dizin ve aralarındaki sürüş mesafesini görün. Milli park alanlarını NSW National Parks'tan, tatil parklarını parkların kendisinden ayırtın.",
+            "AussieCamps iPhone'da çalışır."
+          ],
+          "tips": [
+            "Kampları bir geziye kaydedin",
+            "Duraklar arasındaki mesafeyi görün",
+            "Yalnızca iPhone"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "South West Rocks'ta kamp için en iyi yer neresi?",
+          "Arakoon National Park'taki Trial Bay Gaol kamp alanı: kasabaya asfalt yolla 5 km, 91 alan, sifonlu tuvaletler, sıcak duşlar, bir kamp mutfağı ve yanı başında plaj. Burada elektriği olan tek milli park kampıdır. Bunun yerine düz, ucuz ve sakin bir doğa kampı istiyorsanız Hat Head National Park'taki Smoky Cape ve Hungry Gate iki kişi için geceliği 12$'dır, ancak suyunuzu kendiniz getirirsiniz."
+        ],
+        [
+          "Crescent Head ya da South West Rocks'ta ücretsiz kamp var mı?",
+          "Hayır. En ucuz kamplar, iki kişi için geceliği 12$ olan Hat Head National Park'taki Smoky Cape ve Hungry Gate ile 24$ olan Crescent Head yakınındaki Delicate ve Racecourse'tur. Bu kıyıda ücretsiz geceler için iç kesimlere gitmeniz gerekir ve NSW Mid North Coast'ta ücretsiz kamp rehberimiz eyalet ormanlarını anlatır."
+        ],
+        [
+          "Crescent Head yakınında köpeğimle kamp yapabilir miyim?",
+          "Evet, Goolawah Regional Park'taki Delicate kamp alanında; NSW National Parks, burayı kuzey NSW'de köpeklere izin veren az sayıdaki plaj kamp alanından biri olarak tanımlar. Köpekler kamp alanında ve plaj erişim yollarında tasmalı kalır, kumda tasmasız koşabilir. Hiçbir milli parkta köpeklere izin verilmez; bu da Trial Bay, Smoky Cape, Hungry Gate, Point Plomer, Melaleuca ve Racecourse'u dışarıda bırakır."
+        ],
+        [
+          "Point Plomer için 4WD gerekir mi?",
+          "Crescent Head'den gelirken gerekmez. Crescent Head, Point Plomer'ın kuzeyindedir ve park, Plomer Road'a kuzeyden 2WD ile, güneyden yalnızca 4WD ile ulaşılabildiğini söyler. Yani 2WD bir otomobil Crescent Head'den girebilir (12 km asfalt yol, ardından 5 km çakıl), ancak Port Macquarie tarafındaki yol yalnızca 4WD içindir ve çekme karavan için uygun değildir. Çakıl yağmurdan sonra çukurlaşır, bu yüzden çekme karavanla gitmeden önce Kempsey ofisini 02 6561 6700 numarasından arayın."
+        ],
+        [
+          "Buradaki milli park kamplarında kamp ateşi yakabilir miyim?",
+          "Yalnızca bazılarında ve asla yerde değil. Smoky Cape ve Hungry Gate, ateşin yerden yüksekte olması için kendi ateş çukurunuzu ya da mangalınızı getirmenizi ister. Point Plomer, Delicate, Racecourse ve Melaleuca'da ateşe yalnızca yerden yüksek mangallarda izin verilir, bunları kamp alanı yöneticisinden kiralayabilirsiniz. Bir şey yakmadan önce toplam ateş yasağı olup olmadığına bakın."
+        ],
+        [
+          "Crescent Head, South West Rocks'a ne kadar uzak?",
+          "Yolla yaklaşık 58 km ve Kempsey üzerinden gidersiniz: South West Rocks'tan Kempsey'e yaklaşık 37 km (otomobille 38 dakika), Kempsey'den Crescent Head'e yaklaşık 21 km (21 dakika). Çekme karavan çekerken ya da karavan kullanırken daha uzun süre ayırın."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "NSW National Parks: Trial Bay Gaol kamp alanı"
+        },
+        {
+          "label": "NSW National Parks: Smoky Cape kamp alanı"
+        },
+        {
+          "label": "NSW National Parks: Hungry Gate kamp alanı"
+        },
+        {
+          "label": "NSW National Parks: Delicate kamp alanı"
+        },
+        {
+          "label": "NSW National Parks: Racecourse kamp alanı"
+        },
+        {
+          "label": "NSW National Parks: Melaleuca kamp alanı"
+        },
+        {
+          "label": "NSW National Parks: Point Plomer kamp alanı"
+        },
+        {
+          "label": "NSW National Parks: Trial Bay Gaol"
+        },
+        {
+          "label": "NSW National Parks: milli parklarda evcil hayvanlar ve diğer hayvanlar"
+        },
+        {
+          "label": "Kempsey Shire Council: köpek parkları ve tasmasız alanlar"
+        },
+        {
+          "label": "Kempsey Shire Council: Macleay Valley Coast Holiday Parks"
+        },
+        {
+          "label": "Macleay Valley Coast Holiday Parks"
+        },
+        {
+          "label": "Kempsey Shire Council: sörf cankurtaran devriyeleri"
+        },
+        {
+          "label": "NRMA Parks and Resorts: South West Rocks"
+        }
+      ]
+    },
+    "camping-forster-seal-rocks": {
+      "title": "Forster ve Seal Rocks'ta Kamp 2027: Parklar, Myall Lakes ve Fiyatlar",
+      "description": "Forster, Pacific Palms ve Seal Rocks çevresinde nerede kamp yapılır: geceliği 59$'dan başlayan tatil parkları, iki kişi için 44$'dan başlayan Treachery Camp ve 17$'dan başlayan milli park kampları.",
+      "region": "New South Wales",
+      "imageAlt": "Seal Rocks'ta Sugarloaf Point'in altındaki Lighthouse Beach'te uzun bir yay çizen açık renkli kum ve yeşil sular, uzak uçta bir burun",
+      "intro": "Kasaba ve elektrikli kamp yeri istiyorsanız Forster ya da Tuncurry'de, duşlu bir doğa kampı istiyorsanız Booti Booti National Park'taki The Ruins'te, uzun bir sörf plajı ve başka pek bir şey istemiyorsanız Seal Rocks'ta kamp yapın. 22 Aralık 2026'da kontrol edilen fiyatlara göre Haziran 2027'de hafta içi bir gecede Reflections parklarında elektrikli bir kamp yeri 59$ idi, Treachery Camp'te elektriksiz bir yer iki kişi için 44$ ile 50$ arasındadır ve Myall Lakes'teki milli park kampları 17$ ile 24$ arasındaydı. Forster, Sydney'den arabayla yaklaşık 300 km, Newcastle'dan 166 km uzaklıktadır.",
+      "sections": [
+        {
+          "heading": "Hangi üssü seçmeli",
+          "body": [
+            "Ne yapmak istediğinize göre seçin, çünkü bölge uzundur ve kamplar birbirinden uzaktır. Forster'dan Pacific Palms'taki Elizabeth Beach'e arabayla yaklaşık 16 km ve 17 dakika, Seal Rocks'a ise yaklaşık 46 km ve 50 dakikadır. Seal Rocks ve Myall Lakes kamplarına giden yollar dar olduğundan karavanla daha uzun süre ayırın. Sydney'den Forster'a yaklaşık 300 km, Newcastle'dan yaklaşık 166 km vardır.",
+            "Forster ve Tuncurry, mağazaları, tekne rampasını ve plajları yakın isteyen ailelere uygundur. Pacific Palms sakin bir ara duraktır. Seal Rocks'ta deniz feneri yürüyüşü, sörf ve neredeyse başka hiçbir şey yoktur, asıl cazibesi de budur. Myall Lakes National Park, kano ve kayakla gezenlere ve bütçeli göl kıyısı kampı isteyenlere uygundur. <a data-guide=\"free-camping-mid-north-coast-nsw\">Mid North Coast için ücretsiz kamp rehberimiz</a> daha kuzeydeki birkaç ücretsiz seçeneği anlatır."
+          ],
+          "tips": [
+            "Kasaba ve havuzlar için Forster",
+            "Plaj ve doğa için Seal Rocks",
+            "Göller için Myall Lakes"
+          ]
+        },
+        {
+          "heading": "İki kişi için bir kamp yeri ne kadar tutar",
+          "body": [
+            "Rezervasyon sayfaları, 22 Aralık 2026'da kontrol edilen iki yetişkin için tek gecelik şu fiyatları gösteriyordu. Ocak ayında bir Cumartesi gecesi tatil parklarının çoğunda ayırtılamıyordu, çünkü bu geceyi yalnızca daha uzun bir konaklamanın parçası olarak satıyorlar; Ocak sütunundaki boşlukların nedeni budur. Ocak'ta Seal Rocks ya da Forster Beach için bir hafta planlayın ya da milli parkta kamp yapın.",
+            "Bölgedeki en ucuz yer, kışın hafta içi bir gecede 17$ olan Myall Lakes kamp alanıdır; en pahalısı ise okul tatillerinde bir tatil parkındaki elektrikli kamp yeridir. 16 Ocak Cumartesi gecesi Treachery Camp 50$ ve The Ruins 34$ idi, ikisi de elektriksiz. Milli park <a data-guide=\"camping-fees-australia-2026\">kamp ücretlerine</a> %2,5 internet rezervasyon ücreti eklenir, park giriş ücreti ise ayrıdır."
+          ],
+          "tips": [
+            "En ucuz yer Myall Lakes",
+            "Tatil parkları Cumartesileri uzun konaklama olarak satıyor",
+            "Kamp ücretlerine park girişi dahil değil"
+          ],
+          "table": {
+            "caption": "Her parkın kendi rezervasyon sayfalarından, 22 Aralık 2026'da kontrol edilen 2 yetişkin için 1 gecelik en ucuz kamp yeri. Milli park ücretlerine %2,5 rezervasyon ücreti ve araç başına günlük 8$ park giriş ücreti dahil değildir. Treachery Camp yalnızca elektriksizdir.",
+            "head": [
+              "Kamp",
+              "8 Haziran 2027 Salı",
+              "16 Ocak 2027 Cumartesi"
+            ],
+            "rows": [
+              [
+                "Reflections Seal Rocks (elektrikli)",
+                "59$",
+                "7 gece, Cumartesi'den Cumartesi'ye"
+              ],
+              [
+                "Reflections Forster Beach (elektrikli)",
+                "59$",
+                "7 gece, Cumartesi'den Cumartesi'ye"
+              ],
+              [
+                "Reflections Tuncurry (elektrikli)",
+                "59$",
+                "En az 4 gece"
+              ],
+              [
+                "Discovery Parks Forster (elektrikli)",
+                "35$",
+                "En az 2 gece, geceliği 111$'dan başlayan fiyatla"
+              ],
+              [
+                "Pacific Palms Caravan Park",
+                "41$",
+                "En az 2 gece, geceliği 61$"
+              ],
+              [
+                "Treachery Camp (elektriksiz)",
+                "44$",
+                "50$"
+              ],
+              [
+                "The Ruins, Booti Booti (elektriksiz)",
+                "24$",
+                "34$"
+              ],
+              [
+                "Yagon, Neranie, Korsmans Landing, Banksia Green",
+                "17$",
+                "24$"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Forster ve Tuncurry",
+          "body": [
+            "Kasabaya yürüyerek gitmek istiyorsanız ayırtmanız gereken yer Reflections Forster Beach Holiday and <a data-guide=\"caravan-park-vs-holiday-park\">Caravan Park</a>'tır. Main Beach'te okyanus havuzlarının yanındadır, Wallis Lake'e ve mağazalara kısa bir yürüyüş mesafesindedir; elektrikli kamp yerleri, ekstra geniş kamp yerleri, ortak mutfak ve serin aylarda ortak bir ateş çukuru vardır. Köpekler yıl boyunca belirli kamp yerlerinde ve kulübelerde, en fazla iki tane olmak üzere kabul edilir. Kamp yerleri için giriş saat 11.00'den itibaren, çıkış saat 10.00'dur.",
+            "Reflections Tuncurry, Nine Mile Beach'te 32 Beach Street adresindedir; geniş kamp yerleri, köpek yıkama alanı vardır ve köpekler yıl boyunca tüm kamp yerlerinde, en fazla iki tane olmak üzere kabul edilir. Bireysel ateş yakmak yasaktır. Tuncurry'de 1 Baird Street adresindeki NRMA Forster Tuncurry Holiday Park'ta ısıtmalı havuzlar, su parkı, tekne rampası ve ortak mutfak vardır; evcil hayvanlar yıl boyunca kabul edilir. Discovery Parks Forster, Wallamba River kıyısındadır ve Haziran'da hafta içi elektrikli kamp yerleri 35$'dan başlıyordu. Köpekle gelmeden önce Discovery'yi arayın, çünkü köpek parkı ve köpek yıkama alanı listeleniyor ama rezervasyon sayfalarında evcil hayvan kuralı yok."
+          ],
+          "tips": [
+            "Kasaba için Forster Beach",
+            "Köpekler ve Nine Mile Beach için Tuncurry",
+            "Havuzlar için NRMA"
+          ]
+        },
+        {
+          "heading": "Booti Booti'deki The Ruins",
+          "body": [
+            "The Ruins kamp alanı, Forster yakınındaki en iyi doğa kampıdır. Kasabanın 15 km güneyinde, The Lakes Way üzerinde, plaj ile Wallis Lake arasındadır; çadır, kamp römorku ve karavanlar için 96 elektriksiz kamp yeri, ayrıca tuvaletler, duşlar, içme suyu ve barbekü alanları vardır. Haziran 2027'de hafta içi bir gecede iki kişi için geceliği 24$, Ocak'ta bir Cumartesi ise 34$ tuttu; buna %2,5 internet rezervasyon ücreti ve araç başına günlük 8$ park girişi eklenir. The Ruins'te evcil hayvan kabul edilmez ve <a data-guide=\"campfires-camping-australia\">kamp ateşi</a> yakılamaz.",
+            "Ocak gecesinde yalnızca çadıra ayrılan yerler ve büyük karavan yerleri dolmuştu, araçla girilen iki yer türü kalmıştı; bu yüzden okul tatilleri için erken ayırtın. NSW National Parks kamp yerlerini internetten satar ve telefon rezervasyonlarını her gün 07.00 ile 19.00 arasında 1300 072 757 numarasından alır."
+          ],
+          "tips": [
+            "96 elektriksiz kamp yeri",
+            "Duşlar ve içme suyu",
+            "Evcil hayvan yok, ateş yok"
+          ]
+        },
+        {
+          "heading": "Pacific Palms ve Elizabeth Beach",
+          "body": [
+            "Elizabeth Beach'teki Pacific Palms <a data-guide=\"caravan-park-vs-holiday-park\">Caravan Park</a>, Pacific Palms köylerindeki kamp parkıdır; 21 ft'e kadar karavanları, çadırları ve kamp römorklarını alan gölgeli kamp yerleri, yakında bir tuvalet ve duş binası, gazlı barbekü ve mutfak vardır. Haziran'daki hafta içi gecede bir kamp yeri 41$ idi. Ocak'ta geceliği 61$'dan iki gece istedi ve arama yapıldığında tek bir yer kalmıştı.",
+            "Elizabeth Beach, Forster'a 16 km uzaklıktadır ve kasaba ile Seal Rocks arasında iyi bir ara duraktır. Sitesinde evcil hayvan kuralı listelenmiyor, bu yüzden köpekle gelmeden önce arayın."
+          ],
+          "tips": [
+            "Plajlara yakın gölgeli kamp yerleri",
+            "Ocak'ta iki gece",
+            "Köpekler için arayın"
+          ]
+        },
+        {
+          "heading": "Seal Rocks ve Treachery Camp",
+          "body": [
+            "166 Thomas Road adresindeki Treachery Camp, çadır için ayırtılacak kamptır. Elektriksizdir ve serbest düzenlidir, ayrılmış kamp yeri yoktur; sıcak duşlu büyük bir tuvalet ve duş binası, çamaşırhane ve büyük bir ortak mutfak vardır. Kamp ücreti düşük sezonda yetişkin başına geceliği 22$, yüksek sezonda 25$'dır. 5 ila 15 yaş arası çocuklar daha ucuzdur ve beş yaşın altındakiler ücretsizdir. Küçük <a data-guide=\"campfires-camping-australia\">kamp ateşlerine</a> ateş yasağı olmadığı sürece izin verilir; odun torbası 17$'dır. Evcil hayvan ve jeneratör yoktur. Rezervasyon sitesindeki form üzerinden yapılır, en fazla grup büyüklüğü 10 kişidir ve Paskalya ile Ekim uzun hafta sonları için üç gece gerekir.",
+            "Reflections Seal Rocks <a data-guide=\"caravan-park-vs-holiday-park\">Caravan Park</a>, bir doğa koruma alanında elektrikli kamp yerleri, plaj çadırları ve kulübeler sunar; ortak mutfağı ve mevsimlik ortak bir ateş çukuru vardır, köpek kabul etmez. Haziran'daki hafta içi gecede kamp yerleri geceliği 59$ idi. Seal Rocks plajlarına yakındır; deniz feneri yürüyüşü ve Treachery Headland kolayca ulaşılabilir mesafededir. En yakın büyük market Forster'dadır, Smiths Lake'te de bir IGA vardır, bu yüzden önceden alışveriş yapın."
+          ],
+          "tips": [
+            "Çadır için Treachery Camp",
+            "Elektrikli kamp yerleri için Reflections",
+            "İkisinde de köpek yok"
+          ]
+        },
+        {
+          "heading": "Myall Lakes National Park kampları",
+          "body": [
+            "Myall Lakes'te 20'den fazla kamp alanı vardır ve seçebileceğiniz olanlar şunlardır. Seal Rocks yakınında kum tepelerinin arkasındaki Yagon'da plaja kısa yürüyüş mesafesinde 33 kamp yeri vardır. Hawks Nest yakınında nehir ile plaj arasındaki Mungo Brush'ta 77 kamp yeri ve bir tekne rampası bulunur. Kuzey kıyısındaki Neranie'de 24 kamp yeri ve küçük çocuklara uygun, belirlenmiş bir yüzme alanı vardır. Korsmans Landing'de Two Mile Lake kıyısında tekne rampalı 24 kamp yeri, Banksia Green'de ise plaja kısa yürüyüş mesafesinde 15 kamp yeri bulunur. Violet Hill, Dees Corner ve Boomeri daha sakin göl kamplarıdır.",
+            "Shelly Beach, Two Mile Sands ve Brambles Green'e yalnızca yürüyerek, bisikletle ya da tekneyle ulaşılır. Park girişi araç başına günlük 8$'dır ve Bombah Point feribotu nakit ücret alır. Mungo Brush, Yagon ve Neranie'de ateş yakmak yasaktır; park kötü hava ya da yangın tehlikesi nedeniyle kapanabilir, bu yüzden yola çıkmadan önce NSW National Parks uyarılarına bakın. <a data-guide=\"free-camping-near-newcastle-hunter\">Newcastle ve Hunter ücretsiz kamp rehberimiz</a> Myall Lakes'i güneyden de ele alır."
+          ],
+          "tips": [
+            "Plaj için Yagon",
+            "Küçük çocuklar için Neranie",
+            "Gitmeden önce uyarılara bakın"
+          ]
+        },
+        {
+          "heading": "Köpekler, ateş ve rezervasyon",
+          "body": [
+            "Köpek için Tuncurry, Forster Beach ya da NRMA Forster Tuncurry'yi seçin. Seal Rocks, Treachery Camp ve The Ruins köpek kabul etmez. Köpekle kamp rehberimizde daha geniş kurallar var. Ateş konusunda burada küçük <a data-guide=\"campfires-camping-australia\">kamp ateşine</a> izin veren tek yer Treachery'dir ve yalnızca ateş yasağı yokken.",
+            "Yaz ve Paskalya için şimdiden ayırtın. 22 Aralık 2026'da Treachery Camp, 26 Aralık ile 9 Ocak arasında, Australia Day hafta sonunda (23 ile 26 Ocak arası) ve Paskalya'da (26 ile 29 Mart 2027 arası) doluydu. Reflections parkları Ocak ortasındaki haftaları bir hafta ya da dört gece olarak satıyor. Kış kolaydır ve Treachery'nin düşük sezonu 10 Mayıs ile 2 Eylül 2027 arasındadır. Tarihler için okul tatilleri rehberimize bakın."
+          ],
+          "tips": [
+            "Köpek yalnızca Forster'da",
+            "Yaz ve Paskalya için şimdi ayırtın",
+            "Kış sakindir"
+          ]
+        },
+        {
+          "heading": "Forster ve Seal Rocks gezinizi AussieCamps'te planlayın",
+          "body": [
+            "Tatil parkları, The Ruins ve Myall Lakes kamp alanları AussieCamps'te yer alır; olanakları, ücretleri ve park kurumunun notlarıyla birlikte. Beğendiklerinizi bir geziye kaydedin ve Forster, Pacific Palms ve Seal Rocks arasındaki sürüş mesafesini görün.",
+            "Kamp yerinizi doğrudan parkın kendisinden ayırtın. AussieCamps iPhone'da çalışır, indirmesi ücretsizdir ve uygulama içi satın alımlar sunar."
+          ],
+          "tips": [
+            "Kampları bir geziye kaydedin",
+            "Duraklar arasındaki mesafeyi görün",
+            "Parktan ayırtın"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Forster'da kamp yapmak için en iyi yer neresi?",
+          "Main Beach'e, okyanus havuzlarına ve kasabaya yürümek istiyorsanız Reflections Forster Beach, Nine Mile Beach'i ve köpek için yer istiyorsanız Reflections Tuncurry. Duşlu bir doğa kampı için Booti Booti National Park'taki The Ruins, Forster'ın 15 km güneyindedir. Forster'daki tatil parklarında elektriksiz kamp yeri azdır, bu yüzden çadırlar genellikle The Ruins'e ya da Myall Lakes kamplarına gider."
+        ],
+        [
+          "Seal Rocks'ta kamp yapmak ne kadar tutar?",
+          "Treachery Camp düşük sezonda yetişkin başına geceliği 22$, yüksek sezonda 25$ ister; yani iki kişi elektriksiz bir kamp yeri için 44$ ile 50$ arasında öder, çocuklar daha ucuzdur. Reflections Seal Rocks Caravan Park'ta Haziran 2027'de hafta içi bir gecede elektrikli bir kamp yeri geceliği 59$ idi. Myall Lakes National Park'ta Yagon'da kamp yaparsanız araç başına günlük 8$ park girişi de geçerlidir."
+        ],
+        [
+          "Forster'da ya da Seal Rocks'ta köpeğimle kamp yapabilir miyim?",
+          "Forster'da evet. Reflections Tuncurry köpekleri yıl boyunca tüm kamp yerlerinde, Reflections Forster Beach yıl boyunca belirli kamp yerlerinde kabul eder, NRMA Forster Tuncurry da evcil hayvanlara yıl boyunca izin verir. Seal Rocks'ta cevap hayır: Reflections Seal Rocks ve Treachery Camp evcil hayvanı yasaklar, Booti Booti National Park'taki The Ruins da kabul etmez."
+        ],
+        [
+          "Myall Lakes'te kamp ücretsiz mi?",
+          "Hayır. Myall Lakes kamp alanları NSW National Parks üzerinden ayırtılır. Yagon, Neranie, Korsmans Landing ve Banksia Green'de kamp, Haziran 2027'de hafta içi bir gecede iki kişi için 17$, Ocak'ta bir Cumartesi ise 24$ idi; buna %2,5 internet rezervasyon ücreti ve araç başına günlük 8$ park giriş ücreti eklenir."
+        ],
+        [
+          "Seal Rocks'ta kamp ateşi yakabilir miyim?",
+          "Yalnızca Treachery Camp'te; ateş yasağı olmadığı sürece küçük kamp ateşlerine izin verir ve 20 kg'lık odun torbasını 17$'a satar. Reflections Seal Rocks çevresi çalılıklarla çevrili olduğu için kamp yerlerinde ateşe izin vermez; Mungo Brush, Yagon, Neranie ve The Ruins'te de ateş yakmak yasaktır."
+        ],
+        [
+          "Forster ve Seal Rocks kampları ne zaman tamamen dolar?",
+          "Erken. 22 Aralık 2026'da Treachery Camp, 26 Aralık ile 9 Ocak arasında ve Australia Day hafta sonunda tamamen doluydu; Reflections Seal Rocks ve Forster Beach, 16 Ocak Cumartesi için yalnızca Cumartesi'den Cumartesi'ye yedi gecelik konaklama alıyordu; NRMA Forster Tuncurry ise aranan tarihler için hiç boş yer göstermiyordu."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "NSW National Parks: Myall Lakes National Park"
+        },
+        {
+          "label": "NSW National Parks: Yagon campground"
+        },
+        {
+          "label": "NSW National Parks: Mungo Brush campground"
+        },
+        {
+          "label": "NSW National Parks: Neranie campground"
+        },
+        {
+          "label": "NSW National Parks: Booti Booti National Park"
+        },
+        {
+          "label": "NSW National Parks: The Ruins campground"
+        },
+        {
+          "label": "Treachery Camp: ücretler"
+        },
+        {
+          "label": "Treachery Camp: kamp"
+        },
+        {
+          "label": "Reflections Holidays: Seal Rocks"
+        },
+        {
+          "label": "Reflections Holidays: Forster Beach"
+        },
+        {
+          "label": "Reflections Holidays: Tuncurry"
+        },
+        {
+          "label": "NRMA Parks and Resorts: Forster Tuncurry"
         }
       ]
     }
