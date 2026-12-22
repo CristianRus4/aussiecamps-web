@@ -799,7 +799,9 @@
     "east-coast-vs-west-coast-australia-campervan": "Per pianificare l’una o l’altra costa, l’<a>app AussieCamps</a> salva campeggi e aree di sosta come tappe e mostra distanza e tempo di guida di ogni tratto, utile quando i tratti senza carburante e acqua sono lunghi.",
     "cooloola-teewah-beach-camping": "Per prenotare la zona giusta e tenere insieme permessi e tragitto, l’<a>app AussieCamps</a> mostra tariffe, condizioni e avvisi di ogni zona di Teewah Beach e salva il tuo campo in un viaggio con la distanza di ogni tratto.",
     "camping-in-yamba": "Per confrontare fianco a fianco i campeggi dello Yuraygir e gli holiday park di Yamba, salvali in un viaggio nell’<a>app AussieCamps</a> e guarda il percorso da una tappa all’altra.",
-    "bribie-island-camping": "Per organizzare Ocean Beach o Bongaree insieme al distributore e al campeggio successivo, salvali in un viaggio nell'<a>app AussieCamps</a> e guarda il tragitto tra l'uno e l'altro."
+    "bribie-island-camping": "Per organizzare Ocean Beach o Bongaree insieme al distributore e al campeggio successivo, salvali in un viaggio nell'<a>app AussieCamps</a> e guarda il tragitto tra l'uno e l'altro.",
+    "australia-in-january-february-camping": "Apri l’<a>app AussieCamps</a>, confronta le previsioni a 7 giorni nella scheda di ogni luogo e salva in un viaggio i campeggi più freschi, così i tragitti a mezzogiorno restano brevi.",
+    "camping-noosa-sunshine-coast": "Ingrandisci l'<a>app AussieCamps</a> su Noosa e la Sunshine Coast, salva in un solo viaggio il parco che prenoti e la traversata in traghetto, e controlla il tragitto tra una tappa e l'altra."
   },
   "pitchUi": {
     "eyebrow": "AussieCamps per iPhone",
@@ -63512,6 +63514,552 @@
         },
         {
           "label": "Moreton Bay Regional Council: Bongaree Caravan Park"
+        }
+      ]
+    },
+    "australia-in-january-february-camping": {
+      "title": "Australia a gennaio e febbraio: dove campeggiare e cosa mettere in valigia",
+      "description": "Campeggia al sud e sulle coste più fresche: a gennaio Sydney e Melbourne hanno una media di 27°C, Hobart 22°C, mentre Darwin e Cairns ricevono 400 mm di pioggia. Meteo per zona e cosa portare.",
+      "region": "Australia",
+      "imageAlt": "Uno zaino e un casco da bicicletta su un tavolo da picnic in una piazzola tra i tea-tree piegati dal vento, sopra la baia azzurra del Fairhaven Campground a French Island, nel Victoria, sotto un cielo sereno",
+      "intro": "Gennaio e febbraio sono in piena estate, quindi campeggia al sud: Tasmania, Victoria, South Australia, il sud-ovest del Western Australia e la costa del New South Wales, dove Sydney e Melbourne hanno una media di circa 27°C di giorno e Hobart 22°C. Lascia il Top End, Cape York e il Red Centre a un'altra stagione, perché Darwin e Cairns ricevono 400 mm o più di pioggia al mese e Alice Springs ha una media di 36,6°C. Come meteo i due mesi sono quasi uguali. Cambia la folla, che si dirada dopo l’Australia Day, martedì 26 gennaio 2027.",
+      "sections": [
+        {
+          "heading": "Gennaio è un buon periodo per visitare l’Australia?",
+          "body": [
+            "Sì, se resti a sud dei tropici e vicino al mare. Gennaio e febbraio sono i mesi più caldi in gran parte del Paese, e le medie di lungo periodo del Bureau of Meteorology (l’ente meteorologico australiano) mostrano bene la divisione: le capitali del sud sono asciutte e calde, il nord tropicale è caldo, piovoso e umido, il centro desertico è caldo e secco.",
+            "Le stagioni sono l’opposto di quelle europee e nordamericane. Qui l’estate va da dicembre a febbraio, quindi puoi fare il bagno e campeggiare senza un sacco a pelo pesante. Il prezzo da pagare è che i posti migliori sono affollati e il nord è quasi fuori portata."
+          ],
+          "tips": [
+            "Il sud è caldo e asciutto",
+            "Il nord è piovoso",
+            "Il centro è molto caldo"
+          ]
+        },
+        {
+          "heading": "Meteo per zona",
+          "body": [
+            "Scegli prima la zona in base a pioggia e caldo, poi il campeggio. La tabella riporta le medie di lungo periodo del Bureau of Meteorology per una stazione tipica di ogni zona: temperature medie di giorno e di notte a gennaio, pioggia media di ogni mese e temperatura tipica del mare.",
+            "La costa sud è la scelta facile. A Sydney, Melbourne, Adelaide e Perth i pomeriggi sono sui 28-30°C o poco più e piove poco, e a Perth a gennaio cadono appena 10 mm circa. Il bagno si può fare su ogni costa, ma il mare al sud è fresco, da 15 a 17°C a Hobart e da 17 a 19°C nello Stretto di Bass davanti a Melbourne, e caldo da Brisbane in su, a 26°C e oltre. Nuota nelle spiagge sorvegliate e, al nord, leggi l’avviso sulle meduse più sotto. Hobart è di gran lunga la capitale più fresca, e per questo la <a data-guide=\"camping-rules-tasmania\">Tasmania</a> è il posto giusto per camminare d’estate. Brisbane e la Sunshine Coast sono più calde, con da 140 a 215 mm di pioggia al mese. Canberra e l’interno del sud sono caldi di giorno e freschi di notte."
+          ],
+          "tips": [
+            "Perth è la più asciutta",
+            "Hobart è la più fresca",
+            "Brisbane è umida, con temporali"
+          ],
+          "table": {
+            "caption": "Medie di lungo periodo dalle statistiche climatiche del Bureau of Meteorology, per Sydney Airport, Melbourne Airport, Hobart (Ellerslie Road), Adelaide (West Terrace), Canberra Airport, Perth Airport, Brisbane, Cairns Aero, Darwin Airport e Alice Springs Airport. Il mare indica la temperatura superficiale tipica di gennaio e febbraio appena al largo, dalla mappa mensile del Bureau of Meteorology, come intervallo arrotondato.",
+            "head": [
+              "Luogo",
+              "Gennaio, giorno",
+              "Gennaio, notte",
+              "Pioggia a gennaio",
+              "Pioggia a febbraio",
+              "Mare"
+            ],
+            "rows": [
+              [
+                "Hobart",
+                "21,8°C",
+                "12,1°C",
+                "46 mm",
+                "39 mm",
+                "da 15 a 17°C"
+              ],
+              [
+                "Melbourne",
+                "26,7°C",
+                "14,0°C",
+                "42 mm",
+                "39 mm",
+                "da 17 a 19°C"
+              ],
+              [
+                "Sydney",
+                "26,8°C",
+                "19,0°C",
+                "95 mm",
+                "117 mm",
+                "da 22 a 24°C"
+              ],
+              [
+                "Adelaide",
+                "28,7°C",
+                "16,6°C",
+                "20 mm",
+                "20 mm",
+                "da 18 a 20°C"
+              ],
+              [
+                "Canberra",
+                "30,0°C",
+                "14,2°C",
+                "54 mm",
+                "64 mm",
+                "Interno"
+              ],
+              [
+                "Perth",
+                "31,9°C",
+                "17,1°C",
+                "10 mm",
+                "14 mm",
+                "da 21 a 23°C"
+              ],
+              [
+                "Brisbane",
+                "30,4°C",
+                "21,7°C",
+                "140 mm",
+                "172 mm",
+                "da 26 a 27°C"
+              ],
+              [
+                "Cairns",
+                "31,5°C",
+                "23,8°C",
+                "405 mm",
+                "436 mm",
+                "da 28 a 29°C"
+              ],
+              [
+                "Darwin",
+                "31,8°C",
+                "24,9°C",
+                "432 mm",
+                "372 mm",
+                "da 29 a 31°C"
+              ],
+              [
+                "Alice Springs",
+                "36,6°C",
+                "21,6°C",
+                "42 mm",
+                "42 mm",
+                "Interno"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Dove andare a gennaio e febbraio",
+          "body": [
+            "La Tasmania è lo stato migliore per campeggiare d’estate, perché le giornate sono abbastanza miti da camminare tutto il giorno. Il nostro giro in Tasmania collega Hobart, Freycinet e la costa ovest, e la settimana tra Bay of Fires e Freycinet va bene per un viaggio più lungo. Il <a data-guide=\"camping-rules-victoria\">Victoria</a> è la scelta successiva: la Great Ocean Road, Wilsons Promontory e le High Country funzionano tutte, con le High Country più in alto e più fresche della costa.",
+            "Nel South Australia, <a data-guide=\"australia-road-trip-fatigue-wildlife-safety\">Kangaroo</a> Island e la Fleurieu Peninsula offrono spiagge con poca pioggia, e nel Western Australia il giro del sud-ovest intorno a Margaret River e Albany è asciutto, con 10 mm di pioggia a gennaio a Perth. Sulla costa orientale, la costa sud del New South Wales e la Sunshine Coast sono calde e verdi, ma sono anche le mete in cui va in vacanza mezzo Paese, quindi prenota presto. Per chi viene per la prima volta e ha due settimane, d’estate vanno bene sia Sydney-Brisbane lungo la costa sia Melbourne-Adelaide lungo la costa."
+          ],
+          "tips": [
+            "Tasmania per camminare",
+            "Victoria per la varietà",
+            "Sud-ovest del WA per giornate asciutte"
+          ]
+        },
+        {
+          "heading": "Dove evitare d’estate",
+          "body": [
+            "Evita l’Australia settentrionale. Il Bureau of Meteorology indica che la stagione ufficiale dei cicloni tropicali nella regione australiana va dal 1º novembre al 30 aprile, e la tabella mostra perché Darwin e Cairns sono i posti più piovosi, con 400 mm o più al mese. Strade e sentieri dei parchi nazionali possono chiudere, i fiumi crescono e i campeggi chiudono. La nostra guida al <a data-guide=\"wet-season-camping-top-end-northern-wa\">campeggio nella stagione delle piogge</a> spiega cosa resta aperto, e la guida alla stagione di cicloni e alluvioni tratta le allerte.",
+            "Attenzione anche al Red Centre. L’Uluru-Kata Tjuta National Park segnala che lì le temperature raggiungono regolarmente i 30°C o più e d’estate possono superare i 40°C. Il parco consiglia di non camminare dopo le 11 in estate e di portare almeno un litro d’acqua a persona all’ora. Se in questi mesi guidi tra Adelaide, Alice Springs e Darwin, parti presto, porta acqua e carburante in più e non guidare nelle ore centrali della giornata."
+          ],
+          "tips": [
+            "Il Top End è piovoso",
+            "Stagione dei cicloni fino al 30 aprile",
+            "Il Red Centre supera i 40°C"
+          ]
+        },
+        {
+          "heading": "Folla, vacanze scolastiche e prenotazioni",
+          "body": [
+            "Le settimane più affollate vanno da Natale all’Australia Day, che nel 2027 cade di martedì. Molti si prendono libero anche il lunedì, quindi i campeggi vicino alle città si riempiono come per un lungo weekend. Dopo la folla si dirada: la scuola riprende mercoledì 27 gennaio nel Queensland e mercoledì 3 febbraio nella parte orientale del <a data-guide=\"camping-rules-new-south-wales\">New South Wales</a>, e a febbraio è più facile trovare posto. La nostra guida alle vacanze scolastiche elenca tutti gli stati.",
+            "Prenota i campeggi sulla costa e gli holiday park (campeggi-villaggio con bungalow, piscina e servizi) il prima possibile, compatibilmente con il sistema di prenotazione, e pensa a un piano per la notte in cui un campeggio è pieno. La nostra guida al campeggio a Natale spiega le finestre di prenotazione e cosa fare quando un campeggio è al completo, e il resto lo trovi nella <a data-guide=\"national-park-campsites-sell-out-summer-australia\">guida ai campeggi dei parchi nazionali che vanno esauriti in estate</a>."
+          ],
+          "tips": [
+            "L’Australia Day è martedì 26 gennaio",
+            "Queensland, scuola dal 27 gennaio",
+            "NSW, scuola dal 3 febbraio"
+          ]
+        },
+        {
+          "heading": "Caldo, sole, incendi e meduse",
+          "body": [
+            "Prima di tutto, copriti. L’Australia ha tra i livelli di radiazione UV più alti al mondo, e 15 minuti senza protezione bastano a iniziare a danneggiare la pelle quando l’indice UV è 3 o più. I raggi UV sono forti anche nelle giornate fresche e nuvolose. Porta maniche lunghe, cappello e occhiali da sole, e usa una crema solare resistente all’acqua con SPF 50 o più, da riapplicare ogni due ore.",
+            "Il colpo di calore, in cui la temperatura corporea supera i 40°C, è un’emergenza medica, e Healthdirect (il servizio sanitario australiano di consulenza) dice di chiamare il triplo zero (000) se qualcuno ha sintomi, tra cui confusione, convulsioni e perdita di coscienza. Porta la persona all’ombra, toglile i vestiti in eccesso e raffreddala subito. Non lasciare mai bambini o animali in un veicolo parcheggiato.",
+            "Controlla ogni mattina i <a data-guide=\"campfires-camping-australia\">divieti di fuochi</a>. Nel New South Wales il periodo di pericolo incendi boschivi va da ottobre a marzo. Nei giorni di Total Fire Ban (divieto totale di accendere fuochi) in un parco nazionale non sono ammessi fuochi da campo né fornelli a legna, a pastiglie, a carbone o a combustibile liquido, e in genere è vietato anche il fornello a gas del visitatore, a meno che tu non cucini dentro una roulotte o in un annesso chiuso su tre lati o il parco ti dia il permesso. I barbecue a gas del parco si possono usare con un adulto che li controlla. Porta cibo freddo per quei giorni e verifica le regole dello stato in cui ti trovi: le spieghiamo nella guida ai fuochi da campo. Per le meduse, vedi la nostra guida al bagno in sicurezza nel Queensland."
+          ],
+          "tips": [
+            "I raggi UV sono forti anche con le nuvole",
+            "Niente fuochi per cucinare nei giorni di divieto",
+            "Fai il bagno nelle spiagge sorvegliate"
+          ]
+        },
+        {
+          "heading": "Cosa mettere in valigia",
+          "body": [
+            "Pensa prima a sole e caldo. Cappello a tese larghe, occhiali da sole, camicia di cotone a maniche lunghe o con protezione UPF, crema solare e una borraccia ricaricabile vengono prima di tutto. Una tenda ben ventilata con il telo esterno, o uno swag (il sacco-tenda australiano) con zanzariera, è meglio di un sacco a pelo pesante, che puoi sostituire con un lenzuolo e una coperta leggera. Aggiungi repellente per insetti, una retina per la testa o una spirale antizanzare per il tramonto, e una muta anti-meduse o una maglia protettiva integrale se fai il bagno al nord.",
+            "Per la Tasmania e le zone alte porta un pile, un berretto di lana e un sacco a pelo caldo, perché le notti possono essere fresche anche a gennaio. Porta un secondo contenitore per l’acqua per ogni tragitto in auto, un fornello a gas con una bombola di scorta e un ventilatore a batteria. La guida con la <a data-guide=\"camping-packing-list-australia\">lista dei bagagli</a> ha l’elenco completo."
+          ],
+          "tips": [
+            "Prima la protezione dal sole",
+            "Meglio la ventilazione del caldo",
+            "Pile per la Tasmania"
+          ]
+        },
+        {
+          "heading": "Organizza il viaggio estivo con AussieCamps",
+          "body": [
+            "Apri AussieCamps e guarda la mappa della zona che hai scelto, poi usa le previsioni meteo nella scheda di ogni luogo per confrontare la costa con l’interno. Salva in un viaggio i campeggi che ti piacciono, in ordine, e controlla la distanza in auto tra le tappe, così non pianifichi una tappa lunga nelle ore più calde.",
+            "Prenotazioni e <a data-guide=\"campfires-camping-australia\">divieti di fuochi</a> dipendono dall’ente dei parchi e dai vigili del fuoco, quindi verificali la mattina in cui parti. AussieCamps funziona su iPhone e si scarica gratis, con acquisti in-app."
+          ],
+          "tips": [
+            "Confronta le previsioni luogo per luogo",
+            "Controlla i divieti di fuochi ogni mattina",
+            "Solo iPhone"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Gennaio è un buon periodo per visitare l’Australia?",
+          "Sì per il sud, no per il nord. Gennaio è in pieno estate, quindi Sydney, Melbourne, Adelaide, Perth e Hobart sono calde e asciutte abbastanza per campeggiare e fare il bagno, con giornate lunghe. Darwin e Cairns sono nella stagione delle piogge e ricevono 400 mm o più di pioggia nel mese, e ad Alice Springs la massima giornaliera media è di 36,6°C, quindi lascia perdere il Top End, Cape York e il Red Centre."
+        ],
+        [
+          "A febbraio fa troppo caldo per campeggiare in Australia?",
+          "Non al sud e sulla costa. A febbraio le massime giornaliere hanno una media di 26,6°C a Sydney, 26,7°C a Melbourne e 21,8°C a Hobart. All’interno e al nord è un’altra storia: Alice Springs ha una media di 35,3°C, e l’Uluru-Kata Tjuta National Park segnala che d’estate le temperature possono superare i 40°C. Pianta la tenda all’ombra, porta più acqua di quanta pensi di aver bisogno e fai le camminate al mattino."
+        ],
+        [
+          "Che differenza c’è tra gennaio e febbraio in Australia?",
+          "Pochissima nel meteo, perché in ogni zona le medie dei due mesi differiscono di circa due gradi al massimo. La differenza la fa la gente. Le vacanze scolastiche finiscono tra fine gennaio e inizio febbraio, quindi spiagge e holiday park iniziano a svuotarsi dopo l’Australia Day, martedì 26 gennaio 2027, e a febbraio è più facile trovare una piazzola."
+        ],
+        [
+          "È sicuro fare il bagno in mare in Australia a gennaio?",
+          "In una spiaggia sorvegliata, tra le bandiere, sì. Nel nord tropicale è la stagione delle meduse, e la cubomedusa può uccidere: fai il bagno solo in spiagge sorvegliate o con reti, indossa una muta anti-meduse integrale se entri altrove e rispetta i cartelli di avviso. Healthdirect indica che la stagione delle meduse va in genere da fine primavera a inizio autunno."
+        ],
+        [
+          "Cosa devo mettere in valigia per campeggiare in Australia a gennaio e febbraio?",
+          "Cappello a tese larghe, occhiali da sole, camicia a maniche lunghe, crema solare con SPF 50 o più, una tenda o uno swag che ventili bene, più contenitori d’acqua di quanti pensi di aver bisogno, repellente per insetti e cibo che non richieda cottura per i giorni di Total Fire Ban, quando fuochi da campo e quasi tutti i fornelli sono vietati. Aggiungi un pile leggero per la Tasmania e le zone alte, dove le notti sono fresche."
+        ],
+        [
+          "Posso accendere un fuoco da campo in estate in Australia?",
+          "Spesso no. Nel New South Wales il periodo di pericolo incendi boschivi va da ottobre a marzo, e nei giorni di Total Fire Ban nei parchi nazionali sono vietati tutti i fuochi da campo e tutti i fornelli a combustibile solido o liquido, e anche il fornello a gas del visitatore, a meno che tu non cucini dentro una roulotte o in un annesso chiuso su tre lati. Controlla ogni mattina i vigili del fuoco dello stato in cui ti trovi e porta cibo che non richieda cottura."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Bureau of Meteorology: statistiche climatiche per le località australiane"
+        },
+        {
+          "label": "Bureau of Meteorology: monitoraggio della stagione dei cicloni tropicali australiani"
+        },
+        {
+          "label": "Parks Australia: Uluru-Kata Tjuta National Park, sicurezza"
+        },
+        {
+          "label": "Parks Australia: Uluru-Kata Tjuta National Park, stagioni"
+        },
+        {
+          "label": "Cancer Council Australia: indice UV"
+        },
+        {
+          "label": "Healthdirect: colpo di calore"
+        },
+        {
+          "label": "Healthdirect: punture di medusa"
+        },
+        {
+          "label": "NSW National Parks: Total Fire Ban e divieti di fuochi nei parchi"
+        },
+        {
+          "label": "Queensland Department of Education: date dei trimestri scolastici"
+        },
+        {
+          "label": "NSW Department of Education: date dei trimestri scolastici 2027"
+        }
+      ]
+    },
+    "camping-noosa-sunshine-coast": {
+      "title": "Campeggio a Noosa e sulla Sunshine Coast: parchi, prezzi e traghetto",
+      "description": "Dove campeggiare a Noosa e sulla Sunshine Coast: Habitat Noosa, Noosa River, Boreen Point e Noosa North Shore da 45 a 63 $ a notte, sei parchi comunali sul mare da 77 $ e il traghetto.",
+      "region": "Queensland",
+      "imageAlt": "Fuoristrada sulla sabbia bagnata della spiaggia di Noosa North Shore, accanto alle onde, con la macchia di dune a destra e il promontorio di Noosa in lontananza",
+      "intro": "Per Noosa, campeggia a Habitat Noosa o a Boreen Point sul Lake Cootharaba per le Everglades, al Noosa River Holiday Park di Noosaville per il fiume, o a Noosa North Shore per la spiaggia, dall'altra parte del traghetto. Per la costa, prenota uno dei sei Sunshine Coast Holiday Parks (campeggi-villaggio con bungalow, piscina e servizi) sul mare tra Caloundra e Coolum. In due si paga da circa 45 $ a 63 $ a notte intorno a Noosa e da 77 $ sulla costa, alle tariffe più basse che i parchi mostravano a dicembre 2026. Non puoi campeggiare in strada, in un parco o su una riva, quindi prenota presto per l'estate.",
+      "sections": [
+        {
+          "heading": "Quale zona scegliere",
+          "body": [
+            "Scegli il lago per la tranquillità, il fiume per stare vicino al centro e la spiaggia per il surf. Habitat Noosa a Elanda Point e il Boreen Point Campground si trovano sul Lake Cootharaba, dove iniziano le Noosa Everglades, a circa 25 minuti da Noosa. Il Noosa River Holiday Park è a Noosaville e i due parchi Ingenia Holidays sono a Tewantin, vicini ai negozi. Noosa North Shore è dall'altra parte del fiume, raggiungibile in traghetto, con campeggio sulla spiaggia e la strada verso nord fino a Teewah.",
+            "Se hai un 4WD e vuoi campeggiare sulla sabbia, leggi la nostra <a data-guide=\"cooloola-teewah-beach-camping\">guida al campeggio a Cooloola e Teewah Beach</a>, perché servono un permesso di campeggio, un permesso di accesso per veicoli e un bagno portatile. Per i campeggi nella foresta dietro la costa usa il nostro percorso ad anello di campeggio nell'entroterra della Sunshine Coast. La costa da Caloundra a Coolum è trattata qui sotto."
+          ],
+          "tips": [
+            "Lago: Habitat e Boreen Point",
+            "Fiume: Noosaville e Tewantin",
+            "Spiaggia: Noosa North Shore"
+          ]
+        },
+        {
+          "heading": "Campeggi a Noosa e quanto costano",
+          "body": [
+            "I campeggi più economici di Noosa sono i parchi Ingenia di Tewantin, e il più caro tra quelli principali è Noosa River a 63 $. La tabella riporta la tariffa notturna più bassa che ogni parco mostrava per due persone a dicembre 2026. I tre parchi del Noosa Council, Noosa River, Boreen Point e Noosa North Shore Beachfront, applicano la tariffa più bassa dal 27 gennaio al 25 marzo e dal 12 aprile al 25 giugno 2027, e costano di più durante le vacanze scolastiche di Pasqua, invernali e primaverili. Per fine dicembre e quasi tutto gennaio non erano indicate tariffe.",
+            "I tre parchi del Noosa Council accettano prenotazioni fino a 12 mesi prima, con pagamento integrale online, fino a due persone per tariffa e cinque per piazzola, e il check-out è entro le 10. Cancella almeno 28 giorni prima per ottenere il rimborso, meno una quota di 32 $. A Noosa River il soggiorno massimo è di 42 giorni, mentre negli altri due è di 28. A Boreen Point ogni piazzola ammette un'auto, e l'area sulla riva riservata solo alle tende non ammette veicoli. Habitat Noosa chiede il pagamento alla prenotazione, la tariffa flessibile si cancella gratis fino a 7 giorni prima e il check-in è dopo le 12, ma devi arrivare prima delle 21."
+          ],
+          "tips": [
+            "I parchi comunali costano meno da fine gennaio",
+            "Habitat è in un parco nazionale",
+            "Prenota presto per le vacanze scolastiche"
+          ],
+          "table": {
+            "caption": "Tariffa notturna più bassa per due persone sulla pagina di prenotazione di ciascun parco, dicembre 2026.",
+            "head": [
+              "Campeggio",
+              "Dove",
+              "Da",
+              "Cani"
+            ],
+            "rows": [
+              [
+                "Ingenia Holidays Noosa North",
+                "Tewantin",
+                "45 $ (piazzola in erba con corrente)",
+                "Nelle piazzole, con date escluse"
+              ],
+              [
+                "Ingenia Holidays Noosa",
+                "Tewantin",
+                "46 $ (piazzola con corrente)",
+                "Nelle piazzole, con date escluse"
+              ],
+              [
+                "Habitat Noosa",
+                "Elanda Point, Lake Cootharaba",
+                "Circa 50 $ (senza corrente)",
+                "No"
+              ],
+              [
+                "Boreen Point Campground",
+                "Lake Cootharaba",
+                "53 $ (senza corrente)",
+                "Su richiesta, al guinzaglio"
+              ],
+              [
+                "Noosa North Shore Beachfront Campground",
+                "Noosa North Shore",
+                "55 $ (senza corrente)",
+                "No"
+              ],
+              [
+                "Noosa River Holiday Park",
+                "Noosaville",
+                "63 $ (senza corrente)",
+                "No"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Habitat, Boreen Point e il lago",
+          "body": [
+            "Habitat Noosa Everglades Eco Camp si trova su 65 acri di parco nazionale, sulla riva del Lake Cootharaba, e ha piazzole con e senza corrente, piazzole per tende sul lago e tende glamping. Una piazzola ospita fino a sei persone. Gli animali non sono ammessi perché si è dentro un parco nazionale, e il check-out è entro le 10. La strada d'accesso è un breve tratto sterrato che parte da Lake Flat Road, dopo il cartello per Boreen Point.",
+            "Il Boreen Point Campground è un parco del Noosa Council con ampie piazzole nel bush, un'area sulla riva solo per tende e piazzole con corrente, con o senza platea di cemento. Oltre a questi, i campeggi dei parchi del <a data-guide=\"camping-rules-queensland\">Queensland</a> sull'Upper Noosa River, come Fig Tree Point e Harrys, si raggiungono in canoa o in barca da Elanda Point e Boreen Point e richiedono un permesso di campeggio. In nessuno di essi sono ammessi i cani."
+          ],
+          "tips": [
+            "Habitat non ammette cani",
+            "Boreen Point ammette cani su richiesta",
+            "I campeggi sul fiume si raggiungono in canoa"
+          ]
+        },
+        {
+          "heading": "Noosa North Shore e il traghetto",
+          "body": [
+            "A Noosa North Shore si arriva con il traghetto per veicoli da Moorindil Street a Tewantin, che costa 18 $ a tratta o 36 $ andata e ritorno per un'auto, un ute o un camper fino a 4,5 tonnellate, e 36 $ a tratta per un'auto con roulotte. A bordo si paga in contanti o con carta. Il traghetto viaggia dalle 5:30 alle 22:20 da domenica a giovedì e fino alle 0:20 venerdì e sabato, quindi ricorda che paghi ogni volta che vai in città.",
+            "Il Noosa North Shore Beachfront Campground, al 240 Wilderness Track, ha piazzole con corrente fronte spiaggia, sulla spiaggia e nel bush, e piazzole senza corrente, con undici piazzole fronte spiaggia. Il check-in è dalle 11 alle 18, il venerdì fino alle 20, e i cani non sono ammessi. La spiaggia non è sorvegliata da bagnini. Il BIG4 Park Lane Noosa North Shore, al 1 Beach Road, ha piazzole con corrente, senza corrente e con bagno privato, tende glamping e bungalow, piscina, bar e negozio, e accetta cani in alcune piazzole. Per guidare sulla spiaggia serve un permesso di accesso per veicoli del <a data-guide=\"camping-rules-queensland\">Queensland</a>, e il momento giusto è la bassa marea. Per tornare verso sud, lascia la spiaggia al terzo varco."
+          ],
+          "tips": [
+            "Traghetto a 18 $ a tratta",
+            "Il Beachfront non ammette cani",
+            "Spiaggia non sorvegliata"
+          ]
+        },
+        {
+          "heading": "Gli holiday park della Sunshine Coast",
+          "body": [
+            "I sei parchi del Sunshine Coast Council sono sul mare o sul fiume, quindi sono i posti più facili dove campeggiare tra Caloundra e Coolum. Da sud a nord sono Dicky Beach, Mooloolaba, Maroochydore, Cotton Tree, Mudjimba e Coolum, e la tabella riporta il prezzo notturno più basso di ciascun parco per due ospiti a dicembre 2026. Il BIG4 Caloundra Waterfront è il settimo, a gestione privata.",
+            "Dicky Beach è la scelta per le famiglie, l'unico parco del comune con piazzole con e senza corrente, bungalow, piscina, campo da tennis e parco giochi, più un percorso costiero fino a Kings Beach e Golden Beach. Mooloolaba è adatto alle roulotte, con circa 50 piazzole con corrente su platea dietro una sbarra e una passerella fino a una spiaggia con bagnini tutti i giorni. Coolum è quello per cani e tende, con accesso a una spiaggia per cani e piazzole per tende con corrente sulle dune, e Mudjimba è il più tranquillo. I parchi comunali accettano i cani su richiesta solo a Maroochydore, Mudjimba e Coolum, e non si può arrivare dopo le 20. Dal 1º al 28 febbraio 2027 offrono la promozione quattro notti, ne paghi tre."
+          ],
+          "tips": [
+            "Dicky Beach per le famiglie",
+            "Mooloolaba per le roulotte",
+            "Coolum per cani e tende"
+          ],
+          "table": {
+            "caption": "Parchi della Sunshine Coast, prezzo notturno più basso indicato per due ospiti, dicembre 2026.",
+            "head": [
+              "Parco",
+              "Da",
+              "Cani",
+              "Punti di forza"
+            ],
+            "rows": [
+              [
+                "Dicky Beach, Caloundra",
+                "77 $",
+                "No",
+                "Piscina, campo da tennis, parco giochi, piazzole per tende nel bush"
+              ],
+              [
+                "BIG4 Caloundra Waterfront",
+                "82 $ (piazzola per roulotte)",
+                "Un cane sotto i 25 kg fuori dalle vacanze scolastiche, telefona per prenotare",
+                "Piazzole in riva al torrente e per roulotte, ville"
+              ],
+              [
+                "Mooloolaba Beach",
+                "110 $",
+                "No",
+                "Circa 50 piazzole con corrente su platea, passerella fino alla spiaggia"
+              ],
+              [
+                "Maroochydore Beach",
+                "87 $",
+                "Su richiesta",
+                "Accanto al surf club"
+              ],
+              [
+                "Cotton Tree",
+                "78 $",
+                "No",
+                "24 piazzole sul fronte acqua, fiume e spiaggia"
+              ],
+              [
+                "Mudjimba Beach",
+                "78 $",
+                "Su richiesta",
+                "Più tranquillo, con piscina e un sentiero nel bush"
+              ],
+              [
+                "Coolum Beach",
+                "87 $",
+                "Su richiesta",
+                "10 acri, accesso alla spiaggia per cani, piazzole per tende sulle dune"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Dove non puoi campeggiare",
+          "body": [
+            "Non contare di campeggiare gratis in un parcheggio, in una riserva o su una spiaggia. Il Noosa Council precisa che si può campeggiare solo nei campeggi autorizzati e che è un reato fermarsi, campeggiare o dormire di notte in un veicolo, in una tenda o in un sacco a pelo nelle aree gestite dal comune e sulle strade, con una sanzione di 2 penalty unit. Il Sunshine Coast Council dice che il campeggio non è consentito su terreni pubblici, parchi e rive, e che si applicano sanzioni.",
+            "L'eccezione è l'area di sosta Jowarra del comune, su Steve Irwin Way, poco a sud dello svincolo per Caloundra, dove si può campeggiare di notte. Le aree di sosta di Main Roads permettono di fermarsi fino a 20 ore ma non sono campeggi. I campeggi dei parchi nazionali dietro la costa, come Coochin Creek, Peach Trees e Booloumba Creek, richiedono un permesso. La nostra guida al <a data-guide=\"free-camping-queensland\">campeggio libero nel Queensland</a> copre il resto dello stato."
+          ],
+          "tips": [
+            "Niente campeggio sulle rive",
+            "Jowarra è l'eccezione",
+            "Si rischiano multe"
+          ]
+        },
+        {
+          "heading": "Come spostarsi",
+          "body": [
+            "La costa è compatta. In auto, da Noosa Heads a Coolum Beach ci sono circa 17 km e 20 minuti, da Coolum a Mooloolaba circa 24 km e 22 minuti, e da Mooloolaba a Caloundra circa 17 km e 19 minuti, quindi circa 58 km da un capo all'altro, e in camper calcola più tempo. Da Brisbane a Caloundra sono circa 105 km, e il nostro itinerario <a data-guide=\"brisbane-to-noosa-hervey-bay-drive\">da Brisbane a Noosa</a> copre la strada verso nord.",
+            "Da Tewantin il traghetto è in fondo a Moorindil Street, e Noosa Heads dista circa 7 km e 10 minuti."
+          ],
+          "tips": [
+            "Da Noosa a Caloundra sono circa 58 km",
+            "In camper calcola più tempo",
+            "Il traghetto è a Tewantin"
+          ]
+        },
+        {
+          "heading": "Estate, meteo e bagni",
+          "body": [
+            "L'estate è calda e piovosa. All'aeroporto della Sunshine Coast la temperatura media diurna di gennaio è di 29,1°C, con 153 mm di pioggia a gennaio e 215 mm a febbraio. Le scuole statali del <a data-guide=\"camping-rules-queensland\">Queensland</a> riaprono mercoledì 27 gennaio 2027, quindi aspettati i parchi al massimo dell'affollamento fino ad allora.",
+            "Fai il bagno tra le bandiere. Mooloolaba è sorvegliata tutto l'anno, mentre la spiaggia di Noosa North Shore non lo è affatto. Healthdirect segnala che le bluebottle (caravelle portoghesi) sono comuni lungo la costa del Queensland e del <a data-guide=\"camping-rules-new-south-wales\">New South Wales</a> e che la stagione delle stinger (meduse velenose) va in genere dalla tarda primavera all'inizio dell'autunno, quindi leggi la nostra guida al bagno in sicurezza nel Queensland."
+          ],
+          "tips": [
+            "Media di 29°C a gennaio",
+            "Porta l'attrezzatura per la pioggia",
+            "Fai il bagno nelle spiagge sorvegliate"
+          ]
+        },
+        {
+          "heading": "Pianifica il viaggio sulla Sunshine Coast con AussieCamps",
+          "body": [
+            "Apri AussieCamps e ingrandisci la mappa su Noosa e la Sunshine Coast per vedere i parchi, i campeggi sull'Upper Noosa River e le aree di sosta lungo la Bruce Highway. Salva in un viaggio il parco che prenoti, aggiungi la tappa del traghetto o del rifornimento e controlla la distanza tra una tappa e l'altra.",
+            "Piazzole e biglietti del traghetto si prenotano con il parco e con il gestore del traghetto, quindi usa i loro siti. AussieCamps funziona su iPhone ed è gratis da scaricare, con acquisti in-app."
+          ],
+          "tips": [
+            "Salva i parchi in un viaggio",
+            "Prenota con il parco",
+            "Solo iPhone"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "C'è campeggio libero a Noosa o sulla Sunshine Coast?",
+          "No. Il Noosa Council considera reato fermarsi, campeggiare o dormire di notte in un veicolo, in una tenda o in un sacco a pelo nelle aree gestite dal comune e sulle strade, e il Sunshine Coast Council dice che il campeggio non è consentito su terreni pubblici, parchi e rive. L'area di sosta Jowarra del comune, su Steve Irwin Way poco a sud dello svincolo per Caloundra, consente il campeggio notturno. Ovunque altrove, prenota una piazzola."
+        ],
+        [
+          "Quanto costa campeggiare a Noosa in due?",
+          "Da circa 45 $ a notte negli Ingenia Holidays di Tewantin e circa 50 $ a Habitat Noosa, poi 53 $ a Boreen Point, 55 $ al Noosa North Shore Beachfront Campground e 63 $ al Noosa River Holiday Park. Sono le tariffe più basse che i parchi indicano per il 2027, e le notti nelle vacanze scolastiche costano di più, per esempio 79 $ a Noosa River a Pasqua."
+        ],
+        [
+          "Posso portare il cane in campeggio a Noosa?",
+          "Al Boreen Point Campground sì, con richiesta preventiva, al guinzaglio e con un massimo di due cani per prenotazione. Noosa River Holiday Park, Noosa North Shore Beachfront Campground e Habitat Noosa non ammettono cani, e in tutta la Cooloola Recreation Area i cani non sono ammessi. Ingenia Holidays Noosa e Noosa North accettano cani nelle piazzole, con date escluse nei periodi di punta."
+        ],
+        [
+          "Quanto costa il traghetto per Noosa North Shore?",
+          "Un'auto, un ute o un camper fino a 4,5 tonnellate paga 18 $ a tratta o 36 $ andata e ritorno, e un'auto che traina una roulotte paga 36 $ a tratta o 72 $ andata e ritorno. Il traghetto parte da Moorindil Street, Tewantin, e viaggia dalle 5:30 alle 22:20 da domenica a giovedì e fino alle 0:20 venerdì e sabato."
+        ],
+        [
+          "Qual è il modo più economico di campeggiare sulla Sunshine Coast?",
+          "Una piazzola in uno dei sei holiday park comunali, che il sito del parco indica da 77 $ a notte a Dicky Beach e 78 $ a Cotton Tree e Mudjimba. Sono prezzi «da» per due ospiti, quindi controlla il prezzo per le tue date."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Noosa Holiday Parks: Noosa River, Boreen Point e Noosa North Shore"
+        },
+        {
+          "label": "Noosa Council: regole sulla sosta e campeggio illegale"
+        },
+        {
+          "label": "Habitat Noosa Everglades Eco Camp"
+        },
+        {
+          "label": "Queensland Parks and Forests: campeggio a Cooloola"
+        },
+        {
+          "label": "Ingenia Holidays Noosa"
+        },
+        {
+          "label": "Ingenia Holidays Noosa North"
+        },
+        {
+          "label": "BIG4 Park Lane Noosa North Shore"
+        },
+        {
+          "label": "BIG4 Caloundra Waterfront Holiday Park"
+        },
+        {
+          "label": "Noosa North Shore Ferries: prezzi dei biglietti"
+        },
+        {
+          "label": "Noosa North Shore Ferries: domande frequenti"
+        },
+        {
+          "label": "Sunshine Coast Holiday Parks"
+        },
+        {
+          "label": "Sunshine Coast Council: campeggio e holiday park"
+        },
+        {
+          "label": "Visit Noosa: Noosa North Shore Beachfront Campground"
+        },
+        {
+          "label": "Bureau of Meteorology: statistiche climatiche dell'aeroporto della Sunshine Coast"
+        },
+        {
+          "label": "Queensland Department of Education: date dei trimestri scolastici"
+        },
+        {
+          "label": "Healthdirect: punture di meduse"
         }
       ]
     }

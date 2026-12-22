@@ -613,7 +613,9 @@
     "east-coast-vs-west-coast-australia-campervan": "Za načrtovanje poti ob kateri koli obali <a>aplikacija AussieCamps</a> shrani kampe in počivališča kot postanke ter pokaže razdaljo in čas vožnje vsakega odseka, kar pomaga, ko so vrzeli za gorivo in vodo dolge.",
     "cooloola-teewah-beach-camping": "Da rezervirate pravo cono ter imate dovoljenja in vožnjo na enem mestu, <a>aplikacija AussieCamps</a> prikaže pristojbine, pogoje in opozorila vsake cone Teewah Beach in shrani vaš kamp na izlet z razdaljo vsakega odseka.",
     "camping-in-yamba": "Če želite primerjati kampe Yuraygir in počitniške parke v Yambi drugega ob drugem, jih shranite v izlet v <a>aplikaciji AussieCamps</a> in si oglejte vožnjo med posameznimi.",
-    "bribie-island-camping": "Če želite Ocean Beach ali Bongaree povezati s postankom za gorivo in naslednjim kampom, ju shranite v izlet v <a>aplikaciji AussieCamps</a> in si oglejte vožnjo med njima."
+    "bribie-island-camping": "Če želite Ocean Beach ali Bongaree povezati s postankom za gorivo in naslednjim kampom, ju shranite v izlet v <a>aplikaciji AussieCamps</a> in si oglejte vožnjo med njima.",
+    "australia-in-january-february-camping": "Odprite <a>aplikacijo AussieCamps</a>, primerjajte 7-dnevno napoved na strani vsakega kraja in shranite najhladnejše kampe v potovanje, da bodo opoldanske vožnje kratke.",
+    "camping-noosa-sunshine-coast": "Približajte zemljevid v <a>aplikaciji AussieCamps</a> na Noosa in Sunshine Coast, shranite park, ki ga rezervirate, in prehod s trajektom v isti izlet ter si oglejte vožnjo med postanki."
   },
   "pitchUi": {
     "eyebrow": "AussieCamps za iPhone",
@@ -63488,6 +63490,552 @@
         },
         {
           "label": "Moreton Bay Regional Council: Bongaree Caravan Park"
+        }
+      ]
+    },
+    "australia-in-january-february-camping": {
+      "title": "Avstralija januarja in februarja: kje kampirati in kaj pakirati",
+      "description": "Kampirajte na jugu in ob hladnejših obalah: Sydney in Melbourne imata januarja povprečno 27°C, Hobart 22°C, Darwin in Cairns pa prejmeta 400 mm dežja. Vreme po regijah in kaj pakirati.",
+      "region": "Avstralija",
+      "imageAlt": "Nahrbtnik in kolesarska čelada na pikniški mizi na kampirnem mestu med vetrovnimi čajevci nad modrim zalivom na Fairhaven Campground na French Island v Victoriji, pod jasnim modrim nebom",
+      "intro": "Januar in februar sta višek poletja, zato kampirajte na jugu: v Tasmaniji, Victorii, Južni Avstraliji, na jugozahodu Zahodne Avstralije in na obali Novega Južnega Walesa, kjer imata Sydney in Melbourne podnevi povprečno okoli 27°C, Hobart pa 22°C. Top End, Cape York in Red Centre prihranite za drug letni čas, saj Darwin in Cairns prejmeta 400 mm dežja na mesec ali več, v Alice Springsu pa je povprečje 36,6°C. Vreme je v obeh mesecih skoraj enako. Razlika so gneča, ki se po Australia Day v torek, 26. januarja 2027, razredči.",
+      "sections": [
+        {
+          "heading": "Ali je januar dober čas za obisk Avstralije?",
+          "body": [
+            "Da, če ostanete južno od tropov in blizu morja. Januar in februar sta najtoplejša meseca v večjem delu države, dolgoletna povprečja Bureau of Meteorology pa razliko jasno pokažejo: južne prestolnice so suhe in tople, tropski sever je vroč, moker in vlažen, puščavsko središče pa vroče in suho.",
+            "Letni časi so nasprotni evropskim in severnoameriškim. Poletje traja od decembra do februarja, zato lahko kopate in kampirate brez debele spalne vreče. Cena je, da so najboljši kraji polni, sever pa je večinoma nedostopen."
+          ],
+          "tips": [
+            "Jug je topel in suh",
+            "Sever je moker",
+            "Središče je zelo vroče"
+          ]
+        },
+        {
+          "heading": "Vreme po regijah",
+          "body": [
+            "Regijo izberite najprej po dežju in vročini, šele nato kamp. Tabela prikazuje dolgoletna povprečja Bureau of Meteorology za značilno postajo v vsaki regiji: povprečno dnevno in nočno temperaturo za januar, povprečne padavine za vsak mesec in običajno temperaturo morja.",
+            "Južna obala je preprosta izbira. Sydney, Melbourne, Adelaide in Perth imajo popoldneve pri visokih 20 ali nizkih 30 stopinjah in malo dežja, Perth pa januarja prejme le okoli 10 mm. Kopate se lahko ob vseh obalah, vendar je morje na jugu hladno, 15 do 17°C pri Hobartu in 17 do 19°C v Bass Strait pri Melbournu, od Brisbana proti severu pa toplo, pri 26°C in več. Kopajte se na plažah z reševalci, na severu pa glejte spodnje opozorilo o strupenih meduzah. Hobart je daleč najhladnejša prestolnica, zato je <a data-guide=\"camping-rules-tasmania\">Tasmanija</a> poleti kraj za pohodništvo. Brisbane in Sunshine Coast sta toplejša, z 140 do 215 mm dežja na mesec. Canberra in notranjost juga sta podnevi vroči, ponoči pa hladni."
+          ],
+          "tips": [
+            "Perth je najsuhši",
+            "Hobart je najhladnejši",
+            "Brisbane je vlažen z nevihtami"
+          ],
+          "table": {
+            "caption": "Dolgoletna povprečja iz podnebne statistike Bureau of Meteorology za Sydney Airport, Melbourne Airport, Hobart (Ellerslie Road), Adelaide (West Terrace), Canberra Airport, Perth Airport, Brisbane, Cairns Aero, Darwin Airport in Alice Springs Airport. Morje je običajna temperatura morske gladine tik ob obali januarja in februarja po mesečnem zemljevidu Bureau of Meteorology, zaokrožena na razpon.",
+            "head": [
+              "Kraj",
+              "Januar podnevi",
+              "Januar ponoči",
+              "Dež januarja",
+              "Dež februarja",
+              "Morje"
+            ],
+            "rows": [
+              [
+                "Hobart",
+                "21,8°C",
+                "12,1°C",
+                "46 mm",
+                "39 mm",
+                "15 do 17°C"
+              ],
+              [
+                "Melbourne",
+                "26,7°C",
+                "14,0°C",
+                "42 mm",
+                "39 mm",
+                "17 do 19°C"
+              ],
+              [
+                "Sydney",
+                "26,8°C",
+                "19,0°C",
+                "95 mm",
+                "117 mm",
+                "22 do 24°C"
+              ],
+              [
+                "Adelaide",
+                "28,7°C",
+                "16,6°C",
+                "20 mm",
+                "20 mm",
+                "18 do 20°C"
+              ],
+              [
+                "Canberra",
+                "30,0°C",
+                "14,2°C",
+                "54 mm",
+                "64 mm",
+                "Notranjost"
+              ],
+              [
+                "Perth",
+                "31,9°C",
+                "17,1°C",
+                "10 mm",
+                "14 mm",
+                "21 do 23°C"
+              ],
+              [
+                "Brisbane",
+                "30,4°C",
+                "21,7°C",
+                "140 mm",
+                "172 mm",
+                "26 do 27°C"
+              ],
+              [
+                "Cairns",
+                "31,5°C",
+                "23,8°C",
+                "405 mm",
+                "436 mm",
+                "28 do 29°C"
+              ],
+              [
+                "Darwin",
+                "31,8°C",
+                "24,9°C",
+                "432 mm",
+                "372 mm",
+                "29 do 31°C"
+              ],
+              [
+                "Alice Springs",
+                "36,6°C",
+                "21,6°C",
+                "42 mm",
+                "42 mm",
+                "Notranjost"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Kam januarja in februarja",
+          "body": [
+            "Tasmanija je najboljša zvezna država za poletno kampiranje, ker so dnevi dovolj blagi za celodnevno hojo. Naša kampirna krožna pot po Tasmaniji povezuje Hobart, Freycinet in zahod, teden v Bay of Fires in Freycinet pa je primeren za daljše potovanje. <a data-guide=\"camping-rules-victoria\">Victoria</a> je naslednja izbira: Great Ocean Road, Wilsons Promontory in High Country so vsi primerni, pri čemer je High Country više in hladnejši kot obala.",
+            "V Južni Avstraliji vam <a data-guide=\"australia-road-trip-fatigue-wildlife-safety\">Kangaroo</a> Island in Fleurieu Peninsula ponudita plaže z malo dežja, v Zahodni Avstraliji pa je jugozahodna krožna pot okoli Margaret River in Albanyja suha, saj Perth januarja prejme 10 mm dežja. Na vzhodni obali sta južna obala Novega Južnega Walesa in Sunshine Coast topla in zelena, a tja gre na počitnice tudi večina države, zato rezervirajte zgodaj. Za obiskovalca prvič z dvema tednoma sta poleti primerni tako obalna pot od Sydneyja do Brisbana kot od Melbourna do Adelaide."
+          ],
+          "tips": [
+            "Tasmanija za pohodništvo",
+            "Victoria za raznolikost",
+            "Jugozahod WA za suhe dni"
+          ]
+        },
+        {
+          "heading": "Kam se poleti izogniti",
+          "body": [
+            "Izogibajte se severni Avstraliji. Bureau of Meteorology navaja, da uradna sezona tropskih ciklonov v avstralski regiji traja od 1. novembra do 30. aprila, tabela pa pokaže, zakaj sta Darwin in Cairns na tem seznamu najbolj mokra kraja, s 400 mm ali več na mesec. Ceste in poti v narodnih parkih se lahko zaprejo, reke narastejo, kampi pa zaprejo. Naš vodnik o <a data-guide=\"wet-season-camping-top-end-northern-wa\">kampiranju v deževni dobi</a> opisuje, kaj ostane odprto, vodnik o sezoni ciklonov in poplav pa opozorila.",
+            "Pazite tudi v Red Centre. Uluru-Kata Tjuta National Park navaja, da temperature tam redno dosežejo 30°C ali več, poleti pa lahko presežejo 40°C. Park priporoča, da poleti po 11. uri dopoldne ne hodite, in da nosite vsaj en liter vode na osebo na uro. Če v teh mesecih vozite med Adelaide, Alice Springsom in Darwinom, potujte zgodaj, vzemite dodatno vodo in gorivo ter ne vozite sredi dneva."
+          ],
+          "tips": [
+            "Top End je moker",
+            "Sezona ciklonov do 30. aprila",
+            "Red Centre preseže 40°C"
+          ]
+        },
+        {
+          "heading": "Gneča, šolske počitnice in rezervacije",
+          "body": [
+            "Najbolj obiskani tedni so od božiča do Australia Day, ki je leta 2027 v torek. Marsikdo si vzame prost tudi ponedeljek, zato se kampi blizu mest napolnijo kot za podaljšan vikend. Nato se gneča razredči, šola se v Queenslandu začne v sredo, 27. januarja, v vzhodnem <a data-guide=\"camping-rules-new-south-wales\">Novem Južnem Walesu</a> pa v sredo, 3. februarja, februar pa je lažji mesec za iskanje mesta. Naš vodnik po šolskih počitnicah našteva vse zvezne države.",
+            "Obalne kampe in počitniške parke rezervirajte, takoj ko to omogoča sistem rezervacij, in imejte načrt za noč, ko je park poln. Naš vodnik o kampiranju čez božič pojasnjuje roke rezervacij in kaj storiti, ko je kamp popolnoma zaseden, ostalo pa pokriva <a data-guide=\"national-park-campsites-sell-out-summer-australia\">vodnik o kampih v narodnih parkih, ki so poleti razprodani</a>."
+          ],
+          "tips": [
+            "Australia Day je v torek, 26. januarja",
+            "Queensland nazaj v šolo 27. januarja",
+            "NSW nazaj v šolo 3. februarja"
+          ]
+        },
+        {
+          "heading": "Vročina, sonce, požari in strupene meduze",
+          "body": [
+            "Najprej se pokrijte. Avstralija ima med najvišjimi ravnmi UV sevanja na svetu, 15 minut brez zaščite pa zadošča, da se koža začne poškodovati, ko je UV indeks 3 ali več. UV je visok tudi ob hladnih in oblačnih dneh. Nosite dolge rokave, klobuk in sončna očala ter uporabljajte vodoodporno kremo za sončenje z zaščitnim faktorjem 50 ali več in jo nanovo nanesite vsaki dve uri.",
+            "Vročinski udar, ko telesna temperatura preseže 40°C, je nujno medicinsko stanje, Healthdirect pa svetuje, da pokličete 000 (triple zero), če ima kdo simptome, med katere sodijo zmedenost, krči in izguba zavesti. Osebo premaknite v senco, ji odstranite odvečna oblačila in jo takoj ohladite. Otrok ali živali nikoli ne puščajte v parkiranem vozilu.",
+            "Vsako jutro preverite <a data-guide=\"campfires-camping-australia\">prepovedi kurjenja</a>. V Novem Južnem Walesu obdobje nevarnosti gozdnih požarov traja od oktobra do marca. Na dan popolne prepovedi kurjenja v narodnem parku ni dovoljen noben tabornih ogenj in noben kuhalnik na drva, toplotne kroglice, oglje ali tekoče gorivo, prepovedan pa je praviloma tudi plinski kuhalnik v lasti obiskovalca, razen če kuhate v počitniški prikolici ali v s treh strani zaprtem prizidku ali če dovoljenje da pisarna parka. Plinske žare parka je mogoče uporabljati, če je zraven odrasla oseba. Za te dni vzemite hladno hrano in preverite pravila zvezne države, v kateri ste. Naš vodnik o taborni ognjih jih pojasnjuje. Za strupene meduze glejte naš vodnik o varnem kopanju v Queenslandu."
+          ],
+          "tips": [
+            "UV je visok tudi ob oblačnosti",
+            "Na dneve prepovedi brez kuhanja na ognju",
+            "Kopajte se na plažah z reševalci"
+          ]
+        },
+        {
+          "heading": "Kaj pakirati",
+          "body": [
+            "Najprej pakirajte za sonce in vročino. Klobuk s širokim robom, sončna očala, bombažna majica z dolgimi rokavi ali majica z UPF, krema za sončenje in steklenica za večkratno polnjenje so pred vsem drugim. Šotor z dobrim zračenjem in prekrivalom ali swag z mrežo je boljši od debele spalne vreče, ki jo lahko zamenjate za rjuho in lahko odejo. Dodajte sredstvo proti insektom, mrežo za glavo ali kolut proti komarjem za mrak ter obleko proti meduzam ali celotelesno plavalno majico, če se kopate na severu.",
+            "Za Tasmanijo in višavja vzemite flis, kapo in toplo spalno vrečo, saj so noči lahko hladne tudi januarja. Za vsako vožnjo vzemite drugo posodo za vodo, plinski kuhalnik in rezervni plin ter baterijski ventilator. Naš vodnik s <a data-guide=\"camping-packing-list-australia\">seznamom za pakiranje</a> vsebuje celoten seznam."
+          ],
+          "tips": [
+            "Najprej zaščita pred soncem",
+            "Zračenje pred toploto",
+            "Flis za Tasmanijo"
+          ]
+        },
+        {
+          "heading": "Načrtujte poletno potovanje v AussieCamps",
+          "body": [
+            "Odprite AussieCamps in poglejte zemljevid za izbrano regijo, nato pa s pomočjo vremenske napovedi na strani vsakega kraja primerjajte obalo z notranjostjo. Kampe, ki so vam všeč, shranite v potovanje po vrstnem redu in poglejte razdaljo vožnje med postanki, da ne načrtujete dolgega dne v opoldanski vročini.",
+            "Rezervacije in <a data-guide=\"campfires-camping-australia\">prepovedi kurjenja</a> prihajajo od agencije za parke in gasilske službe, zato jih preverite zjutraj, ko odidete. AussieCamps deluje na iPhonu in ga je mogoče brezplačno prenesti, z nakupi v aplikaciji."
+          ],
+          "tips": [
+            "Primerjajte napoved po krajih",
+            "Vsako jutro preverite prepovedi kurjenja",
+            "Samo za iPhone"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Ali je januar dober čas za obisk Avstralije?",
+          "Da za jug, ne za sever. Januar je sredi poletja, zato so Sydney, Melbourne, Adelaide, Perth in Hobart dovolj topli in suhi za kampiranje in kopanje, z dolgimi dnevi. Darwin in Cairns sta v deževni dobi in prejmeta 400 mm dežja ali več na mesec, Alice Springs pa ima povprečno dnevno najvišjo temperaturo 36,6°C, zato se izognite Top End, Cape York in Red Centre."
+        ],
+        [
+          "Ali je v Avstraliji februarja prevroče za kampiranje?",
+          "Ne na jugu in ob obali. Februarske dnevne najvišje temperature so v povprečju 26,6°C v Sydneyju, 26,7°C v Melbournu in 21,8°C v Hobartu. V notranjosti in na severu je drugače: Alice Springs ima povprečje 35,3°C, Uluru-Kata Tjuta National Park pa navaja, da lahko temperature poleti presežejo 40°C. Šotor postavite v senci, vzemite več vode, kot mislite, da jo boste potrebovali, in pohode načrtujte za jutro."
+        ],
+        [
+          "Kakšna je razlika med januarjem in februarjem v Avstraliji?",
+          "Pri vremenu zelo majhna, saj sta povprečji obeh mesecev povsod znotraj približno dveh stopinj. Razlika so ljudje. Šolske počitnice se končajo konec januarja in v začetku februarja, zato se plaže in počitniški parki začnejo prazniti po Australia Day v torek, 26. januarja 2027, februar pa je lažji mesec za iskanje mesta."
+        ],
+        [
+          "Ali je januarja v Avstraliji varno kopati se v morju?",
+          "Na plaži z reševalci, med zastavicami, da. Na tropskem severu je sezona strupenih meduz, škatlaste meduze pa lahko ubijejo, zato se kopajte samo na plažah z reševalci ali zaščitnimi mrežami, drugje pa nosite celotelesno obleko proti meduzam in upoštevajte opozorilne table. Healthdirect navaja, da sezona strupenih meduz običajno traja od pozne pomladi do zgodnje jeseni."
+        ],
+        [
+          "Kaj naj pakiram za kampiranje v Avstraliji januarja in februarja?",
+          "Klobuk s širokim robom, sončna očala, majico z dolgimi rokavi, kremo za sončenje z zaščitnim faktorjem 50 ali več, šotor ali swag z dobrim zračenjem, več posod za vodo, kot mislite, da jih potrebujete, sredstvo proti insektom in hrano, ki je ni treba kuhati, za dneve popolne prepovedi kurjenja, ko so tabori ognji in večina kuhalnikov prepovedani. Dodajte lahek flis za Tasmanijo in višavja, kjer so noči hladne."
+        ],
+        [
+          "Ali smem poleti v Avstraliji zakuriti taborni ogenj?",
+          "Pogosto ne. V Novem Južnem Walesu obdobje nevarnosti gozdnih požarov traja od oktobra do marca, na dan popolne prepovedi kurjenja pa so v narodnih parkih prepovedani vsak taborni ogenj in vsak kuhalnik na trdo ali tekoče gorivo, prav tako plinski kuhalnik v lasti obiskovalca, razen če kuhate v počitniški prikolici ali v s treh strani zaprtem prizidku. Vsako jutro preverite gasilsko službo zvezne države, v kateri ste, in vzemite hrano, ki je ni treba kuhati."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Bureau of Meteorology: podnebna statistika za lokacije v Avstraliji"
+        },
+        {
+          "label": "Bureau of Meteorology: spremljanje sezone tropskih ciklonov v Avstraliji"
+        },
+        {
+          "label": "Parks Australia: Uluru-Kata Tjuta National Park, varnost obiska"
+        },
+        {
+          "label": "Parks Australia: Uluru-Kata Tjuta National Park, letni časi"
+        },
+        {
+          "label": "Cancer Council Australia: UV indeks"
+        },
+        {
+          "label": "Healthdirect: vročinski udar"
+        },
+        {
+          "label": "Healthdirect: piki meduz"
+        },
+        {
+          "label": "NSW National Parks: popolne prepovedi kurjenja in prepovedi kurjenja v parkih"
+        },
+        {
+          "label": "Queensland Department of Education: datumi šolskih obdobij"
+        },
+        {
+          "label": "NSW Department of Education: datumi šolskih obdobij 2027"
+        }
+      ]
+    },
+    "camping-noosa-sunshine-coast": {
+      "title": "Kampiranje Noosa in Sunshine Coast: parki, cene in trajekt",
+      "description": "Kje kampirati pri Noosa in na Sunshine Coast: Habitat Noosa, Noosa River, Boreen Point in Noosa North Shore od 45 AUD do 63 AUD na noč, šest parkov ob plaži od 77 AUD in trajekt.",
+      "region": "Queensland",
+      "imageAlt": "Vozila 4WD na mokrem pesku plaže Noosa North Shore ob valovih, z obalnim grmičevjem na desni in rtom Noosa v ozadju",
+      "intro": "Za Noosa kampirajte v Habitat Noosa ali Boreen Point ob jezeru Cootharaba za Everglades, v Noosa River Holiday Park v Noosaville za reko ali na Noosa North Shore za plažo na drugi strani trajekta. Za obalo rezervirajte enega od šestih parkov Sunshine Coast Holiday Parks ob plaži med Caloundra in Coolum. Dve osebi plačata od približno 45 AUD do 63 AUD na noč v okolici Noosa in od 77 AUD na obali, po najnižjih cenah, ki so jih parki prikazovali decembra 2026. Kampiranje na ulici, v parku ali na obalnem pasu ni dovoljeno, zato za poletje rezervirajte zgodaj.",
+      "sections": [
+        {
+          "heading": "Katero območje izbrati",
+          "body": [
+            "Izberite jezero za mir, reko za mesto in plažo za valove. Habitat Noosa pri Elanda Point in Boreen Point Campground sta ob jezeru Cootharaba, kjer se začenja Noosa Everglades, približno 25 minut od Noosa. Noosa River Holiday Park je v Noosaville, oba parka Ingenia Holidays pa sta v Tewantin, blizu trgovin. Noosa North Shore je čez reko s trajektom, s kampiranjem ob plaži in cesto proti severu do Teewah.",
+            "Če imate 4WD in želite kampirati kar na pesku, preberite naš <a data-guide=\"cooloola-teewah-beach-camping\">vodnik po kampiranju Cooloola in Teewah Beach</a>, saj potrebujete dovoljenje za kampiranje, dovoljenje za dostop z vozilom in prenosno stranišče. Za gozdne kampe v zaledju obale uporabite naš krog kampiranja v zaledju Sunshine Coast. Obala od Caloundra do Coolum je opisana spodaj."
+          ],
+          "tips": [
+            "Jezero: Habitat in Boreen Point",
+            "Reka: Noosaville in Tewantin",
+            "Plaža: Noosa North Shore"
+          ]
+        },
+        {
+          "heading": "Kampi Noosa in njihove cene",
+          "body": [
+            "Najcenejši kampi pri Noosa so parki Ingenia v Tewantin, najdražji med glavnimi kampi pa je Noosa River za 63 AUD. Tabela prikazuje najnižjo ceno na noč za dve osebi, ki jo je vsak park prikazoval decembra 2026. Trije parki Noosa Council, Noosa River, Boreen Point in Noosa North Shore Beachfront, zaračunavajo najnižjo ceno od 27. januarja do 25. marca in od 12. aprila do 25. junija 2027, med velikonočnimi, zimskimi in pomladnimi šolskimi počitnicami pa zaračunavajo več. Konec decembra in večino januarja cene niso bile prikazane.",
+            "Trije parki Noosa Council sprejemajo rezervacije do 12 mesecev vnaprej, plačilo v celoti na spletu, do dve osebi po posamezni tarifi in pet oseb na mesto, odjava pa je do 10.00. Za povračilo odpovejte vsaj 28 dni vnaprej, od zneska se odbije pristojbina 32 AUD. Najdaljše bivanje v Noosa River je 42 dni, v drugih dveh pa 28 dni. V Boreen Point lahko na vsakem mestu stoji en avtomobil, v šotorskem območju ob obali pa vozila niso dovoljena. Habitat Noosa zaračuna plačilo ob rezervaciji, prilagodljiva tarifa omogoča brezplačno odpoved do 7 dni prej, prijava je po 12.00, prispeti pa morate pred 21.00."
+          ],
+          "tips": [
+            "Občinski parki so najcenejši od konca januarja",
+            "Habitat je v okolju narodnega parka",
+            "Za šolske počitnice rezervirajte zgodaj"
+          ],
+          "table": {
+            "caption": "Najnižja cena na noč za dve osebi na spletni strani za rezervacije posameznega parka, december 2026.",
+            "head": [
+              "Kamp",
+              "Kje",
+              "Od",
+              "Psi"
+            ],
+            "rows": [
+              [
+                "Ingenia Holidays Noosa North",
+                "Tewantin",
+                "45 AUD (mesto z elektriko na travi)",
+                "Na mestih, z izjemami v določenih terminih"
+              ],
+              [
+                "Ingenia Holidays Noosa",
+                "Tewantin",
+                "46 AUD (mesto z elektriko)",
+                "Na mestih, z izjemami v določenih terminih"
+              ],
+              [
+                "Habitat Noosa",
+                "Elanda Point, jezero Cootharaba",
+                "Okoli 50 AUD (brez elektrike)",
+                "Ne"
+              ],
+              [
+                "Boreen Point Campground",
+                "Jezero Cootharaba",
+                "53 AUD (brez elektrike)",
+                "Po predhodni prošnji, na povodcu"
+              ],
+              [
+                "Noosa North Shore Beachfront Campground",
+                "Noosa North Shore",
+                "55 AUD (brez elektrike)",
+                "Ne"
+              ],
+              [
+                "Noosa River Holiday Park",
+                "Noosaville",
+                "63 AUD (brez elektrike)",
+                "Ne"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Habitat, Boreen Point in jezero",
+          "body": [
+            "Habitat Noosa Everglades Eco Camp leži na 65 akrih narodnega parka ob robu jezera Cootharaba in ima mesta z elektriko in brez nje, šotorska mesta ob vodi in glamping šotore. Na posameznem mestu lahko prenočuje do šest oseb. Hišni ljubljenčki niso dovoljeni, ker je kamp v narodnem parku, odjava pa je do 10.00. Cesta do kampa je kratka makadamska cesta z Lake Flat Road, mimo znaka za Boreen Point.",
+            "Boreen Point Campground je park Noosa Council s prostornimi mesti v grmovju, šotorskim območjem ob obali in mesti z elektriko, z betonsko ploščo ali brez nje. Dlje po reki do kampov parkov <a data-guide=\"camping-rules-queensland\">Queenslanda</a> ob zgornji reki Noosa, kot sta Fig Tree Point in Harrys, pridete s kanujem ali čolnom iz Elanda Point in Boreen Point, zanje pa potrebujete dovoljenje za kampiranje. Psi niso dovoljeni v nobenem od njih."
+          ],
+          "tips": [
+            "Habitat brez psov",
+            "Boreen Point sprejema pse po predhodni prošnji",
+            "Za kampe ob reki potrebujete kanu"
+          ]
+        },
+        {
+          "heading": "Noosa North Shore in trajekt",
+          "body": [
+            "Na Noosa North Shore pridete z vozilskim trajektom iz Moorindil Street v Tewantin. Stane 18 AUD v eno smer ali 36 AUD tja in nazaj za avtomobil, ute ali kombi do 4,5 tone in 36 AUD v eno smer za avtomobil s počitniško prikolico. Na trajektu sprejemajo gotovino ali kartico. Trajekt vozi od 5.30 do 22.20 od nedelje do četrtka ter do 0.20 ob petkih in sobotah, zato ne pozabite, da plačate ob vsaki vožnji v mesto.",
+            "Noosa North Shore Beachfront Campground na naslovu 240 Wilderness Track ima mesta z elektriko tik ob plaži, na plaži in v grmovju ter mesta brez elektrike, med njimi enajst mest tik ob plaži. Prijava je od 11.00 do 18.00, ob petkih do 20.00, psi pa niso dovoljeni. Plaža ni nadzorovana. BIG4 Park Lane Noosa North Shore na naslovu 1 Beach Road ima mesta z elektriko, brez elektrike in z lastno kopalnico, glamping šotore in kabine, bazen, bar in trgovino, pse pa sprejema na izbranih mestih. Za vožnjo po plaži potrebujete dovoljenje za dostop z vozilom v <a data-guide=\"camping-rules-queensland\">Queenslandu</a>, najbolje pa je voziti ob oseki. Za vrnitev proti jugu zapustite plažo pri tretjem useku."
+          ],
+          "tips": [
+            "Trajekt 18 AUD v eno smer",
+            "Ob plaži ni psov",
+            "Plaža ni nadzorovana"
+          ]
+        },
+        {
+          "heading": "Počitniški parki na Sunshine Coast",
+          "body": [
+            "Šest parkov Sunshine Coast Council je ob plaži ali ob reki, zato so najlažje mesto za kampiranje med Caloundra in Coolum. Od juga proti severu so to Dicky Beach, Mooloolaba, Maroochydore, Cotton Tree, Mudjimba in Coolum, tabela pa prikazuje najnižjo ceno na noč za dva gosta decembra 2026. BIG4 Caloundra Waterfront je zasebno vodeni sedmi park.",
+            "Dicky Beach je prava izbira za družine, saj je edini občinski park z mesti z elektriko in brez nje, kabinami, bazenom, teniškim in otroškim igriščem ter obalno potjo do Kings Beach in Golden Beach. Mooloolaba je primeren za prikolice, z okoli 50 mesti z elektriko na betonski plošči za zapornico in lesenim sprehajališčem do plaže z reševalci vsak dan. Coolum je pravi za pse in šotore, z dostopom do plaže za pse in šotorskimi mesti z elektriko na sipinah, Mudjimba pa je miren. Občinski parki sprejemajo pse po predhodni prošnji samo v Maroochydore, Mudjimba in Coolum, prihod po 20.00 pa ni dovoljen. Od 1. do 28. februarja 2027 ponujajo ponudbo: štiri noči bivanja, plačate tri."
+          ],
+          "tips": [
+            "Dicky Beach za družine",
+            "Mooloolaba za prikolice",
+            "Coolum za pse in šotore"
+          ],
+          "table": {
+            "caption": "Parki Sunshine Coast, najnižja prikazana cena na noč za dva gosta, december 2026.",
+            "head": [
+              "Park",
+              "Od",
+              "Psi",
+              "Posebnosti"
+            ],
+            "rows": [
+              [
+                "Dicky Beach, Caloundra",
+                "77 AUD",
+                "Ne",
+                "Bazen, teniško igrišče, igrišče, šotorska mesta v grmovju"
+              ],
+              [
+                "BIG4 Caloundra Waterfront",
+                "82 AUD (mesto za prikolico)",
+                "En pes do 25 kg zunaj šolskih počitnic, za rezervacijo pokličite",
+                "Mesta ob potoku in za prikolice, vile"
+              ],
+              [
+                "Mooloolaba Beach",
+                "110 AUD",
+                "Ne",
+                "Okoli 50 mest z elektriko na betonski plošči, leseno sprehajališče do plaže"
+              ],
+              [
+                "Maroochydore Beach",
+                "87 AUD",
+                "Po predhodni prošnji",
+                "Poleg surf kluba"
+              ],
+              [
+                "Cotton Tree",
+                "78 AUD",
+                "Ne",
+                "24 mest ob vodi, reka in plaža"
+              ],
+              [
+                "Mudjimba Beach",
+                "78 AUD",
+                "Po predhodni prošnji",
+                "Mirnejši, z bazenom in potjo skozi grmovje"
+              ],
+              [
+                "Coolum Beach",
+                "87 AUD",
+                "Po predhodni prošnji",
+                "10 akrov, dostop do plaže za pse, šotorska mesta na sipinah"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Kje ne smete kampirati",
+          "body": [
+            "Ne načrtujte brezplačnega kampiranja na parkirišču, v rezervatu ali na plaži. Noosa Council pravi, da je kampiranje dovoljeno samo na odobrenih kampirnih mestih in da je kaznivo prenočevati, kampirati ali spati v vozilu, šotoru ali spalni vreči na območjih pod nadzorom občine in na cestah, s kaznijo 2 kazenski enoti. Sunshine Coast Council pravi, da kampiranje na javnem zemljišču, v parkih in na obalnem pasu ni dovoljeno ter da veljajo kazni.",
+            "Izjema je občinsko počivališče Jowarra na Steve Irwin Way, tik južno od izvoza za Caloundra, kjer je prenočevanje v kampu dovoljeno. Počivališča Main Roads omogočajo postanek do 20 ur, vendar niso kampirna mesta. Kampi v narodnih parkih za obalo, kot so Coochin Creek, Peach Trees in Booloumba Creek, zahtevajo dovoljenje. Naš vodnik <a data-guide=\"free-camping-queensland\">brezplačno kampiranje v Queenslandu</a> pokriva preostanek zvezne države."
+          ],
+          "tips": [
+            "Kampiranje na obalnem pasu ni dovoljeno",
+            "Jowarra je izjema",
+            "Veljajo kazni"
+          ]
+        },
+        {
+          "heading": "Prevoz po območju",
+          "body": [
+            "Obala je strnjena. Z avtomobilom je od Noosa Heads do Coolum Beach okoli 17 km in 20 minut, od Coolum do Mooloolaba okoli 24 km in 22 minut ter od Mooloolaba do Caloundra okoli 17 km in 19 minut, torej skupaj okoli 58 km od konca do konca, s kombijem pa računajte več časa. Od Brisbane do Caloundra je okoli 105 km, cesto proti severu pa opisuje naša vožnja <a data-guide=\"brisbane-to-noosa-hervey-bay-drive\">od Brisbane do Noosa</a>.",
+            "V kraju Tewantin je trajekt na koncu Moorindil Street, do Noosa Heads pa je okoli 7 km in 10 minut vožnje."
+          ],
+          "tips": [
+            "Od Noosa do Caloundra je okoli 58 km",
+            "S kombijem računajte več časa",
+            "Trajekt je v kraju Tewantin"
+          ]
+        },
+        {
+          "heading": "Poletje, vreme in kopanje",
+          "body": [
+            "Poletje je toplo in deževno. Na letališču Sunshine Coast je povprečna dnevna temperatura januarja 29,1 °C, januarja pade 153 mm dežja, februarja pa 215 mm. Državne šole v <a data-guide=\"camping-rules-queensland\">Queenslandu</a> se vrnejo v sredo, 27. januarja 2027, zato do takrat pričakujte največjo gnečo v parkih.",
+            "Plavajte med zastavicama. Mooloolaba je nadzorovan vsak dan v letu, plaža Noosa North Shore pa sploh ni nadzorovana. Healthdirect pravi, da so modre meduze (bluebottle) pogoste ob obali Queenslanda in <a data-guide=\"camping-rules-new-south-wales\">Novega Južnega Walesa</a>, sezona nevarnih meduz pa je običajno od pozne pomladi do zgodnje jeseni, zato preberite naš vodnik o varnem plavanju v Queenslandu."
+          ],
+          "tips": [
+            "Povprečno 29 °C januarja",
+            "Vzemite opremo za dež",
+            "Plavajte na nadzorovanih plažah"
+          ]
+        },
+        {
+          "heading": "Načrtujte potovanje po Sunshine Coast v AussieCamps",
+          "body": [
+            "Odprite AussieCamps in približajte zemljevid na Noosa in Sunshine Coast, da vidite parke, kampe ob zgornji reki Noosa in počivališča ob Bruce Highway. Park, ki ga rezervirate, shranite v izlet, dodajte postanek za trajekt ali gorivo in si oglejte razdaljo med postanki.",
+            "Mesta in vozovnice za trajekt rezervirate pri parku in pri izvajalcu trajekta, zato uporabite njuni spletni strani. AussieCamps deluje na iPhonu in ga je brezplačno prenesti, z nakupi v aplikaciji."
+          ],
+          "tips": [
+            "Shranite parke v izlet",
+            "Rezervirajte pri parku",
+            "Samo za iPhone"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Ali je pri Noosa ali na Sunshine Coast mogoče kampirati brezplačno?",
+          "Ne. Noosa Council določa, da je kaznivo prenočevati, kampirati ali spati v vozilu, šotoru ali spalni vreči na območjih pod nadzorom občine in na cestah, Sunshine Coast Council pa pravi, da kampiranje na javnem zemljišču, v parkih in na obalnem pasu ni dovoljeno. Občinsko počivališče Jowarra na Steve Irwin Way, tik južno od izvoza za Caloundra, prenočevanje v kampu dovoljuje. Povsod drugje rezervirajte mesto."
+        ],
+        [
+          "Koliko stane kampiranje pri Noosa za dve osebi?",
+          "Od približno 45 AUD na noč v parkih Ingenia Holidays v Tewantin in približno 50 AUD v Habitat Noosa, nato 53 AUD v Boreen Point, 55 AUD v Noosa North Shore Beachfront Campground in 63 AUD v Noosa River Holiday Park. To so najnižje cene, ki jih parki prikazujejo za leto 2027, v šolskih počitnicah pa so noči dražje, na primer 79 AUD v Noosa River ob veliki noči."
+        ],
+        [
+          "Ali lahko na kampiranje pri Noosa vzamem psa?",
+          "V Boreen Point Campground da, po predhodni prošnji, na povodcu, z največ dvema psoma na rezervacijo. Noosa River Holiday Park, Noosa North Shore Beachfront Campground in Habitat Noosa psov ne sprejemajo, v Cooloola Recreation Area pa psi niso dovoljeni nikjer. Ingenia Holidays Noosa in Noosa North sprejemata pse na svojih mestih, z izjemami v priljubljenih obdobjih."
+        ],
+        [
+          "Koliko stane trajekt na Noosa North Shore?",
+          "Avtomobil, ute ali kombi do 4,5 tone plača 18 AUD v eno smer ali 36 AUD tja in nazaj, avtomobil s priklopljeno počitniško prikolico pa 36 AUD v eno smer ali 72 AUD tja in nazaj. Trajekt odpelje z Moorindil Street v Tewantin in vozi od 5.30 do 22.20 od nedelje do četrtka ter do 0.20 ob petkih in sobotah."
+        ],
+        [
+          "Kako najceneje kampirati na Sunshine Coast?",
+          "Z mestom v enem od šestih občinskih počitniških parkov, ki jih spletna stran parka navaja od 77 AUD na noč v Dicky Beach in 78 AUD v Cotton Tree in Mudjimba. To so cene »od« za dva gosta, zato preverite ceno za svoje datume."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Noosa Holiday Parks: Noosa River, Boreen Point in Noosa North Shore"
+        },
+        {
+          "label": "Noosa Council: predpisi o parkiranju in nezakonito kampiranje"
+        },
+        {
+          "label": "Habitat Noosa Everglades Eco Camp"
+        },
+        {
+          "label": "Queensland Parks and Forests: kampiranje v Cooloola"
+        },
+        {
+          "label": "Ingenia Holidays Noosa"
+        },
+        {
+          "label": "Ingenia Holidays Noosa North"
+        },
+        {
+          "label": "BIG4 Park Lane Noosa North Shore"
+        },
+        {
+          "label": "BIG4 Caloundra Waterfront Holiday Park"
+        },
+        {
+          "label": "Noosa North Shore Ferries: cene vozovnic"
+        },
+        {
+          "label": "Noosa North Shore Ferries: pogosta vprašanja"
+        },
+        {
+          "label": "Sunshine Coast Holiday Parks"
+        },
+        {
+          "label": "Sunshine Coast Council: kampiranje in počitniški parki"
+        },
+        {
+          "label": "Visit Noosa: Noosa North Shore Beachfront Campground"
+        },
+        {
+          "label": "Bureau of Meteorology: podnebna statistika letališča Sunshine Coast"
+        },
+        {
+          "label": "Queensland Department of Education: datumi šolskih obdobij"
+        },
+        {
+          "label": "Healthdirect: piki meduz"
         }
       ]
     }
