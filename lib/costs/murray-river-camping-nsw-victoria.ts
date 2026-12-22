@@ -1,0 +1,82 @@
+import { article, section } from "@/lib/can-i/helpers";
+
+export const faq = [
+  ["Can you camp anywhere along the Murray River?", "No. Much of the Victorian bank has free riverside camping with no booking, while the New South Wales Murray Valley parks have marked campgrounds that you book, and in places such as the Benarca precinct camping is only allowed in those. Private land, town parks and signed no camping areas are off limits, so read the sign at the track."],
+  ["Is camping on the Murray River free?", "Yes, on public land. Parks Victoria says all riverside campsites in its River Murray reaches between the South Australian border and Barnawartha are free with no bookings. The New South Wales campgrounds charge no camping fee but a $6 booking fee applies."],
+  ["Can you take a dog camping on the Murray?", "Yes, if you choose the right park. Dogs on leads are allowed in Victoria's Cobram, Echuca, Tocumwal and Yarrawonga Regional Parks and in New South Wales' Murray Valley Regional Park. They are not allowed in Barmah National Park or Murray Valley National Park."],
+  ["Can you have a campfire on the Murray in summer?", "Not in the New South Wales Murray Valley parks, where campfires are permitted only between April and September. On the Victorian side, rules differ from site to site, and no fire may be lit on a Total Fire Ban day."],
+  ["Is the Murray River safe to swim in?", "It can be, but treat it with care. Parks Victoria warns of fast currents, cold water, snags, unstable banks and deep holes. Enter slowly, feet first, never dive or jump, never swim alone or in floodwater, and keep children under ten in sight."],
+] as const;
+
+export default article({
+  slug: "murray-river-camping-nsw-victoria", publishAt: "2027-01-17",
+  title: "Murray River Camping 2027: Free Camps in NSW and Victoria",
+  description: "Free river red gum camps on both banks of the Murray from Yarrawonga to Mildura, the $6 NSW booking fee, summer campfire and dog rules, and caravan park prices.",
+  category: "Camping guides", region: "Victoria",
+  places: ["Echuca", "Moama", "Yarrawonga", "Mulwala", "Cobram", "Swan Hill", "Mildura", "Barmah National Park", "Murray Valley National Park"],
+  imageAlt: "A wide brown bend of the Murray River at Barmah National Park, lined with tall river red gums under a clear blue sky, with a peeling red gum trunk in the foreground",
+  intro: "Pick the Victorian bank for free riverside camping with no booking, and the New South Wales bank if you are happy to book a marked campground for a $6 booking fee and no camping fee. Echuca and Yarrawonga are the easiest bases, Cobram has the river beaches, and Swan Hill and Mildura are the hot, open end of the river. In summer you cannot light a campfire in the New South Wales Murray parks, and you should never set up under a big river red gum.",
+  related: ["free-camping-echuca", "riverland-murray-river-camping-south-australia", "lakeside-river-camping-australia", "free-camping-victoria", "free-camping-new-south-wales", "melbourne-to-mildura-drive"],
+  sections: [
+    section("Which part of the Murray to choose", ["Choose Yarrawonga or Cobram for a swimming holiday, Echuca and Moama for a town with forest camps close by, and Mildura for quiet, dry mallee country with big sandbars. Melbourne to Echuca is about 210 km and Melbourne to Mildura about 542 km, so the far end is a full day's drive each way.", "For a first trip with a caravan or young children, book a town park and drive out to the river during the day. For a few nights in the bush with a 4WD or a sturdy car, the Barmah and Millewa forests either side of the river near Echuca are the obvious pick."], ["Yarrawonga for swimming", "Echuca for forest camps", "Mildura for quiet and heat"], {
+      caption: "Driving distances by the shortest road route from OpenStreetMap data, rounded. Allow longer towing or in a campervan.",
+      head: ["Town", "From Melbourne", "Next town downstream", "Choose it for"],
+      rows: [
+        ["Yarrawonga and Mulwala", "About 270 km, 3.5 hours", "Cobram, about 38 km", "Lake and river, family camps"],
+        ["Cobram and Barooga", "About 250 km, 3.5 hours", "Echuca, about 100 km", "Sandy river beaches"],
+        ["Echuca and Moama", "About 210 km, 3 hours", "Swan Hill, about 155 km", "Forests, paddle steamers"],
+        ["Swan Hill", "About 335 km, 4.5 hours", "Mildura, about 220 km", "A stop on the way west"],
+        ["Mildura", "About 542 km, 7 hours", "South Australia", "Remote sandbars, heat"],
+      ],
+    }),
+    section("Free camping on the Victorian bank", ["Victoria's side is the easiest place to camp free: Parks Victoria says all riverside campsites from the South Australian border to Barnawartha, near Wodonga, are free, with no bookings. These are dispersed bush camps, mostly without water or toilets, with little or no mobile reception away from the towns, so arrive self sufficient.", "Between Echuca and Yarrawonga, look at the Echuca Regional Park close to town, Barmah National Park, the sandy beaches of the Cobram Regional Park, the Tocumwal Regional Park and the Yarrawonga Regional Park. Sites near boat ramps and toilets, or reachable by two-wheel drive, are in high demand, and Barmah Lakes is the choice if you want facilities. Toilets in Barmah are at Barmah Lakes and Ulupna Beach, and Yarrawonga Regional Park has modern pit toilets.", "Downstream, self sufficient campers with a 4WD have Gunbower National Park and the river reserve on Gunbower Island, then Nyah-Vinifera Park just north of Swan Hill. Around Mildura there is dispersed camping along the river at Kings Billabong and Merbein Common, and remote sites on Lindsay, Walpolla and Mulcra Islands in Murray-Sunset National Park, where there is no drinking water or bins. Our free camping guide for Echuca covers the town end in more detail."], ["Free, no booking", "Bring water and a toilet", "Arrive early in holidays"]),
+    section("New South Wales camps and the booking fee", ["In New South Wales you book a marked campground, pay no camping fee and pay a $6 booking fee, either online or by calling 1300 072 757. Murray Valley Regional Park welcomes dogs on leads and Murray Valley National Park does not, so check which park the campground is in before you book.", "Most of these camps have unsealed access, and several say motorhomes are not recommended. Mulwala and Benarca are the good choices for families near a town. Quicks Beach, 3.5 km from Barooga, has toilets and a sandy beach, and its neighbour Kerrs Beach suits caravans under 19 feet. The Millewa forests near Mathoura have the most choice, with 20 regional park campgrounds, some with just one site. Bring drinking water and take your rubbish home."], ["$6 booking fee, no camp fee", "Dogs only in the regional park", "Check road access for your rig"], {
+      caption: "Selected New South Wales campgrounds, from National Parks and Wildlife Service pages read on 23 December 2026.",
+      head: ["Campground", "Near", "Dogs", "Good to know"],
+      rows: [
+        ["Mulwala (5 campgrounds)", "Yarrawonga and Mulwala", "Yes", "Hinches Beach is busy in holidays; no facilities"],
+        ["Quicks Beach and Kerrs Beach", "Barooga, 3.5 km", "No", "Toilets near Quicks Beach; sandy beach"],
+        ["Boomanoomana (4 campgrounds)", "20 km east of Barooga", "No", "Unsealed; not every site suits RVs"],
+        ["Benarca (9 campgrounds)", "Moama, 15 km", "Yes", "Remote, muddy after rain"],
+        ["Bama (5 campgrounds)", "Moama, about 30 minutes", "Yes", "High banks; motorhomes not recommended"],
+        ["Millewa (20 campgrounds)", "Mathoura", "Yes", "Unsealed; motorhomes not recommended"],
+        ["Moira North", "Mathoura", "No", "Unsealed; motorhomes not recommended"],
+        ["Corowa (4 campgrounds)", "Corowa", "No", "Unsealed; 4WD when wet"],
+      ],
+    }),
+    section("Caravan parks, cabins and what they cost", ["Expect to pay about $30 to $70 a night for a powered site for two people at the town parks below, and from $144 a night for a cabin at Swan Hill or $188 at Echuca. Parks in January fill early, and some set minimum stays.", "Moama, across the river from Echuca, and Tocumwal have more caravan parks. Prices change with the date, so check the one you want for your nights."], ["Book January early", "Check minimum stays", "Riverfront sites cost more"], {
+      caption: "Prices for two people, from each park's own website or booking page on 23 December 2026. From prices are the lowest listed and vary by date.",
+      head: ["Park", "Powered site", "Cabins and other sites"],
+      rows: [
+        ["Yarrawonga Riverlands Tourist Park", "$69 a night (18 to 20 January 2027, two night minimum)", "See its booking page"],
+        ["Cobram Willows Caravan Park", "$40 (18 January 2027)", "See its booking page"],
+        ["NRMA Echuca Holiday Park", "From $55", "Unpowered from $45, cabins from $188"],
+        ["BIG4 Riverside Swan Hill", "From $53, river site from $62", "Cabins from $144"],
+        ["Discovery Parks Mildura, Buronga Riverside", "$30, riverfront $40 (late December 2026)", "Unpowered $20"],
+      ],
+    }),
+    section("Fires, stoves and dogs", ["Plan on a gas stove for any summer trip, because campfires are permitted in the New South Wales Murray parks only from April to September. Where small campfires are allowed there, only fallen timber may be collected and chainsaws are not permitted.", "Victoria is different. Fires are never allowed on a Total Fire Ban day, rules vary between sites, and Barmah allows only dead wood from the ground. In Victorian State forests, such as Gunbower State Forest, clear at least three metres around a campfire, keep it under a metre across, watch it, and put it out with water, not soil. On a Total Fire Ban day, solid fuel and chemical fuel stoves are banned there. A gas cooker may still be used to cook a meal if it is stable, the area three metres around it is clear and you have at least 10 litres of water or a hose.", "For dogs, stick to the regional parks on both sides. Barmah and Murray Valley National Parks bar dogs and other pets, and so do Gadsen Bend near Robinvale and some other reserves. Our campfires guide and camping with dogs guide cover the wider rules."], ["Gas stove in summer", "No fires on total fire ban days", "Dogs on leads in regional parks"]),
+    section("Red gums, floods, swimming and mosquitoes", ["The biggest risk at many camps is overhead: never park, camp or rest under or near large river red gums, because branches can fall at any time and swing away from the tree, and whole trees can fall without warning. Look up before you unhook.", "The river floods. Parts of the Victorian river reserve close when it does, winter rain can cut access, and you should never walk, ride or drive through floodwater. Swim only feet first and close to the bank, watch for snags and drop offs, and supervise children. Lifejackets are recommended, and drinking alcohol raises the risk of drowning.", "Mosquitoes on the Murray can carry Japanese encephalitis and Murray Valley encephalitis. Wear long, loose, light coloured clothing, use repellent with DEET or picaridin, and apply sunscreen before repellent. A free Japanese encephalitis vaccine is offered to some people, so ask your doctor or pharmacist before you go."], ["Never under red gums", "No floodwater driving", "Repellent at dusk"]),
+    section("When to go", ["Autumn is the best time for most campers, with warm days, cooler nights and Easter as the busy exception. Summer is peak season for swimming and water sports, with demand high for the best river spots and very hot days in the Mallee around Mildura, so carry plenty of water.", "Winter is the quietest time and New South Wales park campfires are allowed, but rain can close tracks. In spring, check closures before you drive out, as some areas reopen only after winter water drops. The Southern 80 water ski race draws big crowds to camps near Echuca, so check its date before booking there. If you are going on to South Australia, the Riverland camping guide picks up the river past the border, and our Melbourne to Mildura drive covers the road out."], ["Autumn is the sweet spot", "Summer is hot and busy", "Check closures in spring"]),
+    { ...section("Plan your Murray trip in AussieCamps", ["AussieCamps shows places to stay along the river, with the details published for each, so you can save the town parks and public camps you like into one trip and see the distance between them. Check the park agency's page for the latest closures before you drive out.", "AussieCamps runs on iPhone."], ["Save camps to a trip", "See distances between stops", "iPhone only"]), cta: true },
+  ],
+  sources: [
+    { label: "Parks Victoria: River Murray, Echuca East to Barnawartha", url: "https://www.parks.vic.gov.au/places-to-see/parks/murray-river/attractions/echuca-east-to-barnawartha" },
+    { label: "Parks Victoria: River Murray, Piangil to Echuca East", url: "https://www.parks.vic.gov.au/places-to-see/parks/murray-river/attractions/piangil-to-echuca-east" },
+    { label: "Parks Victoria: River Murray, South Australian border to Piangil", url: "https://www.parks.vic.gov.au/places-to-see/parks/murray-river/attractions/south-australia-border-to-piangil" },
+    { label: "Parks Victoria: Barmah National Park", url: "https://www.parks.vic.gov.au/places-to-see/parks/barmah-national-park" },
+    { label: "Parks Victoria: Yarrawonga Regional Park", url: "https://www.parks.vic.gov.au/places-to-see/parks/yarrawonga-regional-park" },
+    { label: "Parks Victoria: camping in Murray-Sunset National Park", url: "https://www.parks.vic.gov.au/places-to-see/parks/murray---sunset-national-park/where-to-stay/camping-in-murray-sunset-national-park" },
+    { label: "NSW National Parks: Murray Valley National Park", url: "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/murray-valley-national-park" },
+    { label: "NSW National Parks: Murray Valley Regional Park", url: "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/murray-valley-regional-park" },
+    { label: "NSW National Parks: Millewa campgrounds", url: "https://www.nationalparks.nsw.gov.au/camping-and-accommodation/campgrounds/millewa-campgrounds-regional-park" },
+    { label: "Victorian Government: campfires, stoves and BBQs", url: "https://www.vic.gov.au/campfires-stoves-and-bbqs" },
+    { label: "Better Health Channel: protect yourself from mosquito-borne disease", url: "https://www.betterhealth.vic.gov.au/protect-yourself-mosquito-borne-disease" },
+    { label: "NSW Health: Japanese encephalitis", url: "https://www.health.nsw.gov.au/Infectious/factsheets/Pages/japanese_encephalitis.aspx" },
+    { label: "NRMA Echuca Holiday Park: rates", url: "https://www.nrmaparksandresorts.com.au/echuca/rates/" },
+    { label: "BIG4 Riverside Swan Hill Holiday Park", url: "https://www.big4.com.au/caravan-parks/vic/murray/riverside-swanhill-holiday-park" },
+    { label: "G'Day Parks: Yarrawonga Riverlands Tourist Park", url: "https://gdayparks.com.au/parks/victoria/murray-east/yarrawonga-riverlands-tourist-park/powered-sites" },
+    { label: "G'Day Parks: Cobram Willows Caravan Park", url: "https://gdayparks.com.au/parks/victoria/cobram/cobram-willows-caravan-park" },
+    { label: "Discovery Parks: Mildura, Buronga Riverside", url: "https://www.discoveryholidayparks.com.au/caravan-parks/victoria/mallee/mildura-buronga-riverside/powered-sites" },
+  ],
+});

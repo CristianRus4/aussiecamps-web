@@ -51,6 +51,10 @@ const targets: LinkTarget[] = [
   { pattern: /\bfree camping in New South Wales\b/i, slug: "free-camping-new-south-wales" },
   { pattern: /\bfree camping in Jervis Bay\b/i, slug: "free-camping-jervis-bay" },
   { pattern: /\bcamping in Narooma, Merimbula and Eden\b/i, slug: "camping-narooma-merimbula-eden" },
+  // Murray River and Yorke Peninsula guides (Jan 2027).
+  { pattern: /\bfree camping guide for Echuca\b/i, slug: "free-camping-echuca" },
+  { pattern: /\bRiverland camping guide\b/i, slug: "riverland-murray-river-camping-south-australia" },
+  { pattern: /\bSouth Australian free camping guide\b/i, slug: "free-camping-south-australia" },
   // East Gippsland guide (Jan 2027).
   { pattern: /\bMelbourne to Lakes Entrance drive guide\b/i, slug: "melbourne-to-lakes-entrance-gippsland-drive" },
   // App comparison guides: a distinctive phrase, first, so a paragraph that also names a dump point or a state still links the comparison.
