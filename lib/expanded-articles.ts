@@ -152,7 +152,7 @@ export const expandedArticles: Article[] = [
       { label: "NSW campground with no camping fee", audLow: 6, unit: "booking fee" },
       { label: "Victoria bookable campground, half price", audLow: 16, unit: "per site/night, from" },
       { label: "Ikara-Flinders Ranges campsite", audLow: 12.3, unit: "per night, from" },
-      { label: "Western Australia park campground", audLow: 10, audHigh: 20, unit: "per adult/night" },
+      { label: "Western Australia park campground", audLow: 10.5, audHigh: 21, unit: "per adult/night" },
       { label: "Northern Territory park campground", audLow: 10, audHigh: 20, unit: "per adult/night" },
       { label: "Mount Field, Tasmania, from 3 November 2026", audLow: 24, audHigh: 35, unit: "per site/night" },
     ], "2026-10-20"),
