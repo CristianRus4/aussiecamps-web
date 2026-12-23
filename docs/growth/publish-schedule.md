@@ -387,6 +387,8 @@ To preview a site as it will be on a given day: `BUILD_DATE=2026-11-05 npm run b
 | 2027-02-01 | airlie-beach-to-cairns-drive | scheduled |
 | 2027-02-02 | rooftop-tents-australia | scheduled |
 | 2027-02-03 | four-weeks-australia-campervan-itinerary | scheduled |
+| 2027-02-04 | australia-and-new-zealand-one-trip | scheduled |
+| 2027-02-05 | travel-australia-without-a-car | scheduled |
 | 2027-02-08 | free-camping-near-townsville-mackay | scheduled |
 | 2027-02-09 | whale-watching-marine-wildlife-camping-australia | scheduled |
 | 2027-02-10 | free-camping-port-augusta-flinders-ranges | scheduled |

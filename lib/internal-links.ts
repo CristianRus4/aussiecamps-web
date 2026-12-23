@@ -66,6 +66,16 @@ const targets: LinkTarget[] = [
   // Snakes and swag camping guides (Jan 2027).
   { pattern: /\bcamping without phone signal\b/i, slug: "camping-without-phone-signal" },
   { pattern: /\bsnakes and camping guide\b/i, slug: "snakes-camping-australia" },
+  // One trip and without a car guides (Feb 2027).
+  { pattern: /\bAustralia or New Zealand first by campervan\b/i, slug: "australia-or-new-zealand-campervan-first" },
+  { pattern: /\bone week campervan itinerary from Sydney to Byron Bay\b/i, slug: "one-week-campervan-itinerary-sydney-byron-bay" },
+  { pattern: /\btwo week campervan itinerary from Sydney to Brisbane\b/i, slug: "two-week-campervan-itinerary-sydney-brisbane" },
+  { pattern: /\bEaster long weekend camping guide\b/i, slug: "easter-long-weekend-camping-australia-2027" },
+  { pattern: /\bAustralia biosecurity guide\b/i, slug: "australia-biosecurity-camping-gear" },
+  { pattern: /\bpublic transport costs guide\b/i, slug: "public-transport-costs-australia-2026" },
+  { pattern: /\bbus and train costs guide\b/i, slug: "bus-train-costs-australia-2026" },
+  { pattern: /\bdomestic flight costs guide\b/i, slug: "domestic-flight-costs-australia-2026" },
+  { pattern: /\bcar hire guide\b/i, slug: "car-hire-australia" },
   // Rooftop tent and four week itinerary guides (Feb 2027).
   { pattern: /\bswag camping guide\b/i, slug: "swag-camping-australia" },
   { pattern: /\bpowered vs unpowered sites guide\b/i, slug: "powered-vs-unpowered-sites-australia" },

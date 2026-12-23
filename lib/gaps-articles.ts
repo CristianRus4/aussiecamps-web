@@ -29,11 +29,13 @@ import perthToKalgoorlieDrive, { faq as faqPerthToKalgoorlieDrive } from "@/lib/
 import airlieBeachToCairnsDrive, { faq as faqAirlieBeachToCairnsDrive } from "@/lib/costs/airlie-beach-to-cairns-drive";
 import rooftopTentsAustralia, { faq as faqRooftopTentsAustralia } from "@/lib/costs/rooftop-tents-australia";
 import fourWeeksAustraliaCampervanItinerary, { faq as faqFourWeeksAustraliaCampervanItinerary } from "@/lib/costs/four-weeks-australia-campervan-itinerary";
+import australiaAndNewZealandOneTrip, { faq as faqAustraliaAndNewZealandOneTrip } from "@/lib/costs/australia-and-new-zealand-one-trip";
+import travelAustraliaWithoutACar, { faq as faqTravelAustraliaWithoutACar } from "@/lib/costs/travel-australia-without-a-car";
 
 /**
  * Gap guides added from the 22 December 2026 gaps job, in publish-date order.
  */
-export const gapsArticles: Article[] = [australiaInJanuaryFebruaryCamping, campingNoosaSunshineCoast, campingInYamba, bribieIslandCamping, campingSouthWestRocksCrescentHead, hotSpringsWithCampingAustralia, greatOceanRoadCaravanParksTorquayLorneApolloBay, campingForsterSealRocks, campingNaroomaMerimbulaEden, campingKiamaWollongong, eastGippslandCoastCamping, campingInverlochSouthGippsland, murrayRiverCampingNswVictoria, yorkePeninsulaCamping, sydneyToJervisBayDrive, melbourneToBrightDrive, albanyToEsperanceDrive, hobartToCradleMountainDrive, snakesCampingAustralia, swagCampingAustralia, caravanParkCabinsAustralia, farmStaysAustralia, petFriendlyAccommodationAustralia, carHireAustralia, esimSimCardPhoneCoverageAustraliaCamping, australiaInMarchAprilCamping, perthToKalgoorlieDrive, airlieBeachToCairnsDrive, rooftopTentsAustralia, fourWeeksAustraliaCampervanItinerary];
+export const gapsArticles: Article[] = [australiaInJanuaryFebruaryCamping, campingNoosaSunshineCoast, campingInYamba, bribieIslandCamping, campingSouthWestRocksCrescentHead, hotSpringsWithCampingAustralia, greatOceanRoadCaravanParksTorquayLorneApolloBay, campingForsterSealRocks, campingNaroomaMerimbulaEden, campingKiamaWollongong, eastGippslandCoastCamping, campingInverlochSouthGippsland, murrayRiverCampingNswVictoria, yorkePeninsulaCamping, sydneyToJervisBayDrive, melbourneToBrightDrive, albanyToEsperanceDrive, hobartToCradleMountainDrive, snakesCampingAustralia, swagCampingAustralia, caravanParkCabinsAustralia, farmStaysAustralia, petFriendlyAccommodationAustralia, carHireAustralia, esimSimCardPhoneCoverageAustraliaCamping, australiaInMarchAprilCamping, perthToKalgoorlieDrive, airlieBeachToCairnsDrive, rooftopTentsAustralia, fourWeeksAustraliaCampervanItinerary, australiaAndNewZealandOneTrip, travelAustraliaWithoutACar];
 export const gapsFaqs: Record<string, readonly (readonly [string, string])[]> = {
   [australiaInJanuaryFebruaryCamping.slug]: faqAustraliaInJanuaryFebruaryCamping,
   [campingNoosaSunshineCoast.slug]: faqCampingNoosaSunshineCoast,
@@ -65,4 +67,6 @@ export const gapsFaqs: Record<string, readonly (readonly [string, string])[]> = 
   [airlieBeachToCairnsDrive.slug]: faqAirlieBeachToCairnsDrive,
   [rooftopTentsAustralia.slug]: faqRooftopTentsAustralia,
   [fourWeeksAustraliaCampervanItinerary.slug]: faqFourWeeksAustraliaCampervanItinerary,
+  [australiaAndNewZealandOneTrip.slug]: faqAustraliaAndNewZealandOneTrip,
+  [travelAustraliaWithoutACar.slug]: faqTravelAustraliaWithoutACar,
 };
