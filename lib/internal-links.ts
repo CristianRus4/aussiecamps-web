@@ -66,6 +66,9 @@ const targets: LinkTarget[] = [
   // Snakes and swag camping guides (Jan 2027).
   { pattern: /\bcamping without phone signal\b/i, slug: "camping-without-phone-signal" },
   { pattern: /\bsnakes and camping guide\b/i, slug: "snakes-camping-australia" },
+  // Perth to Kalgoorlie and Airlie Beach to Cairns drives (Jan and Feb 2027).
+  { pattern: /\blong distance driving tips\b/i, slug: "long-distance-driving-tips-australia" },
+  { pattern: /\brest areas in Western Australia and South Australia guide\b/i, slug: "rest-areas-western-australia-south-australia" },
   // Phone coverage and March and April guides (Jan 2027).
   { pattern: /\bEaster camping guide\b/i, slug: "easter-long-weekend-camping-australia-2027" },
   { pattern: /\bpublic holidays and school holidays guides\b/i, slug: "public-holidays-australia-2027" },
@@ -146,7 +149,7 @@ const targets: LinkTarget[] = [
   // State and territory rules, which are the phrases these guides use constantly.
   { pattern: /\bNew South Wales\b/, slug: "camping-rules-new-south-wales" },
   { pattern: /\bQueensland\b/, slug: "camping-rules-queensland" },
-  { pattern: /\bVictoria\b/, slug: "camping-rules-victoria" },
+  { pattern: /\bVictoria\b(?! Rock\b)/, slug: "camping-rules-victoria" },
   { pattern: /\bTasmania\b/, slug: "camping-rules-tasmania" },
   { pattern: /\bSouth Australia\b/, slug: "camping-rules-south-australia" },
   { pattern: /\bWestern Australia\b/, slug: "camping-rules-western-australia" },
