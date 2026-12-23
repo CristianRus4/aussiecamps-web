@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
-import test from "node:test";
+import { fork } from "node:child_process";
+import test, { after } from "node:test";
 import vm from "node:vm";
 import { readFileSync } from "node:fs";
 import { readFile, readdir } from "node:fs/promises";
@@ -19,13 +20,33 @@ import { SITEMAP_OFF_LOCALES, sitemapLocales } from "../lib/routes/crawlers.ts";
 /** Live locales, from lib/locales.json: the only list of languages anywhere in the code. */
 const locales = liveLocales;
 
-// One import of the built worker per run. Importing a fresh copy per request (as this file once did)
-// keeps every 4 MB bundle and its translation data alive and exhausts the heap under tsx.
-let workerModule;
+// The built server renders in its own plain node process. These tests run under tsx, which must not load it:
+// it would rewrite the whole 120 MB file and exhaust the heap (scripts/render-worker.mjs).
+const renderer = fork(new URL("../scripts/render-worker.mjs", import.meta.url), [], { execArgv: [] });
+const waiting = new Map();
+const rendererReady = new Promise((ready, fail) => {
+  renderer.on("message", (message) => {
+    if (message.ready) return ready();
+    waiting.get(message.id).done(message);
+    waiting.delete(message.id);
+  });
+  renderer.on("exit", (code, signal) => {
+    const error = new Error(`The page renderer stopped (${signal ?? `exit code ${code}`})`);
+    fail(error);
+    for (const request of waiting.values()) request.fail(error);
+  });
+});
+after(() => renderer.disconnect());
+let requests = 0;
 async function fetchPage(path = "/") {
-  workerModule ??= import(new URL(`../dist/server/index.js?test=${process.pid}-${Date.now()}`, import.meta.url).href);
-  const { default: worker } = await workerModule;
-  return worker.fetch(new Request(`http://localhost${path}`, { headers: { accept: "text/html" } }), { ASSETS: { fetch: async () => new Response("Not found", { status: 404 }) } }, { waitUntil() {}, passThroughOnException() {} });
+  await rendererReady;
+  const id = requests += 1;
+  const { status, body } = await new Promise((done, fail) => {
+    waiting.set(id, { done, fail });
+    renderer.send({ id, path, headers: { accept: "text/html" } });
+  });
+  assert.notEqual(status, 0, `${path} failed to render: ${body}`);
+  return new Response(body, { status });
 }
 
 test("renders the AussieCamps homepage with product copy and SEO", async () => {
