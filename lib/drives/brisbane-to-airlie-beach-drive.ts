@@ -1,7 +1,7 @@
 import { article, section } from "@/lib/drives/helpers";
 
 export const faq = [
-  ["How far is Brisbane to Airlie Beach?", "About 1,130 km on the Bruce Highway, which is roughly 13 to 14 hours of driving. Most people split it over two or three days with stops at Bundaberg, Gladstone or Rockhampton."],
+  ["How far is Brisbane to Airlie Beach?", "About 1,130 km on the Bruce Highway, which is roughly 14 hours of driving. Most people split it over two or three days with stops at Bundaberg, Gladstone or Rockhampton."],
   ["Is the Bruce Highway safe to drive in a campervan?", "Yes, but it is busy and has stretches of single carriageway, so take your time, rest every two hours and avoid driving at dusk when wildlife is active. Check QLDTraffic for flood and works closures."],
   ["Where should I stop between Brisbane and Airlie Beach?", "Popular stops are Hervey Bay for whale watching, Bundaberg for the rum distillery and turtle rookery at Mon Repos, Agnes Water and the Town of 1770, Gladstone, Rockhampton and Mackay."],
   ["Do I need to book a campsite in the Whitsundays?", "Yes, in the busy dry season. Airlie Beach, Proserpine and Cannonvale caravan parks fill quickly in winter school holidays, so book ahead."],
@@ -21,9 +21,9 @@ export default article({
       caption: "A three day split. Distances are approximate.",
       head: ["Leg", "Distance", "Drive time", "Where to stop"],
       rows: [
-        ["Brisbane to Bundaberg", "About 380 km", "About 4.5 h", "Hervey Bay or Bundaberg"],
-        ["Bundaberg to Rockhampton", "About 400 km", "About 4.5 h", "Agnes Water, Gladstone or Rockhampton"],
-        ["Rockhampton to Airlie Beach", "About 640 km", "About 7 h", "Mackay and Airlie Beach"],
+        ["Brisbane to Bundaberg", "About 360 km", "About 4.5 h", "Hervey Bay or Bundaberg"],
+        ["Bundaberg to Rockhampton", "About 290 km", "About 4 h", "Agnes Water, Gladstone or Rockhampton"],
+        ["Rockhampton to Airlie Beach", "About 480 km", "About 6 h", "Mackay and Airlie Beach"],
       ],
     }),
     section("Fuel, traffic and flood closures", ["Fuel is easy to find along the Bruce Highway, with a town or roadhouse about every hour. The road is busy and has stretches of single carriageway with trucks and caravans, so rest every two hours and avoid driving at dusk and dawn when wildlife is active. The fatigue guide covers the breaks that matter.", "In the wet season, from about November to April, floods and cyclones can close sections of the highway. Check QLDTraffic before you leave and again each morning, and the wet season guides cover what to do if a road is closed."], ["Fuel every hour or so", "Rest every two hours", "Check QLDTraffic daily"]),

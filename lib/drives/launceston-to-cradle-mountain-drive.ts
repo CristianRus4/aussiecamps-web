@@ -3,7 +3,7 @@ import { article, section } from "@/lib/drives/helpers";
 export const faq = [
   ["How far is it from Launceston to Cradle Mountain?", "About 145 to 150 km and around 2.5 hours, through Deloraine and Sheffield. The last stretch up to the park is winding, so allow extra time in a van, in bad weather and in the school holidays."],
   ["Do I need a pass for Cradle Mountain?", "Yes, you need a Tasmanian Parks Pass to enter Cradle Mountain-Lake St Clair National Park. You can buy a short-stay or holiday pass online before you go or at the visitor centre."],
-  ["Can I drive to Dove Lake?", "In the busy season, cars are not allowed on the Dove Lake road, and you take the park shuttle bus from the visitor centre instead. The shuttle is included with your pass, and runs often, but check the park's website for times and any changes."],
+  ["Can I drive to Dove Lake?", "In the busy season, cars are not allowed on the Dove Lake road, and you take the park shuttle bus from the visitor centre instead. Adults pay $15.50 for a shuttle ticket unless they hold a Cradle Mountain Icon or Overland Track pass. It runs often, but check the park's website for times and any changes."],
   ["Can it snow at Cradle Mountain in summer?", "Yes, snow and sleet can fall in any month. Pack warm layers, a rain jacket and a heater for the van, and check the forecast before you walk."],
 ] as const;
 
