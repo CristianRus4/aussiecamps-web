@@ -1,7 +1,9 @@
 import assert from "node:assert/strict";
+import { fork } from "node:child_process";
+import { once } from "node:events";
 import { access, cp, mkdir, readFile, readdir, rm, writeFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
-import { fileURLToPath, pathToFileURL } from "node:url";
+import { fileURLToPath } from "node:url";
 import { APP_STORE_URL, SITE_URL } from "../lib/site.ts";
 import { appStoreUrl } from "../lib/app-store.ts";
 import { exportRoutes } from "../lib/routes.ts";
@@ -33,11 +35,19 @@ await rm(output, { recursive: true, force: true });
 await mkdir(output, { recursive: true });
 await cp(resolve(root, "dist/client"), output, { recursive: true });
 
-const serverUrl = pathToFileURL(resolve(root, "dist/server/index.js"));
-serverUrl.searchParams.set("pages-export", Date.now().toString());
-const { default: worker } = await import(serverUrl.href);
-const env = { ASSETS: { fetch: async () => new Response("Not found", { status: 404 }) } };
-const ctx = { waitUntil() {}, passThroughOnException() {} };
+// The built server runs in its own plain node process: this script runs under tsx, which must not load it
+// (scripts/render-worker.mjs says why). An empty execArgv keeps tsx's loader out of the child.
+const renderer = fork(resolve(root, "scripts/render-worker.mjs"), [], { cwd: root, execArgv: [] });
+const stopped = once(renderer, "exit").then(([code, signal]) => { throw new Error(`The page renderer stopped early (${signal ?? `exit code ${code}`})`); });
+stopped.catch(() => {});
+await Promise.race([once(renderer, "message"), stopped]);
+async function render(path, headers = {}) {
+  const reply = once(renderer, "message");
+  renderer.send({ path, headers });
+  const [{ status, body }] = await Promise.race([reply, stopped]);
+  assert.equal(status, 200, `Could not export ${path}${status === 0 ? `: ${body}` : ` (status ${status})`}`);
+  return body;
+}
 
 // The root layout renders a single <html> element for every route, so localised pages inherited
 // `lang="en-AU"`. Each route knows its own locale, so the tag (and dir="rtl" for right-to-left
@@ -70,20 +80,19 @@ const withBannerHash = (html, route) => {
 };
 
 for (const route of htmlRoutes) {
-  const response = await worker.fetch(new Request(`https://pages.local${requestPath(route.path)}`, { headers: { accept: "text/html" } }), env, ctx);
-  assert.equal(response.status, 200, `Could not export ${route.path}`);
+  const html = await render(requestPath(route.path), { accept: "text/html" });
   const target = targetFor(route.path);
   await mkdir(dirname(target), { recursive: true });
-  await writeFile(target, withBannerHash(prepareHtml(await response.text(), route), route));
+  await writeFile(target, withBannerHash(prepareHtml(html, route), route));
 }
 
 for (const route of textRoutes) {
-  const response = await worker.fetch(new Request(`https://pages.local${route.path}`), env, ctx);
-  assert.equal(response.status, 200, `Could not export ${route.path}`);
+  const text = await render(route.path);
   const target = targetFor(route.path);
   await mkdir(dirname(target), { recursive: true });
-  await writeFile(target, await response.text());
+  await writeFile(target, text);
 }
+renderer.disconnect();
 
 for (const name of await readdir(resolve(output, "assets"))) {
   if (name.endsWith(".js")) {
