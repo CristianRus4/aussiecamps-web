@@ -285,6 +285,9 @@ export const articleFaqs: Record<string, readonly (readonly [string, string])[]>
   "australia-travel-cost-2026": [
     ["How much does it cost to travel Australia in 2026?", "The total is driven by distance more than anything else, because fuel and domestic flights are where the money goes. The guide sets out dated Australian dollar benchmarks for transport, accommodation and food, converted into ten currencies."],
     ["Is Australia expensive to travel in?", "Yes, particularly for accommodation, eating out and covering distance. Camping and self-catering are where it stops being expensive, which is why the gap between a camping trip and a hotel trip is unusually wide here."],
+    ["How much money do I need per day in Australia?", "About $80 to $130 a person camping and cooking almost every meal, and $160 to $260 with a caravan park every third night, some meals out and a few paid activities. The vehicle, long drives and flights are extra."],
+    ["How much spending money do I need per week in Australia?", "About $560 to $910 a person on the frugal budget and $1,120 to $1,820 on the mixed one. Both include food and beds, so if your accommodation is already paid for, you will need less."],
+    ["How much does it cost to travel Australia for 3 months or a year?", "For one person, three months comes to about $7,280 to $11,830 frugal or $14,560 to $23,660 mixed, and a year to about $29,200 to $47,450 or $58,400 to $94,900, before the vehicle, long drives and flights."],
   ],
   "australia-grocery-prices-2026": [
     ["How much do groceries cost in Australia?", "On Numbeo's community-reported national averages for October 2026, milk is $2.45 a litre, bread $3.96 a loaf, eggs $7.19 a dozen and chicken fillets $13.14 a kilo. A solo week of core staples comes to about $85 before pantry items, and remote stores charge more."],

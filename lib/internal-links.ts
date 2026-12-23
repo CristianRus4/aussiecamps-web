@@ -68,6 +68,9 @@ const targets: LinkTarget[] = [
   { pattern: /\bsnakes and camping guide\b/i, slug: "snakes-camping-australia" },
   // East Gippsland guide (Jan 2027).
   { pattern: /\bMelbourne to Lakes Entrance drive guide\b/i, slug: "melbourne-to-lakes-entrance-gippsland-drive" },
+  // Cost answers added to the travel cost guides (Dec 2026).
+  { pattern: /\bworking holiday road trip budget guide\b/i, slug: "working-holiday-road-trip-budget-australia-2026" },
+  { pattern: /\btwo week budget guide\b/i, slug: "two-week-australia-trip-cost" },
   // App comparison guides: a distinctive phrase, first, so a paragraph that also names a dump point or a state still links the comparison.
   { pattern: /\broad trip (?:planner |planning )?apps?\b|\btrip (?:planner|planning) apps?\b|\broute planner apps?\b/i, slug: "best-road-trip-planner-apps-australia" },
   { pattern: /\bbest free camping apps?\b/i, slug: "best-free-camping-apps-australia" },
