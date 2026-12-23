@@ -13,7 +13,7 @@ export default article({
   description: "Where to camp around Albany and the WA south coast: town rules, the 24-hour rest area limit, shire camps, and paid camps at West Cape Howe, Fitzgerald River and Cape Arid.",
   category: "Camping guides", region: "Western Australia",
   places: ["Albany", "Denmark", "Walpole", "Fitzgerald River National Park", "Cape Arid National Park"],
-  imageAlt: "A wide sandy beach and calm water below a scrub-covered hill and granite rocks at Greens Pool near Denmark, Western Australia",
+  imageAlt: "Greens Pool near Denmark, Western Australia",
   intro: "Free camping on the WA south coast is limited to signed rest areas, where you may stay up to 24 hours, and the odd shire spot with its own rules. Albany and the other towns keep camping to approved grounds, and the best coastal nights are in national park camps that cost around $10.50 to $21 an adult. Plan on a mix: a rest area when you are driving, a cheap park or shire camp when you want to stay put, and a holiday park when the weather turns.",
   related: ["perth-to-albany-drive", "esperance-camping-guide", "free-camping-western-australia", "south-west-wa-camping-loop", "camping-rules-western-australia", "perth-to-esperance-drive"],
   sections: [

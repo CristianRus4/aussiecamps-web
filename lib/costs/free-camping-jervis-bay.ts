@@ -13,7 +13,7 @@ export default article({
   description: "Where to camp at Jervis Bay: why free camping is rare, the Booderee National Park campgrounds, holiday parks at Huskisson and Hyams Beach and cheaper options inland.",
   category: "Camping guides", region: "New South Wales",
   places: ["Jervis Bay", "Booderee National Park", "Huskisson", "Hyams Beach", "Vincentia"],
-  imageAlt: "A wide sandy beach with small surf and houses on the headland at Eden, New South Wales",
+  imageAlt: "Eden Beach on the Sapphire Coast",
   intro: "Jervis Bay has some of the whitest sand in Australia and almost no free camping. Shoalhaven council signs against sleeping in vehicles and parking overnight in the villages, and the best bush camps are booked and paid. The sensible plan is to book a Booderee or holiday park night, spend the days on the beach, and find your free night elsewhere on the south coast, inland or on the way.",
   related: ["camping-rules-new-south-wales", "sydney-south-coast-camping", "is-free-camping-legal-australia", "can-i-camp-on-the-beach-in-australia", "can-i-camp-on-aboriginal-land-without-a-permit"],
   sections: [
