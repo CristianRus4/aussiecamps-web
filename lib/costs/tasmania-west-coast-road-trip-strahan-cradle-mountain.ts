@@ -2,7 +2,7 @@ import { article, section } from "@/lib/can-i/helpers";
 
 export const faq = [
   ["How many days do I need for the west coast of Tasmania?", "Five days is comfortable from Hobart, with a night near Lake St Clair, two in Strahan and one or two at Cradle Mountain. Four days works if you skip Mount Field and keep the drives short, and a week lets you add Zeehan, Tullah and a longer walk at Cradle Mountain."],
-  ["Do I need a parks pass for Cradle Mountain and Lake St Clair?", "Yes. Entry to Tasmania's national parks needs a valid parks pass, and you show it to ride the Cradle Mountain shuttle. Buy a holiday pass or a day pass online before you go, or at a visitor centre."],
+  ["Do I need a parks pass for Cradle Mountain and Lake St Clair?", "Yes. Entry to Tasmania's national parks needs a valid parks pass. At Cradle Mountain, adults also pay $15.50 for the shuttle unless they hold a Cradle Mountain Icon or Overland Track pass. Buy a holiday pass or a day pass online before you go, or at a visitor centre."],
   ["Can I drive to Dove Lake at Cradle Mountain?", "Not in a private vehicle during the day. A shuttle bus runs from the visitor centre to Dove Lake and the other stops in the valley through the daytime, and a short fare applies unless your pass already includes it."],
   ["Is the Lyell Highway safe for a campervan?", "Yes, it is a sealed highway used by trucks and coaches. It is winding and steep in places between Derwent Bridge and Queenstown, so allow extra time, use a low gear on the descents and never push on in heavy rain or fog."],
 ] as const;
