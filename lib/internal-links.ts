@@ -66,6 +66,14 @@ const targets: LinkTarget[] = [
   // Snakes and swag camping guides (Jan 2027).
   { pattern: /\bcamping without phone signal\b/i, slug: "camping-without-phone-signal" },
   { pattern: /\bsnakes and camping guide\b/i, slug: "snakes-camping-australia" },
+  // Rooftop tent and four week itinerary guides (Feb 2027).
+  { pattern: /\bswag camping guide\b/i, slug: "swag-camping-australia" },
+  { pattern: /\bpowered vs unpowered sites guide\b/i, slug: "powered-vs-unpowered-sites-australia" },
+  { pattern: /\bcar hire in Australia guide\b/i, slug: "car-hire-australia" },
+  { pattern: /\bovernight stays at rest areas\b/i, slug: "can-i-stay-overnight-at-a-rest-area-in-australia" },
+  { pattern: /\bpetrol and diesel prices guide\b/i, slug: "petrol-diesel-prices-australia-2026" },
+  { pattern: /\bSydney to Cairns road trip\b/i, slug: "east-coast-road-trip-sydney-cairns" },
+  { pattern: /\b3 week campervan itinerary\b/i, slug: "australia-three-week-campervan-route" },
   // Perth to Kalgoorlie and Airlie Beach to Cairns drives (Jan and Feb 2027).
   { pattern: /\blong distance driving tips\b/i, slug: "long-distance-driving-tips-australia" },
   { pattern: /\brest areas in Western Australia and South Australia guide\b/i, slug: "rest-areas-western-australia-south-australia" },
