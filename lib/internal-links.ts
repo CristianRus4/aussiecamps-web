@@ -66,6 +66,8 @@ const targets: LinkTarget[] = [
   // Snakes and swag camping guides (Jan 2027).
   { pattern: /\bcamping without phone signal\b/i, slug: "camping-without-phone-signal" },
   { pattern: /\bsnakes and camping guide\b/i, slug: "snakes-camping-australia" },
+  // Electric car road trip guide (Feb 2027).
+  { pattern: /\bOur fuel cost guide\b/i, slug: "australia-road-trip-fuel-cost-2026" },
   // One trip and without a car guides (Feb 2027).
   { pattern: /\bAustralia or New Zealand first by campervan\b/i, slug: "australia-or-new-zealand-campervan-first" },
   { pattern: /\bone week campervan itinerary from Sydney to Byron Bay\b/i, slug: "one-week-campervan-itinerary-sydney-byron-bay" },

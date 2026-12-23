@@ -674,6 +674,8 @@ export const introCtaStrings = {
   "four-weeks-australia-campervan-itinerary": "Load the 15 stops into the <a>AussieCamps app</a> and you can swap any night for another camp nearby.",
   "australia-and-new-zealand-one-trip": "Splitting one holiday across the Tasman? Lay out the Australian nights in the <a>AussieCamps app</a> and see how many drives fit before your flight.",
   "travel-australia-without-a-car": "No licence, or no wish to drive? Keep the camps you can walk to from each coach stop in the <a>AussieCamps app</a>.",
+  "electric-car-road-trip-australia": "Going electric? Set your overnight stops out in order in the <a>AussieCamps app</a> and check every leg against your car's range before you leave.",
+  "australia-in-july-camping": "Chasing the warm side of July? Line up your northern stops in the <a>AussieCamps app</a> before the school holidays start.",
 } satisfies Record<string, string>;
 export type IntroCtaSlug = keyof typeof introCtaStrings;
 
