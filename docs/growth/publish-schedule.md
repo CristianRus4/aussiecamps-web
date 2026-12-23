@@ -381,6 +381,8 @@ To preview a site as it will be on a given day: `BUILD_DATE=2026-11-05 npm run b
 | 2027-01-26 | farm-stays-australia | scheduled |
 | 2027-01-27 | pet-friendly-accommodation-australia | scheduled |
 | 2027-01-28 | car-hire-australia | scheduled |
+| 2027-01-29 | esim-sim-card-phone-coverage-australia-camping | scheduled |
+| 2027-01-30 | australia-in-march-april-camping | scheduled |
 | 2027-02-08 | free-camping-near-townsville-mackay | scheduled |
 | 2027-02-09 | whale-watching-marine-wildlife-camping-australia | scheduled |
 | 2027-02-10 | free-camping-port-augusta-flinders-ranges | scheduled |

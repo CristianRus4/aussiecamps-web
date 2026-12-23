@@ -23,11 +23,13 @@ import caravanParkCabinsAustralia, { faq as faqCaravanParkCabinsAustralia } from
 import farmStaysAustralia, { faq as faqFarmStaysAustralia } from "@/lib/costs/farm-stays-australia";
 import petFriendlyAccommodationAustralia, { faq as faqPetFriendlyAccommodationAustralia } from "@/lib/costs/pet-friendly-accommodation-australia";
 import carHireAustralia, { faq as faqCarHireAustralia } from "@/lib/costs/car-hire-australia";
+import esimSimCardPhoneCoverageAustraliaCamping, { faq as faqEsimSimCardPhoneCoverageAustraliaCamping } from "@/lib/costs/esim-sim-card-phone-coverage-australia-camping";
+import australiaInMarchAprilCamping, { faq as faqAustraliaInMarchAprilCamping } from "@/lib/costs/australia-in-march-april-camping";
 
 /**
  * Gap guides added from the 22 December 2026 gaps job, in publish-date order.
  */
-export const gapsArticles: Article[] = [australiaInJanuaryFebruaryCamping, campingNoosaSunshineCoast, campingInYamba, bribieIslandCamping, campingSouthWestRocksCrescentHead, hotSpringsWithCampingAustralia, greatOceanRoadCaravanParksTorquayLorneApolloBay, campingForsterSealRocks, campingNaroomaMerimbulaEden, campingKiamaWollongong, eastGippslandCoastCamping, campingInverlochSouthGippsland, murrayRiverCampingNswVictoria, yorkePeninsulaCamping, sydneyToJervisBayDrive, melbourneToBrightDrive, albanyToEsperanceDrive, hobartToCradleMountainDrive, snakesCampingAustralia, swagCampingAustralia, caravanParkCabinsAustralia, farmStaysAustralia, petFriendlyAccommodationAustralia, carHireAustralia];
+export const gapsArticles: Article[] = [australiaInJanuaryFebruaryCamping, campingNoosaSunshineCoast, campingInYamba, bribieIslandCamping, campingSouthWestRocksCrescentHead, hotSpringsWithCampingAustralia, greatOceanRoadCaravanParksTorquayLorneApolloBay, campingForsterSealRocks, campingNaroomaMerimbulaEden, campingKiamaWollongong, eastGippslandCoastCamping, campingInverlochSouthGippsland, murrayRiverCampingNswVictoria, yorkePeninsulaCamping, sydneyToJervisBayDrive, melbourneToBrightDrive, albanyToEsperanceDrive, hobartToCradleMountainDrive, snakesCampingAustralia, swagCampingAustralia, caravanParkCabinsAustralia, farmStaysAustralia, petFriendlyAccommodationAustralia, carHireAustralia, esimSimCardPhoneCoverageAustraliaCamping, australiaInMarchAprilCamping];
 export const gapsFaqs: Record<string, readonly (readonly [string, string])[]> = {
   [australiaInJanuaryFebruaryCamping.slug]: faqAustraliaInJanuaryFebruaryCamping,
   [campingNoosaSunshineCoast.slug]: faqCampingNoosaSunshineCoast,
@@ -53,4 +55,6 @@ export const gapsFaqs: Record<string, readonly (readonly [string, string])[]> = 
   [farmStaysAustralia.slug]: faqFarmStaysAustralia,
   [petFriendlyAccommodationAustralia.slug]: faqPetFriendlyAccommodationAustralia,
   [carHireAustralia.slug]: faqCarHireAustralia,
+  [esimSimCardPhoneCoverageAustraliaCamping.slug]: faqEsimSimCardPhoneCoverageAustraliaCamping,
+  [australiaInMarchAprilCamping.slug]: faqAustraliaInMarchAprilCamping,
 };

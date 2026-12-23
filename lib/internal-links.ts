@@ -66,6 +66,9 @@ const targets: LinkTarget[] = [
   // Snakes and swag camping guides (Jan 2027).
   { pattern: /\bcamping without phone signal\b/i, slug: "camping-without-phone-signal" },
   { pattern: /\bsnakes and camping guide\b/i, slug: "snakes-camping-australia" },
+  // Phone coverage and March and April guides (Jan 2027).
+  { pattern: /\bEaster camping guide\b/i, slug: "easter-long-weekend-camping-australia-2027" },
+  { pattern: /\bpublic holidays and school holidays guides\b/i, slug: "public-holidays-australia-2027" },
   // Pet friendly accommodation and car hire guides (Jan 2027).
   { pattern: /\bfarm stays guide\b/i, slug: "farm-stays-australia" },
   { pattern: /\bcampervan versus car and tent guide\b/i, slug: "campervan-vs-car-and-tent-australia" },
