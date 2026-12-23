@@ -654,16 +654,6 @@ export const introCtaStrings = {
   "camping-kiama-wollongong": "For a weekend that starts after work on Friday, check which Illawarra parks suit your rig in the <a>AussieCamps app</a> and put them on a trip with your Grand Pacific Drive stops.",
   "east-gippsland-coast-camping": "To line up a Cape Conran beach camp against a Mallacoota or Lakes Entrance park before you drive east, compare them in the <a>AussieCamps app</a> and save your picks to a trip.",
   "camping-inverloch-south-gippsland": "Before you pick between the Inverloch foreshore, Venus Bay and Walkerville, check which parks take your dog or your van in the <a>AussieCamps app</a>.",
-  "murray-river-camping-nsw-victoria": "To compare the river camps with the town parks at Echuca, Cobram and Yarrawonga, save them side by side in the <a>AussieCamps app</a> before you pick a bank.",
-  "yorke-peninsula-camping": "Put the Innes campgrounds, the council beach camps and the town parks on one map in the <a>AussieCamps app</a> before you decide which end of Yorke Peninsula to drive to.",
-  "sydney-to-jervis-bay-drive": "Put your Kiama lunch stop, a Booderee site and a backup holiday park on one map in the <a>AussieCamps app</a> before you pull out of Sydney.",
-  "melbourne-to-bright-drive": "Line up a lunch stop, a Bright base and a cool night on Mount Buffalo as one trip in the <a>AussieCamps app</a> before you head up the Ovens Valley.",
-  "albany-to-esperance-drive": "Put your Bremer Bay night, a Hopetoun camp and a Lucky Bay booking on one trip in the <a>AussieCamps app</a> before you turn east out of Albany.",
-  "hobart-to-cradle-mountain-drive": "Lay the Midland, Highland Lakes and west coast runs side by side in the <a>AussieCamps app</a> and pick your overnight stop before you leave Hobart.",
-  "snakes-camping-australia": "When you choose where to sleep in snake country, the <a>AussieCamps app</a> shows each camp's facilities and how far it is from the last town.",
-  "swag-camping-australia": "Before you strap the swag to the roof, check tonight's stop takes tents: the <a>AussieCamps app</a> shows each camp's facilities, fees and rules.",
-  "caravan-park-cabins-australia": "Weighing up cabins along a route? Save each park to a trip in the <a>AussieCamps app</a> and see the drive between one night and the next.",
-  "farm-stays-australia": "Driving out to a farm? Mark the rest stops and the farm on one trip in the <a>AussieCamps app</a> before you leave town.",
 } satisfies Record<string, string>;
 export type IntroCtaSlug = keyof typeof introCtaStrings;
 

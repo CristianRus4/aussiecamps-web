@@ -11,21 +11,11 @@ import campingNaroomaMerimbulaEden, { faq as faqCampingNaroomaMerimbulaEden } fr
 import campingKiamaWollongong, { faq as faqCampingKiamaWollongong } from "@/lib/costs/camping-kiama-wollongong";
 import eastGippslandCoastCamping, { faq as faqEastGippslandCoastCamping } from "@/lib/costs/east-gippsland-coast-camping";
 import campingInverlochSouthGippsland, { faq as faqCampingInverlochSouthGippsland } from "@/lib/costs/camping-inverloch-south-gippsland";
-import murrayRiverCampingNswVictoria, { faq as faqMurrayRiverCampingNswVictoria } from "@/lib/costs/murray-river-camping-nsw-victoria";
-import yorkePeninsulaCamping, { faq as faqYorkePeninsulaCamping } from "@/lib/costs/yorke-peninsula-camping";
-import sydneyToJervisBayDrive, { faq as faqSydneyToJervisBayDrive } from "@/lib/costs/sydney-to-jervis-bay-drive";
-import melbourneToBrightDrive, { faq as faqMelbourneToBrightDrive } from "@/lib/costs/melbourne-to-bright-drive";
-import albanyToEsperanceDrive, { faq as faqAlbanyToEsperanceDrive } from "@/lib/costs/albany-to-esperance-drive";
-import hobartToCradleMountainDrive, { faq as faqHobartToCradleMountainDrive } from "@/lib/costs/hobart-to-cradle-mountain-drive";
-import snakesCampingAustralia, { faq as faqSnakesCampingAustralia } from "@/lib/costs/snakes-camping-australia";
-import swagCampingAustralia, { faq as faqSwagCampingAustralia } from "@/lib/costs/swag-camping-australia";
-import caravanParkCabinsAustralia, { faq as faqCaravanParkCabinsAustralia } from "@/lib/costs/caravan-park-cabins-australia";
-import farmStaysAustralia, { faq as faqFarmStaysAustralia } from "@/lib/costs/farm-stays-australia";
 
 /**
  * Gap guides added from the 22 December 2026 gaps job, in publish-date order.
  */
-export const gapsArticles: Article[] = [australiaInJanuaryFebruaryCamping, campingNoosaSunshineCoast, campingInYamba, bribieIslandCamping, campingSouthWestRocksCrescentHead, hotSpringsWithCampingAustralia, greatOceanRoadCaravanParksTorquayLorneApolloBay, campingForsterSealRocks, campingNaroomaMerimbulaEden, campingKiamaWollongong, eastGippslandCoastCamping, campingInverlochSouthGippsland, murrayRiverCampingNswVictoria, yorkePeninsulaCamping, sydneyToJervisBayDrive, melbourneToBrightDrive, albanyToEsperanceDrive, hobartToCradleMountainDrive, snakesCampingAustralia, swagCampingAustralia, caravanParkCabinsAustralia, farmStaysAustralia];
+export const gapsArticles: Article[] = [australiaInJanuaryFebruaryCamping, campingNoosaSunshineCoast, campingInYamba, bribieIslandCamping, campingSouthWestRocksCrescentHead, hotSpringsWithCampingAustralia, greatOceanRoadCaravanParksTorquayLorneApolloBay, campingForsterSealRocks, campingNaroomaMerimbulaEden, campingKiamaWollongong, eastGippslandCoastCamping, campingInverlochSouthGippsland];
 export const gapsFaqs: Record<string, readonly (readonly [string, string])[]> = {
   [australiaInJanuaryFebruaryCamping.slug]: faqAustraliaInJanuaryFebruaryCamping,
   [campingNoosaSunshineCoast.slug]: faqCampingNoosaSunshineCoast,
@@ -39,14 +29,4 @@ export const gapsFaqs: Record<string, readonly (readonly [string, string])[]> = 
   [campingKiamaWollongong.slug]: faqCampingKiamaWollongong,
   [eastGippslandCoastCamping.slug]: faqEastGippslandCoastCamping,
   [campingInverlochSouthGippsland.slug]: faqCampingInverlochSouthGippsland,
-  [murrayRiverCampingNswVictoria.slug]: faqMurrayRiverCampingNswVictoria,
-  [yorkePeninsulaCamping.slug]: faqYorkePeninsulaCamping,
-  [sydneyToJervisBayDrive.slug]: faqSydneyToJervisBayDrive,
-  [melbourneToBrightDrive.slug]: faqMelbourneToBrightDrive,
-  [albanyToEsperanceDrive.slug]: faqAlbanyToEsperanceDrive,
-  [hobartToCradleMountainDrive.slug]: faqHobartToCradleMountainDrive,
-  [snakesCampingAustralia.slug]: faqSnakesCampingAustralia,
-  [swagCampingAustralia.slug]: faqSwagCampingAustralia,
-  [caravanParkCabinsAustralia.slug]: faqCaravanParkCabinsAustralia,
-  [farmStaysAustralia.slug]: faqFarmStaysAustralia,
 };
