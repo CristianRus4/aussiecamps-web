@@ -821,7 +821,9 @@
     "albany-to-esperance-drive": "Réunissez votre nuit à Bremer Bay, un camp à Hopetoun et une réservation à Lucky Bay dans un même voyage de l’<a>app AussieCamps</a> avant de prendre la route vers l’est au départ d’Albany.",
     "hobart-to-cradle-mountain-drive": "Comparez côte à côte les trajets par la Midland, la Highland Lakes et la côte ouest dans l’<a>app AussieCamps</a> et choisissez votre étape de nuit avant de quitter Hobart.",
     "pet-friendly-accommodation-australia": "Vous voyagez avec le chien ? Enregistrez chaque étape acceptant les animaux dans un voyage de l’<a>app AussieCamps</a> et voyez combien de temps le chien passera en voiture entre les deux.",
-    "car-hire-australia": "Vous organisez le voyage autour d’une voiture de location ? Placez vos campings sur la carte dans l’<a>app AussieCamps</a> et vérifiez chaque trajet avant de signer le contrat."
+    "car-hire-australia": "Vous organisez le voyage autour d’une voiture de location ? Placez vos campings sur la carte dans l’<a>app AussieCamps</a> et vérifiez chaque trajet avant de signer le contrat.",
+    "esim-sim-card-phone-coverage-australia-camping": "Avant de rouler hors réseau, enregistrez vos prochains camps dans un voyage de l’<a>app AussieCamps</a> : les étapes seront dans l’ordre quand les barres disparaîtront.",
+    "australia-in-march-april-camping": "Classez vos étapes de mars et d’avril dans l’<a>app AussieCamps</a> et comparez la météo de chaque camp avant que les nuits ne fraîchissent."
   },
   "pitchUi": {
     "eyebrow": "AussieCamps pour iPhone",
@@ -70258,6 +70260,561 @@
         },
         {
           "label": "Firefly Australia : conditions de location"
+        }
+      ]
+    },
+    "esim-sim-card-phone-coverage-australia-camping": {
+      "title": "eSIM et cartes SIM en Australie en 2027 : couverture pour camper",
+      "description": "Quel réseau choisir pour camper en Australie, le prix des forfaits prépayés SIM et eSIM de 28 jours (de 40 $ à 74 $) et pourquoi certains téléphones étrangers sont bloqués.",
+      "region": "Australie",
+      "imageAlt": "Un pylône radio en treillis sur une crête sombre du Pilbara, en Australie-Occidentale, se détachant en silhouette sur un ciel de coucher de soleil rouge et jaune",
+      "intro": "Pour camper en Australie, achetez une carte SIM ou une eSIM prépayée Telstra si vous ne pouvez en avoir qu’une : l’opérateur affirme compter plus de 2 000 sites mobiles de plus que tout autre réseau, et cet avantage se situe surtout hors des villes. Un forfait prépayé de 28 jours coûte de 40 $ à 74 $ chez Telstra, Optus et Vodafone, aux prix de décembre 2026. Aucun forfait ne garantit du réseau partout : prévoyez comment appeler les secours avant de rejoindre un camp isolé.",
+      "sections": [
+        {
+          "heading": "Quel réseau choisir pour camper",
+          "body": [
+            "Choisissez Telstra si votre road trip passe par des camps isolés, et comparez les prix si vous restez sur la côte, près des villes. Telstra affirme que son réseau compte plus de 2 000 sites mobiles de plus que tout autre en Australie, avec le plus grand écart dans les régions rurales et isolées. Optus vient en deuxième position à vérifier. Vodafone a beaucoup étendu sa couverture régionale en 2025, quand il a commencé à partager le réseau d’Optus hors des villes : une vieille opinion à son sujet peut donc être dépassée.",
+            "Des marques moins chères louent de la capacité sur ces trois réseaux, et toutes n’offrent pas la même couverture. Boost indique utiliser l’intégralité du réseau prépayé de Telstra. ALDI Mobile indique utiliser le réseau Telstra Wholesale. Avant d’acheter chez une petite marque, ouvrez sa propre carte de couverture et regardez les endroits où vous comptez dormir, pas seulement les villes.",
+            "Si vous voyagez à deux, deux réseaux différents valent mieux que deux fois le même, pour un budget de 84 $ à 138 $ pour les deux pendant 28 jours. Quand un téléphone n’a rien au camp, l’autre capte parfois une barre ou deux, de quoi consulter la météo ou envoyer un SMS."
+          ],
+          "tips": [
+            "Telstra pour les trajets isolés",
+            "Consultez la carte de la marque revendeuse",
+            "Deux réseaux pour deux personnes"
+          ]
+        },
+        {
+          "heading": "Forfaits prépayés SIM et eSIM pour les visiteurs",
+          "body": [
+            "Un forfait prépayé de 28 jours chez l’un des trois réseaux convient à la plupart des visiteurs, de 40 $ à 74 $ et sans engagement. Le tableau indique le prix standard et les données que vous conservez aux recharges suivantes. Les trois opérateurs ajoutent souvent des données bonus ou baissent le prix de la première recharge pour les nouveaux clients ; ces offres changent toutes les quelques semaines, alors considérez-les comme un petit plus.",
+            "Pour un court séjour, le forfait Telstra à 15 $ dure 7 jours avec 4 Go, sans appels internationaux. Pour un long séjour, Telstra vend 80 Go sur 6 mois pour 200 $ et 180 Go sur 12 mois pour 395 $, ce qui convient à un PVT (Programme Vacances-Travail) ou à un tour de l’Australie avec peu de données. Optus propose des appels standard illimités vers certains pays sur ses forfaits voyage, et Vodafone inclut un lot de minutes internationales : vérifiez que votre pays d’origine figure dans la liste.",
+            "Les eSIM de voyage achetées à des vendeurs étrangers sont souvent limitées aux données. Elles dépannent pour les cartes et les messages, mais demandez quel réseau australien elles utilisent avant de payer, et n’oubliez pas que vous n’aurez pas de numéro australien pour les réservations de camping qui envoient un SMS."
+          ],
+          "tips": [
+            "28 jours : de 40 $ à 74 $",
+            "Ignorez les offres éphémères pour comparer",
+            "Une eSIM données seules n’a pas de numéro"
+          ],
+          "table": {
+            "caption": "Prix prépayés standard et données récurrentes sur le site de chaque réseau au 23 décembre 2026. Les bonus de lancement sont exclus.",
+            "head": [
+              "Réseau et forfait",
+              "Durée",
+              "Données"
+            ],
+            "rows": [
+              [
+                "Vodafone 40 $",
+                "28 jours",
+                "30 Go"
+              ],
+              [
+                "Vodafone 50 $",
+                "28 jours",
+                "40 Go"
+              ],
+              [
+                "Vodafone 60 $",
+                "28 jours",
+                "55 Go"
+              ],
+              [
+                "Telstra 44 $",
+                "28 jours",
+                "20 Go"
+              ],
+              [
+                "Telstra 54 $",
+                "28 jours",
+                "35 Go"
+              ],
+              [
+                "Telstra 64 $, eSIM uniquement",
+                "28 jours",
+                "45 Go"
+              ],
+              [
+                "Telstra 74 $, eSIM uniquement",
+                "28 jours",
+                "80 Go"
+              ],
+              [
+                "Optus 44 $",
+                "28 jours",
+                "35 Go"
+              ],
+              [
+                "Optus 54 $",
+                "28 jours",
+                "45 Go"
+              ],
+              [
+                "Optus 64 $",
+                "28 jours",
+                "55 Go"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Achat et activation",
+          "body": [
+            "L’eSIM est le choix le plus simple si votre téléphone en accepte une : vous la configurez à l’arrivée, sans boutique ni tiroir SIM. Composez *#06# pour vérifier : un téléphone compatible eSIM affiche un long numéro EID. Les cartes SIM physiques se vendent en ligne et en magasin, et Telstra indique qu’une carte envoyée par la poste met en général environ 5 jours à arriver en zone urbaine, ce qui est trop long si vous récupérez un van le jour de votre atterrissage.",
+            "Tout service prépayé exige une vérification d’identité avant de fonctionner. L’opérateur doit relever votre nom, votre date de naissance et votre adresse personnelle, et vérifier qui vous êtes : gardez donc votre passeport sous la main et activez la ligne tant que vous êtes en ville, sur le Wi-Fi de l’aéroport ou d’une <a data-guide=\"accommodation-costs-australia-2026\">auberge de jeunesse</a>. Découvrir un problème à votre premier camp en pleine nature, c’est trop tard.",
+            "Gardez votre SIM française dans le téléphone pour les codes bancaires s’il peut accueillir les deux, et réglez les données mobiles sur la ligne australienne pour ne pas payer de roaming par erreur. Faites ces réglages le jour de la prise en charge de votre voiture ou de votre van, tant que de l’aide est à courte distance."
+          ],
+          "tips": [
+            "Composez *#06# pour l’eSIM",
+            "Gardez votre passeport",
+            "Activez avant de quitter la ville"
+          ]
+        },
+        {
+          "heading": "Vérifiez votre téléphone étranger avant le départ",
+          "body": [
+            "Certains téléphones achetés à l’étranger ne fonctionnent pas du tout en Australie. Depuis la fermeture des réseaux 3G, la loi oblige les opérateurs à bloquer tout téléphone qui ne peut pas appeler le Triple Zero (000), et Telstra indique que le téléphone incompatible d’un visiteur est bloqué dès son premier allumage sur place. Un téléphone bloqué ne peut ni appeler, ni utiliser les données mobiles, ni envoyer de SMS, même si le Wi-Fi reste utilisable pour internet. Il refonctionne normalement après votre départ.",
+            "Les téléphones à risque sont les anciens modèles 4G et ceux configurés pour un autre pays, y compris les appareils importés ou reconditionnés. Il faut un téléphone avec appels 4G (VoLTE) qui fonctionnent aussi pour les appels d’urgence sur les réseaux australiens. Telstra propose un outil en ligne de vérification des appareils bloqués ; il bloque par modèle, donc il ne peut pas débloquer un seul téléphone pour vous.",
+            "Vérifiez avant de partir avec votre numéro IMEI, que vous obtenez en composant *#06#. Si vous avez déjà une ligne australienne, vous pouvez envoyer gratuitement un SMS contenant 3 au 3498 et votre opérateur vous répondra au sujet de votre téléphone. Ne testez jamais en appelant le 000. Si le téléphone ne passe pas, un modèle australien bon marché acheté à l’arrivée règle le problème."
+          ],
+          "tips": [
+            "Anciens modèles et modèles étrangers à risque",
+            "Vérifiez l’IMEI avant de partir",
+            "Ne testez jamais en appelant le 000"
+          ]
+        },
+        {
+          "heading": "Réseau dans les campings",
+          "body": [
+            "Comptez sur un bon signal en ville et sur les grands axes fréquentés, un signal irrégulier ou nul dans les gorges, les vallées et les forêts, et aucun sur de longues étendues de l’Outback. Un <a data-guide=\"caravan-park-vs-holiday-park\">caravan park</a> en bordure de ville est en général sans souci. Un camping de parc national à une demi-heure de piste non goudronnée, souvent non, même s’il paraît proche de la ville sur la carte. Pour une traversée de la Nullarbor ou un tronçon dans le Kimberley, partez du principe que vous serez injoignable entre deux roadhouses (relais routiers isolés).",
+            "Depuis le 30 juin 2026, les réseaux doivent publier des cartes 4G et 5G avec les mêmes quatre niveaux : bonne, moyenne, basique et aucune couverture, mises à jour au moins tous les trois mois. Elles deviennent ainsi comparables. Ces cartes ne prévoient que le signal en extérieur : sous une tente ou dans un van, il peut être plus faible, et une couverture basique peut être trop lente pour les appels vidéo.",
+            "Une zone vide sur la carte ne veut pas toujours dire silence radio, mais n’y comptez jamais. Monter sur une butte peut ramener du signal, et une antenne externe sur le véhicule aide en limite de couverture. Consultez la météo, réservez votre prochain camp et donnez des nouvelles à la maison tant que vous avez des barres, puis passez en mode avion pour économiser la batterie."
+          ],
+          "tips": [
+            "Quatre niveaux de couverture",
+            "Les cartes montrent le signal en extérieur seulement",
+            "Réservez avant de perdre le réseau"
+          ]
+        },
+        {
+          "heading": "SMS par satellite et Starlink",
+          "body": [
+            "Un iPhone 14 ou plus récent peut joindre les secours par satellite quand il n’y a ni réseau mobile ni Wi-Fi, gratuitement pendant deux ans après l’activation du téléphone. Placez-vous dehors avec le ciel dégagé et essayez d’abord d’appeler le 000. Si l’appel échoue, votre iPhone propose d’envoyer un SMS aux services d’urgence par satellite. Il faut iOS 16.4 ou une version plus récente en Australie, la fonction marche aussi pour la plupart des visiteurs, et n’est pas proposée sur les iPhone achetés en Chine continentale, en Russie et dans quelques autres pays. Apple propose une démonstration satellite sur le téléphone, à essayer avant le voyage.",
+            "Les messages ordinaires par satellite sont un autre service. Telstra inclut la messagerie par satellite dans ses forfaits mensuels Upfront avec un téléphone compatible, pas dans le forfait prépayé d’un visiteur, et elle ne permet ni d’appeler ni d’envoyer un SMS au 000. Elle ne fonctionne pas non plus dans la Radio Quiet Zone, au nord-est de Geraldton, en <a data-guide=\"camping-rules-western-australia\">Australie-Occidentale</a>.",
+            "Pour envoyer des messages réguliers depuis des camps isolés sans forfait Upfront, il reste le <a data-guide=\"camping-without-phone-signal\">messager satellite</a> avec son propre abonnement, ou un kit internet par satellite comme Starlink pour un van qui reste en place le soir. Ni l’un ni l’autre n’est utile pour un road trip côtier."
+          ],
+          "tips": [
+            "SOS d’urgence par satellite sur iPhone",
+            "Le satellite Telstra n’existe pas en prépayé",
+            "Le SMS par satellite n’est pas le Triple Zero"
+          ]
+        },
+        {
+          "heading": "Appeler les secours sans réseau",
+          "body": [
+            "Appelez le 000 en cas d’urgence, sachant qu’un mobile ne peut pas l’atteindre là où aucun réseau ne couvre. Vous pouvez aussi composer le 112 depuis un mobile, qui mène au même service. Aucun des deux ne fonctionne par SMS ordinaire.",
+            "Pour les randonnées isolées, les sentiers et les plages, emportez une balise de détresse personnelle. Choisissez-en une avec GPS, enregistrez-la auprès de l’Australian Maritime Safety Authority (l’autorité australienne de sécurité maritime ; l’enregistrement est gratuit), et gardez-la sur vous, pas dans la boîte à gants. Elle déclenche les secours sans aucun signal téléphonique et n’exige aucun abonnement. Notre guide sur le <a data-guide=\"camping-without-phone-signal\">camping sans réseau téléphonique</a> traite des plans de trajet, de l’alimentation électrique et de la conduite à tenir si le véhicule tombe en panne."
+          ],
+          "tips": [
+            "000 ou 112 depuis un mobile",
+            "Enregistrez votre balise",
+            "Portez la balise, ne la rangez pas"
+          ],
+          "table": {
+            "caption": "Ce qui fonctionne encore quand le signal mobile disparaît.",
+            "head": [
+              "Solution",
+              "Joint les secours sans réseau mobile ?",
+              "Utile pour"
+            ],
+            "rows": [
+              [
+                "Appel mobile au 000 ou au 112",
+                "Non",
+                "Partout où un réseau couvre"
+              ],
+              [
+                "iPhone 14 ou plus récent, SOS par satellite",
+                "Oui, par SMS, à ciel ouvert",
+                "Un recours que vous avez déjà sur vous"
+              ],
+              [
+                "Messagerie par satellite Telstra",
+                "Non",
+                "SMS à la maison avec les forfaits Upfront éligibles"
+              ],
+              [
+                "Balise de détresse personnelle",
+                "Oui",
+                "Urgences vitales n’importe où en zone isolée"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Planifiez vos camps dans AussieCamps",
+          "body": [
+            "Enregistrez dans un voyage AussieCamps les camps de votre itinéraire tant que vous avez du réseau, dans l’ordre où vous comptez les atteindre. Consultez aussi la météo de chacun et faites vos réservations à ce moment-là, pour qu’une zone blanche plus loin ne vous surprenne pas.",
+            "AussieCamps fonctionne sur iPhone."
+          ],
+          "tips": [
+            "Enregistrez les camps avant de partir",
+            "Consultez la météo tant que vous êtes connecté"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Quel réseau offre la meilleure couverture en Australie pour camper ?",
+          "Telstra est le choix le plus sûr pour camper loin des villes, et l’opérateur affirme compter plus de 2 000 sites mobiles de plus que tout autre réseau. Aucun réseau ne couvre tout le pays : consultez donc les trois cartes de couverture pour les camps de votre itinéraire avant de choisir."
+        ],
+        [
+          "Puis-je utiliser une eSIM en Australie ?",
+          "Oui. Telstra, Optus et Vodafone vendent tous des eSIM prépayées, et vous pouvez garder votre SIM d’origine dans le téléphone à côté. Le téléphone lui-même doit tout de même respecter les règles australiennes du Triple Zero, sinon le réseau le bloquera, eSIM ou non."
+        ],
+        [
+          "Combien coûte une carte SIM prépayée en Australie ?",
+          "Un forfait prépayé de 28 jours coûte de 40 $ à 74 $ chez Vodafone, Telstra et Optus, aux prix de leurs sites en décembre 2026, avant toute offre de lancement. Telstra propose aussi un forfait à 15 $ valable 7 jours."
+        ],
+        [
+          "Mon téléphone étranger fonctionnera-t-il en Australie ?",
+          "Pas forcément. Un téléphone qui ne peut pas passer d’appels Triple Zero en 4G est bloqué sur les réseaux australiens, ce qui coupe aussi ses données mobiles et ses SMS. Telstra propose un outil en ligne qui utilise votre numéro IMEI, que vous obtenez en composant *#06#."
+        ],
+        [
+          "Puis-je appeler le 000 sans réseau ?",
+          "Pas avec un téléphone ordinaire si aucun réseau ne vous atteint. Un iPhone 14 ou plus récent peut envoyer un SMS aux services d’urgence par satellite depuis l’extérieur, avec le ciel dégagé, et une balise de détresse personnelle enregistrée fonctionne avec n’importe quel téléphone, ou sans aucun."
+        ],
+        [
+          "Faut-il Starlink ou un messager satellite pour camper ?",
+          "Pas pour des trajets qui restent sur les grands axes et près des villes. Pour les pistes isolées, emportez une balise de détresse personnelle pour les urgences, et ajoutez un messager satellite si vous voulez envoyer des messages ordinaires à la maison depuis des endroits sans signal mobile."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Telstra : forfaits prépayés et cartes SIM pour voyageurs"
+        },
+        {
+          "label": "Optus : SIM pour voyager en Australie"
+        },
+        {
+          "label": "Vodafone : forfaits prépayés"
+        },
+        {
+          "label": "Vodafone : extension du réseau régional"
+        },
+        {
+          "label": "Telstra : la nouvelle norme des cartes de couverture mobile"
+        },
+        {
+          "label": "ACMA : nouvelles règles pour les cartes de couverture mobile"
+        },
+        {
+          "label": "ACMA : arrêt du réseau 3G"
+        },
+        {
+          "label": "ACMA : vérification d’identité pour les mobiles prépayés"
+        },
+        {
+          "label": "Telstra : fermeture de la 3G et appareils bloqués"
+        },
+        {
+          "label": "Telstra : messagerie par satellite"
+        },
+        {
+          "label": "Apple Support : SOS d’urgence par satellite"
+        },
+        {
+          "label": "Gouvernement australien : Triple Zero"
+        },
+        {
+          "label": "AMSA : balises de détresse"
+        },
+        {
+          "label": "Boost Mobile : couverture"
+        },
+        {
+          "label": "ALDI Mobile : couverture"
+        }
+      ]
+    },
+    "australia-in-march-april-camping": {
+      "title": "Australie en mars et en avril : météo et où camper",
+      "description": "Mars se prête encore à la baignade dans le sud, avril à la marche et au Centre rouge : Sydney affiche 25,5 °C puis 23,1 °C, Alice Springs 28,4 °C en avril. Météo et où camper.",
+      "region": "Australie",
+      "imageAlt": "Un arbre jaune d’automne sur une pelouse, devant une haute rangée de conifères sombres à Bright, dans le Victoria",
+      "intro": "Mars et avril sont de bons mois pour camper en Australie : la chaleur de l’été austral retombe, la mer reste chaude et le désert redevient praticable à pied. Campez sur les côtes sud et est en mars, puis dirigez-vous en avril vers le Centre rouge, Ningaloo ou les couleurs d’automne du sud-est. Gardez la plus grande partie du Top End et du Kimberley pour mai, et réservez Pâques (du 26 au 29 mars 2027) bien à l’avance.",
+      "sections": [
+        {
+          "heading": "Mars ou avril : est-ce un bon moment pour visiter l’Australie ?",
+          "body": [
+            "Oui, les deux, et pour camper ils sont plus faciles que janvier. C’est l’automne ici : dans le sud, les journées sont douces plutôt que chaudes, et la saison des cyclones tropicaux, qui court officiellement jusqu’au 30 avril, entame sa seconde moitié. Mars a encore des airs d’été sur la côte. Avril apporte des nuits fraîches, des soirées plus courtes et un temps agréable à l’intérieur des terres.",
+            "L’heure d’été prend fin le dimanche 4 avril 2027 en <a data-guide=\"camping-rules-new-south-wales\">New South Wales</a>, dans le Victoria, en South Australia, en Tasmania et dans l’ACT. À partir de là, la nuit tombe une heure plus tôt : prévoyez d’arriver au camp en fin d’après-midi. Le Queensland, la Western Australia et le Northern Territory ne changent pas d’heure."
+          ],
+          "tips": [
+            "Mars, fin d’été sur la côte",
+            "Avril, des nuits fraîches",
+            "Retour à l’heure d’hiver le 4 avril"
+          ]
+        },
+        {
+          "heading": "Météo en mars et en avril",
+          "body": [
+            "Comptez en mars des après-midi de 20 °C environ à Hobart jusqu’à 30 °C à Perth, et en avril 2 à 4 °C de moins, avec plus de chaleur et de pluie dans l’extrême nord. Le tableau donne les moyennes à long terme du Bureau of Meteorology (service météorologique australien) : températures de jour et de nuit, puis pluie mensuelle. Ce sont des moyennes : une seule semaine peut être bien plus chaude ou plus humide.",
+            "Sydney reçoit plus de 100 mm chaque mois : plantez la tente sur un sol surélevé et bien drainé sur la côte du <a data-guide=\"camping-rules-new-south-wales\">New South Wales</a>. Perth et Adelaide sont sèches en mars et plus arrosées en avril. Canberra montre ce que font les nuits à l’intérieur des terres : 11,3 °C en moyenne en mars et 6,7 °C en avril, et il fait encore plus froid en altitude."
+          ],
+          "tips": [
+            "Perth et Adelaide au sec en mars",
+            "Sydney sous les averses les deux mois",
+            "Nuits froides à l’intérieur des terres"
+          ],
+          "table": {
+            "caption": "Moyennes à long terme d’après les statistiques climatiques du Bureau of Meteorology (jour / nuit, puis pluie). La mer correspond à la température de surface typique juste au large en mars et en avril, arrondie d’après les cartes mensuelles du Bureau.",
+            "head": [
+              "Lieu",
+              "Mars",
+              "Avril",
+              "Pluie mars / avril",
+              "Mer"
+            ],
+            "rows": [
+              [
+                "Hobart",
+                "20,3 / 11,0 °C",
+                "17,5 / 9,0 °C",
+                "44 / 49 mm",
+                "16 à 18 °C"
+              ],
+              [
+                "Melbourne",
+                "24,3 / 12,8 °C",
+                "20,5 / 10,3 °C",
+                "37 / 45 mm",
+                "16 à 19 °C"
+              ],
+              [
+                "Canberra",
+                "25,3 / 11,3 °C",
+                "21,0 / 6,7 °C",
+                "64 / 41 mm",
+                "Intérieur"
+              ],
+              [
+                "Adelaide",
+                "26,1 / 15,2 °C",
+                "22,3 / 12,8 °C",
+                "23 / 43 mm",
+                "17 à 19 °C"
+              ],
+              [
+                "Sydney",
+                "25,5 / 17,7 °C",
+                "23,1 / 14,4 °C",
+                "123 / 107 mm",
+                "22 à 24 °C"
+              ],
+              [
+                "Perth",
+                "29,9 / 16,1 °C",
+                "25,7 / 13,0 °C",
+                "17 / 39 mm",
+                "22 à 23 °C"
+              ],
+              [
+                "Brisbane",
+                "29,1 / 20,3 °C",
+                "27,2 / 17,4 °C",
+                "147 / 63 mm",
+                "25 à 27 °C"
+              ],
+              [
+                "Cairns",
+                "30,7 / 23,2 °C",
+                "29,4 / 21,8 °C",
+                "424 / 202 mm",
+                "27 à 29 °C"
+              ],
+              [
+                "Darwin",
+                "32,0 / 24,6 °C",
+                "32,8 / 24,1 °C",
+                "313 / 102 mm",
+                "29 à 30 °C"
+              ],
+              [
+                "Alice Springs",
+                "32,8 / 17,7 °C",
+                "28,4 / 12,6 °C",
+                "34 / 17 mm",
+                "Intérieur"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Peut-on se baigner en Australie en mars et en avril ?",
+          "body": [
+            "Oui, sur la plupart des côtes, et mars est un bon mois pour la baignade dans le sud. L’eau a eu tout l’été pour se réchauffer : Sydney et Perth tournent autour de 22 à 24 °C, Brisbane autour de 26 °C. Au large de Melbourne, d’Adelaide et de Hobart, elle est vivifiante, entre 16 et 19 °C, parfaite pour un petit plongeon par temps chaud.",
+            "Dans le <a data-guide=\"camping-rules-queensland\">Queensland</a> tropical, considérez les deux mois comme la saison des méduses dangereuses. Surf Life Saving indique que cette saison y court généralement de novembre à mai : pendant cette période, portez une combinaison anti-méduses et ne nagez que dans les zones protégées par des filets. Les cuboméduses peuvent aussi être présentes dans d’autres eaux tropicales du nord, et ailleurs, baignez-vous sur des plages surveillées par des sauveteurs, entre les drapeaux."
+          ],
+          "tips": [
+            "Mer au plus chaud dans le sud",
+            "Combinaison anti-méduses sous les tropiques",
+            "Baignez-vous entre les drapeaux"
+          ]
+        },
+        {
+          "heading": "Où camper en mars",
+          "body": [
+            "Restez sur les côtes sud et est en mars. La côte sud du <a data-guide=\"camping-rules-new-south-wales\">New South Wales</a>, la Great Ocean Road, la Limestone Coast et le sud-ouest de la Western Australia ont une eau proche de son maximum de l’année et, les vacances scolaires d’été étant bien terminées, plus de place en semaine qu’en janvier. La Tasmania reste douce, avec environ 20 °C le jour, ce qui convient aux longues randonnées.",
+            "Attention aux week-ends prolongés. La Western Australia fête le Labour Day le lundi 1er mars, et le lundi 8 mars est férié dans le <a data-guide=\"camping-rules-victoria\">Victoria</a>, en South Australia, en Tasmania et dans l’ACT : les campings s’y remplissent aussitôt. Surveillez aussi les conditions d’incendie : le New South Wales compte sa période de danger de feux de brousse d’octobre à mars, et les journées chaudes et venteuses existent encore au début de l’automne dans le sud.",
+            "Sur la Ningaloo Coast, mars marque le début de la saison des requins-baleines, qui dure jusqu’en août, et des bébés tortues peuvent encore rejoindre la mer. Il fait chaud à Exmouth à cette période : choisissez un camp près de l’eau et emportez-en beaucoup."
+          ],
+          "tips": [
+            "Côtes sud et est",
+            "Week-ends prolongés les 1er et 8 mars",
+            "Requins-baleines dès mars"
+          ]
+        },
+        {
+          "heading": "Où camper en avril",
+          "body": [
+            "En avril, allez à l’intérieur des terres ou suivez les couleurs d’automne. Le Centre rouge change tout : Alice Springs affiche en moyenne 28,4 °C le jour et 12,6 °C la nuit, et Uluru entre dans sa saison fraîche. Marchez aux heures les plus fraîches, car le parc recommande toujours d’éviter les heures les plus chaudes de l’après-midi. Nos guides de trajet <a data-guide=\"darwin-to-alice-springs-drive\">de Darwin à Alice Springs</a> et d’Alice Springs à Uluru présentent les étapes.",
+            "Dans le <a data-guide=\"camping-rules-victoria\">Victoria</a>, le Bright Autumn Festival se tient du vendredi 23 avril au dimanche 2 mai 2027, et ses organisateurs indiquent que les couleurs atteignent généralement leur pic de la mi-avril au début de mai. Réservez tôt si vos dates tombent pendant le festival. En Tasmania, le fagus (hêtre à feuilles caduques) rougit en milieu d’automne et culmine vers l’Anzac Day, à Lake Fenton et Tarn Shelf dans le Mount Field National Park, et à Dove Lake et Crater Lake à Cradle Mountain. Emportez des vêtements chauds, car les nuits en altitude sont froides.",
+            "Sur la côte ouest, Ningaloo et la Coral Coast sont encore chauds et les requins-baleines sont là. C’est loin au nord : préparez vos journées avec notre guide du trajet <a data-guide=\"perth-to-exmouth-drive\">de Perth à Exmouth</a> et consultez le guide du camping gratuit à Exmouth."
+          ],
+          "tips": [
+            "Le Centre rouge s’ouvre",
+            "Couleurs vives fin avril",
+            "Fagus autour de l’Anzac Day"
+          ]
+        },
+        {
+          "heading": "Top End, Kimberley et tropiques",
+          "body": [
+            "Attendez mai si possible. Avril appartient encore à la <a data-guide=\"best-time-camping-australia\">saison des pluies</a> dans le nord : Kakadu compte novembre à avril comme son été tropical, période où les inondations ferment plusieurs attractions, et mai à octobre comme la saison sèche. Cairns reçoit en moyenne 424 mm de pluie en mars et 202 mm en avril.",
+            "Si avril est votre seule fenêtre, restez sur les routes goudronnées et les lieux ouverts toute l’année, comme Burrungkuy et Yellow Water à Kakadu, et consultez chaque matin l’état des routes. Notre guide du <a data-guide=\"wet-season-camping-top-end-northern-wa\">camping en saison des pluies</a> détaille ce qui reste ouvert, et celui de la Gibb River Road indique quand la piste du Kimberley ouvre habituellement."
+          ],
+          "tips": [
+            "Saison des pluies jusqu’à mai environ",
+            "Certains sites fermés par les inondations",
+            "Vérifiez les routes chaque jour"
+          ]
+        },
+        {
+          "heading": "Pâques, Anzac Day et vacances scolaires",
+          "body": [
+            "Réservez dès maintenant tout ce qui se trouve près de la côte ou d’une ville si vous le voulez pour Pâques. En 2027, le week-end de Pâques va du Vendredi saint, 26 mars, au lundi de Pâques, 29 mars. Le Victoria et le Queensland sont en vacances scolaires du 26 mars au 11 avril, et le <a data-guide=\"camping-rules-new-south-wales\">New South Wales</a> commence les siennes le 10 avril : les campings restent donc très fréquentés bien après Pâques.",
+            "L’Anzac Day tombe le dimanche 25 avril, avec un jour férié le lundi 26 avril dans le New South Wales, le Queensland, la Western Australia, l’ACT et le Northern Territory. Notre <a data-guide=\"easter-long-weekend-camping-australia-2027\">guide du camping de Pâques</a> explique comment réserver et que faire si vous arrivez trop tard, et nos guides des jours fériés et des vacances scolaires listent toutes les dates."
+          ],
+          "tips": [
+            "Pâques du 26 au 29 mars",
+            "Les vacances se prolongent en avril",
+            "Lundi de l’Anzac dans cinq endroits"
+          ]
+        },
+        {
+          "heading": "Quoi emporter et porter",
+          "body": [
+            "Prévoyez deux saisons à la fois. Emportez des vêtements légers et un maillot pour la journée, une polaire, un pantalon long et un bonnet pour la soirée, une vraie veste de pluie et un sac de couchage adapté à la nuit la plus froide de votre itinéraire. Un séjour à la plage en mars demande bien moins qu’un séjour dans la High Country ou le désert fin avril.",
+            "Ajoutez crème solaire, chapeau et répulsif anti-insectes, de la nourriture qui ne demande aucune cuisson pour les jours d’<a data-guide=\"campfires-camping-australia\">interdiction totale de feu</a>, et de l’eau en réserve pour les étapes à l’intérieur des terres. Notre liste de choses à emporter pour le camping donne le détail."
+          ],
+          "tips": [
+            "Des couches, pas un gros manteau",
+            "Veste de pluie",
+            "Sac chaud pour les nuits à l’intérieur des terres"
+          ]
+        },
+        {
+          "heading": "Préparez votre voyage d’automne dans AussieCamps",
+          "body": [
+            "Enregistrez les camps qui vous plaisent dans un voyage AussieCamps, classez-les dans l’ordre et consultez la distance de route entre les étapes, utile quand les soirées raccourcissent. Chaque fiche de lieu affiche une prévision météo : vous pouvez comparer la côte et l’intérieur avant de vous décider.",
+            "AussieCamps fonctionne sur iPhone."
+          ],
+          "tips": [
+            "Classez les étapes par distance de route",
+            "Comparez les prévisions"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Mars ou avril : quel est le meilleur mois pour camper en Australie ?",
+          "Mars pour la baignade, avril pour la marche et le Centre rouge. Mars est plus chaud, avec en moyenne 25,5 °C le jour à Sydney et 24,3 °C à Melbourne. Avril est environ 2 à 4 °C plus frais dans le sud, la pluie à Darwin passe de 313 mm à 102 mm, et Alice Springs retombe à un doux 28,4 °C."
+        ],
+        [
+          "Peut-on se baigner en Australie en avril ?",
+          "Oui, sur une grande partie de la côte. En avril, la mer est typiquement à environ 25 à 27 °C au large de Brisbane, 22 à 23 °C au large de Sydney et de Perth, et 16 à 19 °C au large de Melbourne et de Hobart. Dans le Queensland tropical, la saison des méduses dangereuses dure généralement jusqu’en mai : portez une combinaison anti-méduses et baignez-vous dans les zones protégées par des filets."
+        ],
+        [
+          "Fait-il chaud en Australie en avril ?",
+          "Chaud dans le nord, agréable au centre et frais dans l’extrême sud. En avril, les moyennes de jour vont de 17,5 °C à Hobart et 20,5 °C à Melbourne jusqu’à 27,2 °C à Brisbane et 32,8 °C à Darwin. Ce sont les nuits qui changent : Canberra affiche 6,7 °C en moyenne."
+        ],
+        [
+          "Que porter en Australie en mars et en avril ?",
+          "Plusieurs couches. Short et T-shirt conviennent la plupart des jours, avec une polaire et un pantalon long pour les soirées dans le sud, une veste imperméable, et un sac de couchage chaud pour les nuits à l’intérieur des terres et en altitude. Gardez chapeau et crème solaire, car le soleil d’automne brûle encore."
+        ],
+        [
+          "Avril est-il un bon moment pour visiter le Top End ou le Kimberley ?",
+          "Début avril, c’est encore la fin de la saison des pluies, avec des attractions et des routes parfois fermées. Kakadu compte mai à octobre comme sa saison sèche. Si votre voyage tombe en avril, partez en fin de mois, restez flexible et consultez l’état des routes et des parcs avant de prendre le volant."
+        ],
+        [
+          "Quand tombe Pâques en 2027 ?",
+          "Le Vendredi saint est le 26 mars et le lundi de Pâques le 29 mars 2027. L’Anzac Day tombe le dimanche 25 avril, avec un jour férié supplémentaire le lundi 26 avril dans le New South Wales, le Queensland, la Western Australia, l’ACT et le Northern Territory."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Bureau of Meteorology : statistiques climatiques des localités australiennes"
+        },
+        {
+          "label": "Bureau of Meteorology : températures typiques de surface de la mer"
+        },
+        {
+          "label": "Bureau of Meteorology : saison des cyclones tropicaux"
+        },
+        {
+          "label": "Surf Life Saving : méduses dangereuses"
+        },
+        {
+          "label": "Surf Life Saving : sécurité dans le nord du Queensland"
+        },
+        {
+          "label": "Healthdirect : piqûres de méduses"
+        },
+        {
+          "label": "NSW Government : heure d’été"
+        },
+        {
+          "label": "Fair Work Ombudsman : jours fériés 2027"
+        },
+        {
+          "label": "NSW Department of Education : dates des trimestres 2027"
+        },
+        {
+          "label": "Victorian Government : dates des trimestres scolaires"
+        },
+        {
+          "label": "Queensland Department of Education : dates des trimestres"
+        },
+        {
+          "label": "Parks Australia : saisons à Uluru-Kata Tjuta"
+        },
+        {
+          "label": "Parks Australia : Uluru-Kata Tjuta, rester en sécurité"
+        },
+        {
+          "label": "Parks Australia : Kakadu, quand venir"
+        },
+        {
+          "label": "Explore Parks WA : Ningaloo Marine Park"
+        },
+        {
+          "label": "Bright Autumn Festival"
+        },
+        {
+          "label": "Parks Tasmania : fagus"
+        },
+        {
+          "label": "NSW National Parks : interdictions de feu"
         }
       ]
     }
