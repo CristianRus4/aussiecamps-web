@@ -622,7 +622,9 @@
     "murray-river-camping-nsw-victoria": "Żeby porównać kempingi nad rzeką z caravan parkami w Echuca, Cobram i Yarrawonga, zapisz je obok siebie w <a>aplikacji AussieCamps</a>, zanim wybierzesz brzeg.",
     "yorke-peninsula-camping": "Zobacz kempingi w Innes, samorządowe kempingi przy plaży i caravan parki w miasteczkach na jednej mapie w <a>aplikacji AussieCamps</a>, zanim zdecydujesz, na który kraniec Yorke Peninsula jechać.",
     "sydney-to-jervis-bay-drive": "Zanim wyjedziesz z Sydney, umieść w <a>aplikacji AussieCamps</a> na jednej mapie postój na obiad w Kiama, miejsce w Booderee i zapasowy holiday park.",
-    "melbourne-to-bright-drive": "Zaplanuj w <a>aplikacji AussieCamps</a> postój na lunch, bazę w Bright i chłodną noc na Mount Buffalo jako jedną podróż, zanim ruszysz w górę doliny Ovens Valley."
+    "melbourne-to-bright-drive": "Zaplanuj w <a>aplikacji AussieCamps</a> postój na lunch, bazę w Bright i chłodną noc na Mount Buffalo jako jedną podróż, zanim ruszysz w górę doliny Ovens Valley.",
+    "caravan-park-cabins-australia": "Porównujesz domki na trasie? Zapisz każdy park w podróży w <a>aplikacji AussieCamps</a> i zobacz dojazd między jedną nocą a następną.",
+    "farm-stays-australia": "Jedziesz na farmę? Zaznacz postoje i farmę w jednej podróży w <a>aplikacji AussieCamps</a>, zanim wyjedziesz z miasta."
   },
   "pitchUi": {
     "eyebrow": "AussieCamps na iPhone’a",
@@ -67570,6 +67572,576 @@
         },
         {
           "label": "Alpine Shire Council"
+        }
+      ]
+    },
+    "caravan-park-cabins-australia": {
+      "title": "Domki w caravan parkach w Australii: ceny na 2027 rok i co jest w cenie",
+      "description": "Domki z łazienką kosztują od 111 AUD do 228 AUD za noc w 16 holiday parkach. Który domek zarezerwować, pościel, dopłaty za dodatkowe osoby, zaliczki, anulowanie i psy.",
+      "region": "Australia",
+      "imageAlt": "Dwa drewniane domki typu A-frame ze stromymi blaszanymi dachami pod eukaliptusami w caravan parku w Kangaroo Flat, Bendigo",
+      "intro": "Domek w caravan parku z własną łazienką kosztuje od 111 AUD do 228 AUD za noc w 16 znanych holiday parkach, a w czasie ferii szkolnych jest drożej. Domek bez łazienki jest tańszy niż pozostałe w tym samym parku, a na niektórych kempingach samorządowych ceny zaczynają się poniżej 100 AUD. Zarezerwuj studio dla dwóch osób albo domek z dwiema sypialniami dla rodziny, a przed zapłatą przeczytaj w ofercie, co mówi o pościeli, dopłatach za dodatkowe osoby i zasadach anulowania. Ceny i zasady poniżej sprawdzono 23 grudnia 2026 roku.",
+      "sections": [
+        {
+          "heading": "Ile kosztuje domek",
+          "body": [
+            "Za najtańszy domek, studio lub willę z łazienką w poniższych parkach zapłacisz od 111 AUD do 228 AUD za noc, a za domek z dwiema sypialniami od 122 AUD do 328 AUD. To najniższe stawki, jakie każdy park pokazuje przed wyborem dat, więc traktuj je jako dolną granicę. W sobotę w styczniu albo na Wielkanoc zapłacisz więcej.",
+            "Najtaniej jest w śródlądowych miasteczkach nad rzeką: Echuca i Tocumwal nad Murray należą do najtańszych, a Busselton jest tu najdroższe. Członkowie Perks+ w BIG4 dostają 10% zniżki na standardowe stawki, do 50 AUD za pobyt; tabela pokazuje zwykłą cenę. Nasz poradnik o członkostwach w holiday parkach pokazuje, czy to się opłaca."
+          ],
+          "tips": [
+            "Ceny w tabeli to dolna granica",
+            "Miasteczka nad rzeką Murray są tańsze",
+            "Zniżka dla członków do 50 AUD"
+          ],
+          "table": {
+            "caption": "Najniższa nocna stawka pokazana na stronie BIG4 każdego parku przed wpisaniem dat, sprawdzona 23 grudnia 2026 roku. „Brak oferty” oznacza, że na stronie nie było domku tej wielkości.",
+            "head": [
+              "Holiday park",
+              "Najtańszy z łazienką",
+              "Najtańszy z dwiema sypialniami"
+            ],
+            "rows": [
+              [
+                "Park Beach, Coffs Harbour, NSW",
+                "178 AUD (bez łazienki od 113 AUD)",
+                "190 AUD"
+              ],
+              [
+                "Ingenia Holidays Byron Bay, NSW",
+                "154 AUD",
+                "162 AUD"
+              ],
+              [
+                "NRMA Murramarang, południowe wybrzeże NSW",
+                "Tylko wille",
+                "206 AUD"
+              ],
+              [
+                "Tocumwal Tourist Park, NSW",
+                "140 AUD",
+                "122 AUD"
+              ],
+              [
+                "NRMA Echuca, Vic",
+                "111 AUD",
+                "123 AUD"
+              ],
+              [
+                "NRMA Halls Gap, Vic",
+                "130 AUD",
+                "136 AUD"
+              ],
+              [
+                "NRMA Phillip Island Beachfront, Vic",
+                "122 AUD",
+                "177 AUD"
+              ],
+              [
+                "BIG4 Apollo Bay Pisces, Vic",
+                "Brak oferty",
+                "152 AUD"
+              ],
+              [
+                "NRMA Treasure Island, Gold Coast, Qld",
+                "168 AUD",
+                "203 AUD"
+              ],
+              [
+                "Adventure Whitsunday, Airlie Beach, Qld",
+                "180 AUD",
+                "241 AUD"
+              ],
+              [
+                "Ingenia Holidays Kinka Beach, Yeppoon, Qld",
+                "158 AUD (bez łazienki od 118 AUD)",
+                "159 AUD"
+              ],
+              [
+                "Ingenia Holidays Cairns Coconut, Qld",
+                "127 AUD",
+                "152 AUD"
+              ],
+              [
+                "NRMA Victor Harbor Beachfront, SA",
+                "120 AUD",
+                "178 AUD"
+              ],
+              [
+                "RAC Busselton, WA",
+                "228 AUD",
+                "328 AUD"
+              ],
+              [
+                "Launceston Holiday Park, Tas",
+                "150 AUD",
+                "208 AUD"
+              ],
+              [
+                "G'day Mate, Alice Springs, NT",
+                "113 AUD",
+                "Brak oferty"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Który domek zarezerwować",
+          "body": [
+            "Zarezerwuj studio albo domek z jedną sypialnią, jeśli jesteście we dwoje, a domek z dwiema sypialniami, gdy dzieci muszą już spać, a wy jeszcze nie. Parki różnie nazywają to samo (domek, willa, apartament, kapsuła, domek letniskowy), więc kieruj się listą łóżek i tym, czy jest łazienka.",
+            "Domek bez łazienki to tani wybór na jedną noc w trasie albo dla dwojga dorosłych, którym nie przeszkadza spacer do łazienek. W Park Beach ma łóżko queen size, podwójne łóżko piętrowe, pełną kuchnię, salon i wentylator sufitowy, a pomieści cztery osoby. W Coffs oszczędzasz 65 AUD za noc w porównaniu z najtańszym studiem. Przy małych dzieciach, które budzą się w nocy, zapłać za łazienkę.",
+            "Odpuść willę ze spa, chyba że chcesz korzystać ze spa: w Murramarang wille ze spa zaczynają się od ponad 300 AUD, czyli znacznie drożej niż 206 AUD za zwykłą willę z dwiema sypialniami. Namioty safari to jeszcze coś innego, a nasz poradnik o glampingu podpowiada, gdzie je znaleźć."
+          ],
+          "tips": [
+            "Dwoje dorosłych: studio",
+            "Rodzina: dwie sypialnie",
+            "Małe dzieci: wybierz łazienkę"
+          ]
+        },
+        {
+          "heading": "Co jest w domku",
+          "body": [
+            "Domek z pełnym wyposażeniem daje łóżka, miejsce do gotowania i lodówkę, zwykle też łazienkę, ale szczegóły różnią się w zależności od parku. NRMA Echuca podaje, że w domkach jest cała potrzebna pościel, naczynia, szklanki, garnki i sztućce, czajnik, suszarka do włosów, żelazko i płyn do mycia naczyń, klimatyzacja z ogrzewaniem oraz same prysznice, bez wanny. G'day Mate w Alice Springs podaje aneks kuchenny z płytą grzewczą, mikrofalówką, małą lodówką barową, garnkami i patelniami.",
+            "Najczęściej zaskakuje pościel. Park Beach ją zapewnia: główne łóżko jest zaścielone, a na pozostałych zarezerwowanych łóżkach leżą pakiety pościeli jednoosobowej, z wyjątkiem Ocean Villas, gdzie wszystkie łóżka są zaścielone. W Tocumwal Tourist Park w domku z dwiema sypialniami i łazienką zaścielone jest tylko główne łóżko, a prześcieradła, kołdrę i ręczniki do łóżek piętrowych przywozisz własne albo wypożyczasz za 10 AUD za łóżko.",
+            "Zabierz ręczniki, chyba że oferta je obiecuje, a do tego herbatę, kawę, sól, olej, ściereczkę do naczyń i własną ładowarkę do telefonu. Zapytaj o łóżeczko dziecięce przed wyjazdem: Echuca wypożycza je bezpłatnie, ale pościel do łóżeczka trzeba mieć własną."
+          ],
+          "tips": [
+            "Sprawdź zapis o pościeli w cenie",
+            "Pościel do łóżek piętrowych może kosztować dodatkowo",
+            "Ręczniki zabierz, jeśli nie są obiecane"
+          ]
+        },
+        {
+          "heading": "Sześć osób i ile płacisz",
+          "body": [
+            "Cena zwykle dotyczy dwóch osób, a za każdą dodatkową jest dopłata, więc pięcioosobowa rodzina zapłaci więcej niż cena z nagłówka. Park Beach podaje, że stawki dotyczą dwóch dorosłych z dopłatami za większą liczbę osób i bez opłaty za niemowlęta poniżej trzech lat. W Boondooma Dam, kempingu samorządowym w <a data-guide=\"camping-rules-queensland\">Queensland</a>, domek z pełnym wyposażeniem nad jeziorem kosztuje 135 AUD poza szczytem i 145 AUD w szczycie za dwie osoby, a potem 18 AUD albo 22 AUD za każdego dodatkowego dorosłego i 11 AUD albo 13 AUD za dziecko poniżej 12 lat, przy czym dzieci poniżej dwóch lat nie płacą.",
+            "Sześć miejsc do spania często oznacza łóżko podwójne, łóżka piętrowe i rozkładaną sofę, więc przeczytaj listę łóżek, zanim obiecasz nastolatkom osobny pokój. Parki, które powołują się na australijską i nowozelandzką normę dla łóżek piętrowych, nie pozwalają dzieciom poniżej dziewięciu lat spać na górnym łóżku.",
+            "Zsumuj całą ekipę, noce i ewentualną opłatę za zwierzę albo sprzątanie. W Echuca i Apollo Bay na jeden domek przypada jeden samochód, więc drugie auto albo przyczepę z łodzią trzeba zostawić gdzie indziej."
+          ],
+          "tips": [
+            "Stawka często dotyczy dwóch dorosłych",
+            "Dzieci poniżej dziewięciu lat nie śpią na górze",
+            "Policz drugie auto"
+          ]
+        },
+        {
+          "heading": "Rezerwacja, zaliczki i anulowanie",
+          "body": [
+            "Domki na ferie szkolne i długie weekendy rezerwuj z kilkumiesięcznym wyprzedzeniem i licz się z tym, że zapłacisz za nie więcej z góry. Parki ustalają minimalną długość pobytu w gorących okresach: Park Beach stosuje ją do wszystkich noclegów podczas długich weekendów, okresów pośrednich, ferii i Bożego Narodzenia. Nasz poradnik o feriach szkolnych 2027 podaje terminy w poszczególnych stanach.",
+            "Zaliczki są różne. Park Beach pobiera całą kwotę przy rezerwacji online, NRMA Echuca pobiera pierwszą noc albo całą kwotę, z resztą płatną 30 dni przed przyjazdem w gorących sezonach, G'day Mate pobiera jedną noc, a Boondooma Dam prosi o połowę w szczycie, a resztę 30 dni wcześniej.",
+            "Przeczytaj zasady anulowania dla swoich dat, wybierz elastyczną stawkę, jeśli jest dostępna, i nie licz na zwrot pieniędzy z powodu złej pogody ani wcześniejszego wyjazdu. NRMA Echuca nie przyjmuje rezerwacji od osób młodszych niż 18 lat, a przy zameldowaniu prosi o kartę na opłaty dodatkowe albo o kaucję gotówkową 200 AUD, jeśli jej nie masz."
+          ],
+          "tips": [
+            "W ferie wolne domki kończą się najszybciej",
+            "Minimalna liczba nocy w szczycie",
+            "Brak zwrotu za pogodę"
+          ],
+          "table": {
+            "caption": "Zasady anulowania w pięciu parkach, sprawdzone 23 grudnia 2026 roku. Oferty specjalne i stawki bezzwrotne mają własne warunki.",
+            "head": [
+              "Holiday park",
+              "Najlepszy zwrot",
+              "Późne anulowanie"
+            ],
+            "rows": [
+              [
+                "NRMA Echuca, Vic, gorące sezony",
+                "Ponad 30 dni przed przyjazdem (7 dla członków NRMA)",
+                "W krótszym terminie cała rezerwacja"
+              ],
+              [
+                "Park Beach, Coffs Harbour, NSW, ferie",
+                "Ponad 14 dni przed przyjazdem, minus pierwsza noc",
+                "W ciągu 14 dni cała zaliczka"
+              ],
+              [
+                "BIG4 Apollo Bay Pisces, Vic",
+                "Pełny zwrot przy zgłoszeniu 30 dni wcześniej",
+                "Zapytaj w holiday parku"
+              ],
+              [
+                "Tocumwal Tourist Park, NSW, szczyt",
+                "Ponad 21 dni przed przyjazdem, minus 50 AUD",
+                "Bez zwrotu w ciągu 7 dni"
+              ],
+              [
+                "G'day Mate, Alice Springs, NT",
+                "Pełny zwrot przy zgłoszeniu 7 dni wcześniej",
+                "W ciągu 24 godzin pierwsza noc"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Domki z psami",
+          "body": [
+            "Rezerwuj domek z psem tylko wtedy, gdy oferta podaje, że zwierzęta są mile widziane w tym konkretnym domku, a nie tylko w parku. Park Beach i BIG4 Apollo Bay Pisces nie przyjmują zwierząt, poza certyfikowanymi zwierzętami asystującymi. NRMA Echuca przyjmuje do dwóch psów tylko na miejscach, nie w domkach, a według strony BIG4 tego parku zwierząt nie ma w ferie szkolne ani od 26 grudnia do 29 stycznia.",
+            "Tam, gdzie NRMA ma domki dla zwierząt, doliczana jest nocna opłata za sprzątanie. Na Phillip Island pojawia się domek z dwiema sypialniami, w którym zwierzęta są mile widziane, od 190 AUD za noc, czyli o 2 AUD drożej niż taki sam bez zwierząt. Ingenia Kinka Beach pobiera 15 AUD za zwierzę za noc i ostrzega przed opłatą za sprzątanie od 200 AUD za zabrudzony domek. Nasz poradnik o <a data-guide=\"camping-with-dogs-australia\">kempingu z psem</a> opisuje parki i rezerwaty w okolicy twojego pobytu."
+          ],
+          "tips": [
+            "Sprawdź domek, nie tylko park",
+            "Licz się z opłatą za zwierzę",
+            "Zgłoś psa przy rezerwacji"
+          ]
+        },
+        {
+          "heading": "Jak zapłacić mniej",
+          "body": [
+            "Jedź w środku tygodnia, poza feriami szkolnymi, i zajrzyj na kempingi samorządowe. Ross <a data-guide=\"caravan-park-vs-holiday-park\">Caravan Park</a> na Tasmanii pobiera 85 AUD za tani domek od maja do sierpnia i 99 AUD od września do kwietnia, a większe domki kosztują od 120 AUD do 135 AUD poza szczytem i od 135 AUD do 145 AUD w szczycie.",
+            "Warto pytać o oferty tygodniowe i na dni powszednie. Boondooma Dam oferuje siedem nocy w cenie sześciu albo cztery w cenie trzech przy przyjeździe w poniedziałek i wyjeździe w piątek, tylko poza szczytem. NRMA Echuca ma też ofertę: siedem nocy, płacisz za sześć.",
+            "Porównujesz z miejscem na namiot lub van? Nasz poradnik o cenach w holiday parkach zestawia miejsca z prądem i bez prądu z domkami, a poradnik o caravan parkach i holiday parkach wyjaśnia, co dają obie nazwy."
+          ],
+          "tips": [
+            "Środek tygodnia i poza szczytem",
+            "Pytaj o oferty na siedem nocy",
+            "Zajrzyj na kempingi samorządowe"
+          ]
+        },
+        {
+          "heading": "Zaplanuj noclegi w domkach w AussieCamps",
+          "body": [
+            "AussieCamps pokazuje holiday parki i kempingi na jednej mapie, więc możesz sprawdzić, co jest blisko trasy każdego dnia, i zapisać do podróży parki, które rozważasz. Holiday parki i domki z oferty BookEasy można zarezerwować w aplikacji, a cena pojawia się po sprawdzeniu dat.",
+            "AussieCamps działa na iPhone."
+          ],
+          "tips": [
+            "Zapisz parki w podróży",
+            "Porównaj, co jest w pobliżu",
+            "Sprawdź daty w aplikacji"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Ile kosztuje domek w caravan parku w Australii?",
+          "W 16 holiday parkach na stronie BIG4 w grudniu 2026 roku najniższa nocna stawka za domek, studio lub willę z własną łazienką wynosiła od 111 AUD w Echuca do 228 AUD w Busselton, przed wyborem dat. Kempingi samorządowe bywają tańsze: tani domek w Ross na Tasmanii kosztuje 85 AUD poza szczytem i 99 AUD w szczycie."
+        ],
+        [
+          "Czy domki w caravan parkach mają własną łazienkę?",
+          "Większość tak, ale nie wszystkie. Parki takie jak BIG4 Park Beach w Coffs Harbour i Ingenia Holidays Kinka Beach koło Yeppoon sprzedają też domki bez łazienki, gdzie chodzi się do wspólnych sanitariatów. Informuje o tym oferta, zwykle słowami „non ensuite” albo „no ensuite”."
+        ],
+        [
+          "Czy pościel jest w cenie domku w caravan parku?",
+          "Często tak, ale sprawdź ofertę. Niektóre parki dają pościel na każde zarezerwowane łóżko, inne zaścielają tylko główne łóżko i zostawiają pakiety na pozostałych, a jeszcze inne oczekują, że przywieziesz własną pościel na łóżka piętrowe albo ją wypożyczysz. Zapytaj też o ręczniki kąpielowe, bo pościel nie zawsze oznacza ręczniki."
+        ],
+        [
+          "Czy mogę wziąć psa do domku w caravan parku?",
+          "Tylko do domku, który park wymienia jako przyjazny zwierzętom, w parku, który w twoich terminach przyjmuje zwierzęta. Wiele parków dopuszcza psy na miejscach, ale nie w domkach, niektóre nie przyjmują ich wcale, a za domki ze zwierzętami może obowiązywać opłata za noc."
+        ],
+        [
+          "O której jest zameldowanie w domku w caravan parku?",
+          "Zwykle o 14:00, a wymeldowanie o 10:00. Miejsca często otwierają się wcześniej, więc znajomy z vanem może się rozstawić, zanim twój domek będzie gotowy. Zadzwoń wcześniej, jeśli przyjedziesz po zamknięciu recepcji."
+        ],
+        [
+          "Czy można mieszkać długo w domku w caravan parku?",
+          "Rezerwacje wakacyjne mają limity: NRMA Echuca na przykład ogranicza pobyt do 56 dni. Mieszkanie w parku to osobna umowa z własnymi zasadami, więc zapytaj zarządcę, zanim to zaplanujesz."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "BIG4 Holiday Parks: NRMA Echuca Holiday Park, domek standardowy"
+        },
+        {
+          "label": "NRMA Parks and Resorts: Echuca Holiday Park, najczęstsze pytania"
+        },
+        {
+          "label": "BIG4 Holiday Parks: Park Beach Holiday Park, Coffs Harbour"
+        },
+        {
+          "label": "BIG4 Holiday Parks: Tocumwal Tourist Park, domek z dwiema sypialniami i łazienką"
+        },
+        {
+          "label": "BIG4 Holiday Parks: Apollo Bay Pisces Holiday Park"
+        },
+        {
+          "label": "BIG4 Holiday Parks: G'day Mate Tourist Park, domek standardowy"
+        },
+        {
+          "label": "BIG4 Holiday Parks: Kinka Beach, domek bez łazienki"
+        },
+        {
+          "label": "BIG4 Holiday Parks: Ingenia Holidays Byron Bay"
+        },
+        {
+          "label": "BIG4 Holiday Parks: NRMA Murramarang Beachfront"
+        },
+        {
+          "label": "BIG4 Holiday Parks: NRMA Echuca Holiday Park"
+        },
+        {
+          "label": "BIG4 Holiday Parks: NRMA Halls Gap"
+        },
+        {
+          "label": "BIG4 Holiday Parks: NRMA Phillip Island Beachfront"
+        },
+        {
+          "label": "BIG4 Holiday Parks: NRMA Treasure Island, Gold Coast"
+        },
+        {
+          "label": "BIG4 Holiday Parks: Adventure Whitsunday Resort"
+        },
+        {
+          "label": "BIG4 Holiday Parks: Ingenia Holidays Kinka Beach"
+        },
+        {
+          "label": "BIG4 Holiday Parks: Ingenia Holidays Cairns Coconut"
+        },
+        {
+          "label": "BIG4 Holiday Parks: NRMA Victor Harbor Beachfront"
+        },
+        {
+          "label": "BIG4 Holiday Parks: RAC Busselton"
+        },
+        {
+          "label": "BIG4 Holiday Parks: Launceston Holiday Park"
+        },
+        {
+          "label": "South Burnett Regional Council: Boondooma Dam, cennik 2026-27"
+        },
+        {
+          "label": "Northern Midlands Council: opłaty za caravan parki i kempingi (Ross)"
+        }
+      ]
+    },
+    "farm-stays-australia": {
+      "title": "Nocleg na farmie w Australii: ceny 2027 i gdzie jechać z dziećmi",
+      "description": "Domki na farmie dla dwojga od ok. 220 AUD za noc, kemping na station od 35 AUD. Noclegi na farmach według stanów: karmienie zwierząt, jazda konna, psy, minimalny pobyt i zasady rezerwacji.",
+      "region": "Australia",
+      "imageAlt": "Cztery wełniste owce i jagnię piją z błotnistego zbiornika wodnego na czerwonej ziemi w Rawnsley Park Station w Flinders Ranges",
+      "intro": "Nocleg na farmie kosztuje od około 220 AUD za noc za w pełni wyposażony domek dla dwojga, a kemping na farmie lub station (ogromnej farmie bydła lub owiec w outbacku) zaczyna się od 35 AUD. Z dziećmi wybierz miejsce, w którego cenie jest karmienie zwierząt, na przykład Bestbrook koło Warwick albo Clandulla w Scenic Rim. W outbacku jedź do Rawnsley Park w Flinders Ranges albo do Bullara koło Exmouth. Stawki i warunki na tych farmach sprawdziliśmy 23 grudnia 2026 roku.",
+      "sections": [
+        {
+          "heading": "Jaki nocleg na farmie zarezerwować",
+          "body": [
+            "Zarezerwuj domek na działającej farmie, jeśli chodzi ci o zwierzęta, wiejski domek, jeśli szukasz ciszy, station stay, jeśli jedziesz przez outback, a kemping na farmie, jeśli masz własne łóżko. Określenie farm stay obejmuje wszystkie cztery, więc czytaj listę atrakcji, nie nazwę.",
+            "Zanim zapłacisz, zapytaj o trzy rzeczy: czy karmienie jest w cenie, czy płatne dodatkowo, o której godzinie się odbywa i czy domek stoi na samej farmie. Curringa Farm na <a data-guide=\"camping-rules-tasmania\">Tasmanii</a> wynajmuje na przykład także dom Curringa in the Village, który jest w Hamilton, 3 km od farmy."
+          ],
+          "tips": [
+            "Zwierzęta: działająca farma",
+            "Cisza: wiejski domek",
+            "Własne łóżko: kemping na farmie"
+          ]
+        },
+        {
+          "heading": "Ile to kosztuje",
+          "body": [
+            "Domek dla dwojga zaczyna się od około 220 AUD za noc, a dwie noce w pokoju rodzinnym ze śniadaniem mogą przekroczyć 900 AUD. Większość miejsc dolicza opłatę za więcej niż dwie osoby i wymaga minimum dwóch nocy w weekendy albo w czasie ferii szkolnych, więc policz cały pobyt.",
+            "Wśród miejsc poniżej dwie noce w marcowy weekend w Hillview wychodzą po 220 AUD za noc, a w Duckmaloi ceny zaczynają się od 250 AUD, natomiast Curringa i Settlers Rest mieszczą się w przedziale od 330 AUD do 360 AUD za noc dla dwojga. Cena za dwie noce w Animal Land to około 458 AUD za noc za najtańszy pokój, ze śniadaniem kontynentalnym i jajkami, które sam zbierasz. Każda dodatkowa osoba powyżej drugiego roku życia płaci w Curringa 70 AUD za noc."
+          ],
+          "tips": [
+            "Policz cały pobyt",
+            "Dodatkowi goście kosztują więcej",
+            "Minimum dwie noce to częsta zasada"
+          ],
+          "table": {
+            "caption": "Stawki sprawdzone na stronach internetowych i stronach rezerwacji samych gospodarzy 23 grudnia 2026 roku. W szczycie sezonu mogą być wyższe, a cena weekendowa to nie cena w tygodniu.",
+            "head": [
+              "Nocleg na farmie",
+              "Cena",
+              "Uwagi"
+            ],
+            "rows": [
+              [
+                "Duckmaloi Farm, Oberon, NSW",
+                "Od 250 AUD za noc (2 sypialnie), od 350 AUD (3 sypialnie)",
+                "Pościel i ręczniki zapewnione"
+              ],
+              [
+                "Hillview Farmstay, na południe od Gundagai, NSW",
+                "440 AUD za domek z jedną sypialnią, dwie noce",
+                "Od 13 do 15 marca 2027; rodzinny pokój na antresoli 680 AUD"
+              ],
+              [
+                "Animal Land, Diggers Rest, Vic",
+                "916 AUD–1 158 AUD, dwoje dorosłych, dwie noce",
+                "Od 13 do 15 marca 2027; śniadanie w cenie"
+              ],
+              [
+                "Bestbrook, koło Warwick, Qld",
+                "530 AUD za pierwszą noc i 460 AUD za kolejne (2 sypialnie, do 4 osób)",
+                "Do 31 marca 2027; poza szczytem 430 AUD i 360 AUD"
+              ],
+              [
+                "Rawnsley Park Station, Flinders Ranges, SA",
+                "Domek od 140 AUD dla dwojga; dom gospodarzy od 750 AUD",
+                "W domkach wspólne łazienki"
+              ],
+              [
+                "Settlers Rest, Swan Valley, WA",
+                "Od 345 AUD za noc dla dwojga",
+                "Minimum dwie noce, zwierzęta niedozwolone"
+              ],
+              [
+                "Curringa Farm, Hamilton, Tas",
+                "Studia od 330 AUD, domki z dwiema sypialniami 360 AUD dla dwojga",
+                "Dodatkowa osoba 70 AUD"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Noclegi na farmach blisko miast dla rodzin",
+          "body": [
+            "W odległości kilku godzin od stolicy rodziny najlepiej trafiają na farmę, na której coś się dzieje w porze karmienia. Mowbray Park Farmstay w Picton, na południowy zachód od Sydney, oferuje przejażdżki traktorem i quadem, zbieranie jajek, pieczenie damper (prostego chleba), konie, tenis i basen. Duckmaloi leży około dwóch i pół godziny od Sydney, przed Oberon, i ma zwierzęta do karmienia, kort tenisowy i spacer wzdłuż rzeki z pstrągami.",
+            "W Wiktorii nocleg na farmie Animal Land znajduje się na farmie dla dzieci w Diggers Rest, na skraju Melbourne, z pokojami na cztery, pięć lub sześć osób. W <a data-guide=\"camping-rules-queensland\">Queensland</a> Clandulla Cottages w Boyland są około 60 minut od Brisbane i 45 od Gold Coast, z wycieczkami z karmieniem zwierząt dwa razy dziennie. Bestbrook w Tregony jest około 90 minut od Brisbane, a jego cennik obejmuje karmienie zwierząt, zbieranie jajek, świnki morskie i dojenie krów. Organizuje też krótkie przejażdżki konne dla dzieci prowadzone przez rodzica, na które liczba miejsc jest ograniczona, więc zarezerwuj je wcześnie.",
+            "Między Sydney a Melbourne, przy trasie Hume, Hillview Farmstay w Mount Adrah, 33 km na południe od Gundagai, ma karmienie zwierząt, przejażdżkę buggy, basen i kort tenisowy. Koło Perth Settlers Rest ma jeden domek dla maksymalnie ośmiu osób na 14 akrach, z kozami, końmi, alpakami i kurami, a całą farmę masz dla siebie. Nie ma tam Wi-Fi."
+          ],
+          "tips": [
+            "Najlepiej, gdy karmienie jest w cenie",
+            "Przejażdżki konne szybko się zapełniają",
+            "W Settlers Rest nie ma Wi-Fi"
+          ]
+        },
+        {
+          "heading": "Noclegi na station w outbacku",
+          "body": [
+            "Na station nocujesz wśród pracującej ziemi daleko od miasta, więc najpierw zaplanuj paliwo, jedzenie i porę roku. Rawnsley Park leży z widokiem na południową część Wilpena Pound i ma ekologiczne wille, dom gospodarzy, apartamenty wakacyjne, domki i kempingi, a do tego restaurację, basen i sklep. Do domu gospodarzy należy prywatny basen, zamknięty od maja do końca września.",
+            "Bullara Station, koło Exmouth Gulf w <a data-guide=\"camping-rules-western-australia\">Australii Zachodniej</a>, prowadzi sezon 2027 od 6 kwietnia do 12 października, z prostym biwakiem w naturze, chatkami safari, namiotami dzwonowymi i domkami. Chatki safari mieszczą do czterech osób, mają łazienkę i kuchnię, a namioty dzwonowe są dwuosobowe.",
+            "Wooleen Station nad rzeką Murchison jest teraz zarządzana przez Australian Wildlife Conservancy i jest zamknięta dla gości. Rezerwacje na kemping od czerwca 2027 ruszą ponownie w lutym 2027. W środkowym <a data-guide=\"camping-rules-queensland\">Queensland</a> Myella to działająca farma bydła z pokojami z łazienkami, domkiem z dwiema sypialniami, pierwotnym domem gospodarzy na maksymalnie osiem osób i kempingiem bez prądu."
+          ],
+          "tips": [
+            "Sprawdź daty sezonu",
+            "Zarezerwuj postoje na paliwo i jedzenie",
+            "Wooleen znów otwarte dla kempingu w 2027"
+          ]
+        },
+        {
+          "heading": "Kemping na farmie",
+          "body": [
+            "Kemping na farmie to najtańszy nocleg na farmie i pasuje każdemu, kto ma namiot, przyczepę albo kampera. W Rawnsley Park kemping kosztuje od 35 AUD za noc dla dwojga, a miejsca z prądem od 51 AUD, dodatkowy dorosły płaci 12 AUD albo 15 AUD, a dziecko 6 AUD albo 8 AUD. Bestbrook bierze od 72,50 AUD do 95 AUD za pierwszą noc dla dwojga na miejscu bez prądu lub z prądem, a za kolejne noce mniej, z atrakcjami na farmie w cenie, do 31 marca 2027.",
+            "Bestbrook zezwala na ogniska w swoich paleniskach, chyba że obowiązuje <a data-guide=\"campfires-camping-australia\">zakaz używania ognia</a>, a większość miejsc nadaje się dla aut bez napędu 4WD, choć Peacock Crossing i Bore Flat wymagają 4WD. Bullara ma miejsca z prądem i bez prądu, z wodą pitną.",
+            "Na innym prywatnym terenie najpierw potrzebujesz zgody właściciela. Wyjaśnia to nasz poradnik o kempingu na terenie prywatnym, a nasz poradnik o Hipcamp opisuje aplikację do rezerwacji miejsc na farmach."
+          ],
+          "tips": [
+            "Kemping od 35 AUD dla dwojga",
+            "Sprawdź zasady dotyczące ognia",
+            "Niektóre miejsca wymagają 4WD"
+          ]
+        },
+        {
+          "heading": "Z psem",
+          "body": [
+            "Niektóre noclegi na farmach przyjmują psy, ale zasady są ostrzejsze niż w holiday parku (dużym kempingu z domkami, kuchnią i pralnią), bo na farmie są zwierzęta hodowlane. Clandulla przyjmuje psy pod warunkami, prosi, żeby nie zostawiać psa samego na długo i zabrać jego posłanie i jedzenie. Bestbrook przyjmuje grzeczne psy na smyczy w pobliżu zwierząt, a w domkach mogą spać na własnych posłaniach, z opłatą za sprzątanie 250 AUD, jeśli wejdą na meble.",
+            "Hillview zezwala na zwierzęta tylko w wybranych domkach i wymaga, żeby były zaszczepione, a Duckmaloi ma jeden domek przyjazny zwierzętom. Rawnsley Park ma dwa domki dla zwierząt po 20 AUD za zwierzę za noc oraz oferuje dzienną opiekę nad psem za 50 AUD za psa na wycieczki w miejsca, gdzie psów nie wolno wprowadzać. Settlers Rest nie przyjmuje zwierząt. Nasz poradnik o <a data-guide=\"camping-with-dogs-australia\">kempingu z psem</a> opisuje parki narodowe, w których psy często są zakazane."
+          ],
+          "tips": [
+            "Powiedz, że jedziesz z psem",
+            "Zwierzęta hodowlane mają pierwszeństwo",
+            "Parki narodowe często odmawiają"
+          ]
+        },
+        {
+          "heading": "Rezerwacja, zaliczki i anulowanie",
+          "body": [
+            "Zarezerwuj z wyprzedzeniem ferie szkolne, Wielkanoc i długie weekendy i przeczytaj zasady zwrotu, bo małe farmy zatrzymują zaliczki. Clandulla wymaga dwóch nocy i zaliczki 50%; przy anulowaniu na 15 lub więcej dni przed przyjazdem dostaniesz zwrot pomniejszony o 50 AUD, a zaliczki za rezerwacje w szczycie nie są zwracane w ogóle. Bestbrook wymaga dwóch nocy w weekendy i ferie szkolne oraz trzech na Wielkanoc, daje zwrot 80% przy anulowaniu ponad 28 dni przed przyjazdem, a później tylko voucher.",
+            "W Settlers Rest obowiązuje minimum dwóch nocy, a zameldowanie tam i w Clandulla jest od 14:00, wymeldowanie do 10:00. Nasz poradnik o feriach szkolnych 2027 podaje terminy przerw między okresami nauki w każdym stanie."
+          ],
+          "tips": [
+            "Minimum dwie noce to częsta zasada",
+            "Zaliczki w szczycie można stracić",
+            "Wielkanoc w Bestbrook to trzy noce"
+          ]
+        },
+        {
+          "heading": "Zdrowie wśród zwierząt",
+          "body": [
+            "Myj ręce mydłem i bieżącą wodą przed dotykaniem zwierząt i po nim, a zawsze przed jedzeniem, piciem lub dotykaniem ust. NSW Health (departament zdrowia Nowej Południowej Walii) podaje, że osoby z osłabioną odpornością, starsi, kobiety w ciąży i małe dzieci są najbardziej narażone na ciężkie choroby przenoszone ze zwierząt.",
+            "NSW Health podaje też, że osoby odwiedzające farmy z żywym inwentarzem są narażone na gorączkę Q, chorobę przenoszoną przez zwierzęta takie jak bydło, owce i kozy, która może dawać ciężkie objawy grypopodobne. Jeśli pojawią się wysoka gorączka i dreszcze, zlewne poty, bolesne bóle głowy albo skrajne zmęczenie, idź do lekarza jak najszybciej po początku choroby i powiedz mu o pobycie na farmie z żywym inwentarzem."
+          ],
+          "tips": [
+            "Mydło i woda, za każdym razem",
+            "Większa ostrożność przy małych dzieciach",
+            "Powiedz lekarzowi o wizytach na farmie"
+          ]
+        },
+        {
+          "heading": "Zaplanuj wyjazd na farmę w AussieCamps",
+          "body": [
+            "AussieCamps pokazuje kempingi, holiday parki i miejsca odpoczynku na jednej mapie, więc widzisz, gdzie przerwać jazdę na farmę, i możesz zapisać postoje w podróży. Noclegi na farmach i holiday parki dostępne w BookEasy można zarezerwować w aplikacji, a cena pojawia się po sprawdzeniu dat.",
+            "AussieCamps działa na iPhone."
+          ],
+          "tips": [
+            "Zapisz postoje w podróży",
+            "Znajdź miejsca odpoczynku po drodze",
+            "Sprawdź daty w aplikacji"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Czym jest nocleg na farmie?",
+          "Noc lub więcej w domku, pokoju w domu gospodarzy albo na kempingu na farmie lub station. Część to działające gospodarstwa, gdzie goście karmią zwierzęta i zbierają jajka, inne to ciche wiejskie domki bez obowiązków, więc sprawdź, co jest w cenie, zanim zarezerwujesz."
+        ],
+        [
+          "Ile kosztuje nocleg na farmie w Australii?",
+          "Domek na farmie dla dwojga, w pełni wyposażony, wychodzi 220 AUD za noc w marcowy weekend w Hillview koło Gundagai, zaczyna się od 250 AUD w Duckmaloi Farm koło Oberon i od 330 AUD w Curringa Farm na Tasmanii, a rodzinne pobyty z codziennym karmieniem zwierząt kosztują więcej. Kemping na farmie lub station jest dużo tańszy, od 35 AUD za noc dla dwojga w Rawnsley Park."
+        ],
+        [
+          "Który nocleg na farmie jest najlepszy dla małych dzieci?",
+          "Wybierz taki, w którym karmienie zwierząt jest częścią pobytu, a nie płatnym dodatkiem, na który może zabraknąć miejsc. Bestbrook koło Warwick ma w cenie karmienie dwa razy dziennie, zbieranie jajek i dojenie krów, a Clandulla w Scenic Rim organizuje wycieczki z karmieniem dwa razy dziennie tylko dla gości nocujących."
+        ],
+        [
+          "Czy mogę jechać z psem na nocleg na farmie?",
+          "W niektórych tak. Clandulla Cottages, Bestbrook i wybrane domki w Hillview i Duckmaloi przyjmują psy, a Settlers Rest w Swan Valley nie przyjmuje zwierząt. Psy trzeba trzymać z dala od zwierząt hodowlanych, więc powiedz właścicielowi o psie przy rezerwacji."
+        ],
+        [
+          "Czy mogę rozbić się na farmie z przyczepą lub namiotem?",
+          "Tak, na farmach i station z kempingami, takich jak Bestbrook, Myella, Rawnsley Park i Bullara. Sprawdź, czy jest prąd i woda, czy potrzebujesz auta z napędem 4WD i czy w twoich terminach wolno rozpalać ogień."
+        ],
+        [
+          "Co spakować na nocleg na farmie?",
+          "Zamknięte buty albo gumiaki, które mogą się ubłocić, ciepłe warstwy na wczesne karmienie, ochronę przeciwsłoneczną i jedzenie, które chcesz mieć, bo wiele domków ma kuchnię, a w pobliżu nie ma sklepu. Zapytaj, czy pościel i ręczniki są zapewnione."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Duckmaloi Farm, Oberon"
+        },
+        {
+          "label": "Hillview Farmstay"
+        },
+        {
+          "label": "Mowbray Park Farmstay: atrakcje"
+        },
+        {
+          "label": "Animal Land: Melbourne Farm Stay"
+        },
+        {
+          "label": "Clandulla Cottages: najczęstsze pytania"
+        },
+        {
+          "label": "Clandulla Cottages: regulamin"
+        },
+        {
+          "label": "Bestbrook: cennik"
+        },
+        {
+          "label": "Bestbrook: najczęstsze pytania"
+        },
+        {
+          "label": "Myella Farm Stay"
+        },
+        {
+          "label": "Rawnsley Park Station: caravan park"
+        },
+        {
+          "label": "Rawnsley Park Station: dom gospodarzy"
+        },
+        {
+          "label": "Settlers Rest Farmstay: domek"
+        },
+        {
+          "label": "Bullara Station"
+        },
+        {
+          "label": "Wooleen Station"
+        },
+        {
+          "label": "Curringa Farm: noclegi"
+        },
+        {
+          "label": "NSW Health: gorączka Q i farmy"
+        },
+        {
+          "label": "NSW Health: bezpieczeństwo przy zwierzętach domowych i gospodarskich"
         }
       ]
     }

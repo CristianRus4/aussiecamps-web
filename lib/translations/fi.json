@@ -627,7 +627,9 @@
     "murray-river-camping-nsw-victoria": "Jos haluat verrata jokileirejä Echucan, Cobramin ja Yarrawongan lomapuistoihin, tallenna ne rinnakkain <a>AussieCamps-sovellukseen</a> ennen kuin valitset rannan.",
     "yorke-peninsula-camping": "Laita Innesin leirintäalueet, kunnan rantaleirit ja kaupunkien asuntovaunupuistot samalle kartalle <a>AussieCamps-sovelluksessa</a>, ennen kuin päätät, kumpaan Yorke Peninsulan päähän ajat.",
     "sydney-to-jervis-bay-drive": "Lisää Kiaman lounaspysäkkisi, Boodereen paikka ja varalomapuisto samalle kartalle <a>AussieCamps-sovelluksessa</a> ennen kuin lähdet Sydneystä.",
-    "melbourne-to-bright-drive": "Kokoa lounaspysähdys, Brightin tukikohta ja viileä yö Mount Buffalolla yhdeksi matkaksi <a>AussieCamps-sovelluksessa</a> ennen kuin lähdet Ovens Valleyta ylös."
+    "melbourne-to-bright-drive": "Kokoa lounaspysähdys, Brightin tukikohta ja viileä yö Mount Buffalolla yhdeksi matkaksi <a>AussieCamps-sovelluksessa</a> ennen kuin lähdet Ovens Valleyta ylös.",
+    "caravan-park-cabins-australia": "Vertailetko mökkejä reitin varrella? Tallenna jokainen puisto matkaan <a>AussieCamps-sovelluksessa</a> ja katso ajomatka yöstä seuraavaan.",
+    "farm-stays-australia": "Ajamassa tilalle? Merkitse levähdyspaikat ja tila samalle matkalle <a>AussieCamps-sovelluksessa</a> ennen kuin lähdet kaupungista."
   },
   "pitchUi": {
     "eyebrow": "AussieCamps iPhonelle",
@@ -67575,6 +67577,576 @@
         },
         {
           "label": "Alpine Shire Council"
+        }
+      ]
+    },
+    "caravan-park-cabins-australia": {
+      "title": "Matkailuvaunupuistojen mökit Australiassa: hinnat 2027 ja sisältö",
+      "description": "Kylpyhuoneellisten mökkien hinnat alkavat 16 lomapuistossa 111 AUD-228 AUD yöltä. Minkä mökin varata, liinavaatteet, lisähenkilön maksut, ennakkomaksut, peruutus ja koirat.",
+      "region": "Australia",
+      "imageAlt": "Kaksi lautaverhoiltua A-mallista mökkiä jyrkkine peltikattoineen eukalyptuspuiden alla matkailuvaunupuistossa Kangaroo Flatissa, Bendigossa",
+      "intro": "Matkailuvaunupuiston mökki omalla kylpyhuoneella maksaa 16 tunnetussa lomapuistossa edullisimmillaan 111 AUD-228 AUD yöltä, ja koulujen loma-aikoina hinnat ovat korkeammat. Mökki ilman kylpyhuonetta on samassa puistossa muita halvempi, ja jotkin kunnalliset leirintäalueet alkavat alle 100 AUD:n hinnasta. Varaa studiomökki kahdelle ja kahden makuuhuoneen mökki perheelle, ja lue ilmoituksesta liinavaatteet, lisähenkilön maksut ja peruutussääntö ennen maksamista. Alla olevat hinnat ja säännöt luimme 23. joulukuuta 2026.",
+      "sections": [
+        {
+          "heading": "Mitä mökki maksaa",
+          "body": [
+            "Edullisin kylpyhuoneellinen mökki, studio tai huvila alla olevissa puistoissa maksaa 111 AUD-228 AUD yöltä ja kahden makuuhuoneen mökki 122 AUD-328 AUD. Nämä ovat alimmat hinnat, jotka kukin puisto näyttää ennen päivämäärien valintaa, joten pidä niitä pohjahintoina. Tammikuun lauantaina tai pääsiäisenä hinta on korkeampi.",
+            "Sisämaan jokikaupungit ovat halvimmasta päästä: Murray Riverin varrella sijaitsevat Echuca ja Tocumwal kuuluvat edullisimpiin, ja Busselton on tässä vertailussa kallein. BIG4 Perks+ -jäsenet saavat 10 % alennuksen vakiohinnoista, enintään 50 AUD yöpymiseltä; taulukossa on normaalihinta. Lomapuistojen jäsenyyksiä käsittelevä oppaamme laskee, kannattaako jäsenyys."
+          ],
+          "tips": [
+            "Taulukon hinnat ovat pohjahintoja",
+            "Murray Riverin kaupungit ovat halvempia",
+            "Jäsenalennus enintään 50 AUD"
+          ],
+          "table": {
+            "caption": "Alin yöhinta, jonka kunkin puiston BIG4-sivu näyttää ennen päivämäärien syöttämistä, luettu 23. joulukuuta 2026. Merkintä Ei listattu tarkoittaa, että sivulla ei ollut yhtään tämänkokoista mökkiä.",
+            "head": [
+              "Lomapuisto",
+              "Edullisin kylpyhuoneellinen",
+              "Edullisin kahden makuuhuoneen"
+            ],
+            "rows": [
+              [
+                "Park Beach, Coffs Harbour, NSW",
+                "178 AUD (ilman kylpyhuonetta alkaen 113 AUD)",
+                "190 AUD"
+              ],
+              [
+                "Ingenia Holidays Byron Bay, NSW",
+                "154 AUD",
+                "162 AUD"
+              ],
+              [
+                "NRMA Murramarang, NSW:n etelärannikko",
+                "Vain huviloita",
+                "206 AUD"
+              ],
+              [
+                "Tocumwal Tourist Park, NSW",
+                "140 AUD",
+                "122 AUD"
+              ],
+              [
+                "NRMA Echuca, Vic",
+                "111 AUD",
+                "123 AUD"
+              ],
+              [
+                "NRMA Halls Gap, Vic",
+                "130 AUD",
+                "136 AUD"
+              ],
+              [
+                "NRMA Phillip Island Beachfront, Vic",
+                "122 AUD",
+                "177 AUD"
+              ],
+              [
+                "BIG4 Apollo Bay Pisces, Vic",
+                "Ei listattu",
+                "152 AUD"
+              ],
+              [
+                "NRMA Treasure Island, Gold Coast, Qld",
+                "168 AUD",
+                "203 AUD"
+              ],
+              [
+                "Adventure Whitsunday, Airlie Beach, Qld",
+                "180 AUD",
+                "241 AUD"
+              ],
+              [
+                "Ingenia Holidays Kinka Beach, Yeppoon, Qld",
+                "158 AUD (ilman kylpyhuonetta alkaen 118 AUD)",
+                "159 AUD"
+              ],
+              [
+                "Ingenia Holidays Cairns Coconut, Qld",
+                "127 AUD",
+                "152 AUD"
+              ],
+              [
+                "NRMA Victor Harbor Beachfront, SA",
+                "120 AUD",
+                "178 AUD"
+              ],
+              [
+                "RAC Busselton, WA",
+                "228 AUD",
+                "328 AUD"
+              ],
+              [
+                "Launceston Holiday Park, Tas",
+                "150 AUD",
+                "208 AUD"
+              ],
+              [
+                "G'day Mate, Alice Springs, NT",
+                "113 AUD",
+                "Ei listattu"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Minkä mökin varata",
+          "body": [
+            "Varaa studio- tai yhden makuuhuoneen mökki, jos olette kaksi, ja kahden makuuhuoneen mökki, kun lasten pitää nukkua, vaikka itse olet vielä hereillä. Puistot kutsuvat samaa asiaa eri nimillä (mökki, huvila, huoneisto, pikkumökki, tupa), joten luota vuodelistaan ja siihen, onko mökissä kylpyhuone.",
+            "Mökki ilman kylpyhuonetta on halpa valinta yhdeksi yöksi matkan varrella tai kahdelle aikuiselle, joita kävelymatka ei haittaa. Park Beachilla siinä on queen-vuode, kerrossänky, jonka alapetinä on parisänky, täysi keittiö, oleskelutila ja kattotuuletin, ja siinä nukkuu neljä. Coffsissa se säästää 65 AUD yöltä halvimpaan studioon verrattuna. Jos lapset ovat pieniä ja heräävät öisin, maksa kylpyhuoneesta.",
+            "Jätä porealtaalla varustettu huvila väliin, ellet halua nimenomaan porealtaan: Murramarangissa porealtaalliset huvilat alkavat yli 300 AUD:sta, selvästi yli tavallisen kahden makuuhuoneen huvilan 206 AUD:n hinnan. Safaritelttojen laji on aivan oma, ja luksusleirintäoppaamme kertoo, mistä niitä löytää."
+          ],
+          "tips": [
+            "Kaksi aikuista: studio",
+            "Perhe: kaksi makuuhuonetta",
+            "Pienet lapset: ota kylpyhuone"
+          ]
+        },
+        {
+          "heading": "Mitä mökissä on",
+          "body": [
+            "Täysin varusteltu mökki tarjoaa vuoteet, paikan ruoanlaittoon ja jääkaapin, yleensä myös kylpyhuoneen, mutta tiedot vaihtelevat puistosta toiseen. NRMA Echuca kertoo, että sen mökeissä on kaikki tarvittavat liinavaatteet, astiat, lasit, kattilat ja ruokailuvälineet, vedenkeitin, hiustenkuivain, silitysrauta ja astianpesuaine, lämmittävä ja viilentävä ilmastointi sekä vain suihku, ei kylpyammetta. G'day Mate Alice Springsissä listaa keittokomeron, jossa on liesitaso, mikroaaltouuni, minijääkaappi, kattiloita ja pannuja.",
+            "Liinavaatteet yllättävät usein. Park Beachilla ne kuuluvat hintaan: pääsänky on pedattu ja muille varatuille vuoteille jätetään yhden hengen liinavaatepaketit, paitsi Ocean Villasissa, jossa kaikki vuoteet on pedattu. Tocumwal Tourist Parkissa pedataan vain pääsänky kahden makuuhuoneen mökissä, jossa on oma kylpyhuone, ja kerrossänkyihin tuot lakanat, peiton ja pyyhkeet itse tai vuokraat ne hintaan 10 AUD vuodetta kohti.",
+            "Pakkaa pyyhkeet, ellei ilmoituksessa luvata niitä, sekä teetä, kahvia, suolaa, öljyä, tiskirätin ja oman puhelimenlaturin. Kysy pinnasängystä ennen matkaa: Echuca lainaa pinnasängyt ilmaiseksi, mutta pinnasängyn liinavaatteet tuot itse."
+          ],
+          "tips": [
+            "Tarkista liinavaatteiden sisältyminen",
+            "Kerrossänkyjen liinavaatteista voi joutua maksamaan erikseen",
+            "Ota pyyhkeet mukaan, ellei toisin luvata"
+          ]
+        },
+        {
+          "heading": "Kuudelle hengelle ja hinta",
+          "body": [
+            "Hinta koskee yleensä kahta henkilöä, ja jokaisesta lisähenkilöstä veloitetaan erikseen, joten viiden hengen perhe maksaa enemmän kuin mainoshinta. Park Beach kertoo hintojensa koskevan kahden aikuisen yhteismajoitusta, lisämaksuilla useammasta henkilöstä, ja alle kolmivuotiaista vauvoista ei veloiteta. Boondooma Damilla, <a data-guide=\"camping-rules-queensland\">Queenslandin</a> kunnallisella leirintäalueella, järven rannalla oleva täysin varusteltu mökki maksaa kahdelta 135 AUD sesongin ulkopuolella ja 145 AUD sesonkiaikaan, sen jälkeen lisäaikuiselta 18 AUD tai 22 AUD ja alle 12-vuotiaalta lapselta 11 AUD tai 13 AUD, ja alle kaksivuotiaat ovat ilmaisia.",
+            "Kuudelle hengelle tarkoittaa usein parisänkyä, kerrossänkyjä ja avattavaa vuodesohvaa, joten lue vuodelista, ennen kuin lupaat teini-ikäisille oman huoneen. Puistot, jotka viittaavat Australian ja Uuden-Seelannin kerrossänkystandardiin, eivät anna alle yhdeksänvuotiaiden nukkua yläpedissä.",
+            "Laske yhteen koko seurue, yöt sekä mahdolliset lemmikki- tai siivousmaksut. Echuca ja Apollo Bay sallivat yhden auton mökkiä kohti, joten toisen auton tai venekärryn on mentävä muualle."
+          ],
+          "tips": [
+            "Hinta tarkoittaa usein kahta aikuista",
+            "Alle yhdeksänvuotiaat pois yläpedistä",
+            "Muista toinen auto"
+          ]
+        },
+        {
+          "heading": "Varaus, ennakkomaksut ja peruutus",
+          "body": [
+            "Varaa koulujen loma-aikojen ja pitkien viikonloppujen mökit kuukausia etukäteen, ja varaudu siihen, että maksat niistä enemmän heti alussa. Puistot asettavat vilkkaina aikoina vähimmäisoleskeluajan: Park Beachilla se koskee kaikkea majoitusta pitkinä viikonloppuina, välikausina, loma-aikoina ja joulun aikaan. Vuoden 2027 koulujen loma-aikoja käsittelevässä oppaassamme on päivämäärät osavaltioittain.",
+            "Ennakkomaksut vaihtelevat. Park Beach veloittaa koko summan, kun varaat verkossa, NRMA Echuca ensimmäisen yön tai koko summan, ja vilkkaina sesonkeina loppusumma erääntyy 30 päivää ennen saapumista, G'day Mate veloittaa yhden yön, ja Boondooma Dam pyytää sesonkiaikaan puolet ja loput 30 päivää etukäteen.",
+            "Lue peruutussääntö omille päivämäärillesi, valitse joustava hinta, jos sellainen on tarjolla, äläkä luota hyvitykseen huonon sään tai aikaisen lähdön vuoksi. NRMA Echuca ei ota varauksia alle 18-vuotiailta ja pyytää sisäänkirjautuessa kortin satunnaisten kulujen varalle tai 200 AUD:n käteistakuun, jos korttia ei ole."
+          ],
+          "tips": [
+            "Loma-ajat täyttyvät ensimmäisinä",
+            "Vähimmäisoleskelu sesonkiaikaan",
+            "Ei hyvitystä säästä"
+          ],
+          "table": {
+            "caption": "Viiden puiston peruutusehdot, luettu 23. joulukuuta 2026. Tarjouksilla ja palauttamattomilla hinnoilla on omat ehtonsa.",
+            "head": [
+              "Lomapuisto",
+              "Paras hyvitys",
+              "Myöhäinen peruutus"
+            ],
+            "rows": [
+              [
+                "NRMA Echuca, Vic, vilkkaat sesongit",
+                "Yli 30 päivää ennen saapumista (NRMA-jäsenillä 7 päivää)",
+                "Sen jälkeen koko varaus"
+              ],
+              [
+                "Park Beach, Coffs Harbour, NSW, loma-ajat",
+                "Yli 14 päivää ennen saapumista, miinus ensimmäinen yö",
+                "14 päivän sisällä koko ennakkomaksu"
+              ],
+              [
+                "BIG4 Apollo Bay Pisces, Vic",
+                "Täysi hyvitys 30 päivän ennakkoilmoituksella",
+                "Kysy lomapuistosta"
+              ],
+              [
+                "Tocumwal Tourist Park, NSW, sesonkiaika",
+                "Yli 21 päivää ennen saapumista, miinus 50 AUD",
+                "Ei hyvitystä 7 päivän sisällä"
+              ],
+              [
+                "G'day Mate, Alice Springs, NT",
+                "Täysi hyvitys 7 päivän ennakkoilmoituksella",
+                "24 tunnin sisällä ensimmäinen yö"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Mökit koirien kanssa",
+          "body": [
+            "Varaa mökki koiran kanssa vain, jos ilmoituksessa lukee, että kyseinen mökki sallii lemmikit, ei pelkästään puisto. Park Beach ja BIG4 Apollo Bay Pisces eivät ota lemmikkejä, lukuun ottamatta todennettuja avustajaeläimiä. NRMA Echuca ottaa enintään kaksi koiraa vain leiripaikoille, ei mökkeihin, ja sen BIG4-sivun mukaan lemmikit eivät ole sallittuja koulujen loma-aikoina eivätkä ajalla 26. joulukuuta alkaen 29. tammikuuta saakka.",
+            "Siellä missä NRMA:lla on lemmikkimökkejä, se veloittaa yökohtaisen siivousmaksun. Phillip Islandilla se listaa lemmikkiystävällisen kahden makuuhuoneen mökin hintaan alkaen 190 AUD yöltä, ja se on 2 AUD enemmän kuin saman kokoinen mökki ilman lemmikkejä. Ingenia Kinka Beach veloittaa 15 AUD lemmikiltä yöltä ja varoittaa vähintään 200 AUD:n siivousmaksusta likaantuneesta mökistä. Oppaamme <a data-guide=\"camping-with-dogs-australia\">leirintä koirien kanssa</a> käsittelee oleskelusi ympäristön puistot ja suojelualueet."
+          ],
+          "tips": [
+            "Tarkista mökki, ei vain puistoa",
+            "Varaudu lemmikkimaksuun",
+            "Ilmoita koira varattaessa"
+          ]
+        },
+        {
+          "heading": "Näin maksat vähemmän",
+          "body": [
+            "Matkusta viikolla ja koulujen loma-aikojen ulkopuolella ja katso kunnallisia leirintäalueita. Ross <a data-guide=\"caravan-park-vs-holiday-park\">Caravan Park</a> Tasmaniassa veloittaa edullisesta mökistä 85 AUD toukokuusta elokuuhun ja 99 AUD syyskuusta huhtikuuhun, ja isommista mökeistä 120 AUD-135 AUD sesongin ulkopuolella ja 135 AUD-145 AUD sesonkiaikaan.",
+            "Viikko- ja arkitarjouksia kannattaa kysyä. Boondooma Dam tarjoaa seitsemän yötä kuuden hinnalla tai neljä yötä kolmen hinnalla, kun saavut maanantaina ja lähdet perjantaina, vain sesongin ulkopuolella. NRMA Echuca listaa myös tarjouksen: seitsemän yötä, maksa kuudesta.",
+            "Vertaatko sen sijaan teltta- tai asuntoautopaikkaan? Lomapuistojen hintoja käsittelevässä oppaassamme sähköpaikat ja sähköttömät paikat ovat mökkien rinnalla, ja matkailuvaunupuisto vai lomapuisto -oppaamme selittää, mitä näillä kahdella nimellä saa."
+          ],
+          "tips": [
+            "Arkipäivät ja sesongin ulkopuoli",
+            "Kysy seitsemän yön tarjouksia",
+            "Katso kunnallisia leirintäalueita"
+          ]
+        },
+        {
+          "heading": "Suunnittele mökkipysähdyksesi AussieCamps-sovelluksessa",
+          "body": [
+            "AussieCamps näyttää lomapuistot ja leirintäalueet samalla kartalla, joten voit tarkistaa, mitä kunkin päivän ajomatkan varrella on, ja tallentaa harkitsemasi puistot matkaan. BookEasyn listaamat lomapuistot ja mökit voi varata sovelluksessa, ja hinta näkyy, kun tarkistat päivämäärät.",
+            "AussieCamps toimii iPhonella."
+          ],
+          "tips": [
+            "Tallenna puistot matkaan",
+            "Vertaa lähialueen vaihtoehtoja",
+            "Tarkista päivämäärät sovelluksessa"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Paljonko matkailuvaunupuiston mökki maksaa Australiassa?",
+          "BIG4:n sivustolla olleissa 16 lomapuistossa joulukuussa 2026 alin yöhinta mökille, studiolle tai huvilalle, jossa oli oma kylpyhuone, vaihteli Echucan 111 AUD:sta Busseltonin 228 AUD:hen, ennen kuin päivämääriä oli valittu. Kunnalliset puistot voivat olla halvempia: edullinen mökki Rossissa Tasmaniassa maksaa 85 AUD sesongin ulkopuolella ja 99 AUD sesonkiaikaan."
+        ],
+        [
+          "Onko matkailuvaunupuiston mökeissä oma kylpyhuone?",
+          "Useimmissa on, mutta ei kaikissa. Puistot kuten BIG4 Park Beach Coffs Harbourissa ja Ingenia Holidays Kinka Beach Yeppoonin lähellä myyvät myös mökkejä ilman kylpyhuonetta, jolloin kävelet yhteisiin pesutiloihin. Ilmoituksessa se kerrotaan, yleensä maininnalla, ettei mökissä ole omaa kylpyhuonetta."
+        ],
+        [
+          "Kuuluvatko liinavaatteet matkailuvaunupuiston mökin hintaan?",
+          "Usein kyllä, mutta tarkista ilmoitus. Jotkin puistot toimittavat ne jokaiselle varatulle vuoteelle, jotkin pedaavat vain pääsängyn ja jättävät paketit muille, ja jotkin odottavat, että tuot kerrossänkyihin omat vuodevaatteet tai vuokraat ne. Kysy myös kylpypyyhkeistä, koska liinavaatteet eivät aina tarkoita pyyhkeitä."
+        ],
+        [
+          "Voinko ottaa koirani matkailuvaunupuiston mökkiin?",
+          "Vain mökkiin, jonka puisto ilmoittaa lemmikkiystävälliseksi, ja puistossa, joka sallii lemmikit sinun päivämäärillesi. Monet puistot sallivat koirat leiripaikoilla mutta eivät mökeissä, jotkin eivät lainkaan, ja lemmikkimökeistä voi periä yökohtaisen maksun."
+        ],
+        [
+          "Mihin aikaan sisäänkirjautuminen matkailuvaunupuiston mökkiin on?",
+          "Yleensä klo 14, ja uloskirjautuminen klo 10. Leiripaikat avautuvat usein aiemmin, joten asuntoautolla matkaava ystävä voi olla valmiina ennen kuin mökkisi on valmis. Soita etukäteen, jos saavut vastaanoton sulkeuduttua."
+        ],
+        [
+          "Voiko matkailuvaunupuiston mökissä asua pitkäaikaisesti?",
+          "Lomavarauksilla on rajansa: esimerkiksi NRMA Echuca rajaa oleskelun 56 päivään. Puistossa asuminen on erillinen järjestely omine sääntöineen, joten kysy johtajalta ennen kuin suunnittelet sitä."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "BIG4 Holiday Parks: NRMA Echuca Holiday Park, tavallinen mökki"
+        },
+        {
+          "label": "NRMA Parks and Resorts: Echuca Holiday Park, usein kysytyt kysymykset"
+        },
+        {
+          "label": "BIG4 Holiday Parks: Park Beach Holiday Park, Coffs Harbour"
+        },
+        {
+          "label": "BIG4 Holiday Parks: Tocumwal Tourist Park, kahden makuuhuoneen mökki omalla kylpyhuoneella"
+        },
+        {
+          "label": "BIG4 Holiday Parks: Apollo Bay Pisces Holiday Park"
+        },
+        {
+          "label": "BIG4 Holiday Parks: G'day Mate Tourist Park, tavallinen mökki"
+        },
+        {
+          "label": "BIG4 Holiday Parks: Kinka Beach, mökki ilman omaa kylpyhuonetta"
+        },
+        {
+          "label": "BIG4 Holiday Parks: Ingenia Holidays Byron Bay"
+        },
+        {
+          "label": "BIG4 Holiday Parks: NRMA Murramarang Beachfront"
+        },
+        {
+          "label": "BIG4 Holiday Parks: NRMA Echuca Holiday Park"
+        },
+        {
+          "label": "BIG4 Holiday Parks: NRMA Halls Gap"
+        },
+        {
+          "label": "BIG4 Holiday Parks: NRMA Phillip Island Beachfront"
+        },
+        {
+          "label": "BIG4 Holiday Parks: NRMA Treasure Island, Gold Coast"
+        },
+        {
+          "label": "BIG4 Holiday Parks: Adventure Whitsunday Resort"
+        },
+        {
+          "label": "BIG4 Holiday Parks: Ingenia Holidays Kinka Beach"
+        },
+        {
+          "label": "BIG4 Holiday Parks: Ingenia Holidays Cairns Coconut"
+        },
+        {
+          "label": "BIG4 Holiday Parks: NRMA Victor Harbor Beachfront"
+        },
+        {
+          "label": "BIG4 Holiday Parks: RAC Busselton"
+        },
+        {
+          "label": "BIG4 Holiday Parks: Launceston Holiday Park"
+        },
+        {
+          "label": "South Burnett Regional Council: Boondooma Damin maksutaulukko 2026-27"
+        },
+        {
+          "label": "Northern Midlands Council: matkailuvaunupuistojen ja leirintäalueiden maksut (Ross)"
+        }
+      ]
+    },
+    "farm-stays-australia": {
+      "title": "Tilamajoitus Australiassa: hinnat 2027 ja minne lasten kanssa",
+      "description": "Tilamökit kahdelle alkaen noin 220 AUD yöltä, karjatilaleirintä alkaen 35 AUD. Tilamajoitukset osavaltioittain: eläinten ruokinta, ratsastus, koirat, vähimmäisoleskelut ja varaussäännöt.",
+      "region": "Australia",
+      "imageAlt": "Neljä villaista lammasta ja karitsa juomassa mutaisesta padosta punaisella maalla Rawnsley Park Stationilla Flinders Rangesilla",
+      "intro": "Tilamajoitus maksaa alkaen noin 220 AUD yöltä kahden hengen itsenäisestä mökistä, ja tilalla tai karjatilalla leirintä alkaa 35 AUD:sta. Lasten kanssa valitse paikka, jonka hintaan eläinten ruokinta sisältyy, kuten Bestbrook Warwickin lähellä tai Clandulla Scenic Rimissä. Outbackille mene Rawnsley Parkiin Flinders Rangesilla tai Bullaraan Exmouthin lähellä. Tarkistimme nämä tilojen hinnat ja ehdot 23. joulukuuta 2026.",
+      "sections": [
+        {
+          "heading": "Minkä tyyppinen tilamajoitus kannattaa varata",
+          "body": [
+            "Varaa toimivan maatilan mökki, jos eläimet ovat pääasia, maalaismökki, jos haluat hiljaisuutta, karjatilamajoitus, jos kierrät outbackia, ja tilaleirintä, jos sinulla on oma vuode. Sana tilamajoitus kattaa kaikki neljä, joten lue aktiviteettiluettelo, älä nimeä.",
+            "Kysy kolme asiaa ennen maksamista: sisältyykö ruokinta hintaan vai maksaako se erikseen, mihin aikaan se tapahtuu ja onko mökki itse tilalla. Esimerkiksi Curringa Farm <a data-guide=\"camping-rules-tasmania\">Tasmaniassa</a> vuokraa myös talon nimeltä Curringa in the Village, joka sijaitsee Hamiltonissa, 3 km:n päässä tilalta."
+          ],
+          "tips": [
+            "Eläimet: toimiva maatila",
+            "Hiljaisuus: maalaismökki",
+            "Oma vuode: tilaleirintä"
+          ]
+        },
+        {
+          "heading": "Mitä se maksaa",
+          "body": [
+            "Kahden hengen mökki alkaa noin 220 AUD yöltä, ja kaksi yötä perhehuoneessa aamiaisen kanssa voi ylittää 900 AUD. Useimmat paikat perivät lisämaksun, jos henkilöitä on yli kaksi, ja asettavat viikonloppuisin tai loma-aikoina vähintään kahden yön oleskelun, joten laske koko oleskelun hinta.",
+            "Alla olevista paikoista kahden yön maaliskuun viikonloppu Hillviewissä tulee hintaan 220 AUD yöltä ja Duckmaloissa hinnat alkavat 250 AUD:sta, kun taas Curringa ja Settlers Rest asettuvat kahdelle haarukkaan 330 AUD-360 AUD. Animal Landin halvimman huoneen kahden yön hinta tulee noin 458 AUD yöltä, ja hintaan kuuluvat mannermainen aamiainen ja itse kerättävät munat. Jokainen yli kaksivuotias lisähenkilö maksaa Curringassa 70 AUD yöltä."
+          ],
+          "tips": [
+            "Laske koko oleskelun hinta",
+            "Lisävieraat maksavat enemmän",
+            "Kahden yön vähimmäisoleskelu on yleinen"
+          ],
+          "table": {
+            "caption": "Hinnat luettu ylläpitäjien omilta verkkosivuilta ja varaussivuilta 23. joulukuuta 2026. Ruuhka-ajat voivat maksaa enemmän, ja viikonlopun hinta ei ole arkipäivän hinta.",
+            "head": [
+              "Tilamajoitus",
+              "Hinta",
+              "Huomioita"
+            ],
+            "rows": [
+              [
+                "Duckmaloi Farm, Oberon, NSW",
+                "Alkaen 250 AUD yöltä (2 makuuhuonetta), alkaen 350 AUD (3 makuuhuonetta)",
+                "Liinavaatteet ja pyyhkeet kuuluvat hintaan"
+              ],
+              [
+                "Hillview Farmstay, Gundagain eteläpuolella, NSW",
+                "440 AUD yhden makuuhuoneen mökistä, kaksi yötä",
+                "13. maaliskuuta - 15. maaliskuuta 2027; perheparvi 680 AUD"
+              ],
+              [
+                "Animal Land, Diggers Rest, Vic",
+                "916 AUD-1 158 AUD, kaksi aikuista, kaksi yötä",
+                "13. maaliskuuta - 15. maaliskuuta 2027; aamiainen sisältyy"
+              ],
+              [
+                "Bestbrook, Warwickin lähellä, Qld",
+                "530 AUD ensimmäiseltä yöltä ja 460 AUD sen jälkeen (2 makuuhuonetta, enintään 4 hengelle)",
+                "31. maaliskuuta 2027 asti; väljemmän kauden hinnat 430 AUD ja 360 AUD"
+              ],
+              [
+                "Rawnsley Park Station, Flinders Ranges, SA",
+                "Lomamökki alkaen 140 AUD kahdelle; päärakennus alkaen 750 AUD",
+                "Lomamökeissä on yhteiset kylpyhuoneet"
+              ],
+              [
+                "Settlers Rest, Swan Valley, WA",
+                "Alkaen 345 AUD yöltä kahdelle",
+                "Vähintään kaksi yötä, ei lemmikkejä"
+              ],
+              [
+                "Curringa Farm, Hamilton, Tas",
+                "Studiot alkaen 330 AUD, kahden makuuhuoneen mökit 360 AUD kahdelle",
+                "Lisähenkilö 70 AUD"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Tilamajoitukset kaupunkien lähellä perheille",
+          "body": [
+            "Muutaman tunnin ajomatkan päässä pääkaupungista perheille sopii parhaiten tila, jolla on jotain ohjelmaa ruokinta-aikaan. Mowbray Park Farmstay Pictonissa, Sydneyn lounaispuolella, tarjoaa traktori- ja mönkijäajeluja, munien keräämistä, damper-leivän tekoa, hevosia, tennistä ja uima-altaan. Duckmaloi on noin kahden ja puolen tunnin ajomatkan päässä Sydneystä Oberonin Sydneyn puoleisella laidalla, ja siellä on ruokittavia eläimiä, tenniskenttä ja kävelyreitti taimenjoen varrella.",
+            "Victoriassa Animal Landin tilamajoitus sijaitsee lastentilalla Diggers Restissä Melbournen laidalla, ja huoneisiin mahtuu enintään neljä, viisi tai kuusi henkeä. <a data-guide=\"camping-rules-queensland\">Queenslandissa</a> Clandulla Cottages Boylandissa on noin 60 minuutin ajomatkan päässä Brisbanesta ja 45 minuutin päässä Gold Coastilta, ja ruokintakierroksia on kaksi kertaa päivässä. Bestbrook Tregonyssa on noin 90 minuutin päässä Brisbanesta, ja sen hintoihin sisältyvät eläinten ruokinta, munien keruu, marsut ja lehmien lypsy. Se järjestää myös lyhyitä vanhempien johtamia ratsastuksia lapsille, joihin on rajallinen määrä paikkoja, joten varaa ne ajoissa.",
+            "Sydneyn ja Melbournen välillä Humen varrella Hillview Farmstay Mount Adrahissa, 33 km Gundagaista etelään, tarjoaa eläinten ruokintaa, buggyajelun, uima-altaan ja tenniskentän. Perthin lähellä Settlers Restissä on yksi mökki enintään kahdeksalle hengelle 14 eekkerin tilalla, jolla on vuohia, hevosia, alpakoita ja kanoja, ja koko tila on vain teidän käytössänne. Siellä ei ole Wi-Fiä."
+          ],
+          "tips": [
+            "Hintaan kuuluva ruokinta on paras",
+            "Ratsastusajat täyttyvät",
+            "Settlers Restissä ei ole Wi-Fiä"
+          ]
+        },
+        {
+          "heading": "Karjatilamajoitukset outbackilla",
+          "body": [
+            "Karjatilalla yövyt toimivalla maaseudulla kaukana kaupungista, joten suunnittele ensin polttoaine, ruoka ja vuodenaika. Rawnsley Parkista avautuu näkymä Wilpena Poundin eteläpuolelle, ja siellä on ekovillat, päärakennus, lomahuoneistot, lomamökit ja leirintäpaikat sekä ravintola, uima-allas ja kauppa. Päärakennukseen kuuluu yksityinen uima-allas, joka on suljettu toukokuusta syyskuun loppuun.",
+            "Bullara Station Exmouth Gulfin lähellä <a data-guide=\"camping-rules-western-australia\">Western Australiassa</a> pitää vuoden 2027 kautensa 6. huhtikuuta alkaen 12. lokakuuta asti, ja tarjolla on yksinkertaista luontoleirintää, safarimajoja, kellotelttoja ja mökkejä. Majoihin mahtuu enintään neljä henkeä, ja niissä on kylpyhuone ja keittiö, ja kellotelttoihin mahtuu kaksi.",
+            "Wooleen Station Murchison Riverin varrella on nykyisin Australian Wildlife Conservancyn hoidossa, ja se on suljettu vierailijoilta. Varaukset avautuvat uudelleen helmikuussa 2027 kesäkuusta 2027 alkavaa leirintää varten. <a data-guide=\"camping-rules-queensland\">Queenslandin</a> keskiosassa Myella on toimiva nautatila, jossa on kylpyhuoneelliset huoneet, kahden makuuhuoneen lomamökki, alkuperäinen päärakennus enintään kahdeksalle hengelle ja sähkötöntä leirintää."
+          ],
+          "tips": [
+            "Tarkista kausien päivämäärät",
+            "Suunnittele polttoaine- ja ruokapysähdykset",
+            "Wooleen avautuu uudelleen leirintään vuonna 2027"
+          ]
+        },
+        {
+          "heading": "Tilaleirintä",
+          "body": [
+            "Tilan leirintäpaikka on halvin tilamajoitus, ja se sopii kaikille, joilla on teltta, asuntovaunu tai matkailuauto. Rawnsley Parkissa leirintä maksaa alkaen 35 AUD yöltä kahdelle ja sähköpaikat alkaen 51 AUD, ja lisäaikuiset maksavat 12 AUD tai 15 AUD ja lapset 6 AUD tai 8 AUD. Bestbrookissa ensimmäinen yö kahdelle maksaa 72,50 AUD-95 AUD sähköttömillä tai sähköllä varustetuilla paikoilla ja seuraavat yöt vähemmän, ja tilan aktiviteetit sisältyvät hintaan 31. maaliskuuta 2027 asti.",
+            "Bestbrook sallii nuotiot tulisijoissaan, ellei voimassa ole <a data-guide=\"campfires-camping-australia\">tulentekokieltoa</a>, ja useimmat sen paikat sopivat kaksivetoisille autoille, mutta Peacock Crossing ja Bore Flat vaativat nelivedon. Bullara tarjoaa sähköllä varustettuja ja sähköttömiä paikkoja sekä juomavettä.",
+            "Muulla yksityismaalla tarvitset ensin omistajan luvan. Yksityismaalla leiriytymistä käsittelevä oppaamme kertoo siitä, ja Hipcamp-oppaamme selittää tilapaikkojen varaussovelluksen."
+          ],
+          "tips": [
+            "Leirintä alkaen 35 AUD kahdelle",
+            "Tarkista tulenteon säännöt",
+            "Joillekin paikoille tarvitaan nelivetoauto"
+          ]
+        },
+        {
+          "heading": "Koiran mukaan ottaminen",
+          "body": [
+            "Jotkin tilamajoitukset ottavat koiria vastaan, mutta säännöt ovat karjan vuoksi tiukemmat kuin lomapuistossa. Clandulla sallii koirat ehdoin ja pyytää olemaan jättämättä koiraa pitkäksi aikaa yksin sekä tuomaan sen pedin ja ruoan. Bestbrook ottaa vastaan hyvin käyttäytyvät koirat, jotka ovat eläinten lähellä hihnassa, ja ne voivat yöpyä lomamökeissä omilla pedeillään, mutta jos ne menevät huonekaluille, perimme 250 AUD:n siivousmaksun.",
+            "Hillview sallii lemmikit vain valituissa mökeissä ja edellyttää rokotuksia, ja Duckmaloissa on yksi lemmikkiystävällinen mökki. Rawnsley Parkissa on kaksi lemmikeille tarkoitettua lomamökkiä hintaan 20 AUD lemmikiltä yöltä, ja se tarjoaa päiväaikaista koirien hoitoa hintaan 50 AUD koiralta retkiä varten paikkoihin, joihin koirat eivät pääse. Settlers Rest ei ota lemmikkejä. Oppaamme <a data-guide=\"camping-with-dogs-australia\">leirinnästä koirien kanssa</a> käsittelee kansallispuistoja, joihin koirat eivät usein pääse."
+          ],
+          "tips": [
+            "Kerro, että tuot koiran",
+            "Karja menee edelle",
+            "Kansallispuistot sanovat usein ei"
+          ]
+        },
+        {
+          "heading": "Varaukset, ennakkomaksut ja peruutus",
+          "body": [
+            "Varaa koulujen loma-ajat, pääsiäinen ja pitkät viikonloput ajoissa ja lue hyvityssääntö, sillä pienet tilat pidättävät ennakkomaksut. Clandulla vaatii kaksi yötä ja 50 %:n ennakkomaksun; peruuta vähintään 15 päivää ennen saapumista, niin saat hyvityksen vähennettynä 50 AUD, eikä ruuhka-ajan varausten ennakkomaksuja palauteta lainkaan. Bestbrook vaatii kaksi yötä viikonloppuisin ja koulujen loma-aikoina ja kolme pääsiäisenä, antaa 80 %:n hyvityksen, kun peruutus tehdään yli 28 päivää ennen, ja sen jälkeen vain tilihyvityksen.",
+            "Settlers Restissä on kahden yön vähimmäisoleskelu, ja sisäänkirjautuminen siellä ja Clandullassa on klo 14.00 alkaen ja uloskirjautuminen klo 10.00 mennessä. Vuoden 2027 koulujen loma-aikoja käsittelevä oppaamme sisältää lukukausitaukojen päivämäärät kaikille osavaltioille."
+          ],
+          "tips": [
+            "Kahden yön vähimmäisoleskelu on yleinen",
+            "Ruuhka-ajan ennakkomaksut voivat jäädä palauttamatta",
+            "Pääsiäisenä Bestbrookissa tarvitaan kolme yötä"
+          ]
+        },
+        {
+          "heading": "Terveenä eläinten lähellä",
+          "body": [
+            "Pese kädet saippualla ja juoksevalla vedellä ennen eläinten koskettamista ja sen jälkeen sekä aina ennen syömistä, juomista tai suun koskettamista. NSW Healthin mukaan eläimistä leviävien tautien vakavan sairastumisen riski on suurin ihmisillä, joiden vastustuskyky on heikentynyt, iäkkäillä, raskaana olevilla ja pienillä lapsilla.",
+            "NSW Healthin mukaan kotieläintilalla vierailevilla on myös Q-kuumeen riski. Se on karjasta, lampaista ja vuohista leviävä tauti, joka voi aiheuttaa vakavan flunssan kaltaisen sairauden. Jos seuraa korkeaa kuumetta ja vilunväristyksiä, läpimärkiä hikoiluja, kivuliaita päänsärkyjä tai äärimmäistä väsymystä, mene lääkäriin heti sairauden alettua ja kerro, että olet käynyt kotieläintilalla."
+          ],
+          "tips": [
+            "Saippuaa ja vettä joka kerta",
+            "Erityistä varovaisuutta pienten lasten kanssa",
+            "Kerro lääkärille tilavierailuista"
+          ]
+        },
+        {
+          "heading": "Suunnittele tilamajoitusmatka sovelluksella AussieCamps",
+          "body": [
+            "AussieCamps näyttää leirintäalueet, lomapuistot ja levähdysalueet samalla kartalla, joten näet, missä katkaista ajomatka tilalle, ja voit tallentaa pysähdykset matkaan. BookEasy-palvelussa listatut tilamajoitukset ja lomapuistot voi varata sovelluksessa, ja hinta näkyy, kun tarkistat päivämäärät.",
+            "AussieCamps toimii iPhonella."
+          ],
+          "tips": [
+            "Tallenna pysähdykset matkaan",
+            "Löydä levähdysalueet reitin varrelta",
+            "Tarkista päivämäärät sovelluksessa"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Mitä tilamajoitus on?",
+          "Yksi tai useampi yö mökissä, lomamökissä, päärakennuksen huoneessa tai leirintäpaikalla maatilalla tai karjatilalla. Jotkin ovat toimivia tiloja, joilla vieraat ruokkivat eläimiä ja keräävät munia, ja toiset ovat hiljaisia maalaismökkejä ilman tarjolla olevia askareita, joten tarkista ennen varaamista, mitä hintaan kuuluu."
+        ],
+        [
+          "Paljonko tilamajoitus maksaa Australiassa?",
+          "Kahden hengen itsenäinen tilamökki tulee maaliskuun viikonloppuna Hillviewissä Gundagain lähellä hintaan 220 AUD yöltä, alkaa Duckmaloi Farmilla Oberonin lähellä 250 AUD:sta ja Curringa Farmilla Tasmaniassa 330 AUD:sta, ja päivittäisellä eläinten ruokinnalla varustetut perheiden tilamajoitukset ovat kalliimpia. Tilalla tai karjatilalla leirintä on selvästi halvempaa, alkaen 35 AUD yöltä kahdelle Rawnsley Parkissa."
+        ],
+        [
+          "Mikä tilamajoitus sopii parhaiten pienille lapsille?",
+          "Valitse paikka, jossa eläinten ruokinta kuuluu oleskeluun eikä ole maksullinen lisä, joka voi olla täynnä. Bestbrookiin Warwickin lähellä kuuluvat kahdesti päivässä tapahtuva ruokinta, munien keruu ja lehmien lypsy, ja Clandulla Scenic Rimissä järjestää ruokintakierroksia kahdesti päivässä vain yöpyville vieraille."
+        ],
+        [
+          "Voinko ottaa koirani mukaan tilamajoitukseen?",
+          "Joissakin voi. Clandulla Cottages, Bestbrook sekä valitut mökit Hillviewissä ja Duckmaloissa ottavat koiria, mutta Settlers Rest Swan Valleyssa ei ota lemmikkejä. Koirat on pidettävä erillään karjasta, joten kerro omistajalle varatessasi."
+        ],
+        [
+          "Voinko leiriytyä tilalla asuntovaunulla tai teltalla?",
+          "Kyllä, tiloilla ja karjatiloilla, joilla on leirintäpaikkoja, kuten Bestbrook, Myella, Rawnsley Park ja Bullara. Tarkista, onko paikalla sähköä ja vettä, tarvitaanko nelivetoauto ja ovatko nuotiot sallittuja sinun päivämäärinäsi."
+        ],
+        [
+          "Mitä tilamajoitukseen kannattaa pakata?",
+          "Umpikengät tai kumisaappaat, jotka saavat liata, lämpimiä kerroksia aikaisiin ruokintoihin, aurinkosuojaa ja kaikki ruoka, jonka haluat, sillä monissa mökeissä on keittiö eikä lähellä ole kauppaa. Kysy, kuuluvatko liinavaatteet ja pyyhkeet hintaan."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Duckmaloi Farm, Oberon"
+        },
+        {
+          "label": "Hillview Farmstay"
+        },
+        {
+          "label": "Mowbray Park Farmstay: aktiviteetit"
+        },
+        {
+          "label": "Animal Land: Melbourne Farm Stay"
+        },
+        {
+          "label": "Clandulla Cottages: usein kysytyt kysymykset"
+        },
+        {
+          "label": "Clandulla Cottages: ehdot"
+        },
+        {
+          "label": "Bestbrook: hinnat"
+        },
+        {
+          "label": "Bestbrook: usein kysytyt kysymykset"
+        },
+        {
+          "label": "Myella Farm Stay"
+        },
+        {
+          "label": "Rawnsley Park Station: asuntovaunualue"
+        },
+        {
+          "label": "Rawnsley Park Station: päärakennus"
+        },
+        {
+          "label": "Settlers Rest Farmstay: mökki"
+        },
+        {
+          "label": "Bullara Station"
+        },
+        {
+          "label": "Wooleen Station"
+        },
+        {
+          "label": "Curringa Farm: majoitus"
+        },
+        {
+          "label": "NSW Health: Q-kuume ja tilat"
+        },
+        {
+          "label": "NSW Health: turvallisuus lemmikkien ja eläinten lähellä"
         }
       ]
     }
