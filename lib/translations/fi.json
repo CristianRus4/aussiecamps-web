@@ -641,7 +641,9 @@
     "perth-to-kalgoorlie-drive": "Laita Merredinin tai Southern Crossin yö ja Kalgoorlien leirintäalue järjestykseen yhdelle matkalle <a>AussieCamps-sovelluksessa</a>, ennen kuin lähdet Greenmount Hillin yli.",
     "airlie-beach-to-cairns-drive": "Tallenna Bowenin tai Home Hillin yö ja Mission Beachin pysähdys samaan matkaan <a>AussieCamps-sovelluksessa</a>, ennen kuin lähdet Whitsundays-alueelta.",
     "rooftop-tents-australia": "Kun teltta on katolla, käytä <a>AussieCamps-sovellusta</a> löytääksesi leiripaikat, joissa voit pysäköidä juuri sinne, missä nukut.",
-    "four-weeks-australia-campervan-itinerary": "Lataa 15 pysähdystä <a>AussieCamps-sovellukseen</a>, niin voit vaihtaa minkä tahansa yön toiseen läheiseen leiripaikkaan."
+    "four-weeks-australia-campervan-itinerary": "Lataa 15 pysähdystä <a>AussieCamps-sovellukseen</a>, niin voit vaihtaa minkä tahansa yön toiseen läheiseen leiripaikkaan.",
+    "australia-and-new-zealand-one-trip": "Jaatko yhden loman Tasmanin meren molemmin puolin? Aseta Australian yöt järjestykseen <a>AussieCamps-sovelluksessa</a> ja katso, montako ajoa ehtii ennen lentoasi.",
+    "travel-australia-without-a-car": "Ei ajokorttia tai ei halua ajaa? Pidä kunkin bussipysäkin kävelymatkan päässä olevat leirit <a>AussieCamps-sovelluksessa</a>."
   },
   "pitchUi": {
     "eyebrow": "AussieCamps iPhonelle",
@@ -71997,6 +71999,530 @@
         },
         {
           "label": "Queensland Government: ole krokotiilitietoinen"
+        }
+      ]
+    },
+    "australia-and-new-zealand-one-trip": {
+      "title": "Australia ja Uusi-Seelanti yhdellä matkalla 2027: päivät, viisumit ja järjestys",
+      "description": "Australian ja Uuden-Seelannin yhdistäminen yhdelle matkalle: miten 2-6 viikkoa jaetaan, parhaat kuukaudet, molempien maiden matkustuslupa ja useimpien vierailijoiden maksama kävijämaksu 100 NZD.",
+      "region": "Australia ja Uusi-Seelanti",
+      "imageAlt": "Ilmakuva Sydneyn North Headin hiekkakivijyrkänteistä, joiden halki kulkee kävelyreittejä matalan pensaikon läpi, ja Tasmanin meri kiertää niemeä",
+      "intro": "Jos haluat nähdä Australian ja Uuden-Seelannin yhdellä matkalla, varaa aikaa vähintään kolme viikkoa, valitse yksi Australian alue ja yksi Uuden-Seelannin saari sekä lennä yhteen maahan ja kotiin toisesta. Lento Tasmanin meren yli kestää Sydneystä noin kolme tuntia, mutta raja on täysi kansainvälinen raja: kummallakin puolella on oma maahantulolupa, biosuojaustarkastus ja ajoneuvon vuokraus. Alla olevat maahantulosäännöt ja maksut tarkistettiin 23. joulukuuta 2026.",
+      "sections": [
+        {
+          "heading": "Montako päivää ja miten ne jaetaan",
+          "body": [
+            "Kolme viikkoa on lyhin yhdistetty matka, jonka itse varaisimme. Ylitys vie suurimman osan päivästä, kun olet palauttanut yhden ajoneuvon, lentänyt, selvittänyt rajamuodollisuudet ja noutanut seuraavan, ja Uuden-Seelannin kellot ovat Australian kelloja edellä. Jos aikaa on kaksi viikkoa tai vähemmän, käytä se kokonaan yhdessä maassa. Jos et ole vielä valinnut maata, vertailumme <a data-guide=\"australia-or-new-zealand-campervan-first\">Australia vai Uusi-Seelanti ensin matkailuautolla</a> asettaa ne rinnakkain.",
+            "Pidä kumpikin puolisko yhdellä alueella. Australiassa se tarkoittaa yhtä rannikkoa, kuten <a data-guide=\"one-week-campervan-itinerary-sydney-byron-bay\">viikon matkailuautoreittiä Sydneystä Byron Bayhin</a> tai kahden viikon matkailuautoreittiä Sydneystä Brisbaneen. Uudessa-Seelannissa valitse Eteläsaari vuorten ja järvien vuoksi tai Pohjoissaari rantojen ja kuumien altaiden vuoksi. Jos yrität ehtiä molemmille saarille ja pitkälle ajolle Australiassa kolmessa viikossa, loma muuttuu pelkäksi ajamiseksi."
+          ],
+          "tips": [
+            "Kaksi viikkoa tai vähemmän: yksi maa",
+            "Kolme viikkoa: yksi alue kummassakin",
+            "Laske päivä jokaista ylitystä kohti"
+          ],
+          "table": {
+            "caption": "Ehdotuksia yhdistetyn matkan jakoon, kun maiden välisen lennon varalle on laskettu yksi päivä.",
+            "head": [
+              "Kokonaisaika",
+              "Australia",
+              "Uusi-Seelanti",
+              "Mihin riittää"
+            ],
+            "rows": [
+              [
+                "2 viikkoa",
+                "14 päivää",
+                "Ei lainkaan",
+                "Yksi Australian alue rauhassa"
+              ],
+              [
+                "3 viikkoa",
+                "10 päivää",
+                "10 päivää",
+                "Yksi rannikko ja yksi saari"
+              ],
+              [
+                "4 viikkoa",
+                "14 päivää",
+                "13 päivää",
+                "Kahden viikon reitti kummassakin"
+              ],
+              [
+                "6 viikkoa",
+                "21 päivää",
+                "20 päivää",
+                "Pitkä reitti kummassakin"
+              ],
+              [
+                "8 viikkoa",
+                "35 päivää",
+                "20 päivää",
+                "Kaksi Australian aluetta ja molemmat saaret"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Kumpi maa ensin ja milloin lähteä",
+          "body": [
+            "Aloita siitä maasta, joka on matkasi lopussa kylmempi. Eteläisen pallonpuoliskon syksyllä, maaliskuusta toukokuuhun, se tarkoittaa Uutta-Seelantia ensin ja sitten pohjoiseen Australiaan. Keväällä, syyskuusta marraskuuhun, aloita Australiasta ja päätä matka Uuteen-Seelantiin sen lämmetessä. Jos lentosi toimivat vain yhteen suuntaan, mene sillä suunnalla: järjestys on vähemmän tärkeä kuin kuukausi.",
+            "Maaliskuu, huhtikuu ja marraskuu ovat helpoimmat kuukaudet yhdistää maat leirintämatkaa varten. Joulukuu ja tammikuu ovat kesää molemmissa, ja leirintäalueet, vuokra-ajoneuvot ja lennot ovat silloin kiireisimmillään, joten varaa kaikki kolme ajoissa. Pääsiäinen 2027 alkaa 26. maaliskuuta ja päättyy 29. maaliskuuta, mikä täyttää rannikon leirit, ja <a data-guide=\"easter-long-weekend-camping-australia-2027\">pääsiäisen pitkän viikonlopun leirintäopas</a> selittää varausruuhkan.",
+            "Talvi, kesäkuusta elokuuhun, on yhdistetyn matkan hankala vuodenaika. Uusi-Seelanti on kylmä, kun taas Pohjois-Australiassa on kuiva kausi ja se on parhaimmillaan. Jos matkustat silloin, anna Australialle lähes kaikki aikasi. Marraskuusta huhtikuuhun Top End ja Kimberley ovat sadekaudella, kuten <a data-guide=\"wet-season-camping-top-end-northern-wa\">sadekauden leirintäoppaamme</a> selittää."
+          ],
+          "tips": [
+            "Syksy: Uusi-Seelanti ensin",
+            "Kevät: Australia ensin",
+            "Talvi: pysy Pohjois-Australiassa"
+          ]
+        },
+        {
+          "heading": "Viisumit ja maahantulomaksut molempiin maihin",
+          "body": [
+            "Kumpaankin maahan tarvitaan erillinen lupa, eikä Australian viisumi oikeuta pääsyyn Uuteen-Seelantiin. Britannian ja EU:n kansalaiset voivat käyttää Australian ilmaista eVisitoria. Yhdysvaltojen, Kanadan, Japanin ja usean muun maan kansalaiset käyttävät ETA:ta, joka haetaan Australian ETA-sovelluksessa Australian ulkopuolelta. Kummallakin voi vierailla toistuvasti 12 kuukauden ajan, enintään 3 kuukautta kerrallaan, joten voit lentää Uuteen-Seelantiin ja palata samalla luvalla.",
+            "Uuteen-Seelantiin viisumivapausmaiden vierailijat, joihin kuuluvat Britannia, Yhdysvallat, Kanada ja suuri osa Eurooppaa, tarvitsevat NZeTA:n. Se on voimassa kaksi vuotta ja sallii enintään 3 kuukauden oleskelun, Britannian kansalaisille 6 kuukauden. Hinta on alkaen 17 NZD, sovelluksessa edullisemmin kuin verkkosivustolla, ja Immigration New Zealand kehottaa varaamaan 72 tuntia aikaa. Kansainvälisten vierailijoiden luonnonsuojelu- ja matkailumaksu, 100 NZD, maksetaan samalla.",
+            "Uusi-Seelanti voi myös pyytää todisteen siitä, että poistut maasta ja pystyt kustantamaan oleskelusi: vähintään 1 000 NZD kuukaudessa tai 400 NZD kuukaudessa, jos majoitus on jo maksettu. Pidä jatkolento ja tiliote esillä lähtöselvityksessä. Muiden maiden passeilla, kuten useimmilla Intian, Kiinan ja Tyynenmeren alueen passeilla, on erilaiset säännöt, joten käytä kunkin hallituksen viisumitarkistinta ennen varaamista."
+          ],
+          "tips": [
+            "Kaksi maata, kaksi lupaa",
+            "Hanki NZeTA 72 tuntia etukäteen",
+            "Pidä todiste jatkolennosta mukana"
+          ],
+          "table": {
+            "caption": "Maahantulolupa lyhyille lomille, Department of Home Affairsin ja Immigration New Zealandin tietojen mukaan, 23. joulukuuta 2026. Tarkista oman passisi lista.",
+            "head": [
+              "Passi",
+              "Australiaan",
+              "Uuteen-Seelantiin"
+            ],
+            "rows": [
+              [
+                "Yhdistynyt kuningaskunta, brittikansalainen",
+                "eVisitor, ilmainen, tai ETA, 20 AUD sovellusmaksu",
+                "NZeTA alkaen 17 NZD sekä 100 NZD kävijämaksu"
+              ],
+              [
+                "EU-maat",
+                "eVisitor, ilmainen",
+                "NZeTA alkaen 17 NZD sekä 100 NZD kävijämaksu"
+              ],
+              [
+                "Yhdysvallat tai Kanada",
+                "ETA, 20 AUD sovellusmaksu",
+                "NZeTA alkaen 17 NZD sekä 100 NZD kävijämaksu"
+              ],
+              [
+                "Australia",
+                "Ei tarvita",
+                "Ei viisumia, NZeTA:ta eikä kävijämaksua"
+              ],
+              [
+                "Uusi-Seelanti",
+                "Special Category -viisumi saapuessa, ilmainen",
+                "Ei tarvita"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Lennot ja aikaero",
+          "body": [
+            "Ylitys kestää Sydneystä Aucklandiin tai Queenstowniin noin kolme tuntia ja Christchurchiin tai Wellingtoniin hieman yli kolme, Qantasin lennoilla. Suoria lentoja lähtee myös Melbournesta, Brisbanesta, Perthistä, Adelaidesta ja Gold Coastilta, ja Auckland on Uuden-Seelannin pääportti.",
+            "Varaa eri tulo- ja lähtöpaikan lippu, sisään yhteen maahan ja kotiin toisesta, jotta et koskaan aja takaisin lähtöpaikkaan. Eteläsaaren matka, joka alkaa laskeutumisella Christchurchiin ja päättyy lähtöön Queenstownista, tai päinvastoin, säästää pisimmän takaisinpaluun. Vertaa hintaa meno-paluulippuun, jossa on erillinen lento Tasmanin meren yli.",
+            "Uusi-Seelanti on normaalisti kaksi tuntia Sydneyä ja Melbournea edellä. Kesäaika päättyy samaan aikaan vuodesta, huhtikuun ensimmäisenä sunnuntaina, mutta alkaa keväällä viikkoa aiemmin, syyskuun viimeisenä sunnuntaina, joten sen viikon ajan ero on kolme tuntia. Kun lennät Uuteen-Seelantiin, menetät nuo tunnit, ja kun lennät takaisin, saat ne takaisin."
+          ],
+          "tips": [
+            "Noin kolme tuntia Sydneystä",
+            "Sisään yhteen maahan, ulos toisesta",
+            "Uusi-Seelanti on 2 tuntia edellä"
+          ]
+        },
+        {
+          "heading": "Leirintävarusteesi ylittävät biosuojausrajan",
+          "body": [
+            "Ilmoita teltat, kengät ja ruoka jokaisella saapumisella, kumpaankin suuntaan. Uusi-Seelanti pyytää jokaista matkustajaa, lapset mukaan lukien, täyttämään ilmaisen New Zealand Traveller Declaration -ilmoituksen, jonka voi lähettää alkaen 24 tuntia ennen matkan alkua. Riskituotteiden ilmoittamatta jättäminen voi johtaa välittömään sakkoon, jonka suuruus on 400 NZD, tai syytteeseen. Australiassa on oma saapumisilmoituksensa, ja <a data-guide=\"australia-biosecurity-camping-gear\">Australian biosuojausoppaamme</a> luettelee, mitä on ilmoitettava.",
+            "Puhdista kengistä ja teltan paaluista maa-aines ja kuivaa teltta ennen jokaista lentoa, ja syö tai heitä pois tuore ruoka ennen laskeutumista. Kaasupatruunat ja leirintäkaasu eivät saa olla lennolla käsi- eikä ruumassa olevissa matkatavaroissa, joten käytä loppuun se, mitä sinulla on, ja osta uutta toiselta puolelta. Kysy lentoyhtiöltäsi tyhjästä keittimestä."
+          ],
+          "tips": [
+            "Puhdista kengät ja teltta ennen jokaista lentoa",
+            "Ilmoita ruoka ja ulkoiluvarusteet",
+            "Ei kaasupulloja missään laukussa"
+          ]
+        },
+        {
+          "heading": "Kaksi vuokra-ajoneuvoa ja kahdet liikennesäännöt",
+          "body": [
+            "Maiden välillä ei ole tie- eikä autolauttayhteyttä, joten vuokraat kahdesti. Palauta ensimmäinen ajoneuvo lentoa edeltävänä päivänä, jos lentosi on aikaisin, ja varaa molemmat ajoissa ajalle joulukuusta huhtikuuhun. Matkailuauton vuokrauksen kustannusoppaamme antaa Australian luvut, ja yhdensuuntaisesta vuokrauksesta maan sisällä peritään usein lisämaksu.",
+            "Molemmissa maissa ajetaan vasemmalla. Uusi-Seelanti hyväksyy ulkomaisen ajokortin 12 kuukauden ajan viimeisestä saapumispäivästä, kun saapuminen on 1. marraskuuta 2026 tai sen jälkeen, ja vaatii tarkan englanninkielisen käännöksen, jos korttisi ei ole englanniksi. Australian säännöt vaihtelevat osavaltioittain, kuten <a data-guide=\"driving-in-australia-overseas-licence\">opas ulkomaisella ajokortilla ajamisesta Australiassa</a> selittää. Uuden-Seelannin tiet ovat kapeita ja mutkaisia, joten varaa enemmän aikaa kuin matka antaa ymmärtää."
+          ],
+          "tips": [
+            "Vuokraa kahdesti",
+            "Aja vasemmalla molemmissa",
+            "Käännä muunkielinen ajokortti"
+          ]
+        },
+        {
+          "heading": "Missä nukkua kummassakin maassa",
+          "body": [
+            "Australiassa on helpompi leiriytyä edullisesti ilman varausta, ja Uudessa-Seelannissa pysähdyspaikkojen kanssa täytyy olla tarkempi. Australiassa levähdysalueilla, kunnan leirintäalueilla ja kansallispuistojen leirintäalueilla on kullakin omat sääntönsä, jotka oppaamme siitä, onko <a data-guide=\"is-free-camping-legal-australia\">ilmainen leirintä</a> laillista, käy läpi osavaltioittain.",
+            "Uudessa-Seelannissa vapaa leirintä julkisella suojelumaalla on sallittu, paitsi jos se on kielletty tai rajoitettu, ja jotkin paikat on tarkoitettu vain sertifioiduille omavaraisille ajoneuvoille. 7. kesäkuuta 2026 alkaen niillä on oltava vihreä tarkastuskortti ja kiinteä vessa, joten kysy vuokrausyhtiöltä, onko autossasi sellainen, ennen kuin lasket ilmaisten öiden varaan. Kannettava vessa ei enää kelpaa. Jos omassasi ei ole, KiwiCamping käsittelee aihetta: <a data-sister=\"camping-without-self-contained-vehicle-new-zealand\">leirintä Uudessa-Seelannissa ilman omavaraista ajoneuvoa</a>.",
+            "Department of Conservationin leirintäalueet ovat Uuden-Seelannin matkan selkäranka. Palveluvarustellut paikat suihkuineen maksavat 25 NZD aikuiselta ilman sähköä, tavalliset paikat 10 NZD-20 NZD ja perustason paikat ovat ilmaisia, joten kaksi aikuista maksaa enintään 50 NZD yöltä ilman sähköä useimmissa niistä. Joissakin paikoissa hinnat ovat erilaiset, etenkin kesällä."
+          ],
+          "tips": [
+            "Tarkista auton omavaraisuuskortti",
+            "DOC-paikat: ilmaisesta hintaan 25 NZD aikuiselta",
+            "Lue kyltit pysähdyspaikalla"
+          ]
+        },
+        {
+          "heading": "Mitä ylitys lisää budjettiin",
+          "body": [
+            "Kahdelle henkilölle Britanniasta, Yhdysvalloista tai Kanadasta Uusi-Seelanti lisää maahantulokuluja vähintään 234 NZD: kaksi NZeTA:ta hintaan 17 NZD kappale ja kaksi kävijämaksua hintaan 100 NZD kappale. Sen jälkeen tulevat kaksi lentolippua Tasmanin meren yli tai eri tulo- ja lähtöpaikan lippu, toinen ajoneuvon vuokraus omine takuumaksuineen ja omavastuineen sekä polttoaine, jonka hinta on toisessa valuutassa.",
+            "Käytä vaivaa isoihin asioihin. Vertaa eri tulo- ja lähtöpaikan lipun hintaa ennen kuin lukitset päivät, tarkista, mitä kukin vuokrausyhtiö varaa kortiltasi, sillä kaksi takuusummaa voidaan varata muutaman päivän sisällä toisistaan, ja käytä korttia, jossa ei ole ulkomaan käyttömaksuja. Osta paikallinen SIM tai eSIM kumpaankin maahan tai liittymä, joka kattaa molemmat."
+          ],
+          "tips": [
+            "Maahantulomaksut: vähintään 234 NZD kahdelta",
+            "Kaksi ajoneuvon takuusummaa katettavana",
+            "Käytä korttia ilman ulkomaanmaksuja"
+          ]
+        },
+        {
+          "heading": "Suunnittele Australian osuus AussieCampsilla",
+          "body": [
+            "AussieCamps kattaa Australian puolen: leirintäalueet, levähdysalueet, <a data-guide=\"dump-points-australia-guide\">jätevesipisteet</a> ja lomapuistot sekä puistoviranomaisten ja tieviranomaisten julkaisemat palvelutiedot. Lisää yösi järjestettyinä pysäkkeinä matkaan, niin se näyttää kunkin osuuden etäisyyden ja ajoajan, jolloin näet, ovatko kymmenen päivääsi realistiset, ennen kuin varaat lennon Tasmanin meren yli.",
+            "AussieCamps toimii iPhonella."
+          ],
+          "tips": [
+            "Lisää jokainen yö pysäkiksi",
+            "Tarkista kunkin osuuden ajoaika",
+            "Vain Australia"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Voiko Australian ja Uuden-Seelannin nähdä yhdellä matkalla?",
+          "Kyllä. Sydneystä Aucklandiin tai Queenstowniin on ilmassa noin kolme tuntia, joten maat mahtuvat yhdelle lomalle. Varaa aikaa kolme viikkoa tai enemmän, anna kummallekin maalle vähintään kymmenen päivää ja varaa lennot, jotka saapuvat yhteen maahan ja lähtevät toisesta."
+        ],
+        [
+          "Montako päivää Australiaan ja Uuteen-Seelantiin tarvitaan?",
+          "Kolme viikkoa on järkevä vähimmäisaika, jaettuna noin kymmeneen päivään yhdellä Australian alueella ja kymmeneen yhdellä Uuden-Seelannin saarella. Neljässä viikossa kummallekin maalle tulee noin kaksi viikkoa, ja kuusi viikkoa riittää pidempään reittiin molemmissa. Jos aikaa on kaksi viikkoa tai vähemmän, valitse yksi."
+        ],
+        [
+          "Tarvitsenko erilliset viisumit Australiaan ja Uuteen-Seelantiin?",
+          "Kyllä, ellei sinulla ole Australian tai Uuden-Seelannin passia. Kummallakin maalla on oma maahantulolupansa. Monet vierailijat tarvitsevat eVisitorin tai ETA:n Australiaan ja NZeTA:n Uuteen-Seelantiin, johon liittyy 100 NZD kävijämaksu."
+        ],
+        [
+          "Mikä on paras aika käydä Australiassa ja Uudessa-Seelannissa yhdessä?",
+          "Maaliskuu, huhtikuu ja marraskuu sopivat useimmille autoilumatkoille, koska eteläinen Australia ja Uusi-Seelanti ovat edelleen miellyttäviä leirintään eikä joulun ruuhka ole tiellä. Joulukuu ja tammikuu ovat kesää molemmissa maissa, ja niiden paikat varataan loppuun varhain."
+        ],
+        [
+          "Paljonko Uuden-Seelannin lisääminen Australian matkaan maksaa?",
+          "Ennen lentoja kaksi matkustajaa, joilla on brittiläiset, yhdysvaltalaiset tai kanadalaiset passit, maksaa vähintään 234 NZD kahdesta NZeTA:sta ja kahdesta kävijämaksusta, ja sen jälkeen tulee toinen ajoneuvon vuokraus. Australian kansalaiset eivät maksa Uuden-Seelannin maahantulomaksua."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Department of Home Affairs: eVisitor (alaluokka 651)"
+        },
+        {
+          "label": "Department of Home Affairs: Electronic Travel Authority (alaluokka 601)"
+        },
+        {
+          "label": "Department of Home Affairs: Special Category -viisumi (alaluokka 444)"
+        },
+        {
+          "label": "Immigration New Zealand: NZeTA"
+        },
+        {
+          "label": "Immigration New Zealand: viisumivapausmaat ja -alueet"
+        },
+        {
+          "label": "MBIE: kansainvälisten vierailijoiden luonnonsuojelu- ja matkailumaksu"
+        },
+        {
+          "label": "New Zealand Traveller Declaration"
+        },
+        {
+          "label": "Ministry for Primary Industries: tuotteiden ilmoittaminen saapuessa"
+        },
+        {
+          "label": "Civil Aviation Safety Authority: kielletyt tuotteet"
+        },
+        {
+          "label": "NZ Transport Agency: vierailu Uudessa-Seelannissa"
+        },
+        {
+          "label": "NZ Transport Agency: ulkomaiset ajokortit ja käännökset"
+        },
+        {
+          "label": "Department of Conservation: vapaa leirintä"
+        },
+        {
+          "label": "Department of Conservation: leirintäalueiden luokat ja maksut"
+        },
+        {
+          "label": "New Zealand Government: kesäaika"
+        },
+        {
+          "label": "NSW Government: kesäaika"
+        },
+        {
+          "label": "Qantas: ennen lähtöäsi Uuteen-Seelantiin"
+        },
+        {
+          "label": "Tourism New Zealand: matkustaminen Uuteen-Seelantiin"
+        }
+      ]
+    },
+    "travel-australia-without-a-car": {
+      "title": "Matkusta Australiassa ilman autoa 2027: bussit, junat ja passit",
+      "description": "Voiko Australiassa matkustaa ilman autoa? Itärannikolla voi. Greyhound-passit alkaen 319 AUD, kaukojunat, Western Australia ja Tasmania sekä leirintä.",
+      "region": "Australia",
+      "imageAlt": "Sininen ja keltainen NSW TrainLink XPT -matkustajajuna kaartaa viljelysmaiden halki Morrisons Hillin lähellä New South Walesissa kirkkaan taivaan alla",
+      "intro": "Australiassa voi matkustaa ilman autoa, ja se on helppoa itärannikon kaupunkien välillä, vaikeampaa Western Australiassa ja sisämaassa ja hankalaa kaikkialla, minne bussi ei pysähdy. Kaukobussit hoitavat suurimman osan työstä, junat kattavat muutaman pitkän reitin, ja lento tai muutaman päivän autonvuokraus täyttää aukot. Alla olevat hinnat ja aikataulut on tarkistettu 23. joulukuuta 2026.",
+      "sections": [
+        {
+          "heading": "Missä se toimii ja missä ei",
+          "body": [
+            "Se toimii parhaiten itärannikolla, jossa Melbourne, Sydney, Byron Bay, Brisbane, Noosa, Airlie Beach ja Cairns ovat vilkkaasti liikennöidyillä kaukobussireiteillä ja useimpien pysäkin lähistöltä löytyy majoitusta. Kaupungeilla on omat bussinsa, junansa ja raitiovaununsa, ja niiden hinnat käydään läpi <a data-guide=\"public-transport-costs-australia-2026\">joukkoliikenteen hintoja käsittelevässä oppaassamme</a>. Kolmen tai neljän viikon matka on sellainen, jonka voi suunnitella ilman ajokorttia.",
+            "Se toimii huonommin Kimberleyssä, Nullarborilla ja suuressa osassa <a data-guide=\"camping-rules-queensland\">Queenslandin</a> sisämaata, missä lähtöjen välillä voi olla päiviä. Kansallispuistot ovat toinen aukko: kaukobussi jättää sinut lähimpään kaupunkiin, ja viimeiselle osuudelle tarvitset retken tai kuljetuksen. Uluru on selvin esimerkki, sillä bussi menee Alice Springsiin ja kallio on vielä pitkän matkan päässä."
+          ],
+          "tips": [
+            "Itärannikko: helppo",
+            "Sisämaa: suunnittele aikataulujen mukaan",
+            "Puistot: retket tai kuljetukset"
+          ]
+        },
+        {
+          "heading": "Bussipassit ja niiden hinnat",
+          "body": [
+            "Edullisin tapa kattaa paljon matkaa on Greyhound-pass. East Coast -pass antaa rajattomat matkat Melbournen ja Cairnsin välillä kumpaankin suuntaan, ja National-pass kattaa minkä tahansa reitin yhtiön verkostossa, myös Adelaide-Darwin Alice Springsin kautta, Brisbane-Mount Isa ja <a data-guide=\"broome-to-darwin-drive\">Broome-Darwin</a>.",
+            "Laske päivät ennen ostamista. Pass kuluu peräkkäisinä päivinä, joten viikko yhdellä saarella tai rannalla kuluttaa sitä silti. Jos teet vain kolme tai neljä pitkää siirtymää, vertaa ensin yksittäisten lippujen hintoja, missä auttaa <a data-guide=\"bus-train-costs-australia-2026\">bussi- ja junahintojen oppaamme</a>, ja muista, että passiin voi lisätä päiviä. Varaa paikat ajoissa joulun ja pääsiäisen aikaan."
+          ],
+          "tips": [
+            "East Coast: Melbourne-Cairns",
+            "National: mikä tahansa Greyhound-reitti",
+            "Päivät kuluvat peräkkäin"
+          ],
+          "table": {
+            "caption": "Greyhound-passien hinnat yhtiön verkkosivuilta 23. joulukuuta 2026 Australian dollareina. Tarjoukset muuttuvat.",
+            "head": [
+              "Passin pituus",
+              "East Coast, alkaen",
+              "National, alkaen"
+            ],
+            "rows": [
+              [
+                "7 päivää",
+                "319 AUD",
+                "Ei ilmoitettu"
+              ],
+              [
+                "15 päivää",
+                "405 AUD",
+                "465 AUD"
+              ],
+              [
+                "30 päivää",
+                "489 AUD",
+                "575 AUD"
+              ],
+              [
+                "60 päivää",
+                "561 AUD",
+                "659 AUD"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Kaukojunat",
+          "body": [
+            "Junat ovat hyvä vaihtoehto pisimmille bussiosuuksille siellä, missä rata on, ja kaksi sisämaan junaa ovat lomia sinänsä. <a data-guide=\"bus-train-costs-australia-2026\">Ghan</a> ja Indian Pacific sisältävät hytit, ateriat ja retket ja maksavat paljon enemmän kuin bussi tai lento, joten valitse ne matkan itsensä vuoksi. Käytännöllisiä ovat alueelliset junat.",
+            "Aikataulut ovat harvemmat kuin voisi odottaa. The Overland kulkee Melbournen ja Adelaiden välillä kaksi kertaa viikossa kumpaankin suuntaan ja <a data-guide=\"brisbane-to-cairns-drive\">Brisbane-Cairns</a>-juna neljä kertaa viikossa, joten tarkista päivä ennen kuin lyöt suunnitelmasi lukkoon. Bussit korvaavat junat ratatöiden aikana, ja NSW TrainLink myy Discovery Passin, jolla voi nousta kyytiin ja jäädä pois vapaasti sen verkostossa."
+          ],
+          "tips": [
+            "Varaa alueelliset junat ajoissa",
+            "Cairnsin juna: neljä viikossa",
+            "Adelaide: maanantaisin ja perjantaisin Melbournesta"
+          ],
+          "table": {
+            "caption": "Kaukojunat liikennöitsijöiden sivuilta, 23. joulukuuta 2026. Ajat ovat likimääräisiä.",
+            "head": [
+              "Reitti",
+              "Juna",
+              "Kesto",
+              "Milloin kulkee"
+            ],
+            "rows": [
+              [
+                "Sydney-Melbourne",
+                "NSW TrainLink XPT",
+                "Noin 11 tuntia",
+                "Aamulla Centralista"
+              ],
+              [
+                "Sydney-Brisbane",
+                "NSW TrainLink XPT",
+                "Noin 15 tuntia",
+                "Aamulla Centralista, osa osuuksista bussilla"
+              ],
+              [
+                "Brisbane-Cairns",
+                "Spirit of Queensland",
+                "Noin 25 tuntia",
+                "Lähtee Brisbanesta ma, ke, pe, la"
+              ],
+              [
+                "Melbourne-Adelaide",
+                "The Overland",
+                "Koko päivä",
+                "Lähtee Melbournesta ma ja pe"
+              ],
+              [
+                "Adelaide-Darwin",
+                "The Ghan",
+                "2-3 yötä",
+                "Kiinteät lähtöpäivät"
+              ],
+              [
+                "Sydney-Perth",
+                "Indian Pacific",
+                "3-4 yötä",
+                "Kiinteät lähtöpäivät"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Western Australia, Northern Territory ja sisämaa",
+          "body": [
+            "Australian länsiosan voi nähdä ilman autoa, mutta joudut elämään jonkun toisen aikataulun mukaan. Transwa liikennöi busseja ja junia <a data-guide=\"perth-to-margaret-river-drive\">Perthistä Margaret Riverille</a> sekä Augustaan, Albanyyn, Esperanceen, Geraldtoniin ja Kalbarriin. Sieltä pohjoiseen Integrity Coach Lines liikennöi Perthin ja Broomen välillä, ja sen kyytiin ja pois hyppäämisen sallivilla passeilla voi pysähtyä kaupungeissa kuten Geraldton, Carnarvon ja Port Hedland.",
+            "Top Endille ja Red Centreen matkaat bussilla tai Ghanilla Darwiniin ja Alice Springsiin ja liityt sieltä retkelle Kakaduun, Litchfieldiin tai Uluruun. Lento Ayers Rockin lentokentälle on suorin tapa päästä Uluruun. <a data-guide=\"domestic-flight-costs-australia-2026\">Kotimaanlentojen hintaopas</a> näyttää, milloin lento voittaa kaksi päivää bussissa, mikä on usein tilanne itä- ja länsirannikon välillä."
+          ],
+          "tips": [
+            "Perth-Broome bussilla",
+            "Retket Darwinista ja Alice Springsistä",
+            "Lennä rannikolta rannikolle"
+          ]
+        },
+        {
+          "heading": "Tasmania ja Bass Strait",
+          "body": [
+            "<a data-guide=\"camping-rules-tasmania\">Tasmania</a> on tänä kesänä ja syksynä yksi parhaista paikoista ilman autoa matkustavalle, koska julkiset bussit ja Derwentin lautat ovat ilmaisia 30. kesäkuuta 2027 asti. Tämä koskee yleisiä julkisia palveluja, ei yksityisiä sukkulabusseja tai retkiä, ja polkujen lähtöpisteisiin esimerkiksi Cradle Mountainilla pääsee yleensä varatulla kuljetuksella.",
+            "Perille pääsee lentokoneella tai Spirit of Tasmania -lautalla jalankulkijamatkustajana Geelongista. Jalankulkijat kirjautuvat sisään terminaalissa, joka aukeaa 2,5 tuntia ennen lähtöä ja sulkeutuu 45 minuuttia ennen lähtöä. Lautta sopii raskaiden varusteiden kanssa matkustavalle, kun taas lento on nopeampi. Jos aiot ottaa kaasua keittimeen, osta se saapumisen jälkeen, koska kaasupatruunoita ei voi viedä lentokoneessa."
+          ],
+          "tips": [
+            "Ilmaiset julkiset bussit 30. kesäkuuta 2027 asti",
+            "Jalankulkijat voivat käyttää lauttaa",
+            "Osta keitinkaasu perillä"
+          ]
+        },
+        {
+          "heading": "Leirintä ja kansallispuistot ilman autoa",
+          "body": [
+            "Teltta sopii hyvin bussimatkailuun, jos valitset leirin pysäkin mukaan, joten tarkista kävelymatka asemalta ennen kuin varaat. Jotkin rannikkokaupunkien lomapuistot ovat riittävän lähellä kävelyyn, ja toisiin pitää ottaa taksi. Sisämaassa Yularan Ayers Rock Campground -leirintäalueella on telttapaikkoja ja ilmainen sukkulabussi lomakeskuksen kauppoihin ja ravintoloihin, noin 20 km:n päässä Ulurusta.",
+            "Melbournesta V/Linen bussit ulottuvat Halls Gapiin Grampiansissa Ballaratin, Araratin ja Stawellin kautta ja kulkevat Great Ocean Roadia pitkin Apollo Bayhin kesäaikataululla. Blue Mountains on Sydneystä lähtevän junalinjan varrella. Perillä sinulle sopivat kävellen tavoitettavat leirintäalueet, ja jokaisen puiston sivulla kerrotaan, tarvitaanko varaus ja kuinka pitkä kävelymatka on.",
+            "Älä suunnittele matkaa <a data-guide=\"is-free-camping-legal-australia\">ilmaisleirinnän</a> varaan. Useimmat ilmaiset leiripaikat ovat levähdysalueita ja suojelualueita sellaisten teiden varrella, joilla ei ole bussipysäkkiä, ja leiriytyminen merkityn paikan ulkopuolella voi johtaa sakkoon. Oppaamme siitä, onko ilmaisleirintä laillista, selittää säännöt."
+          ],
+          "tips": [
+            "Valitse leirit bussipysäkin mukaan",
+            "Halls Gap ja Apollo Bay bussilla",
+            "Jätä ilmaiset leiripaikat autoilijoille"
+          ]
+        },
+        {
+          "heading": "Milloin kannattaa vuokrata auto",
+          "body": [
+            "Vuokraa auto kahdeksi tai kolmeksi päiväksi sinne, missä nähtävyydet ovat lähellä toisiaan mutta bussit eivät yhdistä niitä: Great Ocean Road, Margaret River, Atherton Tableland tai Kakadu kuivana aikana. Kun auton noutaa ja palauttaa samassa kaupungissa, vältät yhdensuuntaisen vuokran maksun. Tarkista ajokorttisi ja vähimmäisikä, ja <a data-guide=\"car-hire-australia\">autonvuokrausoppaassamme</a> on lueteltu maksut ja rajoitukset, joita kannattaa katsoa.",
+            "Jos osaat ajaa mutta et halua ostaa autoa, matkailuauton siirtoajossa vuokra-auto siirretään kaupunkien välillä hyvin edullisella päivähinnalla, kiinteällä reitillä ja päivämäärällä. Se sopii joustavalle matkailijalle, joka voi lähteä lyhyellä varoitusajalla, ei aikataulussa elävälle."
+          ],
+          "tips": [
+            "Vuokraa auto kauempana toisistaan oleviin kohteisiin",
+            "Palauta samaan kaupunkiin",
+            "Siirtoajoon tarvitaan ajokortti"
+          ]
+        },
+        {
+          "heading": "Suunnittele pysäkkisi AussieCampsissa",
+          "body": [
+            "AussieCampsiin on koottu leirintäalueita, matkailualueita ja muita majoituspaikkoja bussin reitin varrella olevien kaupunkien ympäriltä sekä <a data-guide=\"camping-water-planning\">juomaveden</a> pisteitä puistoviranomaisten ja julkisen datan pohjalta. Tallenna paikat, joihin pääset kävellen kustakin pysäkistä, ja lisää ne matkaan järjestyksessä, niin tiedät yöpymisvaihtoehdot ennen kuin bussi saapuu.",
+            "AussieCamps toimii iPhonella."
+          ],
+          "tips": [
+            "Tallenna leirit kunkin pysäkin lähellä",
+            "Pidä pysäkkisi järjestyksessä",
+            "Tarkista ennen kuin varaat"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Voiko Australiassa matkustaa ilman autoa?",
+          "Voi. Bussit ja junat yhdistävät itärannikon Melbournesta Cairnsiin ja ulottuvat Adelaideen, Alice Springsiin, Darwiniin, Broomeen ja Perthiin, ja pitkille väleille on lentoja. Kansallispuistot, rannat ja kaupunkien ulkopuoliset leirit ovat vaikein osuus, ja niihin tarvitaan retki, kuljetus tai muutaman päivän autonvuokraus."
+        ],
+        [
+          "Voiko Australiassa matkustaa junalla?",
+          "Osittain. Junat kulkevat Sydneystä Melbourneen ja Brisbaneen, Brisbanesta Cairnsiin, Melbournesta Adelaideen, Adelaidesta Darwiniin ja Sydneystä Perthiin. Western Australian koko rannikon varrella ei ole rautatietä, ja pitkät sisämaan junat ovat kaiken sisältäviä lomia, joiden hinnat vastaavat sitä."
+        ],
+        [
+          "Onko Australiassa bussipassia?",
+          "On. Greyhound myy East Coast -passeja Melbournen ja Cairnsin välille alkaen 319 AUD 7 päivältä ja National-passeja kaikille reiteilleen alkaen 465 AUD 15 päivältä. Päivät kuluvat peräkkäin."
+        ],
+        [
+          "Voiko Western Australiassa matkustaa ilman autoa?",
+          "Voi, kun suunnittelee etukäteen. Transwan bussit ja junat kattavat lounaisosan ja ulottuvat Kalbarriin ja Esperanceen, ja Integrity Coach Lines liikennöi Perthin ja Broomen välillä passeilla, joilla voi nousta kyytiin ja jäädä pois vapaasti. Lähtöjä ei ole joka päivä kaikkialla, joten rakenna matka aikataulun ympärille."
+        ],
+        [
+          "Voiko Australiassa leiriytyä ilman autoa?",
+          "Voi, asemalta tai bussipysäkiltä tavoitettavilla matkailualueilla ja kävellen tavoitettavilla leirintäalueilla. Useimmat ilmaiset leiripaikat ja monet kansallispuistojen leirintäalueet vaativat ajoneuvon."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Greyhound Australia: matkapassit"
+        },
+        {
+          "label": "Greyhound Australia: bussireitit"
+        },
+        {
+          "label": "Transport for NSW: Sydneystä Melbourneen junalla"
+        },
+        {
+          "label": "Transport for NSW: Sydneystä Brisbaneen junalla"
+        },
+        {
+          "label": "Queensland Rail Travel: Spirit of Queensland"
+        },
+        {
+          "label": "Journey Beyond: The Overland"
+        },
+        {
+          "label": "Journey Beyond: The Ghan"
+        },
+        {
+          "label": "Journey Beyond: Indian Pacific"
+        },
+        {
+          "label": "Transwa"
+        },
+        {
+          "label": "Integrity Coach Lines"
+        },
+        {
+          "label": "V/Line: junien ja bussien aikataulut"
+        },
+        {
+          "label": "Tasmanian Government: kokonainen vuosi ilmaista joukkoliikennettä"
+        },
+        {
+          "label": "Spirit of Tasmania: lähtöpäivän tiedot"
+        },
+        {
+          "label": "Ayers Rock Resort: Ayers Rock Campground"
+        },
+        {
+          "label": "Civil Aviation Safety Authority: kielletyt esineet"
         }
       ]
     }
