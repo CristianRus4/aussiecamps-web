@@ -624,7 +624,9 @@
     "sydney-to-jervis-bay-drive": "Než vyjedete ze Sydney, dejte si v <a>aplikaci AussieCamps</a> na jednu mapu oběd v Kiama, místo v Booderee a záložní holiday park.",
     "melbourne-to-bright-drive": "Naplánujte si obědovou zastávku, základnu v Bright a chladnou noc na Mount Buffalo jako jednu cestu v <a>aplikaci AussieCamps</a>, než vyrazíte údolím Ovens Valley.",
     "caravan-park-cabins-australia": "Porovnáváte chatky podél trasy? Uložte každý park do cesty v <a>aplikaci AussieCamps</a> a uvidíte jízdu mezi jednou nocí a další.",
-    "farm-stays-australia": "Jedete na farmu? Před odjezdem z města si v <a>aplikaci AussieCamps</a> označte zastávky na odpočinek i farmu v jedné cestě."
+    "farm-stays-australia": "Jedete na farmu? Před odjezdem z města si v <a>aplikaci AussieCamps</a> označte zastávky na odpočinek i farmu v jedné cestě.",
+    "snakes-camping-australia": "Když vybíráte, kde přespat v oblasti s hady, <a>aplikace AussieCamps</a> ukazuje vybavení každého kempu a jak je daleko od posledního města.",
+    "swag-camping-australia": "Než připnete swag na střechu, ověřte, že dnešní zastávka přijímá stany: <a>aplikace AussieCamps</a> ukazuje vybavení, poplatky a pravidla každého kempu."
   },
   "pitchUi": {
     "eyebrow": "AussieCamps pro iPhone",
@@ -68142,6 +68144,538 @@
         },
         {
           "label": "NSW Health: bezpečnost při kontaktu se zvířaty a domácími mazlíčky"
+        }
+      ]
+    },
+    "snakes-camping-australia": {
+      "title": "Hadi a kempování v Austrálii: první pomoc a zásady v kempu (2027)",
+      "description": "Jak udržet hady dál od stanu, co dělat, když se nějaký objeví, a první pomoc při uštknutí: volejte 000, nehýbejte se a ovažte celou končetinu. Co si sbalit.",
+      "region": "Austrálie",
+      "imageAlt": "Mladý černý had rudobřichý zvedá hlavu ze zelené trávy a vyplazuje rozeklaný jazyk",
+      "intro": "V oblasti s hady lze kempovat bezpečně: žádného hada nechte na pokoji, noste uzavřenou obuv a po setmění svítěte baterkou, udržujte v kempu pořádek a mějte s sebou obvazy na ošetření uštknutí. V Austrálii žijí někteří z nejjedovatějších hadů světa, podle Healthdirect ale na následky uštknutí umírají jeden až čtyři lidé ročně a Queensland uvádí, že k většině uštknutí dochází, když se lidé snaží hada chytit nebo zabít. Pokud někoho had uštkne, volejte Triple Zero (000), postiženého držte v klidu a ovažte končetinu.",
+      "sections": [
+        {
+          "heading": "Kdy se hadi pohybují",
+          "body": [
+            "S hady počítejte od jara do podzimu a nepředpokládejte, že spí, když spíte vy. <a data-guide=\"camping-rules-queensland\">Queensland</a> uvádí, že hadi se s oteplováním stávají aktivními, zvlášť kolem září, kdy mají období rozmnožování a krmení. Stát Tasmania uvádí říjen až březen jako měsíce, kdy jsou jeho tři druhy většinou aktivní, a NSW National Parks píše, že na ně narazíte hlavně na jaře a v létě. Chladné počasí je zpomaluje, ale nevyřazuje, proto se před zvednutím klády nebo plechu podívejte kdykoli během roku.",
+            "Hadi se ohřívají na kamenech, na slunci a na odkrytém pruhu turistické stezky, kde na ně řada kempujících narazí. V horkých dnech hledají stín nebo vodu. <a data-guide=\"camping-rules-tasmania\">Tasmania</a> uvádí, že tygří hadi a měďáci nížinní mohou být aktivní i v teplých nocích a že na pevnině je většina druhů alespoň částečně noční. Hadi živící se žábami v Queenslandu budou pravděpodobně venku poblíž potoků za teplých vlhkých nocí, kdy se žáby rozmnožují."
+          ],
+          "tips": [
+            "Nejrušnější je jaro a léto",
+            "Počítají se i teplé noci",
+            "Než něco zvednete, podívejte se"
+          ]
+        },
+        {
+          "heading": "Kde stan postavit a kde ne",
+          "body": [
+            "Vyberte si otevřený terén s krátkou trávou nebo holou zemí, kde vidíte, co je kolem. Hadi se schovávají tam, kde je není vidět: v norách, skalních štěrbinách, padlých kmenech a vysoké trávě, a využijí jakýkoli kryt u země. Kemp u hromady dřeva nebo u vodní tůně vás staví vedle jejich úkrytu i potravy.",
+            "Krysy a myši přitahují hady, takže druhou polovinou práce je kuchyňka. Jídlo a odpadky uzavřete do nádob a nechte je ve vozidle, ne ve stanu, a používejte koše nebo vše odvezte domů. Drží to dál i vačice a varany. Další rady k <a data-guide=\"choosing-campsite-australia\">výběru místa v kempu</a> najdete v našem průvodci."
+          ],
+          "tips": [
+            "Otevřený terén s krátkou trávou",
+            "Dál od klád a hromad dřeva",
+            "Jídlo uzavřené v autě"
+          ],
+          "table": {
+            "caption": "Kde se hadi kolem kempu ukrývají a co s tím dělat.",
+            "head": [
+              "Místo",
+              "Proč ho hadi mají rádi",
+              "Co dělat"
+            ],
+            "rows": [
+              [
+                "Vysoká tráva",
+                "Úkryt",
+                "Stan stavte a choďte po krátké nebo holé zemi"
+              ],
+              [
+                "Klády, hromady kamení a dřeva",
+                "Úkryt ve škvírách a štěrbinách",
+                "Nestrkejte ruku tam, kam nevidíte"
+              ],
+              [
+                "Plechy, prkna a odpadky",
+                "Teplý úkryt u země",
+                "Nechte to ležet"
+              ],
+              [
+                "Potoky, rybníky a tůně",
+                "Žáby a voda",
+                "Kempujte dál od břehu"
+              ],
+              [
+                "Zbytky jídla a otevřené koše",
+                "Krysy a myši jako potrava",
+                "Uzavřete a odneste pryč"
+              ],
+              [
+                "Boty nechané venku",
+                "Tmavá dutina",
+                "Před obutím je zkontrolujte"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Návyky, které drží uštknutí dál",
+          "body": [
+            "Nejdůležitější je mít vždy uzavřenou obuv a baterku, kdykoli opustíte světlo kempu. Stejnou radu dávají stránky parků v <a data-guide=\"camping-rules-queensland\">Queenslandu</a>: vždy se obouvat, dívat se, kam šlapete, a v noci svítit baterkou. Healthdirect přidává silné oblečení, například džíny a vysoké boty, když jste v buši.",
+            "Choďte těžkým krokem. Hadi neslyší moc, ale cítí vibrace, takže dupání nebo klepání holí o zem jim dá čas odplížit se. Na stezce vystupte na padlý kmen, rozhlédněte se a teprve pak sestupte na druhé straně. Dříví sbírejte za denního světla, kde je oheň a sbírání povoleno, a nesahejte do listí ani pod kůru. Po vydatném dešti zkontrolujte okolí potoků, protože povodně hady vyhánějí na vyšší místa.",
+            "V noci za sebou stan úplně zapněte, podlážku nechte bez volně ležících věcí a vytřepejte oblečení, ručníky a spacáky, které ležely venku. Naučte děti zastavit se a zavolat dospělého, když uvidí hada, a nikdy do něj nešťourat."
+          ],
+          "tips": [
+            "Po setmění boty a baterka",
+            "Dupejte, ať vás cítí",
+            "Stan zapínejte pokaždé"
+          ]
+        },
+        {
+          "heading": "Když had zabloudí do kempu",
+          "body": [
+            "Zastavte, pomalu couvejte a nechte ho odejít. Nešťouchejte do něj, nehazejte po něm věci a nesnažte se ho přemístit, protože si bude myslet, že na něj útočíte, a může se bránit. Had, kterého necháte být, se obvykle chce dostat pryč a sotva vás bude honit.",
+            "Děti i psy držte hodně daleko a z dálky sledujte, kam se had vydá. Pokud zůstane pod stanem, vozidlem nebo u místa na vaření, odveďte lidi stranou a řekněte to rangerovi nebo správci kempu. Nesnažte se ho chytit ani zabít. Mnoho australských hadů je chráněných a v <a data-guide=\"camping-rules-queensland\">Queenslandu</a> je zabíjení, zraňování nebo odebrání hada z volné přírody trestným činem.",
+            "Druh znát nemusíte. Každé podezření na uštknutí se ošetřuje stejně a protijed je k dispozici proti každému jedovatému hadovi původem z Austrálie. Fotka může nemocnici pomoci, ale jen pokud ji uděláte bezpečně."
+          ],
+          "tips": [
+            "Ustupte a počkejte",
+            "Psi a děti hodně daleko",
+            "Určovat druh netřeba"
+          ]
+        },
+        {
+          "heading": "První pomoc při uštknutí hadem",
+          "body": [
+            "Každé uštknutí i podezření na něj berte jako ohrožení života. Odejděte od hada, zavolejte Triple Zero (000) a požádejte o záchranku, a pokud se 000 z mobilu nespojí, zkuste 112. Postiženého nechte ležet, v klidu a naprosto bez pohybu, protože pohyb pomáhá šíření jedu. Pokud přestane reagovat a nedýchá normálně, zahajte resuscitaci. Při těžké alergické reakci, například potížích s dýcháním nebo oteklém jazyku, použijte jeho adrenalinový autoinjektor, pokud ho má.",
+            "Při uštknutí na paži nebo noze co nejdříve přiložte přes místo uštknutí pevný široký obvaz, ideálně elastický, široký 10 až 15 cm. Pak vezměte druhý obvaz, začněte u prstů na rukou nebo nohou a ovíjejte nahoru celou končetinu, jak nejvýš dosáhnete. Pokud to jde, vinte přes oblečení. Má být tak těsný, že pod něj snadno nezasunete prst. Končetinu znehybněte dlahou včetně kloubů na obou stranách místa uštknutí a paži podepřete závěsem.",
+            "Na obvazu označte místo uštknutí a napište čas uštknutí i čas obvázání. Vůz nebo záchranku přivolejte k postiženému, ne postiženého k silnici. Obvazy a dlahy nechte, dokud je nesundá nemocnice, i když se člověk cítí dobře. Uštknutí hadem hnědákem může způsobit kolaps nebo zmatenost, která jako by přešla, takže zlepšení neznamená, že je vše v pořádku.",
+            "Při uštknutí na trupu, hlavě nebo krku může pomoci pevný přímý tlak, ale nesmíte omezit dýchání a na krk ani hlavu nikdy netlačte silně."
+          ],
+          "tips": [
+            "000, v případě potřeby 112",
+            "V klidu vleže",
+            "Obvázat celou končetinu"
+          ],
+          "table": {
+            "caption": "První pomoc při uštknutí hadem podle Healthdirect, St John Ambulance Australia a Australian and New Zealand Committee on Resuscitation.",
+            "head": [
+              "Co dělat",
+              "Čemu se vyhnout"
+            ],
+            "rows": [
+              [
+                "Volat 000 pro záchranku",
+                "Omývat ránu"
+              ],
+              [
+                "Držet postiženého v klidu",
+                "Rozřezávat nebo vysávat ránu"
+              ],
+              [
+                "Obvázat ránu, pak celou končetinu",
+                "Použít škrtidlo"
+              ],
+              [
+                "Znehybnit končetinu dlahou",
+                "Sundat obvaz před nemocnicí"
+              ],
+              [
+                "Zapsat si časy",
+                "Chytat nebo zabíjet hada"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Uštknutí bez signálu",
+          "body": [
+            "S tím počítejte před odjezdem, protože záchranku lze přivolat, jen když se dovoláte. Mnoho národních parků má signál slabý nebo žádný. Na odlehlých túrách a při kempování v odlehlých místech noste osobní nouzový maják nebo satelitní komunikátor, řekněte někomu svůj plán a kdy se ozvete, a nainstalujte si aplikaci Emergency Plus, která ukáže vaši polohu, kterou přečtete operátorovi Triple Zero. Možnosti rozebíráme v textu o <a data-guide=\"camping-without-phone-signal\">kempování bez signálu</a>.",
+            "Ve skupině zůstane jeden člověk s postiženým a nenechá ho chodit, zatímco jiný najde signál nebo spustí nouzový maják. Když jste sami, ovažte co největší část končetiny a zůstaňte na místě, dokud nedorazí pomoc. Jen když se pomoc k vám nemůže dostat, se postup podle doporučení pro resuscitaci mění: tlačte na ránu, pokud to jde, končetinu nedlahujte a jděte pro pomoc.",
+            "Na radu je k dispozici Poisons Information Centre (toxikologické informační středisko) na čísle 13 11 26, ale při uštknutí volejte nejdřív 000."
+          ],
+          "tips": [
+            "Na odlehlé cesty vezměte nouzový maják",
+            "Postiženého držte v klidu",
+            "Řekněte někomu svůj plán"
+          ]
+        },
+        {
+          "heading": "Co si sbalit do oblasti s hady",
+          "body": [
+            "Sbalte alespoň dva elastické obvazy široké 10 až 15 cm tak, abyste je popadli za pár sekund, ne na dně přívěsu. Jeden kryje ránu, druhý končetinu, a druhá dvojice v autě se hodí pro druhého zraněného nebo dlouhou končetinu. Elastické obvazy jsou vhodnější než krepové. Obchodní sada označená pro uštknutí hadem stačí, pokud tyto obvazy obsahuje, a kurz první pomoci má větší cenu než sada.",
+            "Pokud nemáte obvaz, doporučení pro resuscitaci říká použít oblečení nebo jiný materiál. Dlahou může být větev nebo díl stanové tyče, funguje i srolovaný papír. Zbytek výbavy do auta najdete v našem <a data-guide=\"camping-packing-list-australia\">seznamu věcí na cestu</a> pro kempování."
+          ],
+          "tips": [
+            "Alespoň dva elastické obvazy",
+            "Sada po ruce",
+            "Ovíjení se naučte předem"
+          ],
+          "table": {
+            "caption": "Malá sada na uštknutí pro kempování s autem.",
+            "head": [
+              "Položka",
+              "K čemu slouží"
+            ],
+            "rows": [
+              [
+                "Elastické obvazy, 10 až 15 cm, dva nebo více",
+                "Tlak na ránu a po celé končetině"
+              ],
+              [
+                "Dlaha a závěs",
+                "Znehybnění končetiny"
+              ],
+              [
+                "Fix",
+                "Místo uštknutí a časy na obvazu"
+              ],
+              [
+                "Baterka a uzavřená obuv",
+                "Vidět a chránit nohy v noci"
+              ],
+              [
+                "Osobní nouzový maják nebo satelitní komunikátor",
+                "Přivolání pomoci mimo pokrytí mobilem"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Vyberte si další kemp v AussieCamps",
+          "body": [
+            "AussieCamps zobrazuje kempy, <a data-guide=\"caravan-park-vs-holiday-park\">caravan parky</a> a odpočívadla na jedné mapě, s vybavením a pravidly, která zveřejňují správy parků, takže si můžete vybrat kemp a vidět, jak je daleko od posledního města, než se pro něj rozhodnete. Kempy ukládejte do cesty a řekněte někomu, kam míříte.",
+            "Pozorování hadů neuvádí, proto si před odjezdem přečtěte upozornění správy parku. AussieCamps běží na iPhone."
+          ],
+          "tips": [
+            "Zkontrolujte upozornění parku",
+            "Uložte kempy do cesty",
+            "Sdílejte svůj plán"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Jak udržím hady dál od stanu?",
+          "Odstraňte, co je přitahuje. Stan stavte na otevřené krátké zemi dál od vysoké trávy, klád, hromad kamení a dřeva a břehu vody, jídlo a odpadky mějte uzavřené ve vozidle, aby se krysy a myši držely dál, věci pokud možno nenechávejte na zemi a za sebou stan zapínejte."
+        ],
+        [
+          "Jsou hadi aktivní v noci?",
+          "Někteří ano. Tasmanské ministerstvo životního prostředí uvádí, že tygří hadi a měďáci nížinní mohou být aktivní za teplých nocí a že většina druhů na pevnině je alespoň částečně noční. Kdykoli se po setmění pohybujete po kempu, noste uzavřenou obuv a baterku."
+        ],
+        [
+          "Co dělat, když mě had uštkne a kempuji o samotě?",
+          "Zavolejte Triple Zero (000), nebo 112, pokud se 000 z mobilu nespojí, pak ovažte ránu i celou končetinu, jak nejlépe umíte, a zůstaňte v klidu, dokud nedorazí pomoc. Podle doporučení pro resuscitaci máte, když pomoc nemůže přijít k vám, tlačit na ránu, je-li to možné, končetinu nedlahovat a jít pro pomoc."
+        ],
+        [
+          "Mám ránu po uštknutí hadem omývat nebo vysávat?",
+          "Ne. Ránu neomývejte, nerozřezávejte ani nevysávejte a nepoužívejte škrtidlo. Jed na kůži nebo oblečení může pomoci určit hada."
+        ],
+        [
+          "Za jak dlouho se objeví příznaky uštknutí hadem?",
+          "Různě. St John Ambulance Australia uvádí, že se příznaky nemusí objevit hodinu i déle, a Australian and New Zealand Committee on Resuscitation uvádí, že ke kolapsu může dojít během 10 až 60 minut. Každé podezření na uštknutí hned berte jako stav nouze."
+        ],
+        [
+          "Mám zabít hada na svém místě v kempu?",
+          "Ne. Ustupte a nechte ho odejít. Mnoho australských hadů je chráněných a Queensland uvádí, že většina uštknutí nastává, když se je lidé snaží chytit nebo zabít."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Healthdirect: uštknutí hadem"
+        },
+        {
+          "label": "Australian and New Zealand Committee on Resuscitation: první pomoc při uštknutí australským hadem"
+        },
+        {
+          "label": "Australian and New Zealand Committee on Resuscitation: technika tlakové imobilizace"
+        },
+        {
+          "label": "St John Ambulance Australia: uštknutí hadem"
+        },
+        {
+          "label": "NSW Poisons Information Centre: první pomoc při otravě"
+        },
+        {
+          "label": "Queensland Government: hadi"
+        },
+        {
+          "label": "Queensland environment department: časté dotazy k hadům"
+        },
+        {
+          "label": "Queensland Parks and Forests: Conondale Range Great Walk"
+        },
+        {
+          "label": "Natural Resources and Environment Tasmania: tasmánští hadi"
+        },
+        {
+          "label": "NSW National Parks: setkání se zvěří"
+        },
+        {
+          "label": "NSW National Parks: pijavice, klíšťata, hadi a pavouci"
+        },
+        {
+          "label": "South Australian Department for Environment and Water: hadi"
+        }
+      ]
+    },
+    "swag-camping-australia": {
+      "title": "Kempování ve swagu v Austrálii: typy, postavení a kde smíte (2027)",
+      "description": "Jednolůžkový a dvoulůžkový swag, kolik stojí (nový od asi 215 AUD), jak ho postavit a napustit, swag nebo stan a kde ho smíte legálně rozbalit.",
+      "region": "Austrálie",
+      "imageAlt": "Rozbalený plátěný swag se spacákem na rudé zemi vedle cihlového ohniště při východu slunce ve William Creek ve státě South Australia",
+      "intro": "Swag je plátěná rolovací postel s vestavěnou matrací. Hodí se vám, pokud cestujete autem, skoro každý den se přesouváte a chcete mít lůžko hned ustlané. Pro jednoho kupte jednolůžkový, pro dva dvoulůžkový, počítejte od asi 215 AUD za nový a spěte v něm všude, kde je kempování se stanem povolené. Nehodí se, pokud jdete pěšky nebo chcete mít místo, kde přečkat deštivý den vsedě.",
+      "sections": [
+        {
+          "heading": "Jaký swag koupit",
+          "body": [
+            "Vyberte nejmenší swag, ve kterém se dobře vyspíte, protože se musí vejít do auta. Tradiční swag je plochá plátěná obálka s matrací, zipem a klopou nad hlavou. Skoro se nemusí stavět a srolovaný je plošší než swag s konstrukcí. Kupolový nebo samostojný swag má navíc tyče, takže plátno nevisí na obličeji, a síťovaná okénka drží hmyz venku a pouštějí dovnitř vzduch. Některé mají samonafukovací matraci.",
+            "Jednolůžkový je pro jednoho. Dvoulůžkový se hodí pro pár nebo pro jednoho, kdo chce mít místo i na tašku. Darche například nabízí lůžka od šířky 900 mm pro jednoho po 1 400 mm a víc pro dva, většinou dlouhá 2 150 mm. Než koupíte, změřte kufr nebo ložnou plochu: i srolovaný je swag často delší než metr. Pokud to jde, vyzkoušejte si ho v obchodě vleže."
+          ],
+          "tips": [
+            "Tradiční je nejrychlejší",
+            "Kupolový dává výšku nad hlavou",
+            "Nejdřív změřte auto"
+          ],
+          "table": {
+            "caption": "Doporučené maloobchodní ceny swagů OZtrail k 23. prosinci 2026. Ve slevách bývají často nižší.",
+            "head": [
+              "Swag",
+              "Spí",
+              "Cena",
+              "Hodí se pro"
+            ],
+            "rows": [
+              [
+                "Cooper Expedition, bez tyčí, asi 4,5 kg",
+                "1",
+                "214,99 AUD",
+                "Rychlé přespání"
+              ],
+              [
+                "Mitchell 900, samostojný",
+                "1",
+                "249,99 AUD",
+                "První swag"
+              ],
+              [
+                "Biker Expedition",
+                "1",
+                "269,99 AUD",
+                "Cesty na motorce"
+              ],
+              [
+                "Mitchell 1550, samostojný",
+                "2",
+                "359,99 AUD",
+                "Pár s omezeným rozpočtem"
+              ],
+              [
+                "Sundowner 900",
+                "1",
+                "569,99 AUD",
+                "Delší cesty a víc místa"
+              ],
+              [
+                "Sundowner 1550",
+                "2",
+                "779,99 AUD",
+                "Dva dospělí na cestách"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Swag, stan, nebo stan na střechu",
+          "body": [
+            "Swag vezměte, když se přesouváte každý den, a stan, když zůstáváte na místě. Swag vyhrává rychlostí: lůžkoviny zůstávají uvnitř srolované, takže při pozdním příjezdu stačí uvolnit dva popruhy a jít spát. Stan vyhrává prostorem a za deště.",
+            "Stan na střechu vás drží nad zemí, ale zůstává na autě, takže ho při každé jízdě do obchodu skládáte. Swag na polním lůžku vás také zvedne ze země, ale je objemnější. Pokud chcete kuchyňku a úložný prostor, které cestují s postelí, podívejte se raději na stanový přívěs (camper trailer)."
+          ],
+          "tips": [
+            "Swag na krátké zastávky",
+            "Stan pro delší pobyty",
+            "Polní lůžko zvedne swag ze země"
+          ],
+          "table": {
+            "caption": "Srovnání swagu a stanu.",
+            "head": [
+              "",
+              "Swag",
+              "Stan"
+            ],
+            "rows": [
+              [
+                "Příprava",
+                "Pár minut, nebo jen rozbalit",
+                "Delší: postavit stan a pak ustlat"
+              ],
+              [
+                "Prostor",
+                "Jen na ležení",
+                "Sedět nebo stát, s věcmi uvnitř"
+              ],
+              [
+                "Velikost po sbalení",
+                "Objemná rolka s matrací uvnitř",
+                "Menší vak a zvlášť matrace"
+              ],
+              [
+                "Dlouhé deštivé období",
+                "Stísněné",
+                "Mnohem lepší"
+              ],
+              [
+                "Hodí se pro",
+                "Road tripy, pobyty na dobytkářských farmách, pozdní příjezdy",
+                "Rodiny a několik nocí"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Jak postavit swag",
+          "body": [
+            "Vyberte rovné, mírně vyvýšené místo a před rozbalením z něj odklidťte klacky a kameny. Vyhněte se korytům potoků, prohlubním a silničním příkopům, kde se hromadí voda, a kempujte nad čárou naplavenin. Podívejte se i nahoru: parky ve státě South Australia varují před kempováním přímo pod velkými blahovičníky, které mohou shazovat větve.",
+            "Pokud je svah, položte swag nohama z kopce a hlavovou část otočte od větru a od kouře z <a data-guide=\"campfires-camping-australia\">táboráku</a>. Nasaďte tyče, přikolíkujte rohy a lanka a otevřete okénka pod klopami, aby mohl ven dech. Držte swag dost daleko od ohně, protože jiskry létají daleko.",
+            "Zip nechte zavřený, dokud nelezete dovnitř. Zabráníte tak komárům, mravencům a všemu, co hledá teplé místo, a naše <a data-guide=\"snakes-camping-australia\">průvodce hady a kempováním</a> najdete, jak se chovat v oblastech s hady. Jídlo nechávejte ve vozidle, nikdy ne ve swagu."
+          ],
+          "tips": [
+            "Rovné, vyvýšené, čisté místo",
+            "Ne pod velkými větvemi blahovičníků",
+            "Zavřený zip až do lehnutí"
+          ]
+        },
+        {
+          "heading": "Základní výbava pro kempování ve swagu",
+          "body": [
+            "Kromě swagu potřebujete jen pár věcí. Vezměte spacák určený pro nejchladnější noc, jakou čekáte, protože plátno zastaví vítr, ale hřeje spacák. Noci na poušti a ve vnitrozemí bývají mnohem chladnější než dny. Přidejte polštář, malou plachtu, na které budete stát, čelovku a suché místo pro boty.",
+            "Přístřešek nebo druhá plachta udělají z deště snesitelnou věc. Polní lůžko pomůže na kamenité nebo bahnité půdě a pro každého, komu dělá potíže vstávat z podlahy. Na zbytek cesty, tedy vodu, vaření a lékárničku, použijte náš <a data-guide=\"camping-packing-list-australia\">seznam věcí</a> na kempování."
+          ],
+          "tips": [
+            "Spacák na nejchladnější noc",
+            "Čelovka a ochrana na boty",
+            "Plachta nebo přístřešek na déšť"
+          ]
+        },
+        {
+          "heading": "Déšť, kondenzace a napuštění plátna",
+          "body": [
+            "Nový plátěný swag nechte před první cestou doma napustit, pokud výrobce neuvádí, že to není třeba. Postup OZtrail: swag úplně postavte, celé plátno opláchněte hadicí a na švy dejte víc vody, nechte ho úplně uschnout a zopakujte to dvakrát až třikrát, pak natřete švy tmelem. Darche uvádí, že jeho swagy mají švy už zatěsněné a napouštět je netřeba, i když to neuškodí.",
+            "Za deště držte tašky a oblečení mimo plátěné stěny, nechte klopy přes okénka a nezavírejte všechno: trochu proudění vzduchu omezuje kondenzaci. V horku otevřete síťku a spěte na spacáku. Pokud swag sbalíte mokrý, znovu ho rozbalte týž den nebo hned po návratu domů. Plátno sbalené vlhké plesniví, plíseň se špatně odstraňuje a plátno oslabuje."
+          ],
+          "tips": [
+            "Opláchnout hadicí, vysušit, opakovat",
+            "Nechte trochu proudit vzduch",
+            "Nikdy neskladujte vlhký"
+          ]
+        },
+        {
+          "heading": "Kde smíte swag rozbalit",
+          "body": [
+            "Se swagem zacházejte jako se stanem: smíte ho použít tam, kde je kempování povolené, a ne tam, kde je zakázané. V národních parcích to znamená rezervované nebo označené místo. V <a data-guide=\"camping-rules-queensland\">Queenslandu</a> je nutné koupit povolení ke kempování před postavením a na K'gari správa parků důrazně doporučuje, aby rodiny s dětmi mladšími 14 let kempovaly v oplocené oblasti kvůli dingům.",
+            "Největší past jsou odpočívadla. Queensland dovoluje vozidlům stát až 20 hodin, pokud značka neříká jinak, ale uvádí, že odpočívadla nejsou místa ke kempování, a Western Australia uvádí, že tamní 24hodinová odpočívadla ke kempování určena nejsou. Pláže a městská pobřeží často zakazují kempování přes noc úplně. Pravidla popisují naše průvodce <a data-guide=\"is-free-camping-legal-australia\">kempováním zdarma</a> se stanem, přespáním na odpočívadlech a kempováním na pláži."
+          ],
+          "tips": [
+            "Rezervované nebo označené místo",
+            "V národních parcích v Queenslandu nejdřív povolení",
+            "Odpočívadlo není kemp"
+          ]
+        },
+        {
+          "heading": "Kempování ve swagu u Uluru",
+          "body": [
+            "V Národním parku Uluru-Kata Tjuta se kempovat nesmí, přespěte proto v Ayers Rock Campground v Yulara, asi 20 km od skály. Najdete tam místa s přípojkou elektřiny i bez ní, místo jen pro stany, bazén, grily a prádelnu. Místo jen pro stany uvádí od 30 AUD za noc a místo bez elektřiny od 55 AUD za noc, podle cen ověřených 23. prosince 2026, které se mění podle termínu a poptávky.",
+            "Místo jen pro stany nepřijímá žádné vozidlo, takže vyberte místo, které ho přijímá, pokud chcete mít auto vedle swagu. Curtin Springs, ještě dál na fungující dobytkářské farmě, je další kemp, na který Parks Australia odkazuje. Naše průvodce kempováním u Uluru porovnává možnosti."
+          ],
+          "tips": [
+            "V národním parku se nekempuje",
+            "Základnou je Yulara",
+            "Zjistěte, která místa přijímají vozidla"
+          ]
+        },
+        {
+          "heading": "Čištění a skladování",
+          "body": [
+            "Setřete špínu, skvrny čistěte měkkým kartáčem a vlhkým hadříkem a používejte jen jemné mýdlo nebo čisticí prostředek na plátno, dobře vypláchnuté. Darche uvádí, že swag se nikdy nesmí prát v pračce, a saponát i bělidlo ničí vodovzdornou úpravu. Potah matrace perte zvlášť podle štítku.",
+            "Vysušte celý swag, zvlášť dno a švy, a uložte ho na chladné a suché místo mimo dosah potkanů a myší. Znovu ho impregnujte, když voda začne vsakovat místo toho, aby se tvořily kapky."
+          ],
+          "tips": [
+            "Žádná pračka",
+            "Vysušte dno a švy",
+            "Skladujte mimo dosah hlodavců"
+          ]
+        },
+        {
+          "heading": "Plánujte noci ve swagu v AussieCamps",
+          "body": [
+            "AussieCamps ukazuje kempy, <a data-guide=\"caravan-park-vs-holiday-park\">caravan parky</a> a odpočívadla na jedné mapě, s vybavením, poplatky a pravidly, která zveřejňují příslušné úřady, takže ještě před cestou vidíte, které zastávky přijímají stany. Uložte kempy do cesty a u každé noci zkontrolujte vzdálenost a počasí.",
+            "Pravidla se mění a rozhodují značky, proto před rozbalením swagu zkontrolujte stránku správce území. AussieCamps běží na iPhone."
+          ],
+          "tips": [
+            "Zjistěte, co kemp povoluje",
+            "Každou noc uložte do cesty",
+            "Značky mají přednost před seznamy"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Je swag lepší než stan?",
+          "Na rychlé jednonoční zastávky s vozidlem ano: matrace i lůžkoviny zůstanou uvnitř a swag rozbalíte za pár minut. Na několik nocí v jednom kempu, za deště nebo s rodinou je lepší stan, protože v něm se dá stát nebo sedět a věci zůstanou suché."
+        ],
+        [
+          "Jsou swagy nepromokavé?",
+          "Dobrý plátěný swag odvádí déšť, ale nový může potřebovat napuštění: namočte plátno a nechte ho dvakrát až třikrát uschnout a podle pokynů výrobce zatmelte švy. Někteří výrobci uvádějí, že jejich swagy jsou hotové hned po vybalení, takže si přečtěte návod."
+        ],
+        [
+          "Dá se u Uluru kempovat ve swagu?",
+          "Ne v Národním parku Uluru-Kata Tjuta, kde se nekempuje. Přespěte v Ayers Rock Campground v Yulara, který uvádí místo jen pro stany od 30 AUD za noc a místo bez elektřiny od 55 AUD za noc."
+        ],
+        [
+          "Mohu spát ve swagu na odpočívadle?",
+          "Nespoléhejte na to. Queensland uvádí, že odpočívadla nejsou místa ke kempování, a Western Australia uvádí, že ani 24hodinová odpočívadla ke kempování určena nejsou. Než swag rozbalíte, přečtěte si značku a zkontrolujte, co říká správce silnic."
+        ],
+        [
+          "Mohu ve swagu používat topení nebo vařič?",
+          "Ne. NSW National Parks uvádí, že plynové vařiče ani palivová topidla se nikdy nesmějí používat k vytápění stanu a nikdy se nesmí vařit v uzavřeném prostoru kvůli oxidu uhelnatému. Zahřejte se raději spacákem a čepicí."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OZtrail: swagy"
+        },
+        {
+          "label": "OZtrail: jak swag napustit"
+        },
+        {
+          "label": "Darche: péče o swagy"
+        },
+        {
+          "label": "Darche: swagy na kempování"
+        },
+        {
+          "label": "NSW National Parks: bezpečnost při kempování"
+        },
+        {
+          "label": "National Parks and Wildlife Service South Australia: bezpečné kempování"
+        },
+        {
+          "label": "Queensland Parks and Forests: rezervace kempování"
+        },
+        {
+          "label": "Queensland Parks and Forests: bezpečně s dingy na K'gari"
+        },
+        {
+          "label": "Queensland Government: odpočívadla"
+        },
+        {
+          "label": "Main Roads Western Australia: jízda na dlouhé vzdálenosti"
+        },
+        {
+          "label": "Parks Australia: kempování v Uluru-Kata Tjuta"
+        },
+        {
+          "label": "Ayers Rock Resort: Ayers Rock Campground"
         }
       ]
     }

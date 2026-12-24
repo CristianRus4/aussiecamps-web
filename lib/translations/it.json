@@ -815,7 +815,9 @@
     "sydney-to-jervis-bay-drive": "Metti sulla stessa mappa la sosta pranzo a Kiama, una piazzola a Booderee e un holiday park di riserva nell'<a>app AussieCamps</a> prima di uscire da Sydney.",
     "melbourne-to-bright-drive": "Metti insieme una sosta pranzo, una base a Bright e una notte fresca sul Mount Buffalo in un unico viaggio nell'<a>app AussieCamps</a> prima di risalire l'Ovens Valley.",
     "caravan-park-cabins-australia": "Stai valutando dei bungalow lungo un percorso? Salva ogni holiday park in un viaggio nell’<a>app AussieCamps</a> e guarda il tragitto tra una notte e l’altra.",
-    "farm-stays-australia": "Vai in fattoria in auto? Segna le soste e la fattoria su un unico viaggio nell’<a>app AussieCamps</a> prima di lasciare la città."
+    "farm-stays-australia": "Vai in fattoria in auto? Segna le soste e la fattoria su un unico viaggio nell’<a>app AussieCamps</a> prima di lasciare la città.",
+    "snakes-camping-australia": "Quando scegli dove dormire in zone con serpenti, l’<a>app AussieCamps</a> mostra i servizi di ogni campeggio e la distanza dall’ultima città.",
+    "swag-camping-australia": "Prima di legare lo swag sul tetto, controlla che la sosta di stasera accetti le tende: l’<a>app AussieCamps</a> mostra servizi, tariffe e regole di ogni campeggio."
   },
   "pitchUi": {
     "eyebrow": "AussieCamps per iPhone",
@@ -68171,6 +68173,538 @@
         },
         {
           "label": "NSW Health: come stare al sicuro con animali domestici e da fattoria"
+        }
+      ]
+    },
+    "snakes-camping-australia": {
+      "title": "Serpenti e campeggio in Australia: primo soccorso e abitudini (2027)",
+      "description": "Come tenere i serpenti lontani dalla tenda, cosa fare se ne arriva uno e primo soccorso per morso: chiama il 000, resta fermo e fascia tutto l’arto. Cosa portare.",
+      "region": "Australia",
+      "imageAlt": "Un giovane serpente nero dal ventre rosso alza la testa da un prato verde e sporge la lingua biforcuta",
+      "intro": "In zone con serpenti puoi campeggiare in sicurezza: lascia in pace ogni serpente, porta scarpe chiuse e usa una torcia dopo il tramonto, tieni il campo in ordine e porta le bende per trattare un morso. L’Australia ha alcuni dei serpenti più velenosi del mondo, ma Healthdirect stima da uno a quattro morti all’anno e il Queensland dice che la maggior parte dei morsi avviene quando si cerca di catturare o uccidere un serpente. Se qualcuno viene morso, chiama Triple Zero (000), tienilo fermo e fascia l’arto.",
+      "sections": [
+        {
+          "heading": "Quando ci sono serpenti in giro",
+          "body": [
+            "Aspettati serpenti dalla primavera all’autunno e non dare per scontato che dormano quando dormi tu. Il <a data-guide=\"camping-rules-queensland\">Queensland</a> dice che i serpenti diventano attivi man mano che le temperature salgono, in particolare verso settembre, la loro stagione di riproduzione e di caccia. La Tasmania indica da ottobre a marzo come i mesi in cui le sue tre specie sono più attive, e NSW National Parks (l’ente dei parchi del New South Wales) scrive che li incontrerai soprattutto in primavera e in estate. Il freddo li rallenta, ma non li rende innocui, quindi guarda sempre prima di sollevare un tronco o una lamiera, in qualsiasi periodo dell’anno.",
+            "I serpenti si scaldano sulle rocce, al sole e sulla striscia aperta dei sentieri, ed è lì che molte persone che campeggiano ne incontrano uno. Nelle giornate calde cercano ombra o acqua. La <a data-guide=\"camping-rules-tasmania\">Tasmania</a> dice che i suoi tiger snake e i lowland copperhead possono essere attivi anche nelle notti calde, e che nel resto del continente la maggior parte delle specie è almeno in parte notturna. I serpenti che mangiano rane del Queensland sono probabilmente fuori vicino ai corsi d’acqua nelle notti calde e umide, quando le rane si riproducono."
+          ],
+          "tips": [
+            "Primavera ed estate sono i periodi più a rischio",
+            "Contano anche le notti calde",
+            "Guarda prima di sollevare qualsiasi cosa"
+          ]
+        },
+        {
+          "heading": "Dove montare la tenda e dove no",
+          "body": [
+            "Scegli un terreno aperto con erba bassa o terra nuda, dove vedi cosa ti circonda. I serpenti si nascondono dove non si vedono, in buche, fessure tra le rocce, tronchi caduti ed erba alta, e usano qualsiasi riparo vicino al suolo. Un campo accanto a una catasta di legna o a una pozza d’acqua ti mette vicino al loro rifugio e al loro cibo.",
+            "Ratti e topi attirano i serpenti, quindi l’altra metà del lavoro è la cucina del campo. Tieni cibo e rifiuti in contenitori chiusi, in veicolo e non in tenda, e usa i cestini oppure porta via tutto. Così tieni lontani anche opossum e goanna. La nostra guida su <a data-guide=\"choosing-campsite-australia\">come scegliere un campeggio</a> spiega il resto della scelta del posto."
+          ],
+          "tips": [
+            "Terreno aperto e basso",
+            "Lontano da tronchi e cataste di legna",
+            "Cibo chiuso e in auto"
+          ],
+          "table": {
+            "caption": "Dove si rifugiano i serpenti intorno a un campo e cosa fare.",
+            "head": [
+              "Punto",
+              "Perché piace ai serpenti",
+              "Cosa fare"
+            ],
+            "rows": [
+              [
+                "Erba alta",
+                "Riparo dove nascondersi",
+                "Monta la tenda e cammina su terreno basso o nudo"
+              ],
+              [
+                "Tronchi, cumuli di rocce e cataste di legna",
+                "Rifugio in buche e fessure",
+                "Non mettere mai la mano dove non vedi"
+              ],
+              [
+                "Lamiere, assi e rifiuti",
+                "Riparo caldo vicino al suolo",
+                "Lasciali dove sono"
+              ],
+              [
+                "Torrenti, stagni e pozze d’acqua",
+                "Rane e acqua",
+                "Campeggia lontano dalla riva"
+              ],
+              [
+                "Avanzi di cibo e cestini aperti",
+                "Ratti e topi da mangiare",
+                "Chiudi tutto e porta via i rifiuti"
+              ],
+              [
+                "Scarponi lasciati fuori",
+                "Una cavità buia",
+                "Controllali prima di infilarli"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Abitudini che tengono lontani i morsi",
+          "body": [
+            "L’abitudine che conta di più è portare scarpe chiuse e una torcia ogni volta che esci dalla luce del campo. Le pagine sui parchi del <a data-guide=\"camping-rules-queensland\">Queensland</a> danno lo stesso consiglio: porta sempre le scarpe, guarda dove cammini e usa una torcia di notte. Healthdirect aggiunge abiti spessi, come jeans e scarponi, quando sei nel bush.",
+            "Cammina con passo pesante. I serpenti non sentono molto ma percepiscono le vibrazioni, quindi battere i piedi o picchiettare un bastone da passeggio sul terreno dà loro il tempo di allontanarsi. Su un sentiero, sali su un tronco caduto e guarda dall’altra parte prima di scendere. Raccogli la legna di giorno, dove è permesso accendere fuochi e raccoglierla, e non infilare le mani nelle foglie secche o sotto la corteccia. Dopo una forte pioggia controlla le zone vicino ai torrenti, perché le piene spingono i serpenti verso terreni più alti.",
+            "Di notte chiudi bene la cerniera della tenda dietro di te, tieni il telo del pavimento libero da attrezzatura sparsa e scuoti vestiti, asciugamani e sacchi a pelo rimasti fuori. Insegna ai bambini a fermarsi e a chiamare un adulto quando vedono un serpente, e a non punzecchiarlo mai."
+          ],
+          "tips": [
+            "Scarpe e torcia dopo il tramonto",
+            "Batti i piedi, così ti sentono arrivare",
+            "Chiudi la tenda ogni volta"
+          ]
+        },
+        {
+          "heading": "Se un serpente entra nel campo",
+          "body": [
+            "Fermati, indietreggia piano e lascialo andare. Non punzecchiarlo, non lanciargli oggetti e non provare a spostarlo, perché penserà che lo stai attaccando e potrebbe difendersi. Un serpente lasciato in pace di solito vuole solo andarsene ed è improbabile che ti insegua.",
+            "Tieni bambini e cani ben lontani e osserva da lontano dove va. Se resta sotto una tenda, un veicolo o una zona cucina, allontana le persone e avvisa il ranger o il gestore del campeggio. Non provare a catturarlo né a ucciderlo. Molti serpenti australiani sono protetti e nel <a data-guide=\"camping-rules-queensland\">Queensland</a> uccidere, ferire o prelevare un serpente dall’ambiente naturale è un reato.",
+            "Non serve riconoscere la specie. Ogni sospetto morso riceve lo stesso primo soccorso e l’antiveleno è disponibile per ogni serpente velenoso autoctono dell’Australia. Una foto può aiutare l’ospedale, ma solo se puoi scattarla in sicurezza."
+          ],
+          "tips": [
+            "Indietreggia e aspetta",
+            "Cani e bambini ben lontani",
+            "Non serve identificarlo"
+          ]
+        },
+        {
+          "heading": "Primo soccorso per morso di serpente",
+          "body": [
+            "Tratta ogni morso, e ogni sospetto morso, come pericoloso per la vita. Allontanati dal serpente, chiama Triple Zero (000) e chiedi un’ambulanza, e prova il 112 se il 000 non si collega da cellulare. Tieni la persona sdraiata, calma e completamente ferma, perché il movimento aiuta il veleno a circolare. Se non risponde e non respira normalmente, inizia la rianimazione cardiopolmonare. Se ha una grave reazione allergica, come difficoltà respiratorie o lingua gonfia, usa il suo autoiniettore di adrenalina, se c’è.",
+            "Per un morso a un braccio o a una gamba, metti il prima possibile una benda larga e ben salda sopra il morso, meglio se elastica e larga da 10 a 15 cm. Poi prendi una seconda benda, parti dalle dita delle mani o dei piedi e avvolgi verso l’alto tutto l’arto, fin dove arrivi. Se puoi, mettila sopra i vestiti. Deve essere abbastanza stretta da non permetterti di far passare facilmente un dito sotto. Immobilizza l’arto con una stecca, comprese le articolazioni ai due lati del morso, e usa una fascia a tracolla per un braccio.",
+            "Segna il punto del morso sulla benda e scrivi l’ora del morso e quella in cui hai fasciato. Porta il veicolo o l’ambulanza dalla persona, non la persona alla strada. Lascia bende e stecche finché non le toglie un ospedale, anche se la persona sta bene. Il morso di un brown snake può causare un collasso o uno stato confusionale che sembra passare, quindi sentirsi meglio non significa che vada tutto bene.",
+            "Se il morso è sul corpo, sulla testa o sul collo, una pressione diretta e decisa può aiutare, ma non ostacolare la respirazione e non premere mai forte sul collo o sulla testa."
+          ],
+          "tips": [
+            "000, poi 112 se serve",
+            "Fermo, sdraiato",
+            "Fascia tutto l’arto"
+          ],
+          "table": {
+            "caption": "Primo soccorso per morso di serpente secondo Healthdirect, St John Ambulance Australia e l’Australian and New Zealand Committee on Resuscitation.",
+            "head": [
+              "Cosa fare",
+              "Cosa non fare"
+            ],
+            "rows": [
+              [
+                "Chiama il 000 per un’ambulanza",
+                "Lavare il morso"
+              ],
+              [
+                "Tieni la persona ferma e calma",
+                "Incidere o succhiare il morso"
+              ],
+              [
+                "Fascia il morso, poi tutto l’arto",
+                "Usare un laccio emostatico"
+              ],
+              [
+                "Immobilizza l’arto con una stecca",
+                "Togliere la benda prima dell’ospedale"
+              ],
+              [
+                "Scrivi gli orari",
+                "Catturare o uccidere il serpente"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Morso in un posto senza segnale",
+          "body": [
+            "Pensaci prima di partire, perché un’ambulanza si può chiamare solo se riesci a raggiungere qualcuno. Molti parchi nazionali hanno copertura debole o assente. Porta un localizzatore personale (PLB) o un messaggero satellitare nei trekking e nei campi isolati, di’ a qualcuno il tuo piano e quando ti farai sentire, e installa l’app Emergency Plus, che mostra la tua posizione da leggere all’operatore di Triple Zero. La nostra guida al <a data-guide=\"camping-without-phone-signal\">campeggio senza segnale telefonico</a> passa in rassegna le opzioni.",
+            "Se siete in gruppo, una persona resta con il paziente e non lo lascia camminare, mentre un’altra cerca segnale o attiva il localizzatore. Se sei solo, fascia più arto che puoi e resta dove sei finché arrivano i soccorsi. Solo se i soccorsi non possono raggiungerti cambia la linea guida di rianimazione: premi sul morso se possibile, non immobilizzare l’arto e spostati per cercare aiuto.",
+            "Per un consiglio, il Poisons Information Centre risponde al 13 11 26, ma in caso di morso chiama prima il 000."
+          ],
+          "tips": [
+            "Porta un localizzatore nei viaggi isolati",
+            "Tieni ferma la persona morsa",
+            "Di’ a qualcuno il tuo piano"
+          ]
+        },
+        {
+          "heading": "Cosa portare in zone con serpenti",
+          "body": [
+            "Porta almeno due bende elastiche larghe da 10 a 15 cm, dove le puoi prendere in pochi secondi, non in fondo al rimorchio. Una copre il morso e una copre l’arto, e un secondo paio in auto serve per un secondo ferito o per un arto lungo. Le bende elastiche sono preferibili a quelle di crêpe. Un kit venduto per i morsi di serpente va bene se le contiene, e un corso di primo soccorso vale più del kit.",
+            "Se non hai una benda, la linea guida di rianimazione dice di usare vestiti o altro materiale. Una stecca può essere un ramo o un segmento di paletto della tenda, e funziona anche carta arrotolata. La nostra <a data-guide=\"camping-packing-list-australia\">lista dei bagagli</a> per il campeggio copre il resto dell’auto."
+          ],
+          "tips": [
+            "Almeno due bende elastiche",
+            "Kit a portata di mano",
+            "Impara a fasciare prima di averne bisogno"
+          ],
+          "table": {
+            "caption": "Un kit essenziale per i morsi di serpente in campeggio in auto.",
+            "head": [
+              "Articolo",
+              "A cosa serve"
+            ],
+            "rows": [
+              [
+                "Bende elastiche a rotolo, da 10 a 15 cm, due o più",
+                "Pressione sul morso e lungo l’arto"
+              ],
+              [
+                "Stecca e fascia a tracolla",
+                "Tenere ferma la gamba o il braccio"
+              ],
+              [
+                "Pennarello",
+                "Punto del morso e orari sulla benda"
+              ],
+              [
+                "Torcia e scarpe chiuse",
+                "Vedere e proteggere i piedi di notte"
+              ],
+              [
+                "Localizzatore personale o messaggero satellitare",
+                "Chiamare aiuto dove non c’è copertura"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Scegli il prossimo campeggio con AussieCamps",
+          "body": [
+            "AussieCamps mette campeggi, <a data-guide=\"caravan-park-vs-holiday-park\">caravan park</a> e aree di sosta su un’unica mappa, con i servizi e le regole pubblicati dagli enti dei parchi, così puoi scegliere dove campeggiare e vedere a che distanza si trova dall’ultima città prima di decidere. Salva i campeggi in un viaggio e di’ a qualcuno quale hai scelto.",
+            "Non elenca gli avvistamenti di serpenti, quindi leggi gli avvisi del parco prima di partire. AussieCamps funziona su iPhone."
+          ],
+          "tips": [
+            "Controlla gli avvisi del parco",
+            "Salva i campeggi in un viaggio",
+            "Condividi il tuo piano"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Come tengo i serpenti lontani dalla tenda?",
+          "Elimina ciò che li attira. Monta la tenda su terreno aperto e basso, lontano da erba alta, tronchi, cumuli di rocce, cataste di legna e bordo dell’acqua, tieni cibo e rifiuti chiusi in veicolo così ratti e topi stanno alla larga, tieni l’attrezzatura sollevata da terra dove puoi e chiudi la cerniera della tenda dietro di te."
+        ],
+        [
+          "I serpenti sono attivi di notte?",
+          "Alcuni sì. Il dipartimento dell’ambiente della Tasmania dice che i tiger snake e i lowland copperhead possono essere attivi nelle notti calde e che la maggior parte delle specie del continente è almeno in parte notturna. Porta scarpe chiuse e una torcia ogni volta che giri per il campo dopo il tramonto."
+        ],
+        [
+          "Cosa faccio se un serpente mi morde mentre campeggio da solo?",
+          "Chiama Triple Zero (000), o il 112 se il 000 non si collega da cellulare, poi fascia il morso e tutto l’arto meglio che puoi e resta fermo finché arrivano i soccorsi. La linea guida di rianimazione dice che, se i soccorsi non possono raggiungerti, devi premere sul morso se possibile, non immobilizzare l’arto e spostarti per cercare aiuto."
+        ],
+        [
+          "Devo lavare o succhiare un morso di serpente?",
+          "No. Non lavare, non incidere e non succhiare il morso, e non usare un laccio emostatico. Il veleno rimasto sulla pelle o sui vestiti può aiutare a identificare il serpente."
+        ],
+        [
+          "Quanto tempo ci mettono a comparire i sintomi di un morso di serpente?",
+          "Dipende. St John Ambulance Australia dice che i sintomi possono non comparire per un’ora o più, e l’Australian and New Zealand Committee on Resuscitation dice che il collasso può arrivare entro 10-60 minuti. Tratta subito ogni sospetto morso come un’emergenza."
+        ],
+        [
+          "Devo uccidere un serpente nel mio campeggio?",
+          "No. Indietreggia e lascialo andare. Molti serpenti australiani sono protetti e il Queensland dice che la maggior parte dei morsi avviene quando si cerca di catturarli o ucciderli."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Healthdirect: morsi di serpente"
+        },
+        {
+          "label": "Australian and New Zealand Committee on Resuscitation: primo soccorso per morso di serpente australiano"
+        },
+        {
+          "label": "Australian and New Zealand Committee on Resuscitation: tecnica di immobilizzazione a pressione"
+        },
+        {
+          "label": "St John Ambulance Australia: morso di serpente"
+        },
+        {
+          "label": "NSW Poisons Information Centre: primo soccorso per avvelenamenti"
+        },
+        {
+          "label": "Queensland Government: serpenti"
+        },
+        {
+          "label": "Dipartimento dell’ambiente del Queensland: domande frequenti sui serpenti"
+        },
+        {
+          "label": "Queensland Parks and Forests: Conondale Range Great Walk"
+        },
+        {
+          "label": "Natural Resources and Environment Tasmania: serpenti della Tasmania"
+        },
+        {
+          "label": "NSW National Parks: incontri con la fauna selvatica"
+        },
+        {
+          "label": "NSW National Parks: sanguisughe, zecche, serpenti e ragni"
+        },
+        {
+          "label": "South Australian Department for Environment and Water: serpenti"
+        }
+      ]
+    },
+    "swag-camping-australia": {
+      "title": "Campeggio con lo swag in Australia: tipi, montaggio e dove si può (2027)",
+      "description": "Swag singolo o doppio, quanto costano (da circa 215 $ nuovi), come montarlo e stagionarlo, swag o tenda, e dove puoi srotolarne uno senza problemi.",
+      "region": "Australia",
+      "imageAlt": "Uno swag di tela srotolato con un sacco a pelo sulla terra rossa accanto a un camino di mattoni all’alba a William Creek, South Australia",
+      "intro": "Lo swag (il sacco-tenda australiano) è un rotolo da letto di tela con il materasso incorporato: fa per te se viaggi in veicolo, cambi posto quasi ogni giorno e vuoi un letto già pronto. Prendi un singolo per una persona e un doppio per due, calcola da circa 215 $ per uno nuovo e dormici dove il campeggio con la tenda è permesso. Lascia perdere se viaggi a piedi o se vuoi spazio per stare seduto in una giornata di pioggia.",
+      "sections": [
+        {
+          "heading": "Quale swag comprare",
+          "body": [
+            "Scegli lo swag più piccolo in cui dormi bene, perché deve stare in auto. Lo swag tradizionale è una busta piatta di tela con materasso, zip e aletta per la testa. Si monta quasi senza fatica e arrotolato è più piatto di uno con struttura. Lo swag a cupola o autoportante aggiunge delle aste, così la tela resta lontana dal viso, con finestre a rete per tenere fuori gli insetti e far circolare l’aria. Alcuni hanno un materasso che si gonfia da solo.",
+            "Il singolo è per una persona. Il doppio va bene per una coppia, o per chi vuole spazio anche per una borsa. Darche, per esempio, vende zone letto larghe da 900 mm per una persona a 1.400 mm e oltre per due, per lo più lunghe 2.150 mm. Prima di comprare, misura il bagagliaio o il cassone: anche arrotolato, uno swag è spesso lungo più di un metro. Se puoi, sdraiati dentro uno in negozio."
+          ],
+          "tips": [
+            "Il tradizionale è il più rapido",
+            "La cupola dà più spazio in altezza",
+            "Prima misura l’auto"
+          ],
+          "table": {
+            "caption": "Prezzi di listino consigliati degli swag OZtrail al 23 dicembre 2026. Con i saldi spesso costano meno.",
+            "head": [
+              "Swag",
+              "Posti",
+              "Prezzo",
+              "Ideale per"
+            ],
+            "rows": [
+              [
+                "Cooper Expedition, senza aste, circa 4,5 kg",
+                "1",
+                "214,99 $",
+                "Soste di una notte veloci"
+              ],
+              [
+                "Mitchell 900, autoportante",
+                "1",
+                "249,99 $",
+                "Un primo swag"
+              ],
+              [
+                "Biker Expedition",
+                "1",
+                "269,99 $",
+                "Viaggi in moto"
+              ],
+              [
+                "Mitchell 1550, autoportante",
+                "2",
+                "359,99 $",
+                "Una coppia con poco budget"
+              ],
+              [
+                "Sundowner 900",
+                "1",
+                "569,99 $",
+                "Viaggi più lunghi e più spazio"
+              ],
+              [
+                "Sundowner 1550",
+                "2",
+                "779,99 $",
+                "Due adulti in viaggio"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Swag o tenda, o tenda da tetto",
+          "body": [
+            "Porta lo swag se cambi posto ogni giorno e la tenda se ti fermi. Lo swag vince per velocità: la biancheria resta arrotolata dentro, quindi se arrivi tardi slacci due cinghie e dormi. La tenda vince per spazio e nei giorni di pioggia.",
+            "Una tenda da tetto ti tiene staccato da terra ma resta sull’auto, quindi la richiudi ogni volta che vai a fare la spesa. Anche uno swag su una brandina ti solleva da terra, ma ingombra di più. Se vuoi una cucina e dei vani che viaggiano con il letto, guarda piuttosto un camper trailer."
+          ],
+          "tips": [
+            "Swag per le soste brevi",
+            "Tenda per i campi base",
+            "La brandina solleva lo swag da terra"
+          ],
+          "table": {
+            "caption": "Swag e tenda a confronto.",
+            "head": [
+              "",
+              "Swag",
+              "Tenda"
+            ],
+            "rows": [
+              [
+                "Montaggio",
+                "Pochi minuti, oppure basta srotolarlo",
+                "Più lungo: monti la tenda, poi fai il letto"
+              ],
+              [
+                "Spazio",
+                "Solo per stare sdraiati",
+                "Seduto o in piedi, con l’attrezzatura dentro"
+              ],
+              [
+                "Ingombro",
+                "Rotolo voluminoso con il materasso dentro",
+                "Sacca più piccola, più il materasso a parte"
+              ],
+              [
+                "Lungo periodo di pioggia",
+                "Stretto",
+                "Molto meglio"
+              ],
+              [
+                "Ideale per",
+                "Road trip, soggiorni nelle station dell’outback, arrivi a tarda sera",
+                "Famiglie e più notti"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Come montare uno swag",
+          "body": [
+            "Scegli un terreno piano e leggermente rialzato e togli rametti e sassi prima di srotolare. Evita i letti dei torrenti, gli avvallamenti e i canali di scolo lungo le strade dove si raccoglie l’acqua, e campeggia sopra la linea dei detriti lasciati dalle piene. Guarda anche in alto: i parchi del South Australia sconsigliano di campeggiare direttamente sotto grandi eucalipti, che possono far cadere rami.",
+            "Se c’è pendenza, sistema lo swag con i piedi a valle e il lato della testa lontano dal vento e dal fumo del <a data-guide=\"campfires-camping-australia\">falò</a>. Monta le aste, pianta i picchetti agli angoli e i tiranti, e apri le finestre sotto le loro alette perché il respiro possa uscire. Tienilo ben lontano dal fuoco, perché le scintille viaggiano.",
+            "Tieni la zip chiusa finché non entri. Così lasci fuori zanzare, formiche e tutto ciò che cerca un posto caldo, e nella nostra <a data-guide=\"snakes-camping-australia\">guida a serpenti e campeggio</a> trovi le abitudini da conoscere nelle zone con serpenti. Il cibo tienilo nel veicolo, mai nello swag."
+          ],
+          "tips": [
+            "Terreno piano, rialzato e libero",
+            "Non sotto i rami degli eucalipti",
+            "Zip chiusa fino a dormire"
+          ]
+        },
+        {
+          "heading": "Cosa serve per dormire in swag",
+          "body": [
+            "Oltre allo swag servono poche cose. Porta un sacco a pelo adatto alla notte più fredda che prevedi, perché la tela ferma il vento ma a scaldarti è il sacco. Nel deserto e nell’interno le notti possono essere molto più fredde dei giorni. Aggiungi un cuscino, un piccolo telo su cui stare in piedi, una torcia frontale e un posto asciutto per gli scarponi.",
+            "Un tendalino o un secondo telo rende la pioggia sopportabile. Una brandina aiuta su terreno sassoso o fangoso e per chi fa fatica ad alzarsi da terra. Per il resto del viaggio, acqua, attrezzatura da cucina e pronto soccorso, usa la nostra <a data-guide=\"camping-packing-list-australia\">lista dei bagagli</a> per il campeggio."
+          ],
+          "tips": [
+            "Sacco a pelo per la notte più fredda",
+            "Torcia frontale e un posto asciutto per gli scarponi",
+            "Telo o tendalino per la pioggia"
+          ]
+        },
+        {
+          "heading": "Pioggia, condensa e stagionatura",
+          "body": [
+            "Stagiona a casa uno swag di tela nuovo prima del primo viaggio, a meno che il produttore non dica che non serve. Il metodo di OZtrail: montalo completamente, bagna tutta la tela con il tubo dell’acqua insistendo sulle cuciture, lascialo asciugare del tutto e ripeti per due o tre cicli, poi passa un sigillante sulle cuciture. Darche dice che i suoi swag arrivano con le cuciture già sigillate e non richiedono la stagionatura, anche se farla non fa male.",
+            "Quando piove, tieni borse e vestiti lontani dalle pareti di tela, tieni le alette sopra le finestre e non chiudere tutto: un po’ di ricambio d’aria riduce la condensa. Con il caldo, apri la rete e dormi sopra il sacco a pelo. Se lo arrotoli bagnato, srotolalo di nuovo lo stesso giorno o appena sei a casa. La tela riposta umida fa la muffa, che è difficile da togliere e la indebolisce."
+          ],
+          "tips": [
+            "Bagna, asciuga, ripeti",
+            "Lascia circolare un po’ d’aria",
+            "Non riporlo mai umido"
+          ]
+        },
+        {
+          "heading": "Dove puoi srotolare uno swag",
+          "body": [
+            "Tratta lo swag come una tenda: lo usi dove il campeggio è permesso e non dove è vietato. Nei parchi nazionali significa una piazzola prenotata o segnalata. Nel <a data-guide=\"camping-rules-queensland\">Queensland</a> devi acquistare il permesso di campeggio prima di sistemarti, e a K'gari l’ente dei parchi raccomanda vivamente alle famiglie con bambini di meno di 14 anni di campeggiare in un’area recintata a causa dei dingo.",
+            "Le aree di sosta sono la trappola più comune. Il Queensland consente ai veicoli di fermarsi fino a 20 ore, salvo diversa indicazione, ma precisa che le aree di sosta non sono luoghi per campeggiare, e il Western Australia dice che le sue aree di sosta da 24 ore non sono pensate per il campeggio. Spiagge e lungomari cittadini spesso vietano del tutto il campeggio notturno. Le nostre guide al <a data-guide=\"is-free-camping-legal-australia\">campeggio libero</a> con la tenda, alle soste notturne nelle aree di sosta e al campeggio in spiaggia spiegano le regole."
+          ],
+          "tips": [
+            "Piazzola prenotata o segnalata",
+            "Nei parchi del Queensland prima il permesso",
+            "Un’area di sosta non è un campeggio"
+          ]
+        },
+        {
+          "heading": "Dormire in swag a Uluru",
+          "body": [
+            "Dentro l’Uluru-Kata Tjuta National Park non si può campeggiare, quindi dormi all’Ayers Rock Campground a Yulara, a circa 20 km dalla roccia. Ha piazzole con corrente e senza corrente, una piazzola solo per tende, piscina, barbecue e lavanderia. Indica la piazzola solo per tende da 30 $ a notte e quella senza corrente da 55 $ a notte, secondo i prezzi letti il 23 dicembre 2026, che cambiano con le date e la domanda.",
+            "La piazzola solo per tende non accetta veicoli, quindi scegline una che li accetti se vuoi l’auto accanto allo swag. Curtin Springs, più lontano, in una station (grande allevamento dell’outback) in attività, è l’altro campeggio indicato da Parks Australia. La nostra guida al campeggio vicino a Uluru confronta le opzioni."
+          ],
+          "tips": [
+            "Niente campeggio nel parco nazionale",
+            "Yulara è la base",
+            "Controlla quali piazzole accettano veicoli"
+          ]
+        },
+        {
+          "heading": "Pulizia e rimessaggio",
+          "body": [
+            "Spazzola via lo sporco, pulisci le macchie con una spazzola morbida e un panno umido, e usa solo un sapone neutro o un detergente per tela, sciacquando bene. Darche dice di non lavare mai uno swag in lavatrice, e detersivo e candeggina tolgono l’impermeabilità. Lava la fodera del materasso a parte, seguendo l’etichetta.",
+            "Asciuga tutto lo swag, soprattutto base e cuciture, poi riponilo in un posto fresco e asciutto, lontano da topi e ratti. Reimpermeabilizzalo quando l’acqua inizia a penetrare invece di scivolare via a gocce."
+          ],
+          "tips": [
+            "Niente lavatrice",
+            "Asciuga base e cuciture",
+            "Riponilo lontano dai roditori"
+          ]
+        },
+        {
+          "heading": "Organizza le notti in swag con AussieCamps",
+          "body": [
+            "AussieCamps mette campeggi, <a data-guide=\"caravan-park-vs-holiday-park\">caravan park</a> e aree di sosta su un’unica mappa, con servizi, tariffe e regole pubblicati dagli enti, così vedi quali soste accettano le tende prima di arrivarci. Salva i campeggi in un viaggio e controlla distanza e meteo per ogni notte.",
+            "Le regole cambiano e vale il cartello, quindi controlla la pagina di chi gestisce il terreno prima di srotolare lo swag. AussieCamps funziona su iPhone."
+          ],
+          "tips": [
+            "Controlla cosa permette un campeggio",
+            "Salva ogni notte in un viaggio",
+            "Il cartello vale più dell’elenco"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Lo swag è meglio di una tenda?",
+          "Per soste rapide di una notte con un veicolo sì: materasso e biancheria restano dentro e lo srotoli in pochi minuti. Per più notti nello stesso campeggio, con la pioggia o con la famiglia, è meglio una tenda, perché ci stai in piedi o seduto e tieni asciutta l’attrezzatura."
+        ],
+        [
+          "Gli swag sono impermeabili?",
+          "Un buono swag di tela respinge la pioggia, ma uno nuovo può richiedere prima la stagionatura: bagna la tela e lasciala asciugare due o tre volte, e sigilla le cuciture se lo dice il produttore. Alcuni produttori dicono che i loro swag sono pronti all’uso, quindi leggi le istruzioni."
+        ],
+        [
+          "Si può dormire in swag a Uluru?",
+          "Non dentro l’Uluru-Kata Tjuta National Park, dove non c’è campeggio. Dormi all’Ayers Rock Campground a Yulara, che indica la piazzola solo per tende da 30 $ a notte e quella senza corrente da 55 $ a notte."
+        ],
+        [
+          "Posso dormire in uno swag in un’area di sosta?",
+          "Meglio non contarci. Il Queensland dice che le aree di sosta non sono luoghi per campeggiare, e il Western Australia dice che nemmeno quelle da 24 ore sono pensate per il campeggio. Leggi il cartello e verifica con l’ente stradale prima di srotolare lo swag."
+        ],
+        [
+          "Posso usare una stufa o un fornello nello swag?",
+          "No. NSW National Parks dice di non usare mai fornelli a gas o a combustibile per scaldare una tenda e di non cucinare mai in uno spazio da campeggio chiuso, a causa del monossido di carbonio. Scaldati invece con il sacco a pelo e un cappello."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OZtrail: swag"
+        },
+        {
+          "label": "OZtrail: come stagionare uno swag"
+        },
+        {
+          "label": "Darche: cura degli swag"
+        },
+        {
+          "label": "Darche: swag da campeggio"
+        },
+        {
+          "label": "NSW National Parks: sicurezza in campeggio"
+        },
+        {
+          "label": "National Parks and Wildlife Service South Australia: campeggiare in sicurezza"
+        },
+        {
+          "label": "Queensland Parks and Forests: prenotazioni dei campeggi"
+        },
+        {
+          "label": "Queensland Parks and Forests: come comportarsi con i dingo a K'gari"
+        },
+        {
+          "label": "Queensland Government: aree di sosta"
+        },
+        {
+          "label": "Main Roads Western Australia: guidare su lunghe distanze"
+        },
+        {
+          "label": "Parks Australia: campeggio a Uluru-Kata Tjuta"
+        },
+        {
+          "label": "Ayers Rock Resort: Ayers Rock Campground"
         }
       ]
     }
