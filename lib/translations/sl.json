@@ -631,7 +631,9 @@
     "caravan-park-cabins-australia": "Primerjate hišice vzdolž poti? Shranite vsak park v potovanje v <a>aplikaciji AussieCamps</a> in oglejte si vožnjo med eno nočjo in drugo.",
     "farm-stays-australia": "Vozite na kmetijo? Označite postanke in kmetijo na enem potovanju v <a>aplikaciji AussieCamps</a>, preden zapustite mesto.",
     "snakes-camping-australia": "Ko izbirate, kje boste spali v deželi kač, <a>aplikacija AussieCamps</a> prikaže objekte vsakega kampa in kako daleč je od zadnjega mesta.",
-    "swag-camping-australia": "Preden swag pritrdite na streho, preverite, ali postajališče za nocoj sprejme šotore: <a>aplikacija AussieCamps</a> prikazuje objekte, pristojbine in pravila vsakega kampa."
+    "swag-camping-australia": "Preden swag pritrdite na streho, preverite, ali postajališče za nocoj sprejme šotore: <a>aplikacija AussieCamps</a> prikazuje objekte, pristojbine in pravila vsakega kampa.",
+    "albany-to-esperance-drive": "Noč v Bremer Bay, kamp v Hopetoun in rezervacijo za Lucky Bay dajte na eno potovanje v <a>aplikaciji AussieCamps</a>, preden pri Albany zavijete proti vzhodu.",
+    "hobart-to-cradle-mountain-drive": "Primerjajte poti po Midlandu, Highland Lakes in zahodni obali v <a>aplikaciji AussieCamps</a> in izberite kraj za prenočitev, preden zapustite Hobart."
   },
   "pitchUi": {
     "eyebrow": "AussieCamps za iPhone",
@@ -68681,6 +68683,724 @@
         },
         {
           "label": "Ayers Rock Resort: Ayers Rock Campground"
+        }
+      ]
+    },
+    "albany-to-esperance-drive": {
+      "title": "Vožnja od Albany do Esperance 2027: 480 km, postanki in kampiranje",
+      "description": "Od Albany do Esperance je približno 480 km in 5 do 6 ur vožnje po South Coast Highway. Kje se ustaviti, ovinka do Bremer Bay in Hopetoun ter cene kampiranja za dva.",
+      "region": "Western Australia",
+      "imageAlt": "Modro morje in dolga bela plaža, videna s Point Ann, z Barren Ranges čez zaliv v Fitzgerald River National Park",
+      "intro": "Od Albany do Esperance je približno 480 km po South Coast Highway, asfaltirana pot za 5 do 6 ur, ki vodi skozi Jerramungup in Ravensthorpe. Cesta večinoma poteka v notranjosti, zato so plaže, kiti in najboljši kampi ob stranskih cestah. Za pot si vzemite tri dni, prenočite v Bremer Bay in Hopetoun, poleti pa rezervirajte vnaprej.",
+      "sections": [
+        {
+          "heading": "Razdalja in čas vožnje od Albany do Esperance",
+          "body": [
+            "Neposredna vožnja je dolga približno 480 km in traja 5 do 6 ur z avtomobilom brez postankov. Main Roads <a data-guide=\"camping-rules-western-australia\">Western Australia</a> navaja 481 km in 5 ur 11 minut, načrtovanje poti OpenStreetMap pa daje približno 5 ur 40 minut. Cesta iz Albany vodi mimo Manypeaks in Wellstead, mimo Boxwood Hill, Gairdner in Jerramungup, nato skozi Ravensthorpe in Munglinup do Esperance.",
+            "V kombiju ali s počitniško prikolico si vzemite več časa in poskusite ne končati poti v temi. Main Roads svetuje pozornost na živali na podeželskih cestah, zlasti ob mraku in zori. V nasprotni smeri, od Esperance do Albany, so razdalje enake."
+          ],
+          "tips": [
+            "Približno 480 km, asfaltirano",
+            "5 do 6 ur vožnje",
+            "Ne po mraku"
+          ],
+          "table": {
+            "caption": "Odseki na South Coast Highway, zaokroženi po načrtovanju poti OpenStreetMap za avtomobil, brez ovinkov.",
+            "head": [
+              "Odsek",
+              "Razdalja",
+              "Čas vožnje"
+            ],
+            "rows": [
+              [
+                "Od Albany do Manypeaks",
+                "40 km",
+                "35 min"
+              ],
+              [
+                "Od Manypeaks do Wellstead",
+                "60 km",
+                "45 min"
+              ],
+              [
+                "Od Wellstead do Jerramungup",
+                "80 km",
+                "1 h"
+              ],
+              [
+                "Od Jerramungup do Ravensthorpe",
+                "115 km",
+                "1 h 20 min"
+              ],
+              [
+                "Od Ravensthorpe do Munglinup",
+                "80 km",
+                "1 h"
+              ],
+              [
+                "Od Munglinup do Esperance",
+                "105 km",
+                "1 h 15 min"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Koliko dni in kateri ovinki",
+          "body": [
+            "Tri dni so primerna dolžina za večino ljudi. Prvi dan se odpeljite od Albany do Bremer Bay, približno 180 km, drugi dan nazaj do Jerramungup in čez do Hopetoun, približno 260 km, tretji dan pa končajte v Esperance, približno 240 km.",
+            "Pot prek Bremer Bay doda približno 100 km in malo več kot uro k neposredni vožnji. Če imate dva dni, jo izpustite in prenočite v Hopetoun, ki je 50 km južno od Ravensthorpe ob stranski cesti. Če imate en dan, peljite naravnost in se ustavite za gorivo in pretegnitev nog v Jerramungup in Ravensthorpe.",
+            "Če začenjate v mestu, prvo polovico pokriva naša vožnja od Perth do Albany. <a data-guide=\"perth-to-esperance-drive\">Vožnja od Perth do Esperance</a> je krajša pot, če ne potrebujete južne obale."
+          ],
+          "tips": [
+            "Trije dnevi: Bremer Bay, Hopetoun, Esperance",
+            "Dva dni: prenočite v Hopetoun",
+            "Bremer Bay doda približno 100 km"
+          ]
+        },
+        {
+          "heading": "Od Albany do Bremer Bay: plažni kampi in zatoke",
+          "body": [
+            "Najboljša prva noč je Bremer Bay, če želite mesto in <a data-guide=\"caravan-park-vs-holiday-park\">kamp za prikolice</a>, ali eden od plažnih kampov, če se na pot odpravite pozno. Waychinicup Inlet je najlepši, približno 67 km od Albany: majhen kamp v narodnem parku med granitom ob izlivu reke, 16 AUD za odraslega, kdor prvi pride, prvi melje, brez pitne vode in brez prostora, primernega za prikolice. Cheynes Beach Caravan Park je v bližini, v podobni razdalji od Albany.",
+            "City of Albany ima tri <a data-guide=\"is-free-camping-legal-australia\">brezplačne kampe</a> približno 45 do 50 km vzhodno od mesta. Bettys Beach ima zelo strm dovoz in je za kampiste zaprt od sredine februarja do konca aprila, East Bay je pretesen za prikolice in velike kombije, Normans Beach pa ima do šest senčnih prostorov za zatoko. Bivanje je omejeno na sedem dni, ognji niso dovoljeni, psi morajo biti na povodcu, mobilni signal pa je slab ali ga ni.",
+            "Cape Riche, približno 100 km od Albany, z 18 km makadamske ceste južno od Wellstead, je prostornejša izbira. Ima približno 20 mest, oskrbnika vse leto, stranišča in hladne prhe, za 20 AUD na mesto na noč za dva odrasla in dva otroka. Psi tam niso dovoljeni. V Bremer Bay imata tako Bremer Bay Caravan Park kot Bremer Bay Beaches Resort and Tourist Park mesta z elektriko in brez nje. Zunaj mesta kamp Millers Point v upravi Shire of Jerramungup stane 10 AUD na osebo, staro 16 let ali več."
+          ],
+          "tips": [
+            "Waychinicup: šotori in majhni kombiji",
+            "Trije brezplačni kampi City of Albany",
+            "Cape Riche: oskrbnik vse leto"
+          ]
+        },
+        {
+          "heading": "Fitzgerald River National Park: katero stran obiskati",
+          "body": [
+            "Če imate en dan, najprej obiščite stran Hopetoun, za kite pa Point Ann. Park leži med Bremer Bay in Hopetoun in ima dva konca, ki ne ustrezata istemu obisku. Ima 75 rastlinskih vrst, ki jih ni nikjer drugje, vstopnina pa je 18 AUD na vozilo, ločeno od <a data-guide=\"camping-fees-australia-2026\">pristojbin za kampiranje</a>.",
+            "Na vzhodu Hamersley Drive vodi iz Hopetoun 28 km asfaltirane ceste mimo plaž in razglednih točk, kampirišče Four Mile pa je približno 11 km naprej. Ima 15 mest za kampiranje, tople prhe, kuhinjo s plinskimi štedilniki in stane 21 AUD za odraslega, rezervirate ga na spletu. Hamersley Inlet, globlje v parku, je kamp Shire of Ravensthorpe za 22,50 AUD na mesto.",
+            "Na zahodu ima Point Ann ploščadi za opazovanje kitov, ki so polne od junija do konca oktobra, bližnji kamp St Mary Inlet pa stane 16 AUD za odraslega, kdor prvi pride, prvi melje. Je približno 80 km od Jerramungup, velik del cestnega omrežja v parku je makadamskega, ceste pa se lahko po dežju spremenijo, zato preverite razmere, preden zavijete s ceste. Od novembra do maja kitov ni videti, zato je Hopetoun boljša izraba dneva."
+          ],
+          "tips": [
+            "Vzhodna stran: asfaltirani Hamersley Drive",
+            "Zahodna stran: kiti pri Point Ann, junij do oktober",
+            "Brez tabornih ognjev in brez psov"
+          ]
+        },
+        {
+          "heading": "Ravensthorpe in Hopetoun",
+          "body": [
+            "Hopetoun je najboljša druga noč, s plažo, trgovinami in narodnim parkom na pragu. Ravensthorpe je izbira, če raje ostanete ob cesti: Green Haven Tourist Park tam sprejema pse, ima mesta z elektriko od 45 AUD in brez elektrike od 40 AUD za dve osebi, za mesta pa rezervacija ni potrebna.",
+            "Hopetoun ima Hopetoun Beachside Caravan Park in Wavecrest Tourist Park. Za kamp tik ob pesku se odpeljite vzhodno po Southern Ocean Road do Mason Bay, 38 km, ali Starvation Bay, 48 km. Oba sta kampa Shire of Ravensthorpe, dostopna z 2WD, s stranišči z jamo in <a data-guide=\"dump-points-australia-guide\">točkami za praznjenje</a>, brez pitne vode in elektrike, za 22,50 AUD na mesto na noč. Treba ju je rezervirati in plačati na spletu pred prihodom, rezervacije pa se odprejo 210 dni vnaprej."
+          ],
+          "tips": [
+            "Hopetoun za plaže, Ravensthorpe za cesto",
+            "Občinske plažne kampe rezervirajte na spletu",
+            "Prinesite lastno vodo"
+          ]
+        },
+        {
+          "heading": "Od Ravensthorpe do Esperance: Munglinup, Stokes in Cape Le Grand",
+          "body": [
+            "Zadnji odsek prekinite pri Munglinup Beach ali Stokes Inlet ali pa ga prevozite in kampirajte pri Cape Le Grand. Munglinup Beach, 130 km zahodno od Esperance, ima kamp Shire of Esperance za 20 AUD na mesto, ki se plača v Munglinup Beach <a data-guide=\"caravan-park-vs-holiday-park\">Caravan Park</a>. Kamp za prikolice sprejema pse, njegove najvišje cene od septembra do maja pa so 50 AUD za mesto z elektriko za kombi in 45 AUD za mesto z elektriko za šotor za dve osebi.",
+            "Stokes National Park, približno 80 km zahodno od Esperance, ima kampirišče Benwenerup ob zatoki, primerno za 2WD: 14 mest brez elektrike, plinske žare in stranišča z jamo, 16 AUD za odraslega plus 18 AUD vstopnine za vozilo, rezervacija na spletu. Quagi Beach, prav tako približno 80 km zahodno, je občinski kamp za 20 AUD s skrinjico za prostovoljno plačilo.",
+            "Cape Le Grand, približno 50 km jugovzhodno od Esperance, je tam, kjer je beli pesek. Kampirišči Lucky Bay in Le Grand Beach stanejo 21 AUD za odraslega plus vstopnina v park, rezervirate ju do 180 dni vnaprej. Naš <a data-guide=\"esperance-camping-guide\">vodnik po kampiranju v Esperance</a> pokriva njiju in Cape Arid dlje proti vzhodu."
+          ],
+          "tips": [
+            "Munglinup: občinski kamp ali kamp za prikolice",
+            "Stokes: rezervirajte Benwenerup",
+            "Cape Le Grand: rezervirajte mesece vnaprej"
+          ]
+        },
+        {
+          "heading": "Koliko stane kampiranje za dva",
+          "body": [
+            "Dva odrasla lahko kampirata brezplačno blizu Albany, za 20 AUD v občinskem kampu ali za 42 AUD plus 18 AUD vstopnine v priljubljenih kampih v narodnih parkih. V mestu Esperance računajte od 54 AUD do 82 AUD za mesto z elektriko. Kampiranje v narodnih parkih se plačuje na osebo, otroci od 6 do 15 let plačajo 5 AUD, otroci, mlajši od 6 let, kampirajo brezplačno. Parkovna vstopnica krije vstopnino 18 AUD za vozilo, ne pa kampiranja, vstopnina pa se zaračuna le prvi dan v parku.",
+            "Najvišje cene v <a data-guide=\"caravan-park-vs-holiday-park\">kampih za prikolice</a> so višje. Bremer Bay Caravan Park zaračunava 68 AUD za mesto z elektriko in 55 AUD za mesto brez elektrike v najvišji sezoni, od 20. decembra do 31. januarja ter ob nekaterih podaljšanih koncih tedna in praznikih, nato pade na 45 AUD z elektriko in 40 AUD brez elektrike do konca aprila."
+          ],
+          "tips": [
+            "Otroci, mlajši od 6 let, kampirajo brezplačno",
+            "Parkovna vstopnica krije vstop, ne kampiranja",
+            "Najvišje cene do 31. januarja v Bremer Bay"
+          ],
+          "table": {
+            "caption": "Cene na noč za dva odrasla v sredo, 17. februarja 2027, po vrstnem redu od Albany, po običajnih cenah. Vstopnina v narodni park je dodatnih 18 AUD na vozilo, razen pri Waychinicup.",
+            "head": [
+              "Kamp",
+              "Dva odrasla",
+              "Rezervacija"
+            ],
+            "rows": [
+              [
+                "Bettys Beach, East Bay, Normans Beach",
+                "Brezplačno",
+                "Kdor prvi pride"
+              ],
+              [
+                "Waychinicup Inlet",
+                "32 AUD",
+                "Kdor prvi pride"
+              ],
+              [
+                "Cheynes Beach Caravan Park",
+                "Vprašajte v kampu",
+                "Vprašajte v kampu"
+              ],
+              [
+                "Cape Riche",
+                "20 AUD na mesto",
+                "Kdor prvi pride"
+              ],
+              [
+                "Bremer Bay Caravan Park",
+                "45 AUD z elektriko, 40 AUD brez elektrike",
+                "Vprašajte v kampu"
+              ],
+              [
+                "Bremer Bay Beaches Resort",
+                "45 AUD z elektriko",
+                "Vprašajte v kampu"
+              ],
+              [
+                "Millers Point",
+                "20 AUD",
+                "Kdor prvi pride"
+              ],
+              [
+                "St Mary Inlet",
+                "32 AUD plus vstopnina",
+                "Kdor prvi pride"
+              ],
+              [
+                "Four Mile",
+                "42 AUD plus vstopnina",
+                "Na spletu, nujno"
+              ],
+              [
+                "Hamersley Inlet, Mason Bay, Starvation Bay",
+                "22,50 AUD na mesto, plus vstopnina pri Hamersley",
+                "Na spletu, nujno"
+              ],
+              [
+                "Hopetoun Beachside Caravan Park",
+                "45 AUD z elektriko, 37 AUD brez elektrike",
+                "Na spletu ali po telefonu"
+              ],
+              [
+                "Green Haven, Ravensthorpe",
+                "Od 45 AUD z elektriko, od 40 AUD brez elektrike",
+                "Za mesta ni potrebna"
+              ],
+              [
+                "Munglinup Beach Caravan Park",
+                "50 AUD z elektriko za kombi, 45 AUD z elektriko za šotor",
+                "Vprašajte v kampu"
+              ],
+              [
+                "Benwenerup, Stokes",
+                "32 AUD plus vstopnina",
+                "Na spletu, nujno"
+              ],
+              [
+                "Lucky Bay, Le Grand Beach",
+                "42 AUD plus vstopnina",
+                "Na spletu, nujno"
+              ],
+              [
+                "Pink Lake Holiday Park, Esperance",
+                "54 AUD z elektriko",
+                "Na spletu"
+              ],
+              [
+                "Bathers Paradise, Esperance",
+                "65 AUD z elektriko, 51 AUD brez elektrike",
+                "Na spletu"
+              ],
+              [
+                "RAC Esperance Holiday Park",
+                "82 AUD z elektriko, mest brez elektrike ni navedenih",
+                "Na spletu"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Poletne gneče, počivališča, voda in ogenj",
+          "body": [
+            "Poletje je sezona gneče, zato rezervirajte vsako noč, ki jo lahko. Turistična stran Esperance pravi, da je mesto od decembra do maja izjemno natrpano, večina <a data-guide=\"caravan-park-vs-holiday-park\">kampov za prikolice</a> in območij za kampiranje pa je polna vsako noč. V mestu stane mesto z elektriko za dva sredi februarja med tednom 54 AUD v Pink Lake Holiday Park, 65 AUD v Bathers Paradise in 82 AUD v RAC Esperance Holiday Park, Bathers Paradise pa ima tudi mesta brez elektrike za 51 AUD. Esperance Bay, Pine Grove in Bushlands so še tri možnosti.",
+            "Main Roads kaže 24-urna počivališča tik pred Ravensthorpe, pri Meridian in blizu Munglinup, drugo ima stranišče. Namenjena so odmoru med vožnjo, ne kampiranju, omejitev je 24 ur, zato preverite znak. Gorivo dolijte v Albany, Jerramungup in Ravensthorpe in vozite s seboj vodo, saj kampi v narodnih parkih nimajo vode, na katero bi se lahko zanesli. V Wellstead je <a data-guide=\"dump-points-australia-guide\">točka za praznjenje</a>.",
+            "<a data-guide=\"campfires-camping-australia\">Taborni ognji</a> v kampiriščih narodnih parkov nikoli niso dovoljeni, Shire of Esperance pa v svojih kampih prepoveduje odprte ognje od 1. novembra do 30. aprila. Kuhajte na plin in preverite Emergency WA za popolno prepoved kurjenja ognja, ki lahko prepove tudi to. Pravila za preostali del zvezne države so v našem vodniku po pravilih kampiranja v Western Australia."
+          ],
+          "tips": [
+            "Rezervirajte od decembra do maja",
+            "Gorivo v Jerramungup in Ravensthorpe",
+            "Preverite popolno prepoved ognja"
+          ]
+        },
+        {
+          "heading": "Načrtujte vožnjo od Albany do Esperance v AussieCamps",
+          "body": [
+            "Vožnjo nastavite kot potovanje v AussieCamps: dodajte Bremer Bay, Hopetoun in Esperance po vrsti ter si oglejte razdaljo in čas vožnje vsakega odseka z napovedjo za vsak postanek. Filtrirajte po <a data-guide=\"is-free-camping-legal-australia\">brezplačnih kampih</a>, psih ali straniščih in shranite rezervne kampe za noči, ko so vsa mesta zasedena.",
+            "Potovanje odprite, dokler imate mobilni signal, ker ga zemljevidi, načrtovanje poti in vreme potrebujejo. AussieCamps deluje na iPhone."
+          ],
+          "tips": [
+            "Vsako noč dodajte kot postanek",
+            "Shranite rezervni kamp",
+            "Odprite ga, preden zapustite Albany"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Kako daleč je od Albany do Esperance?",
+          "Približno 480 km po South Coast Highway ali 481 km po vodniku Main Roads Western Australia za razdalje. Računajte 5 do 6 ur vožnje z avtomobilom brez postankov, v kombiju ali s prikolico za vlečenjem pa dlje."
+        ],
+        [
+          "Ali lahko pot od Albany do Esperance prevozite v enem dnevu?",
+          "Da, cesta je asfaltirana in dan je dolg, a obvladljiv. Boljša sta dva ali trije dnevi, saj so Bremer Bay, Hopetoun in Fitzgerald River National Park vsi ob stranskih cestah."
+        ],
+        [
+          "Ali vozi avtobus od Albany do Esperance?",
+          "Da. Avtobus Transwa GE4 odpelje iz Albany ob sredah ob 11.45 in prispe v Esperance ob 18.00, s prestopom v Ravensthorpe. Povratna vožnja odpelje iz Esperance ob četrtkih ob 8.00. Časi se spreminjajo ob večini praznikov in šolskih počitnic, zato rezervirajte in preverite pri Transwa."
+        ],
+        [
+          "Koliko stane kampiranje med Albany in Esperance?",
+          "Od brezplačnega do približno 82 AUD na noč za dva. Kampirišča Bettys Beach, East Bay in Normans Beach, ki jih upravlja City of Albany, približno 45 do 50 km vzhodno od Albany, so brezplačna, dve označeni 24-urni počivališči pa sta blizu Ravensthorpe in Munglinup. V Esperance stane mesto z elektriko za dva sredi februarja med tednom 54 AUD v Pink Lake Holiday Park, 65 AUD v Bathers Paradise in 82 AUD v RAC Esperance Holiday Park."
+        ],
+        [
+          "Ali moram na poti do Esperance rezervirati kampiranje?",
+          "Za Four Mile, Lucky Bay, Le Grand Beach in Benwenerup da, plažne kampe Shire of Ravensthorpe pa je treba rezervirati in plačati na spletu. Waychinicup, St Mary Inlet, Cape Riche, Millers Point in kampi Shire of Esperance so po načelu kdor prvi pride, prvi melje."
+        ],
+        [
+          "Ali lahko od Albany do Esperance vzamem psa s seboj?",
+          "Da, vendar ne v narodne parke. Psi so dovoljeni na povodcu v kampiriščih City of Albany razen Cape Riche ter v kampih Munglinup Beach in Quagi Beach, ki jih upravlja Shire of Esperance."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Main Roads WA: počivališča in objekti, Albany do Esperance (2015)"
+        },
+        {
+          "label": "Načrtovanje poti OpenStreetMap (OSRM)"
+        },
+        {
+          "label": "Transwa: vozni red avtobusa GE4, Albany do Hopetoun s povezavo do Esperance"
+        },
+        {
+          "label": "City of Albany: kampiranje v naravi"
+        },
+        {
+          "label": "Explore Parks WA: pristojbine za kampiranje"
+        },
+        {
+          "label": "Explore Parks WA: območje za kampiranje Waychinicup Inlet"
+        },
+        {
+          "label": "Explore Parks WA: Fitzgerald River National Park"
+        },
+        {
+          "label": "Explore Parks WA: kampirišče Four Mile"
+        },
+        {
+          "label": "Explore Parks WA: kampirišče St Mary Inlet"
+        },
+        {
+          "label": "Explore Parks WA: Point Ann"
+        },
+        {
+          "label": "Explore Parks WA: kampirišče Benwenerup"
+        },
+        {
+          "label": "Explore Parks WA: kampirišče Lucky Bay"
+        },
+        {
+          "label": "Explore Parks WA: kampirišče Le Grand Beach"
+        },
+        {
+          "label": "Shire of Jerramungup: pristojbine in stroški 2026/27"
+        },
+        {
+          "label": "Shire of Ravensthorpe: občinska kampirišča"
+        },
+        {
+          "label": "Shire of Esperance: naša naravna obala"
+        },
+        {
+          "label": "Visit Esperance: osnovni kampi v naravi in narodni parki"
+        },
+        {
+          "label": "Visit Esperance: kampi za prikolice in počitniški kampi"
+        },
+        {
+          "label": "Bremer Bay Beaches Resort: cene"
+        },
+        {
+          "label": "Hopetoun Beachside Caravan Park: namestitev in cene"
+        },
+        {
+          "label": "Pink Lake Holiday Park: spletna rezervacija"
+        },
+        {
+          "label": "Bathers Paradise: spletna rezervacija"
+        },
+        {
+          "label": "RAC Esperance Holiday Park: spletna rezervacija"
+        },
+        {
+          "label": "Bremer Bay Caravan Park: cene"
+        },
+        {
+          "label": "Bremer Bay Beaches Resort and Tourist Park"
+        },
+        {
+          "label": "Green Haven Tourist Park: mesta za prikolice"
+        },
+        {
+          "label": "Munglinup Beach Caravan Park: namestitev in cene"
+        }
+      ]
+    },
+    "hobart-to-cradle-mountain-drive": {
+      "title": "Vožnja od Hobarta do Cradle Mountain 2027: poti, postanki in stroški",
+      "description": "Od Hobarta do Cradle Mountain je približno 320 km in 4 do 4,5 ure po Midland Highway. Primerjajte tri poti, kje se ustaviti in prespati ter koliko stane park.",
+      "region": "Tasmanija",
+      "imageAlt": "Majhno zvito drevo v plitvini na prodnatem bregu jezera Lake St Clair, čez vodo pa gozdnati griči",
+      "intro": "Od Hobarta do Cradle Mountain je približno 320 km in 4 do 4,5 ure po Midland Highway, nato naprej prek Deloraina in Sheffielda. To je najlažja od treh poti in prava izbira, če imate za pot le en dan. Če imate dva ali tri dni, raje zavijte na zahod mimo Mount Field in Lake St Clair. Tako ali drugače prenočite vsaj eno noč blizu parka.",
+      "sections": [
+        {
+          "heading": "Primerjava treh poti iz Hobarta",
+          "body": [
+            "Midland Highway izberite za hitrost, Highland Lakes Road za višinsko pokrajino, zahod pa za razglede na več dni. Vse tri ceste so asfaltirane. Tasmanske ceste so počasnejše, kot kaže zemljevid, zato za kombi in postanke za fotografiranje dodajte čas.",
+            "Highland Lakes Road, cesta A5, se pri Melton Mowbray odcepi od Midland Highway in prečka osrednjo planoto mimo Bothwella in Great Lake do Deloraina. Popolnoma asfaltirana je bila leta 2019, ob jezeru leži na okoli 1000 metrih in jo pozimi lahko zasuje sneg.",
+            "Z enim dnevom se po glavni cesti odpeljite do parka in tam prenočite. Z dvema dnevoma se gor odpeljite po glavni cesti, nazaj pa po Highland Lakes Road, kar je za pot tja in nazaj približno 625 km. S tremi ali več dnevi se odpeljite gor po zahodu, domov pa se vrnite prek Sheffielda in Midlands, tako da nobene ceste ne vidite dvakrat."
+          ],
+          "tips": [
+            "Midland Highway: najlažja",
+            "Highland Lakes: visoko in mirno",
+            "Zahodna obala: dva ali tri dni"
+          ],
+          "table": {
+            "caption": "Od Hobarta do Cradle Mountain po cesti, zaokroženo po OpenStreetMap načrtovanju poti z avtomobilom brez postankov.",
+            "head": [
+              "Pot",
+              "Razdalja",
+              "Čas vožnje",
+              "Najboljše za"
+            ],
+            "rows": [
+              [
+                "Midland Highway in Sheffield",
+                "Približno 320 km",
+                "4 do 4,5 ure",
+                "Prihod v enem dnevu"
+              ],
+              [
+                "Highland Lakes Road in Deloraine",
+                "Približno 305 km",
+                "Približno 4,5 ure",
+                "Jezera, ribiška mesta, planota"
+              ],
+              [
+                "Zahod prek Queenstowna in Tullaha",
+                "Približno 390 km",
+                "5,5 ure ali več",
+                "Mount Field, Lake St Clair, deževni gozd"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Pot po glavni cesti, postanek za postankom",
+          "body": [
+            "Iz Hobarta odpotujte do 9. ure in imeli boste čas za kosilo v Sheffieldu in sprehod po parku še isto popoldne. Oatlands, približno 85 km stran, je prvi dober kraj za pretegnitev nog, sledita Ross in Campbell Town. Naša vožnja <a data-guide=\"hobart-to-launceston-drive\">od Hobarta do Launcestona</a> zajema ta mesta, njihova počivališča in pravila o sadju in zelenjavi. Oatlands ima ob jezeru postajališče s svežo vodo in brezplačnim mestom za praznjenje odpadkov, odprtim ves čas, Ross pa je vreden kratkega sprehoda zaradi kamnitega mostu.",
+            "Pred Launcestonom najhitrejša pot zavije proti zahodu v smeri Deloraina. Od tam je do Sheffielda približno 35 km, do parka pa še približno 60 km po vijugasti cesti. <a data-guide=\"launceston-to-cradle-mountain-drive\">Vožnja od Launcestona do Cradle Mountain</a> podrobno opisuje to polovico poti, vključno z ovinkom do jam Mole Creek.",
+            "Natočite gorivo v Delorainu ali Sheffieldu in zadnji del vozite podnevi. Vombati in pademeloni so najbolj dejavni ob mraku in zori.",
+            "Deloraine leži ob Meander River, naslednje mesto Sheffield pa je znano po poslikavah na stenah. Hrano za noči v parku kupite v enem od obeh, saj je izbira po vzponu v hribe veliko manjša. V mestu izpraznite tudi kasetno stranišče."
+          ],
+          "tips": [
+            "Kosilo v Sheffieldu",
+            "Gorivo pred vzponom",
+            "Prispite pred mrakom"
+          ],
+          "table": {
+            "caption": "Približni odseki na poti po glavni cesti.",
+            "head": [
+              "Odsek",
+              "Razdalja",
+              "Čas"
+            ],
+            "rows": [
+              [
+                "Hobart do Oatlandsa",
+                "85 km",
+                "1 h 10 min"
+              ],
+              [
+                "Oatlands do Campbell Towna",
+                "50 km",
+                "40 min"
+              ],
+              [
+                "Campbell Town do Deloraina",
+                "95 km",
+                "1 h 10 min"
+              ],
+              [
+                "Deloraine do Sheffielda",
+                "35 km",
+                "30 min"
+              ],
+              [
+                "Sheffield do Cradle Mountain",
+                "60 km",
+                "1 h"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Zahodna pot v dveh ali treh dneh",
+          "body": [
+            "Zavijte na zahod, če je vožnja polovica počitnic. Prvi dan vodi ob reki Derwent do Mount Field, nekaj več kot uro vožnje od Hobarta, kjer je Russell Falls lahek sprehod blizu vhoda, kamp pa leži ob Tyenna River. Naslednji odsek pripelje do Lake St Clair pri Cynthia Bay, približno 170 km od Hobarta.",
+            "Od Derwent Bridge poteka Lyell Highway približno 90 km do Queenstowna, nato cesta vodi proti severu mimo Tullaha in navzgor do Cradle. Če imate četrti dan, dodajte Strahan. Naše <a data-guide=\"tasmania-west-coast-road-trip-strahan-cradle-mountain\">potovanje po zahodni obali prek Strahana in Cradle Mountain</a> zajema vse postanke.",
+            "Dva dni zadoščata, če prenočite v Queenstownu ali Tullahu in so sprehodi kratki. Tri dni je bolje, z nočjo na Mount Field in drugo ob Lake St Clair, tako da imate večer ob vodi. Te ceste so zelo vijugaste, zato načrtujte krajše dneve kot na celini."
+          ],
+          "tips": [
+            "Mount Field prvi dan",
+            "Lake St Clair za eno noč",
+            "Strahan potrebuje dodaten dan"
+          ]
+        },
+        {
+          "heading": "Kje prenočiti na poti",
+          "body": [
+            "Najprej rezervirajte noč blizu parka, nato dopolnite preostalo. Discovery Resorts Cradle Mountain ima mesta z elektriko, mesta brez elektrike in hišice. Za dva odrasla v sredini tedna sredi februarja so bila navedena mesta od 69 AUD in hišice od 378 AUD. Oskrba z vodo je omejena, zato priporočajo prihod z 9 litri na osebo na dan ali s polnimi rezervoarji. Waldheim Cabins, ki jih znotraj parka upravlja Parks and Wildlife, stanejo 152 AUD na noč za štiri ležišča, 228 AUD za šest in 304 AUD za osem, z najmanj dvema nočema in lastno posteljnino, zato dva odrasla za bivanje plačata najmanj 304 AUD.",
+            "Na poti po glavni cesti so postajališča Southern Midlands v Oatlandsu (72 ur) in Kemptonu (48 ur) brezplačna, prostovoljni prispevek je dobrodošel. Gowrie Park Wilderness Village blizu Sheffielda ima mesta z elektriko in brez nje ter sprejema hišne ljubljenčke. Deloraine ima <a data-guide=\"caravan-park-vs-holiday-park\">avtokamp</a> ob Meander River.",
+            "Na zahodni poti kamp Mount Field stane 24 AUD na noč brez elektrike in 35 AUD z elektriko, za največ šest oseb. Lake St Clair Tourist Park ima mesta z elektriko in brez nje pri Cynthia Bay, vendar samo za karavane, krajše od 9 metrov. Kamp Waratah Campground, občinski kamp ob jezeru severno od odcepa za Cradle, stane 31 AUD brez elektrike in 46,50 AUD z elektriko za parcelo, po načelu prvi pride, prvi dobi. Na teh poteh se noč za dva giblje od brezplačnega do 46,50 AUD na postajališčih, Mount Field in Waratah."
+          ],
+          "tips": [
+            "Najprej rezervirajte Cradle",
+            "Mount Field od 24 AUD za parcelo",
+            "Waratah ne sprejema rezervacij"
+          ],
+          "table": {
+            "caption": "Cene za noč za dva odrasla v sredo, 17. februarja 2027, po običajnih tarifah.",
+            "head": [
+              "Kje",
+              "Brez elektrike",
+              "Z elektriko",
+              "Pot"
+            ],
+            "rows": [
+              [
+                "Postajališči Oatlands in Kempton",
+                "Brezplačno",
+                "Nekaj v Kemptonu, brezplačno",
+                "Avtocesta"
+              ],
+              [
+                "Gowrie Park Wilderness Village",
+                "Vprašajte v kampu",
+                "Vprašajte v kampu",
+                "Avtocesta"
+              ],
+              [
+                "Kamp Mount Field",
+                "24 AUD",
+                "35 AUD",
+                "Zahod"
+              ],
+              [
+                "Lake St Clair Tourist Park",
+                "Vprašajte v kampu",
+                "Vprašajte v kampu",
+                "Zahod"
+              ],
+              [
+                "Kamp Waratah Campground",
+                "31 AUD",
+                "46,50 AUD",
+                "Zahod, ovinek"
+              ],
+              [
+                "Discovery Resorts Cradle Mountain",
+                "Mesta od 69 AUD",
+                "Vprašajte v kampu",
+                "V parku"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Koliko stane park za dva odrasla",
+          "body": [
+            "Za en dan na Cradle Mountain sta dve dnevni vstopnici Icon Daily Pass po 30,70 AUD, skupaj 61,40 AUD, najcenejša izbira in vključujeta prevoz s shuttlom. Kupite ju v obiskovalnem središču Cradle Mountain. Veljata en dan, zato dva dni stane 122,80 AUD, tretji dan pa je boljši nakup spodnja vstopnica Holiday Pass.",
+            "Če greste tudi na Mount Field ali Lake St Clair, raje kupite Holiday Pass: 98,35 AUD za vozilo za do osem oseb in dva meseca. Ne vključuje shuttla do Cradle, zato za vsakega odraslega dodajte 15,50 AUD, za dva odrasla skupaj 129,35 AUD. Navadna dnevna vstopnica za 49,15 AUD za vozilo Cradle Mountain sploh ne pokriva. Starejši, upokojenci in drugi imetniki kartic za popust dobijo popust pri nekaterih vstopnicah, otroci, mlajši od petih let, pa so brezplačni."
+          ],
+          "tips": [
+            "En dan na Cradle: Icon Daily Pass",
+            "Potovanje z avtom: Holiday Pass",
+            "Shuttle dodajte k Holiday Pass"
+          ],
+          "table": {
+            "caption": "Cene Parks and Wildlife Service za odrasle, preverjene 23. decembra 2026.",
+            "head": [
+              "Vstopnica",
+              "Cena",
+              "Vključuje shuttle do Cradle"
+            ],
+            "rows": [
+              [
+                "Icon Daily Pass, odrasli",
+                "30,70 AUD",
+                "Da"
+              ],
+              [
+                "Icon Daily Pass, družina (2 odrasla, 3 otroci)",
+                "73,75 AUD",
+                "Da"
+              ],
+              [
+                "Daily Pass, vozilo (ne za Cradle)",
+                "49,15 AUD",
+                "Ne"
+              ],
+              [
+                "Holiday Pass, vozilo, do 2 meseca",
+                "98,35 AUD",
+                "Ne"
+              ],
+              [
+                "Vozovnica za shuttle, odrasli, 72 ur",
+                "15,50 AUD",
+                "Ali je shuttle"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Dove Lake in shuttle",
+          "body": [
+            "Parkirajte pri obiskovalnem središču in se odpeljite s shuttlom, ki se ustavi pri Interpretation Centre, Snake Hill, Ronny Creek in Dove Lake. Od konca decembra do februarja vozi od 8.10 do 19.00, od jeseni naprej pa ima krajši urnik. Obiskovalno središče se odpre ob 8.00.",
+            "Krožna pot okoli Dove Lake je dolga 6 km, traja 2 do 3 ure in je pohod stopnje 3 s kratkimi strmimi odseki in številnimi stopnicami. Hodite v smeri urnega kazalca. Ronny Creek je postanek za lesene steze in za vombate. Vreme se hitro spremeni, zato tudi januarja vzemite s seboj dežno jakno in topel sloj."
+          ],
+          "tips": [
+            "Shuttle od obiskovalnega središča",
+            "Krožna pot okoli Dove Lake: 6 km",
+            "Pripravite se na mraz tudi poleti"
+          ]
+        },
+        {
+          "heading": "Z avtobusom, na izletu ali z najetim avtomobilom",
+          "body": [
+            "Če ne vozite sami, vnaprej rezervirajte prevoz ali izlet. Parks and Wildlife navaja prevoze do Cradle Mountain skozi vse leto iz Hobarta, Launcestona in Devonporta, poleti z več povezavami. Pot prek Launcestona odpira več možnosti, opoldanski shuttle podjetja Overland Track Transport iz Launcestona stane 110 AUD na osebo in prispe okoli 14.45.",
+            "Če najamete avtomobil, pred izbiro poti preverite pogoje najema, posebej če želite zapustiti asfaltirano cesto."
+          ],
+          "tips": [
+            "Rezervirajte pred potovanjem",
+            "Več možnosti iz Launcestona",
+            "Preverite poletne dni"
+          ]
+        },
+        {
+          "heading": "Poletje, vreme in požari",
+          "body": [
+            "Poletje je najlažji letni čas za vožnjo gor in tudi priljubljen, zato Cradle Mountain rezervirajte več tednov vnaprej. Sneg in sodra lahko padeta v katerem koli mesecu na visokih predelih, tudi na planoti Highland Lakes.",
+            "Mount Field in Cradle Mountain sta območji, kjer je dovoljeno le kuhanje na plinskih kuhalnikih, zato kuhajte na plin in ne računajte na <a data-guide=\"campfires-camping-australia\">kres</a>. Sezonske prepovedi kurjenja ognja zajemajo rezervate po velikem delu vzhodne in južne Tasmanije od konca oktobra, popolna prepoved kurjenja pa lahko prepove tudi kuhanje na ognju, zato pred odhodom preverite Tasmania Fire Service."
+          ],
+          "tips": [
+            "Cradle rezervirajte vnaprej",
+            "V parkih samo plinski kuhalniki",
+            "Prepovedi kurjenja preverite vsak dan"
+          ]
+        },
+        {
+          "heading": "Načrtujte vožnjo od Hobarta do Cradle Mountain v AussieCamps",
+          "body": [
+            "Vsako pot sestavite kot potovanje v AussieCamps: dodajte Oatlands, Sheffield in Cradle Mountain ali Mount Field in Lake St Clair ter primerjajte razdaljo in čas vožnje vsakega odseka, z vremensko napovedjo za vsak postanek. Shranite rezervne kampe za gneče ob koncih tedna.",
+            "Naložite pot do Cradle, preden izgubite signal, saj zemljevidi, načrtovanje poti in vreme zahtevajo povezavo. AussieCamps deluje na iPhone."
+          ],
+          "tips": [
+            "Primerjajte poti",
+            "Shranite rezervni kamp",
+            "Odprite ga, preden zapustite Hobart"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Koliko časa traja vožnja od Hobarta do Cradle Mountain?",
+          "Približno 4 do 4,5 ure za okoli 320 km po Midland Highway, brez postankov. Highland Lakes Road je krajša, približno 305 km, vendar ni hitrejša, pot po zahodni obali prek Queenstowna pa je dolga približno 390 km."
+        ],
+        [
+          "Ali se da od Hobarta do Cradle Mountain priti na enodnevnem izletu?",
+          "Da, vendar je to 8 do 9 ur vožnje tja in nazaj, kar pusti malo časa za pohode. Prenočite vsaj eno noč blizu parka ali se odpravite na organiziran izlet in pustite, da vozi nekdo drug."
+        ],
+        [
+          "Ali iz Hobarta vozi avtobus do Cradle Mountain?",
+          "Parks and Wildlife pravi, da je prevoz do obiskovalnega središča Cradle Mountain na voljo skozi vse leto iz Hobarta, Launcestona in Devonporta, poleti z več povezavami. Večino vozijo zasebni prevozniki, zato rezervirajte in preverite dneve, preden se zanesete nanj."
+        ],
+        [
+          "Kje se ustaviti med Hobartom in Cradle Mountain?",
+          "Na poti po glavni cesti v Oatlandsu, Rossu, Campbell Townu, Delorainu in Sheffieldu. Na zahodni poti na Mount Field zaradi Russell Falls, ob Lake St Clair in v Queenstownu."
+        ],
+        [
+          "Ali potrebujem vstopnico za park in vozovnico za shuttle na Cradle Mountain?",
+          "Da. Za vstop potrebujete vstopnico za park, odrasli pa za 72-urno vozovnico za shuttle plačajo 15,50 AUD, razen če imajo Cradle Mountain Icon Daily Pass, ki shuttle vključuje. Otroci, mlajši od 18 let, se vozijo brezplačno."
+        ],
+        [
+          "Koliko stane bivanje na Cradle Mountain?",
+          "Za dva odrasla v sredini tedna sredi februarja so bila pri Discovery Resorts Cradle Mountain navedena mesta od 69 AUD in hišice od 378 AUD na noč. Waldheim Cabins znotraj parka stanejo 152 AUD na noč za štiri ležišča z najmanj dvema nočema, torej najmanj 304 AUD za bivanje."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OpenStreetMap routing (OSRM)"
+        },
+        {
+          "label": "Wikipedia: Highland Lakes Road"
+        },
+        {
+          "label": "Parks and Wildlife Service Tasmania: vstopnice za parke in vstopnine"
+        },
+        {
+          "label": "Parks and Wildlife Service Tasmania: avtobus shuttle za Cradle Mountain"
+        },
+        {
+          "label": "Parks and Wildlife Service Tasmania: Dove Lake"
+        },
+        {
+          "label": "Parks and Wildlife Service Tasmania: Waldheim Cabins"
+        },
+        {
+          "label": "Parks and Wildlife Service Tasmania: kampiranje na Mount Field"
+        },
+        {
+          "label": "Parks and Wildlife Service Tasmania: načrtovanje Overland Track, prevoz"
+        },
+        {
+          "label": "Overland Track Transport: od Launcestona do Cradle Mountain"
+        },
+        {
+          "label": "Discovery Resorts Cradle Mountain: razpoložljivost in cene"
+        },
+        {
+          "label": "Discover Tasmania: Discovery Resorts Cradle Mountain"
+        },
+        {
+          "label": "Southern Midlands Council: oprema postajališč in mesta za praznjenje odpadkov"
+        },
+        {
+          "label": "Waratah-Wynyard Council: Waratah Campground"
+        },
+        {
+          "label": "Gowrie Park Wilderness Village: območje za karavane in kampiranje"
+        },
+        {
+          "label": "Lake St Clair Tourist Park: pogosta vprašanja"
+        },
+        {
+          "label": "Deloraine Apex Caravan Park"
+        },
+        {
+          "label": "Tasmania Fire Service"
         }
       ]
     }
