@@ -638,7 +638,9 @@
     "rooftop-tents-australia": "Gdy namiot jest już na dachu, użyj <a>aplikacji AussieCamps</a>, żeby znaleźć kempingi, gdzie zaparkujesz dokładnie tam, gdzie śpisz.",
     "four-weeks-australia-campervan-itinerary": "Wczytaj 15 przystanków do <a>aplikacji AussieCamps</a>, a każdą noc możesz zamienić na inny kemping w pobliżu.",
     "australia-and-new-zealand-one-trip": "Dzielisz jedne wakacje między dwa brzegi Morza Tasmana? Rozpisz australijskie noclegi w <a>aplikacji AussieCamps</a> i sprawdź, ile przejazdów zmieści się przed lotem.",
-    "travel-australia-without-a-car": "Bez prawa jazdy albo bez ochoty na prowadzenie? Zapisz w <a>aplikacji AussieCamps</a> kempingi, do których dojdziesz pieszo z każdego przystanku autobusowego."
+    "travel-australia-without-a-car": "Bez prawa jazdy albo bez ochoty na prowadzenie? Zapisz w <a>aplikacji AussieCamps</a> kempingi, do których dojdziesz pieszo z każdego przystanku autobusowego.",
+    "electric-car-road-trip-australia": "Jedziesz elektrykiem? Ułóż noclegi po kolei w <a>aplikacji AussieCamps</a> i przed wyjazdem sprawdź każdy odcinek względem zasięgu swojego auta.",
+    "australia-in-july-camping": "Szukasz ciepłej strony lipca? Ułóż północne przystanki w <a>aplikacji AussieCamps</a> przed początkiem ferii szkolnych."
   },
   "pitchUi": {
     "eyebrow": "AussieCamps na iPhone’a",
@@ -72518,6 +72520,572 @@
         },
         {
           "label": "Civil Aviation Safety Authority: przedmioty zabronione"
+        }
+      ]
+    },
+    "electric-car-road-trip-australia": {
+      "title": "Road trip samochodem elektrycznym po Australii 2027: ładowanie i koszty",
+      "description": "Road trip elektrykiem po Australii działa na głównych trasach: szybkie ładowanie na nowych stacjach NRMA kosztuje od 69 centów do 89 centów za kWh, a wiele caravan parków ogranicza podłączanie aut.",
+      "region": "Australia",
+      "imageAlt": "Szybka ładowarka dla aut elektrycznych pod łukowatym dachem na czerwonym żwirze przy Mundrabilla Roadhouse w Australii Zachodniej, a za nią road trainy zaparkowane o wschodzie słońca",
+      "intro": "Road trip samochodem elektrycznym po Australii jest możliwy. Najłatwiej zacząć od Hume Highway, trasy z Adelajdy do Melbourne, Great Ocean Road i południowego zachodu Australii Zachodniej. Nullarbor i outback też wchodzą w grę, ale wymagają planu ładowarka po ładowarce. Na szybkie ładowanie policz od 124 AUD do 160 AUD na 1 000 km i nie licz na to, że podłączysz auto na kempingu.",
+      "sections": [
+        {
+          "heading": "Czy można zrobić road trip samochodem elektrycznym?",
+          "body": [
+            "Tak, o ile zaplanujesz ładowanie, zanim zaplanujesz atrakcje. NRMA podaje, że jej sieć ma łączyć miasta co około 150 km, sieć RAA Charge w <a data-guide=\"camping-rules-south-australia\">Australii Południowej</a> w lipcu 2025 roku obejmowała 144 miejsca od Yalata do Mount Gambier, a WA EV Network ma szybkie ładowarki w 49 miejscach od Mundrabilla do Kununurra.",
+            "Zasięg sieci wciąż jest nierówny. NRMA zaznacza, że stacja może być przez długi czas oznaczona jako jeszcze nieczynna po rozpoczęciu prac, bo trzeba czekać na przyłącza prądu, a pojedyncza ładowarka na odludziu może się zepsuć. Sprawdź każdy postój w PlugShare lub w aplikacji sieci rano w dniu jazdy i wiedz, gdzie jest następna ładowarka, zanim odjedziesz z obecnej.",
+            "Jeśli to twój pierwszy wyjazd elektrykiem, wybierz trasę, na której co dwie godziny trafia się miasto z szybką ładowarką. Długie odcinki przez pustkowia zostaw na później, aż zobaczysz, jak auto zachowuje się przy 100 lub 110 km/h z całym sprzętem kempingowym na pokładzie."
+          ],
+          "tips": [
+            "Najpierw zaplanuj ładowanie",
+            "Miej zapasowy postój",
+            "Zacznij od ruchliwej trasy"
+          ]
+        },
+        {
+          "heading": "Jak daleko planować między ładowaniami",
+          "body": [
+            "Licz się ze znacznie mniejszym zasięgiem niż w folderze. Prędkość na autostradzie, wzniesienia, wiatr w twarz, chłodne poranki, klimatyzacja, bagażnik dachowy i pełny bagażnik zwiększają zużycie, a RACV ostrzega, że w takich warunkach EV może rozładowywać się szybciej, niż można się spodziewać.",
+            "Weźmy przykład. Auto z baterią 60 kWh, ładowane od 10 do 80%, odzyskuje 42 kWh. Jeśli na autostradzie zużywa 18 kWh na 100 km, wystarczy to na około 230 km między postojami. Przyjmij pojemność baterii swojego auta i średnie zużycie z ekranu, a do tego zostaw zapas na wypadek nieczynnej ładowarki. RACV radzi, by dla zdrowia baterii trzymać się między 20 a 80%, gdy to możliwe, a ładowanie zwalnia, im bardziej bateria jest pełna, więc dwa krótkie postoje zwykle wygrywają z jednym długim.",
+            "Jazda z przyczepą mocno skraca zasięg. NRMA podaje, że duża przyczepa kempingowa może go zmniejszyć o połowę lub więcej, a wiele stanowisk ładowania nie pozwala wjechać z podpiętą przyczepą, więc trzeba ją odczepić. Lekka przyczepa z podnoszonym dachem (pop-top) lub typu teardrop zabiera dużo mniej zasięgu."
+          ],
+          "tips": [
+            "Przy baterii 60 kWh planuj około 230 km na odcinek",
+            "Sprawdź własne zużycie",
+            "Przyczepa może zmniejszyć zasięg o połowę"
+          ]
+        },
+        {
+          "heading": "Ile kosztuje ładowanie w trasie",
+          "body": [
+            "Szybkie ładowanie kosztuje na kilometr mniej więcej tyle, co benzyna w aucie zużywającym 8 l na 100 km. NRMA ustala ceny według miejsca: w październiku 2026 roku stawki na nowych stacjach wynosiły od 0,69 AUD do 0,89 AUD za kWh, przed zniżką 5 centów dla członków, a w lipcu 2025 roku taryfa w Erldunda Roadhouse na <a data-guide=\"camping-rules-northern-territory\">Terytorium Północnym</a> wynosiła 0,99 AUD. Inne sieci ustalają własne ceny, które widać w ich aplikacjach przed rozpoczęciem ładowania.",
+            "Uważaj na opłaty za zajmowanie stanowiska. W WA EV Network po naładowaniu auta masz 10 minut na jego przestawienie, potem płacisz 1 AUD za minutę. Najtańsze mogą być holiday parki, bo NRMA Halls Gap pozwala gościom ładować za darmo, ale to decyzja samego parku, a nie reguła.",
+            "Tabela porównuje przejazd 1 000 km. Dane aut to przykładowe zużycie, więc wstaw własne liczby. W <a data-guide=\"australia-road-trip-fuel-cost-2026\">naszym poradniku o kosztach paliwa</a> znajdziesz ceny benzyny i diesla w poszczególnych miastach."
+          ],
+          "tips": [
+            "Sprawdź cenę w aplikacji",
+            "Przestaw auto, gdy jest pełne",
+            "Ceny różnią się między stacjami"
+          ],
+          "table": {
+            "caption": "Koszt przejechania 1 000 km. EV przy 18 kWh na 100 km (180 kWh) według cen z października 2026 roku na nowych stacjach NRMA; benzyna po 1,92 AUD za litr, czyli średnia dla Sydney z 16 grudnia 2026 roku z raportu ACCC, sprawdzona 23 grudnia 2026 roku.",
+            "head": [
+              "Auto i energia",
+              "Zużycie na 1 000 km",
+              "Koszt"
+            ],
+            "rows": [
+              [
+                "Szybkie ładowanie EV po 0,69 AUD za kWh",
+                "180 kWh",
+                "Około 124 AUD"
+              ],
+              [
+                "Szybkie ładowanie EV po 0,89 AUD za kWh",
+                "180 kWh",
+                "Około 160 AUD"
+              ],
+              [
+                "Auto benzynowe przy 8 l na 100 km",
+                "80 l",
+                "Około 154 AUD"
+              ],
+              [
+                "Hybryda przy 6 l na 100 km",
+                "60 l",
+                "Około 115 AUD"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Które trasy pasują do EV",
+          "body": [
+            "Zacznij od południowego wschodu i południowego zachodu, gdzie miasta leżą blisko siebie. Przykładowa trasa RACV z Melbourne do Sydney przez Hume Highway, około 870 km, ma trzy postoje na szybkie ładowanie w Euroa, Holbrook i Goulburn, a przy Great Ocean Road, jak podaje RACV, ładowarek jest sporo.",
+            "Przez Nullarbor sieć RAA z <a data-guide=\"camping-rules-south-australia\">Australii Południowej</a> sięga do Yalata, NRMA przebudowała i ponownie otworzyła ładowarkę w Border Village w październiku 2026 roku, a sieć w Australii Zachodniej zaczyna się w Mundrabilla. Na przejazd zostaw zapasowy dzień i zabierz kabel Type 2 oraz przenośną ładowarkę na 15 A do wolnego ładowania. NRMA otworzyła też ładowarkę solarną w Yunta przy Barrier Highway, która zamyka lukę około 300 km między Broken Hill a Peterborough.",
+            "W <a data-guide=\"camping-rules-queensland\">Queensland</a> NRMA podaje, że stanowa elektryczna autostrada łączy Longreach z Cairns oraz Brisbane z Mount Isa, a w głębi lądu przybywa kolejnych stacji. Na Terytorium Północnym i w głębokim outbacku odstępy są długie, a ładowarek mało, więc sprawdź każdą z nich, zanim zdecydujesz się na dany odcinek."
+          ],
+          "tips": [
+            "Najpierw południowy wschód i południowy zachód",
+            "Nullarbor wymaga zapasowego dnia",
+            "Odstępy w outbacku są długie"
+          ],
+          "table": {
+            "caption": "Odległości drogowe jak w naszych poradnikach o trasach. Do czasu jazdy dolicz czas ładowania.",
+            "head": [
+              "Trasa",
+              "Odległość",
+              "Ładowanie"
+            ],
+            "rows": [
+              [
+                "Perth – Margaret River",
+                "275–290 km",
+                "Krótki odcinek, dla wielu EV najwyżej jedno doładowanie"
+              ],
+              [
+                "Adelajda – Melbourne",
+                "Około 730 km",
+                "Sieć RAA w Australii Południowej; RACV wskazuje szybkie ładowarki w Keith i Horsham"
+              ],
+              [
+                "Sydney – Melbourne (Hume Highway)",
+                "870–900 km",
+                "Dobrze obsłużona; w przykładzie RACV są trzy postoje"
+              ],
+              [
+                "Brisbane – Cairns",
+                "Około 1 700 km",
+                "Pod koniec 2026 roku NRMA dodawała stację w St Lawrence między Rockhampton a Mackay"
+              ],
+              [
+                "Darwin – Alice Springs",
+                "Około 1 500 km",
+                "Długie odstępy; przed każdym odcinkiem sprawdź każdą ładowarkę"
+              ],
+              [
+                "Melbourne – Perth",
+                "Około 3 400 km",
+                "Możliwe; na Nullarbor zostaw zapasowy dzień"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Czy można ładować auto na caravan parku lub kempingu?",
+          "body": [
+            "Tylko za zgodą parku, a często w ogóle nie z własnego miejsca. Discovery Parks podaje, że większość jego parków nie ma ładowania EV, a ładowanie z gniazd przy miejscu, domku lub kempingu, przedłużaczami czy listwami zasilającymi jest niedozwolone; wolno korzystać tylko z zatwierdzonych ładowarek, a jako park, który je ma, wymienia Hahndorf. Reflections Evans Head ma stację ładowania dla gości, ale nie pozwala ładować aut na miejscach kempingowych ani przy domkach.",
+            "Niektóre parki chętnie się na to zgadzają. Parki NRMA w Halls Gap, Phillip Island, Ballarat i Ocean Beach mają ładowarki dla gości, ale zasady bezpłatnego korzystania są różne, więc zapytaj, jakie miejsce lub jaki domek daje dostęp. E-mail z rezerwacją ze zdaniem „Ładowanie EV dostępne, potwierdzone na czas mojego pobytu” oszczędzi ci sprzeczki przy recepcji.",
+            "Jeśli park zgodzi się na użycie miejsca z prądem 15 A, licz się z ładowaniem trwającym od 8 do 20 godzin i zaproponuj zapłatę za prąd. Użyj przenośnej ładowarki na 15 A i traktuj przewód jak przewód do przyczepy: rząd Australii Zachodniej mówi o jednym ciągłym przewodzie o długości do 10 metrów, bez rozgałęziaczy, z wyłącznikiem różnicowoprądowym w gniazdku lub przenośnym. Nasz poradnik o miejscach z prądem i bez prądu wyjaśnia rodzaje miejsc."
+          ],
+          "tips": [
+            "Zapytaj przed rezerwacją",
+            "Bez rozgałęziaczy",
+            "Na noc, nie na szybkie doładowanie"
+          ]
+        },
+        {
+          "heading": "Spanie w EV i kemping z autem elektrycznym",
+          "body": [
+            "EV może być wygodną bazą, jeśli ma odpowiednie funkcje. Vehicle-to-load (V2L), dostępne w niektórych modelach, pozwala zasilić z baterii czajnik, lodówkę turystyczną lub ładowarkę do telefonu. Niektóre auta, na przykład Tesla z trybem Camp Mode, mogą podczas postoju utrzymywać klimatyzację lub ogrzewanie, bez hałasu silnika i spalin. Zajrzyj do instrukcji własnego auta, zanim na któreś z tych rozwiązań postawisz.",
+            "Zaplanuj baterię na noc. NRMA podaje, że EV zużywa zwykle od 7 do 10% w ciągu nocy nawet na postoju, więc nie przyjeżdżaj na prosty biwak w buszu z zapasem tylko na dojazd do następnej ładowarki. Gotowanie i podgrzewanie wody zostaw, gdy tylko się da, zapleczu kempingu lub kuchence gazowej.",
+            "Miejsce na nocleg nadal podlega zwykłym przepisom. Parking z ładowarką nie jest kempingiem, więc na noc przenieś się na kemping, do caravan parku lub na legalny <a data-guide=\"is-free-camping-legal-australia\">darmowy kemping</a>. Nasz poradnik o spaniu w samochodzie opisuje, gdzie to jest dozwolone."
+          ],
+          "tips": [
+            "V2L zasila małe urządzenia",
+            "Licz od 7 do 10% na noc",
+            "Stanowiska ładowania to nie miejsca na kemping"
+          ]
+        },
+        {
+          "heading": "Wynajem auta elektrycznego na road trip",
+          "body": [
+            "Przeczytaj zasady zwrotu auta z naładowaną baterią przed rezerwacją, bo różnią się w zależności od firmy. Warunki Hertz w Australii (wersja z lutego 2026 roku) mówią, że EV są zwykle wydawane z naładowaniem do 90%, trzeba je oddać z co najmniej takim poziomem, jaki dostałeś (obowiązuje tolerancja 5%), a zwrot przy 15% lub mniej oznacza dodatkową opłatę za niski poziom baterii. Cena za dzień nie obejmuje prądu, a za holowanie płacisz sam, jeśli bateria się rozładuje. Budget wymaga co najmniej 75% przy zwrocie i szacuje około 300 km zasięgu na 80% naładowania.",
+            "Zapytaj w wypożyczalni, jakie kable dostajesz z autem i jakich aplikacji lub kart potrzebujesz. Sprawdź też, czy dla danego modelu można zostawić auto w innym miejscu niż odbiór. W naszym <a data-guide=\"car-hire-australia\">poradniku o wynajmie aut</a> znajdziesz limity wieku, opłaty za zwrot w innym miejscu i informacje o drogach szutrowych, które wiele umów wynajmu ogranicza."
+          ],
+          "tips": [
+            "Wymagany poziom przy zwrocie bywa różny",
+            "Prąd kosztuje osobno",
+            "Zapytaj o kable"
+          ]
+        },
+        {
+          "heading": "Gdy zasięg się kończy",
+          "body": [
+            "Reaguj wcześnie. Jeśli auto ostrzega o niskim poziomie naładowania, wskaż w nawigacji najbliższą zgodną ładowarkę, zwolnij i wyłącz, co się da. Jeśli nie dojedziesz do niej bezpiecznie, zjedź z drogi, włącz światła awaryjne i wezwij pomoc.",
+            "Pomoc drogowa zwykle oznacza holowanie do ładowarki, więc przed wyjazdem sprawdź limit holowania we własnym pakiecie. RACV na przykład podaje, że może odholować EV do najbliższej dostępnej stacji ładowania lub w wybrane miejsce w ramach twojego limitu holowania. Poza miastem licz się ze słabym zasięgiem telefonu, zabierz wodę i powiedz komuś, jaką trasą jedziesz i kiedy planujesz dotrzeć.",
+            "Zabierz kabel Type 2 do ładowarek AC bez przewodu, które NRMA poleca na wypadek awarii ładowarki DC, i pamiętaj, że zapasowe ładowarki AC w Australii Zachodniej wymagają własnego kabla."
+          ],
+          "tips": [
+            "Reaguj przy pierwszym ostrzeżeniu",
+            "Sprawdź limit holowania",
+            "Zabierz kabel Type 2"
+          ]
+        },
+        {
+          "heading": "Zaplanuj podróż elektrykiem w AussieCamps",
+          "body": [
+            "Ułóż trasę w AussieCamps jako uporządkowane przystanki, z kempingiem lub holiday parkiem na każdą noc i miejscami, które chcesz zobaczyć po drodze, a odległość każdego odcinka sprawdź względem zasięgu swojego auta. Ładowarki i parki potwierdzaj w ich własnych aplikacjach i przed rezerwacją zapytaj każdy park o ładowanie.",
+            "AussieCamps działa na iPhone."
+          ],
+          "tips": [
+            "Sprawdź odległość każdego odcinka",
+            "Potwierdzaj ładowarki osobno",
+            "Pytaj holiday parki o ładowanie"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Czy można objechać Australię samochodem elektrycznym?",
+          "Tak, po głównych trasach, jeśli zaplanujesz każde ładowanie i zostawisz sobie zapasowy wariant. NRMA podaje, że jej sieć ma łączyć miasta co około 150 km, Australia Południowa ma ogólnostanową sieć RAA, a sieć w Australii Zachodniej biegnie od Kununurra do Mundrabilla. Na odludziach jedna zepsuta ładowarka może kosztować cię kilka godzin."
+        ],
+        [
+          "Czy road trip elektrykiem jest tańszy niż samochodem benzynowym?",
+          "Często tylko trochę, a czasem wcale. Przy cenie od 0,69 AUD do 0,89 AUD za kWh EV zużywający 18 kWh na 100 km kosztuje około 124 AUD do 160 AUD na 1 000 km, wobec około 154 AUD dla auta benzynowego zużywającego 8 l na 100 km przy cenie 1,92 AUD za litr. Bezpłatne ładowanie w holiday parku przechyla szalę na twoją korzyść."
+        ],
+        [
+          "Czy mogę ładować auto elektryczne na caravan parku?",
+          "Tylko jeśli park się zgodzi. Discovery Parks zabrania ładowania z gniazd przy miejscach i domkach i dopuszcza je tylko na zatwierdzonych ładowarkach, a niektóre parki NRMA i Reflections mają własne stacje ładowania dla gości. Zapytaj przed rezerwacją i nigdy nie podłączaj auta bez zgody."
+        ],
+        [
+          "Jak długo trwa ładowanie EV z gniazda 15 A?",
+          "NRMA podaje od 8 do 20 godzin, zależnie od pojemności baterii i tego, jak jest rozładowana, więc traktuj to jako ładowanie na noc. Publiczna szybka ładowarka potrzebuje na to ułamka tego czasu: Synergy szacuje około 14 minut na dodanie 200 km przy 150 kW."
+        ],
+        [
+          "Czy można spać w samochodzie elektrycznym?",
+          "Tak, jeśli tylne siedzenia składają się na płasko, a ty jesteś w miejscu, gdzie wolno biwakować. Niektóre EV mogą podczas postoju utrzymywać ogrzewanie lub klimatyzację, co według NRMA zabiera zwykle od 7 do 10% baterii w ciągu nocy, więc przyjedź z zapasem naładowania."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "NRMA: nowe stacje ładowania EV w regionalnej Australii (30 października 2026)"
+        },
+        {
+          "label": "NRMA: dlaczego aktualizujemy ceny ładowania EV"
+        },
+        {
+          "label": "NRMA: jak jechać na kemping autem elektrycznym"
+        },
+        {
+          "label": "Synergy: WA EV Network"
+        },
+        {
+          "label": "RAA: ogólnostanowa sieć ładowania EV w Australii Południowej"
+        },
+        {
+          "label": "RACV: planowanie tras road tripów elektrykiem"
+        },
+        {
+          "label": "RACV: gdy w EV kończy się energia"
+        },
+        {
+          "label": "RACV: jak zwiększyć zasięg EV"
+        },
+        {
+          "label": "Discovery Parks: najczęściej zadawane pytania"
+        },
+        {
+          "label": "NRMA Parks and Resorts: pytania o Halls Gap"
+        },
+        {
+          "label": "Reflections Holidays: Evans Head"
+        },
+        {
+          "label": "Rząd Australii Zachodniej: bezpieczny kemping z gazem i prądem"
+        },
+        {
+          "label": "Hertz Australia: warunki wynajmu"
+        },
+        {
+          "label": "Budget Australia: pytania o wynajem aut elektrycznych"
+        },
+        {
+          "label": "Fuel Plan (rząd Australii): statystyki paliw"
+        }
+      ]
+    },
+    "australia-in-july-camping": {
+      "title": "Australia w lipcu: gdzie na kemping, pogoda i kąpiele",
+      "description": "Jedź w lipcu na północ: Darwin ma średnio 31°C w dzień i 1 mm deszczu, a Melbourne 14°C. Pogoda w 10 miejscach, kąpiele, ferie szkolne i opłaty.",
+      "region": "Australia",
+      "imageAlt": "Fortescue Falls spływają po czerwonych skalnych półkach do basenu w Dales Gorge, Park Narodowy Karijini, Australia Zachodnia",
+      "intro": "W lipcu jedź na kemping na północ: Darwin ma średnio 31°C w dzień i około 1 mm deszczu, Broome 30°C, a Cairns 26°C, podczas gdy w Melbourne jest średnio 14°C, a w Canberze noce spadają poniżej zera. Na ciepłe dni jedź do Top End, w Kimberley lub nad Ningaloo, na wędrówki przy mroźnych nocach do Czerwonego Centrum, a na wieloryby i śnieg na południe. Rezerwuj wcześnie, bo zimowe ferie szkolne zapełniają ciepłe miejsca.",
+      "sections": [
+        {
+          "heading": "Gdzie na kemping w Australii w lipcu",
+          "body": [
+            "Wybierz według tego, co chcesz robić, bo lipiec dzieli kraj na dwie części. Na ciepłe dni i kąpiele wybierz Exmouth i wybrzeże Ningaloo, Broome albo Cairns. Na wodopoje, wąwozy i dziką przyrodę wybierz Kakadu, Litchfield lub Karijini. Na długie wędrówki bez letniego upału wybierz Alice Springs i Uluru. Na wieloryby, śnieg i ciche wybrzeże zostań na południu i ubierz się odpowiednio.",
+            "Top End i Kimberley mają porę suchą, która według Parks Australia trwa od kwietnia do października. Tradycyjni właściciele ziemi Kakadu nazywają lipcową pogodę Wurrkeng, czyli zimnym czasem: dni mają około 30°C, noce około 17°C, większość strumieni przestała płynąć, a równiny zalewowe wysychają. To właśnie sucha pogoda sprawia, że w lipcu na północy jest tłoczno. Więcej o wybrzeżach z wielorybami i o śniegu znajdziesz w naszym poradniku o kempingu zimą."
+          ],
+          "tips": [
+            "Północ na ciepło",
+            "Centrum na wędrówki",
+            "Południe na wieloryby i śnieg"
+          ]
+        },
+        {
+          "heading": "Pogoda w lipcu w całej Australii",
+          "body": [
+            "Gdy śpisz pod gołym niebem, temperatura w nocy liczy się bardziej niż w dzień. Dzień z 21°C w Alice Springs zamienia się w noc z 3°C, a w Canberze średnia wypada tuż poniżej zera. Wybrzeże lepiej trzyma ciepło: w Cairns temperatura spada tylko do 17°C.",
+            "Deszcz dzieli też południe. Perth ma w lipcu średnio 167 mm, czyli znacznie więcej niż jakiekolwiek inne miejsce z tej listy, więc namiot na południowym zachodzie potrzebuje dobrego tropiku i miejsca, na którym woda nie stoi. W Darwin i Broome prawie nie pada."
+          ],
+          "tips": [
+            "Sprawdź temperaturę w nocy",
+            "Perth jest deszczowe",
+            "Północ jest sucha"
+          ],
+          "table": {
+            "caption": "Wieloletnie średnie lipcowe z Bureau of Meteorology. Temperatury w dzień i w nocy to średnie z lat 1991–2020 ze stacji ACORN-SAT (Darwin, Broome, Cairns, Alice Springs, Learmonth koło Exmouth, Brisbane, Perth, Sydney, Canberra i Melbourne). Opady to średnia z lat 1961–1990 z siatkowej klimatologii dla każdego miejsca.",
+            "head": [
+              "Miejsce",
+              "Lipiec, dzień",
+              "Lipiec, noc",
+              "Lipiec, deszcz"
+            ],
+            "rows": [
+              [
+                "Darwin",
+                "31°C",
+                "19°C",
+                "1 mm"
+              ],
+              [
+                "Broome",
+                "30°C",
+                "14°C",
+                "2 mm"
+              ],
+              [
+                "Cairns",
+                "26°C",
+                "17°C",
+                "26 mm"
+              ],
+              [
+                "Exmouth (Learmonth)",
+                "24°C",
+                "11°C",
+                "24 mm"
+              ],
+              [
+                "Alice Springs",
+                "21°C",
+                "3°C",
+                "15 mm"
+              ],
+              [
+                "Brisbane",
+                "21°C",
+                "9°C",
+                "76 mm"
+              ],
+              [
+                "Perth",
+                "19°C",
+                "8°C",
+                "167 mm"
+              ],
+              [
+                "Sydney",
+                "18°C",
+                "9°C",
+                "71 mm"
+              ],
+              [
+                "Melbourne",
+                "14°C",
+                "7°C",
+                "52 mm"
+              ],
+              [
+                "Canberra",
+                "12°C",
+                "-0,3°C",
+                "42 mm"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Czy w Australii można pływać w lipcu?",
+          "body": [
+            "Tak na północnym zachodzie, ostrożnie w tropikach, a na południu tylko dla zahartowanych. Ningaloo to łatwy wybór: badanie laguny rafy podaje około 24°C w środku zimy, a Park Narodowy Cape Range ma plaże, gdzie można snorkelować tuż od brzegu.",
+            "W Top End problemem są krokodyle, nie zimno. Parks Australia ostrzega, że w wielu wodach Kakadu żyją krokodyle, które mogą zaatakować nawet w wodzie po kolana, więc pływaj tylko tam, gdzie pozwalają na to znaki i strażnicy parku. Healthdirect podaje, że sezon meduz parzących zwykle trwa od późnej wiosny do wczesnej jesieni, choć bywa różnie, więc czytaj znaki na plażach i pływaj między flagami tam, gdzie plaże są pod opieką ratowników.",
+            "Baseny w wąwozach Karijini wyglądają zachęcająco, ale park ostrzega, że od kwietnia do września woda bywa ekstremalnie zimna i może dojść do hipotermii. Nie skacz do wody, a jeśli zacznie padać, natychmiast opuść wąwóz, bo mogą po tym nastąpić gwałtowne powodzie."
+          ],
+          "tips": [
+            "Ningaloo to łatwa kąpiel",
+            "Uważaj na znaki o krokodylach",
+            "Baseny w wąwozach są bardzo zimne"
+          ]
+        },
+        {
+          "heading": "Ferie szkolne i rezerwacje",
+          "body": [
+            "Zarezerwuj najpierw ciepłe kempingi. W 2027 roku ferie zimowe trwają od 26 czerwca do 11 lipca w Queensland i Wiktorii oraz od 3 do 18 lipca w <a data-guide=\"camping-rules-new-south-wales\">Nowej Południowej Walii</a>, Australii Południowej, Australii Zachodniej i na Tasmanii. W tych tygodniach rodziny jadą na północ, więc najbardziej znane kempingi znikają najszybciej. Nasz poradnik o feriach szkolnych podaje terminy dla każdego stanu i długie weekendy.",
+            "W parkach narodowych w <a data-guide=\"camping-rules-western-australia\">Australii Zachodniej</a> rezerwacje otwierają się z wyprzedzeniem do 180 dni, więc każda lipcowa noc mieści się w tym oknie już na początku lutego. Pobyt jest ograniczony do 14 nocy, jeśli choć jedna noc wypada w feriach szkolnych w Australii Zachodniej, a w pozostałych terminach do 28. Kemping Dales w Karijini, blisko Dales Gorge i Fern Pool, wymaga rezerwacji, ma miejsca bez prądu i nie ma koszy na śmieci. Krajowy Tydzień NAIDOC trwa od 4 do 11 lipca 2027 roku, z wydarzeniami w całym kraju."
+          ],
+          "tips": [
+            "Najpierw kempingi na północy",
+            "Parki w WA: rezerwuj 180 dni wcześniej",
+            "Limit 14 nocy w czasie ferii"
+          ]
+        },
+        {
+          "heading": "Ile kosztuje lipiec",
+          "body": [
+            "Na każdą dorosłą osobę licz 40 AUD za karnet wstępu do Kakadu oraz 38 AUD za karnet do Uluru i 16 AUD za noc na kempingu Dales w Karijini, bez paliwa. To opłaty podawane przez poszczególne parki, sprawdzone w grudniu 2026 roku. Kakadu podaje wyższą stawkę pory suchej od 15 maja do 31 października.",
+            "Karnety wstępu do Kakadu są bezpłatne dla mieszkańców <a data-guide=\"camping-rules-northern-territory\">Terytorium Północnego</a>, a osoby poniżej 18 lat wchodzą do Uluru-Kata Tjuta za darmo. Na śniegu zimowa stawka za wjazd do Kosciuszko obowiązuje od długiego weekendu czerwcowego do długiego weekendu październikowego."
+          ],
+          "tips": [
+            "Kupuj karnety online",
+            "Bezpłatny wstęp dla niektórych",
+            "Wjazd na śnieg kosztuje więcej"
+          ],
+          "table": {
+            "caption": "Opłaty według Parks Australia, Parks and Wildlife Service WA i NSW National Parks.",
+            "head": [
+              "Gdzie",
+              "Opłata",
+              "Uwagi"
+            ],
+            "rows": [
+              [
+                "Karnet wstępu do Kakadu",
+                "40 AUD dorosły, 100 AUD rodzina",
+                "Ważny 7 dni, stawka z pory suchej"
+              ],
+              [
+                "Karnet wstępu do Uluru-Kata Tjuta",
+                "38 AUD za 3 dni",
+                "Poniżej 18 lat za darmo"
+              ],
+              [
+                "Karijini, kemping Dales",
+                "16 AUD dorosły, 5 AUD dziecko za noc",
+                "Plus opłata za wstęp do parku"
+              ],
+              [
+                "Wjazd pojazdem do Kosciuszko",
+                "29 AUD za dzień",
+                "Stawka w szczycie zimy"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Zimne noce na pustyni i śnieg na południu",
+          "body": [
+            "Na pustyni lipcowe noce są zimne. Park Narodowy Uluru-Kata Tjuta opisuje okres od końca maja do lipca jako zimny czas, z przymrozkami i rosą o niektórych porankach oraz bardzo małą ilością deszczu. Suche dni sprzyjają wędrówkom, więc zabierz ciepłe warstwy także na wieczór.",
+            "Na południu lipiec to sezon narciarski, a na drogach w śniegu obowiązują przepisy. W Parku Narodowym Kosciuszko wszystkie auta z napędem na dwa koła muszą wozić łańcuchy między długimi weekendami czerwcowym i październikowym na Kosciuszko Road od granicy parku przy Thredbo River, na Alpine Way między Thredbo a Tom Groggin oraz na Guthega Road, a autom 4WD też zaleca się je mieć. Łańcuchy można wypożyczyć na stacjach paliw i w wypożyczalniach sprzętu narciarskiego. Wzdłuż wybrzeży wędrują wieloryby, w tym humbaki przy Ningaloo od maja do października."
+          ],
+          "tips": [
+            "Przymrozki na pustyni",
+            "Łańcuchy w Kosciuszko",
+            "Humbaki od maja do października"
+          ]
+        },
+        {
+          "heading": "Co spakować na lipiec",
+          "body": [
+            "Pakuj się na najzimniejszą noc na trasie, nie na najcieplejszy dzień. Na północ zabierz lekkie koszule z długim rękawem, kapelusz, krem z filtrem, środek na owady i więcej pojemników na wodę, niż ci się wydaje. Na pustynię i południe weź bieliznę termiczną, ciepłą kurtkę, czapkę, śpiwór przeznaczony na temperaturę wyraźnie niższą niż nocna oraz matę izolującą od ziemi.",
+            "Nigdy nie włączaj kuchenki ani piekarnika w vanie lub namiocie, żeby się ogrzać. Rząd Australii Zachodniej zaleca używać urządzeń gazowych tylko zgodnie z przeznaczeniem, bo uszkodzone lub źle używane mogą wydzielać tlenek węgla. Jeśli ktoś dygocze, mamrocze albo się potyka i ma kłopot z precyzyjnymi ruchami, wyprowadź go z zimna i ogrzej. Healthdirect traktuje hipotermię jako stan zagrożenia życia, więc zadzwoń pod numer alarmowy triple zero (000). Resztę znajdziesz na naszej <a data-guide=\"camping-packing-list-australia\">liście rzeczy do spakowania</a>."
+          ],
+          "tips": [
+            "Warstwy na noc",
+            "Izoluj od ziemi",
+            "Bez ogrzewania kuchenką w środku"
+          ]
+        },
+        {
+          "heading": "Zaplanuj lipcową podróż w AussieCamps",
+          "body": [
+            "Rozpisz lipcową trasę w AussieCamps przystanek po przystanku i sprawdź odległość jazdy między każdym z nich, żeby wiedzieć, które noce wypadają na ciepłej północy, a które w zimnym centrum. Zanim wyjedziesz, otwórz prognozę na karcie każdego miejsca i zapisz kempingi, które ci się podobają, w podróży.",
+            "AussieCamps działa na iPhone."
+          ],
+          "tips": [
+            "Porównaj prognozy dla przystanków",
+            "Sprawdź odległości między kempingami",
+            "Zapisz przystanki w podróży"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Czy lipiec to dobry czas na wizytę w Australii?",
+          "Tak, jeśli pojedziesz na północ. Lipiec to pora sucha w Top End i Kimberley, a Darwin ma w dzień średnio 31°C i około 1 mm deszczu. To też dobry czas na wieloryby i śnieg na południu, ale w Melbourne dni mają średnio około 14°C, a przez część miesiąca w każdym stanie trwają ferie szkolne."
+        ],
+        [
+          "Gdzie w Australii jest ciepło w lipcu?",
+          "W Darwin, Broome, Cairns i Exmouth. Ich średnie dzienne temperatury w lipcu to 31°C, 30°C, 26°C i 24°C. Brisbane jest łagodne: 21°C w dzień i 9°C w nocy. W Alice Springs w dzień jest 21°C, ale w nocy spada do 3°C."
+        ],
+        [
+          "Czy w Australii można pływać w lipcu?",
+          "Na północy i zachodzie tak, w odpowiednich miejscach. Laguna Ningaloo ma około 24°C w środku zimy, ale w Top End krokodyle morskie przez cały rok wykluczają pływanie w wielu wodach, a baseny w wąwozach Karijini są ekstremalnie zimne od kwietnia do września. Morze na południu jest na tyle zimne, że potrzebna jest pianka."
+        ],
+        [
+          "W co się ubrać w Australii w lipcu?",
+          "Warstwy. Spakuj krótkie spodenki i koszulę z długim rękawem na północ, ciepłą kurtkę, czapkę i bieliznę termiczną na pustynne noce i południe, cienką kurtkę przeciwdeszczową na Perth i resztę południa oraz zamknięte buty do chodzenia. Jeśli nocujesz pod namiotem w okolicach Canberry lub w wysokich górach, weź śpiwór na temperatury poniżej zera."
+        ],
+        [
+          "Czy w lipcu w Australii są ferie szkolne?",
+          "Tak, przez część miesiąca. W 2027 roku w Queensland i Wiktorii ferie trwają od 26 czerwca do 11 lipca, a w Nowej Południowej Walii, Australii Południowej, Australii Zachodniej i na Tasmanii od 3 do 18 lipca, przy czym uczniowie w Nowej Południowej Walii wracają do szkoły 20 lipca."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Bureau of Meteorology: rekord temperatur ACORN-SAT"
+        },
+        {
+          "label": "Bureau of Meteorology: mapy średnich opadów"
+        },
+        {
+          "label": "Parks Australia: pory roku w Kakadu"
+        },
+        {
+          "label": "Parks Australia: bezpieczeństwo w Kakadu"
+        },
+        {
+          "label": "Parks Australia: karnety wstępu do Kakadu"
+        },
+        {
+          "label": "Parks Australia: pory roku w Uluru-Kata Tjuta"
+        },
+        {
+          "label": "Parks Australia: karnety wstępu do Uluru-Kata Tjuta"
+        },
+        {
+          "label": "Parks and Wildlife Service WA: Park Narodowy Karijini"
+        },
+        {
+          "label": "Parks and Wildlife Service WA: kemping Dales"
+        },
+        {
+          "label": "Parks and Wildlife Service WA: Park Narodowy Cape Range"
+        },
+        {
+          "label": "Parks and Wildlife Service WA: limity rezerwacji, kemping Steep Point"
+        },
+        {
+          "label": "Biblioteka Department of Conservation WA: temperatury wody morskiej na Ningaloo"
+        },
+        {
+          "label": "Healthdirect: oparzenia meduzami"
+        },
+        {
+          "label": "Healthdirect: hipotermia"
+        },
+        {
+          "label": "Rząd Australii Zachodniej: bezpieczne używanie gazu i prądu na kempingu"
+        },
+        {
+          "label": "NSW National Parks: jazda po śniegu i łańcuchy śnieżne"
+        },
+        {
+          "label": "NSW National Parks: opłaty w Kosciuszko"
+        },
+        {
+          "label": "Rząd Wiktorii: terminy semestrów szkolnych"
+        },
+        {
+          "label": "Queensland Department of Education: terminy semestrów"
+        },
+        {
+          "label": "NSW Department of Education: terminy semestrów w 2027 roku"
+        },
+        {
+          "label": "SA Department for Education: terminy semestrów"
+        },
+        {
+          "label": "WA Department of Education: przyszłe terminy semestrów"
+        },
+        {
+          "label": "Tasmanian Department for Education, Children and Young People: terminy semestrów"
+        },
+        {
+          "label": "Krajowy Tydzień NAIDOC"
         }
       ]
     }
