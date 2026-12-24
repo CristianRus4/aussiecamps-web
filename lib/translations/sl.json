@@ -623,7 +623,9 @@
     "camping-narooma-merimbula-eden": "Če želite plažne kampe v Mimosa Rocks in Beowa primerjati z mestnimi počitniškimi parki, jih odprite drugega ob drugem v <a>aplikaciji AussieCamps</a> in shranite tiste, ki ustrezajo vaši poti vzdolž obale.",
     "camping-kiama-wollongong": "Za vikend, ki se začne po službi v petek, v <a>aplikaciji AussieCamps</a> preverite, kateri parki v Illawarra ustrezajo vašemu vozilu, in jih dodajte na potovanje s postanki ob Grand Pacific Drive.",
     "east-gippsland-coast-camping": "Če želite pred vožnjo proti vzhodu primerjati plažno taborišče na Cape Conran s parkom v Mallacoota ali Lakes Entrance, jih primerjajte v <a>aplikaciji AussieCamps</a> in shranite izbrane v potovanje.",
-    "camping-inverloch-south-gippsland": "Preden izberete med obalnim pasom Inverloch, Venus Bay in Walkerville, v <a>aplikaciji AussieCamps</a> preverite, kateri parki sprejmejo vašega psa ali kombi."
+    "camping-inverloch-south-gippsland": "Preden izberete med obalnim pasom Inverloch, Venus Bay in Walkerville, v <a>aplikaciji AussieCamps</a> preverite, kateri parki sprejmejo vašega psa ali kombi.",
+    "murray-river-camping-nsw-victoria": "Če želite primerjati taborišča ob reki z mestnimi avtokampi v Echuci, Cobramu in Yarrawongi, jih pred izbiro brega shranite drugega ob drugem v <a>aplikaciji AussieCamps</a>.",
+    "yorke-peninsula-camping": "Kampirišča v Innes, občinske kampe ob plaži in avtokampe v mestih združite na enem zemljevidu v <a>aplikaciji AussieCamps</a>, preden se odločite, na kateri konec Yorke Peninsula se odpeljete."
   },
   "pitchUi": {
     "eyebrow": "AussieCamps za iPhone",
@@ -66306,6 +66308,601 @@
         },
         {
           "label": "South Gippsland Shire: General Local Law 2024"
+        }
+      ]
+    },
+    "murray-river-camping-nsw-victoria": {
+      "title": "Kampiranje ob Murray River 2027: brezplačna taborišča v NSW in Victoriji",
+      "description": "Brezplačna taborišča med rdečimi evkalipti na obeh bregovih Murraya od Yarrawonge do Mildure, 6 AUD rezervacijske pristojbine v NSW, pravila za kurjenje ognja poleti in za pse ter cene v parkih za karavane.",
+      "region": "Victoria",
+      "imageAlt": "Široko rjavo okljuko reke Murray pri Barmah National Park obdajajo visoki rdeči rečni evkalipti pod jasnim modrim nebom, v ospredju pa je lupeče se deblo evkalipta",
+      "intro": "Izberite breg Victorije za brezplačno kampiranje ob reki brez rezervacije, breg Novega Južnega Walesa pa, če radi rezervirate označeno kampiranje za 6 AUD rezervacijske pristojbine brez pristojbine za kampiranje. Echuca in Yarrawonga sta najlažji izhodišči, Cobram ima rečne plaže, Swan Hill in Mildura pa sta vroči, odprti konec reke. Poleti v parkih ob Murrayu v Novem Južnem Walesu ne smete zakuriti kampirnega ognja in nikoli se ne postavite pod velik rdeči rečni evkalipt.",
+      "sections": [
+        {
+          "heading": "Kateri del Murraya izbrati",
+          "body": [
+            "Izberite Yarrawonga ali Cobram za počitnice s kopanjem, Echuca in Moama za mesto z gozdnimi taborišči v bližini, Mildura pa za mirno, suho deželo malija z velikimi peščenimi sipinami. Od Melbourna do Echuce je približno 210 km, <a data-guide=\"melbourne-to-mildura-drive\">od Melbourna do Milduře</a> pa približno 542 km, zato je oddaljeni konec cel dan vožnje v vsako smer.",
+            "Za prvi izlet s karavanom ali majhnimi otroki rezervirajte prostor v mestnem avtokampu in se podnevi odpeljite do reke. Za nekaj noči v naravi s 4WD ali trpežnim avtomobilom sta očitna izbira gozda Barmah in Millewa na obeh straneh reke blizu Echuce."
+          ],
+          "tips": [
+            "Yarrawonga za kopanje",
+            "Echuca za gozdna taborišča",
+            "Mildura za mir in vročino"
+          ],
+          "table": {
+            "caption": "Razdalje vožnje po najkrajši cestni poti iz podatkov OpenStreetMap, zaokrožene. Pri vleki ali v kombiju računajte več časa.",
+            "head": [
+              "Mesto",
+              "Od Melbourna",
+              "Naslednje mesto navzdol",
+              "Izberite za"
+            ],
+            "rows": [
+              [
+                "Yarrawonga in Mulwala",
+                "Približno 270 km, 3,5 ure",
+                "Cobram, približno 38 km",
+                "Jezero in reka, družinska taborišča"
+              ],
+              [
+                "Cobram in Barooga",
+                "Približno 250 km, 3,5 ure",
+                "Echuca, približno 100 km",
+                "Peščene rečne plaže"
+              ],
+              [
+                "Echuca in Moama",
+                "Približno 210 km, 3 ure",
+                "Swan Hill, približno 155 km",
+                "Gozdovi, parniki s kolesi"
+              ],
+              [
+                "Swan Hill",
+                "Približno 335 km, 4,5 ure",
+                "Mildura, približno 220 km",
+                "Postanek na poti proti zahodu"
+              ],
+              [
+                "Mildura",
+                "Približno 542 km, 7 ur",
+                "South Australia",
+                "Oddaljene peščene sipine, vročina"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Brezplačno kampiranje na bregu Victorije",
+          "body": [
+            "Stran <a data-guide=\"camping-rules-victoria\">Victorije</a> je najlažje mesto za brezplačno kampiranje: Parks Victoria pravi, da so vsa taborišča ob reki od meje s South Australia do Barnawartha blizu Wodonge brezplačna in brez rezervacij. To so razpršena taborišča v naravi, večinoma brez vode in stranišč, z malo ali nič mobilnega signala stran od mest, zato pridite samooskrbni.",
+            "Med Echuco in Yarrawongo si oglejte Echuca Regional Park blizu mesta, Barmah National Park, peščene plaže v Cobram Regional Park, Tocumwal Regional Park in Yarrawonga Regional Park. Mesta blizu čolnarskih ramp in stranišč ali dosegljiva z dvokolesnim pogonom so zelo iskana, Barmah Lakes pa je izbira, če želite objekte. Stranišča v Barmah so pri Barmah Lakes in Ulupna Beach, Yarrawonga Regional Park pa ima sodobna stranišča z jamo.",
+            "Nižje ob reki imajo samooskrbni kamperji s 4WD na voljo Gunbower National Park in rečni rezervat na Gunbower Island, nato Nyah-Vinifera Park tik severno od Swan Hill. Okoli Milduře je razpršeno kampiranje ob reki pri Kings Billabong in Merbein Common ter oddaljena mesta na otokih Lindsay, Walpolla in Mulcra v Murray-Sunset National Park, kjer ni pitne vode ne smetnjakov. Naš <a data-guide=\"free-camping-echuca\">vodnik po brezplačnem kampiranju v Echuci</a> podrobneje obravnava mestni konec."
+          ],
+          "tips": [
+            "Brezplačno, brez rezervacije",
+            "Prinesite vodo in stranišče",
+            "Ob počitnicah pridite zgodaj"
+          ]
+        },
+        {
+          "heading": "Taborišča v Novem Južnem Walesu in rezervacijska pristojbina",
+          "body": [
+            "V <a data-guide=\"camping-rules-new-south-wales\">Novem Južnem Walesu</a> rezervirate označeno kampiranje, ne plačate pristojbine za kampiranje, plačate pa 6 AUD rezervacijske pristojbine, na spletu ali s klicem na 1300 072 757. Murray Valley Regional Park sprejema pse na povodcu, Murray Valley National Park pa ne, zato pred rezervacijo preverite, v katerem parku je kamp.",
+            "Večina teh taborišč ima makadamski dostop, nekatera pa ne priporočajo avtodomov. Mulwala in Benarca sta dobri izbiri za družine blizu mesta. Quicks Beach, 3,5 km od Barooge, ima stranišča in peščeno plažo, sosednji Kerrs Beach pa je primeren za karavane, krajše od 19 čevljev. Gozdovi Millewa blizu Mathoura imajo največ izbire, z 20 kampi v regionalnem parku, nekateri z enim samim mestom. Prinesite <a data-guide=\"camping-water-planning\">pitno vodo</a> in odpadke odnesite domov."
+          ],
+          "tips": [
+            "6 AUD rezervacijske pristojbine, brez pristojbine za kampiranje",
+            "Psi samo v regionalnem parku",
+            "Preverite cestni dostop za svoje vozilo"
+          ],
+          "table": {
+            "caption": "Izbrana taborišča v Novem Južnem Walesu, po straneh National Parks and Wildlife Service, preverjenih 23. decembra 2026.",
+            "head": [
+              "Taborišče",
+              "Blizu",
+              "Psi",
+              "Dobro je vedeti"
+            ],
+            "rows": [
+              [
+                "Mulwala (5 taborišč)",
+                "Yarrawonga in Mulwala",
+                "Da",
+                "Hinches Beach je ob počitnicah zelo obiskana; brez objektov"
+              ],
+              [
+                "Quicks Beach in Kerrs Beach",
+                "Barooga, 3,5 km",
+                "Ne",
+                "Stranišča blizu Quicks Beach; peščena plaža"
+              ],
+              [
+                "Boomanoomana (4 taborišča)",
+                "20 km vzhodno od Barooge",
+                "Ne",
+                "Makadam; vsako mesto ni primerno za avtodome"
+              ],
+              [
+                "Benarca (9 taborišč)",
+                "Moama, 15 km",
+                "Da",
+                "Oddaljeno, po dežju blatno"
+              ],
+              [
+                "Bama (5 taborišč)",
+                "Moama, približno 30 minut",
+                "Da",
+                "Visoki bregovi; avtodomi niso priporočeni"
+              ],
+              [
+                "Millewa (20 taborišč)",
+                "Mathoura",
+                "Da",
+                "Makadam; avtodomi niso priporočeni"
+              ],
+              [
+                "Moira North",
+                "Mathoura",
+                "Ne",
+                "Makadam; avtodomi niso priporočeni"
+              ],
+              [
+                "Corowa (4 taborišča)",
+                "Corowa",
+                "Ne",
+                "Makadam; 4WD v mokrem"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Parki za karavane, hiške in njihove cene",
+          "body": [
+            "V spodnjih mestnih avtokampih računajte približno od 30 AUD do 70 AUD na noč za mesto z elektriko za dve osebi, za hiško pa od 144 AUD na noč v Swan Hill ali 188 AUD v Echuci. Avtokampi se januarja hitro napolnijo, nekateri pa določajo najkrajše bivanje.",
+            "Moama, na drugi strani reke od Echuce, in Tocumwal imata več <a data-guide=\"caravan-park-vs-holiday-park\">parkov za karavane</a>. Cene se spreminjajo z datumom, zato za želeni park preverite svoje noči."
+          ],
+          "tips": [
+            "Januar rezervirajte zgodaj",
+            "Preverite najkrajše bivanje",
+            "Mesta ob reki so dražja"
+          ],
+          "table": {
+            "caption": "Cene za dve osebi, s spletne strani ali rezervacijske strani posameznega parka 23. decembra 2026. Cene »od« so najnižje navedene in se razlikujejo glede na datum.",
+            "head": [
+              "Park",
+              "Mesto z elektriko",
+              "Hiške in druga mesta"
+            ],
+            "rows": [
+              [
+                "Yarrawonga Riverlands Tourist Park",
+                "69 AUD na noč (od 18. do 20. januarja 2027, najmanj dve noči)",
+                "Glejte njegovo rezervacijsko stran"
+              ],
+              [
+                "Cobram Willows Caravan Park",
+                "40 AUD (18. januarja 2027)",
+                "Glejte njegovo rezervacijsko stran"
+              ],
+              [
+                "NRMA Echuca Holiday Park",
+                "Od 55 AUD",
+                "Brez elektrike od 45 AUD, hiške od 188 AUD"
+              ],
+              [
+                "BIG4 Riverside Swan Hill",
+                "Od 53 AUD, mesto ob reki od 62 AUD",
+                "Hiške od 144 AUD"
+              ],
+              [
+                "Discovery Parks Mildura, Buronga Riverside",
+                "30 AUD, ob reki 40 AUD (konec decembra 2026)",
+                "Brez elektrike 20 AUD"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Ogenj, kuhalniki in psi",
+          "body": [
+            "Za vsak poletni izlet računajte s plinskim kuhalnikom, saj so <a data-guide=\"campfires-camping-australia\">kampirni ognji</a> v parkih ob Murrayu v Novem Južnem Walesu dovoljeni le od aprila do septembra. Kjer so majhni kampirni ognji dovoljeni, smete zbirati le podrta drva, motorne žage pa niso dovoljene.",
+            "<a data-guide=\"camping-rules-victoria\">Victoria</a> je drugačna. Ogenj ni nikoli dovoljen na dan popolne prepovedi kurjenja, pravila se razlikujejo med mesti, v Barmah pa je dovoljen samo suh les s tal. V državnih gozdovih Victorije, kot je Gunbower State Forest, očistite vsaj tri metre okoli kampirnega ognja, naj bo širok manj kot meter, nadzirajte ga in ga pogasite z vodo, ne z zemljo. Na dan popolne prepovedi kurjenja so tam kuhalniki na trdo in kemično gorivo prepovedani. Plinski kuhalnik je še vedno dovoljen za kuhanje obroka, če je stabilen, je območje treh metrov okoli njega očiščeno in imate vsaj 10 litrov vode ali cev.",
+            "Za pse se držite regionalnih parkov na obeh straneh. Barmah National Park in Murray Valley National Park prepovedujeta pse in druge hišne ljubljenčke, prav tako Gadsen Bend blizu Robinvale in nekateri drugi rezervati. Širša pravila obravnavata naš vodnik po kampirnih ognjih in vodnik <a data-guide=\"camping-with-dogs-australia\">kampiranje s psi</a>."
+          ],
+          "tips": [
+            "Plinski kuhalnik poleti",
+            "Brez ognja na dneve popolne prepovedi kurjenja",
+            "Psi na povodcu v regionalnih parkih"
+          ]
+        },
+        {
+          "heading": "Rdeči evkalipti, poplave, kopanje in komarji",
+          "body": [
+            "Največje tveganje v mnogih taboriščih je nad glavo: nikoli ne parkirajte, kampirajte ali počivajte pod velikimi rdečimi rečnimi evkalipti ali blizu njih, ker lahko veje padejo kadar koli in se odmaknejo od drevesa, cela drevesa pa lahko padejo brez opozorila. Preden odklopite prikolico, poglejte navzgor.",
+            "Reka poplavlja. Deli rezervata ob reki v Victoriji se ob poplavi zaprejo, zimski dež lahko prekine dostop, skozi poplavno vodo pa nikoli ne hodite, kolesarite ali vozite. Plavajte samo z nogami naprej in blizu brega, pazite na štrleče veje in nenadne globine ter nadzirajte otroke. Priporočamo rešilne jopiče, pitje alkohola pa povečuje tveganje za utopitev.",
+            "Komarji ob Murrayu lahko prenašajo japonski encefalitis in encefalitis doline Murray. Nosite dolgo, ohlapno, svetlo oblačilo, uporabljajte repelent z DEET ali ikaridinom in sončno kremo nanesite pred repelentom. Nekaterim osebam je na voljo brezplačno cepivo proti japonskemu encefalitisu, zato pred potjo vprašajte zdravnika ali farmacevta."
+          ],
+          "tips": [
+            "Nikoli pod rdečimi evkalipti",
+            "Brez vožnje skozi poplavno vodo",
+            "Repelent ob mraku"
+          ]
+        },
+        {
+          "heading": "Kdaj iti",
+          "body": [
+            "Jesen je za večino kamperjev najboljši čas, s toplimi dnevi, hladnejšimi nočmi in veliko nočjo kot zasedeno izjemo. Poletje je glavna sezona za kopanje in vodne športe, povpraševanje po najboljših krajih ob reki je veliko, v Malliju okoli Milduře pa so dnevi zelo vroči, zato imejte s seboj dovolj vode.",
+            "Zima je najmirnejši čas in kampirni ognji v parkih v Novem Južnem Walesu so dovoljeni, vendar lahko dež zapre poti. Spomladi pred vožnjo preverite zapore, saj se nekatera območja ponovno odprejo šele, ko se zimska voda umakne. Tekma v smučanju na vodi Southern 80 privabi velike množice v taborišča blizu Echuce, zato pred rezervacijo tam preverite njen datum. Če nadaljujete proti South Australia, <a data-guide=\"riverland-murray-river-camping-south-australia\">vodnik po kampiranju v Riverlandu</a> nadaljuje z reko onkraj meje, naš vodnik po vožnji od Melbourna do Milduře pa obravnava pot tja."
+          ],
+          "tips": [
+            "Jesen je najboljša izbira",
+            "Poletje je vroče in zasedeno",
+            "Spomladi preverite zapore"
+          ]
+        },
+        {
+          "heading": "Načrtujte izlet ob Murrayu v AussieCamps",
+          "body": [
+            "AussieCamps prikazuje kraje za bivanje ob reki s podrobnostmi, objavljenimi za vsakega, zato lahko mestne avtokampe in javna taborišča, ki vam ugajajo, shranite v en izlet in vidite razdaljo med njimi. Pred vožnjo si na strani parkovne agencije oglejte najnovejše zapore.",
+            "AussieCamps deluje na iPhone."
+          ],
+          "tips": [
+            "Shranite taborišča v izlet",
+            "Oglejte si razdalje med postanki",
+            "Samo za iPhone"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Ali lahko kampirate kjer koli ob reki Murray?",
+          "Ne. Velik del bregu Victorije ima brezplačno kampiranje ob reki brez rezervacije, parki Murray Valley v Novem Južnem Walesu pa imajo označena taborišča, ki jih rezervirate, na krajih, kot je območje Benarca, pa je kampiranje dovoljeno samo v njih. Zasebna zemljišča, mestni parki in območja z znakom prepovedi kampiranja so prepovedana, zato preberite znak ob makadamski cesti."
+        ],
+        [
+          "Ali je kampiranje ob reki Murray brezplačno?",
+          "Da, na javnih zemljiščih. Parks Victoria pravi, da so vsa taborišča ob reki v odsekih River Murray med mejo s South Australia in Barnawartha brezplačna in brez rezervacij. Taborišča v Novem Južnem Walesu ne zaračunavajo pristojbine za kampiranje, plača pa se 6 AUD rezervacijske pristojbine."
+        ],
+        [
+          "Ali lahko na kampiranje ob Murrayu vzamete psa?",
+          "Da, če izberete pravi park. Psi na povodcu so dovoljeni v regionalnih parkih Cobram, Echuca, Tocumwal in Yarrawonga v Victoriji ter v Murray Valley Regional Park v Novem Južnem Walesu. Niso dovoljeni v Barmah National Park ali Murray Valley National Park."
+        ],
+        [
+          "Ali lahko poleti ob Murrayu zakurite kampirni ogenj?",
+          "Ne v parkih Murray Valley v Novem Južnem Walesu, kjer so kampirni ognji dovoljeni samo od aprila do septembra. Na strani Victorije se pravila razlikujejo od mesta do mesta, na dan popolne prepovedi kurjenja pa ognja ni dovoljeno zakuriti."
+        ],
+        [
+          "Ali je v reki Murray varno plavati?",
+          "Lahko je, vendar bodite previdni. Parks Victoria opozarja na hitre tokove, hladno vodo, štrleče veje, nestabilne bregove in globoke jame. Vstopajte počasi, z nogami naprej, nikoli ne skačite v vodo, ne plavajte sami ali v poplavni vodi in otroke, mlajše od deset let, imejte na očeh."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Parks Victoria: River Murray, Echuca East to Barnawartha"
+        },
+        {
+          "label": "Parks Victoria: River Murray, Piangil to Echuca East"
+        },
+        {
+          "label": "Parks Victoria: reka Murray, od meje z Južno Avstralijo do Piangila"
+        },
+        {
+          "label": "Parks Victoria: Barmah National Park"
+        },
+        {
+          "label": "Parks Victoria: Yarrawonga Regional Park"
+        },
+        {
+          "label": "Parks Victoria: camping in Murray-Sunset National Park"
+        },
+        {
+          "label": "NSW National Parks: Murray Valley National Park"
+        },
+        {
+          "label": "NSW National Parks: Murray Valley Regional Park"
+        },
+        {
+          "label": "NSW National Parks: Millewa campgrounds"
+        },
+        {
+          "label": "Victorian Government: campfires, stoves and BBQs"
+        },
+        {
+          "label": "Better Health Channel: zaščitite se pred boleznimi, ki jih prenašajo komarji"
+        },
+        {
+          "label": "NSW Health: Japanese encephalitis"
+        },
+        {
+          "label": "NRMA Echuca Holiday Park: rates"
+        },
+        {
+          "label": "BIG4 Riverside Swan Hill Holiday Park"
+        },
+        {
+          "label": "G'Day Parks: Yarrawonga Riverlands Tourist Park"
+        },
+        {
+          "label": "G'Day Parks: Cobram Willows Caravan Park"
+        },
+        {
+          "label": "Discovery Parks: Mildura, Buronga Riverside"
+        }
+      ]
+    },
+    "yorke-peninsula-camping": {
+      "title": "Kampiranje na Yorke Peninsula 2027: Innes, kampi ob plaži in dovoljenja",
+      "description": "Kampiranje na Yorke Peninsula: dovoljenja za občinske kampe ob plaži 20 AUD na noč, mesta v Innes National Park 27,50 AUD plus vstop z vozilom, cene v avtokampih, pravila za pse in ogenj.",
+      "region": "South Australia",
+      "imageAlt": "Dolg lok belega peska v Pondalowie Bay v Dhilba Guuranda-Innes National Park, s turkizno vodo, dvema osebama, ki lovita ribe v plitvini, in nizkimi sipinami pod jasnim modrim nebom",
+      "intro": "Kampirajte v Dhilba Guuranda-Innes National Park za najlepšo pokrajino, v občinskem kampu v naravi za najcenejše noči ob plaži in v avtokampu v mestu za prhe, elektriko in vodo. Mesta v Innes stanejo 27,50 AUD na noč plus 14,40 AUD za vstop z vozilom, dovoljenja za občinske kampe v naravi pa 20 AUD na noč na vozilo, oboje rezervirate na spletu pred prihodom. Poleti na nobenem od njih taborni ogenj ni dovoljen, priljubljena mesta pa so popolnoma zasedena.",
+      "sections": [
+        {
+          "heading": "Kje kampirati: narodni park, kamp v naravi ali avtokamp",
+          "body": [
+            "Izberite Innes za surf, klife in divje živali na jugozahodnem koncu, občinski kamp v naravi za svoj košček obale kjer koli drugje na polotoku in <a data-guide=\"caravan-park-vs-holiday-park\">avtokamp</a>, če imate majhne otroke ali nimate lastnega stranišča in vode. Innes je skrajni konec, približno 305 km od Adelaide, zato je primeren za tri ali več noči.",
+            "Za vikend iz Adelaide ostanite više na polotoku: Moonta in Balgowan na zahodni strani ali Ardrossan in Port Vincent na vzhodni so oddaljeni dve do dve uri in pol. Južna obala in konica okoli Corny Point so za daljše izlete."
+          ],
+          "tips": [
+            "Innes za pokrajino",
+            "Občinski kampi za ceno",
+            "Avtokampi v mestih za udobje"
+          ],
+          "table": {
+            "caption": "Vozne razdalje od Adelaide po najkrajši cestni poti po podatkih OpenStreetMap, zaokrožene. Z vleko prikolice računajte dlje.",
+            "head": [
+              "Izhodišče",
+              "Od Adelaide",
+              "Izberite za"
+            ],
+            "rows": [
+              [
+                "Ardrossan",
+                "Približno 150 km, 2 uri",
+                "Kamp v naravi Parara blizu mesta"
+              ],
+              [
+                "Moonta",
+                "Približno 165 km, 2 uri",
+                "Kratek vikend na zahodni obali"
+              ],
+              [
+                "Port Vincent",
+                "Približno 195 km, 2,5 ure",
+                "Avtokamp ob plaži"
+              ],
+              [
+                "Edithburgh",
+                "Približno 230 km, 3 ure",
+                "Mesta ob obali in bližnji kampi v naravi"
+              ],
+              [
+                "Point Turton",
+                "Približno 240 km, 3 ure",
+                "Kampi na severni obali in Corny Point"
+              ],
+              [
+                "Marion Bay",
+                "Približno 285 km, 3,5 ure",
+                "Postelja v mestu zraven Innes"
+              ],
+              [
+                "Pondalowie Bay, Innes",
+                "Približno 305 km, 4 ure",
+                "Surf in kampiranje v narodnem parku"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Kampiranje v Dhilba Guuranda-Innes National Park",
+          "body": [
+            "Innes rezervirajte na spletu pred odhodom: mesta stanejo 27,50 AUD na noč, vsako vozilo pa plača tudi vstopnino 14,40 AUD (11,60 AUD znižano), ki jo lahko dodate rezervaciji. Je sedem kampirišč, vsa s stranišči z jamo, brez elektrike in brez psov, do celotnega parka pa pridejo tudi vozila z dvokolesnim pogonom.",
+            "Pondalowie je najbolj priljubljen za surfanje in ribolov, ima kampirišče samo za šotore s 26 mesti in drugo za počitniške in šotorske prikolice. Stenhouse Bay je največje, s 27 mesti blizu plaže. Shell Beach ima samo pet senčnih, zavetnih mest ob peščeni plaži z jezercem med skalami. Do Gym Beach na severnem robu parka pridete samo po cesti do Corny Point, je pa prva izbira za potapljanje s cevjo.",
+            "Pokritost z mobilnim omrežjem je neenakomerna. Obiskovalni center je odprt vsak dan od 10:00 do 15:00. Med kopanjem si oglejte razbitino ladje Ethel in staro naselje Inneston ali se sprehodite po poti do razglednega mesta pri Stenhouse Bay."
+          ],
+          "tips": [
+            "Rezervirajte pred vožnjo",
+            "Brez psov",
+            "Vodo prinesite s seboj"
+          ],
+          "table": {
+            "caption": "Kampirišča v Innes, po straneh National Parks and Wildlife Service South Australia, preverjenih 23. decembra 2026. Mesta stanejo 27,50 AUD na noč.",
+            "head": [
+              "Kampirišče",
+              "Mesta",
+              "Primerno za"
+            ],
+            "rows": [
+              [
+                "Pondalowie Bay",
+                "26",
+                "Samo šotori"
+              ],
+              [
+                "Pondalowie, počitniške in šotorske prikolice",
+                "26",
+                "Šotorske in počitniške prikolice"
+              ],
+              [
+                "Stenhouse Bay",
+                "27",
+                "Šotori, počitniške prikolice, šotorske prikolice"
+              ],
+              [
+                "Casuarina",
+                "10",
+                "Šotori in šotorske prikolice"
+              ],
+              [
+                "Cable Bay",
+                "9",
+                "Šotori, kombiji, nekatere počitniške prikolice"
+              ],
+              [
+                "Gym Beach",
+                "6",
+                "Šotori, šotorske prikolice, nekatere počitniške prikolice"
+              ],
+              [
+                "Shell Beach",
+                "5",
+                "Šotori in šotorske prikolice"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Občinski kampi v naravi in dovoljenja",
+          "body": [
+            "Dovoljenje za kampiranje v naravi pri Yorke Peninsula Council kupite, preden se namestite: 20 AUD na noč plus rezervacijska pristojbina, za eno vozilo (z njegovo prikolico) in eno kampirišče. Vsako kampirišče ima določeno omejitev, zato ko je polno, za tisto noč ne prodajajo več dovoljenj. Rezervirajte na spletni strani Visit Yorke Peninsula ali pokličite 1800 202 445. Rezervirate lahko do 30 noči, pristojbine pa se ne vračajo v sedmih dneh pred bivanjem.",
+            "19 kampirišč poteka okoli obale. Na zahodni strani so The Gap, The Bamboos in Tiparra Rocks pri Balgowan, nato Wauraltee (ni ob plaži), Barkers Rocks in Port Minlacowie. Okoli konice so Len Barker Reserve, Burners Beach, Gravel Bay, Swincer Rocks, Gleesons Landing in Daly Head. Južna obala ima Foul Bay Boat Ramp, South Coast, Sturt Bay in Mozzie Flat, vzhod pa Goldsmiths Beach, Wattle Point in Parara blizu Ardrossan.",
+            "Prinesite <a data-guide=\"camping-water-planning\">pitno vodo</a> in toaletni papir. Elektrike in prh ni, Foul Bay Boat Ramp, Tiparra Rocks ter deli Burners Beach in Port Minlacowie pa nimajo stranišča, zato bodite samooskrbni. Zbirališče smetnjakov na kraju imata samo Gleesons Landing in Burners Beach."
+          ],
+          "tips": [
+            "Eno dovoljenje na vozilo",
+            "20 AUD na noč",
+            "Najbolje samooskrbno"
+          ]
+        },
+        {
+          "heading": "Avtokampi in koliko stanejo",
+          "body": [
+            "V januarju v spodnjih avtokampih za mesto z elektriko za dva računajte od 45 AUD do 55 AUD na noč. V šolskih počitnicah veljajo najvišje cene, v Edithburgh pa je visoka sezona od začetka decembrskih počitnic do dolgega vikenda v marcu.",
+            "Preverite tudi Point Turton <a data-guide=\"caravan-park-vs-holiday-park\">Caravan Park</a> na severni obali in Marion Bay, najbližje mesto do Innes: vsakega avtokampa vprašajte za ceno za svoje datume."
+          ],
+          "tips": [
+            "Januar rezervirajte zgodaj",
+            "Vprašajte o enonočnih bivanjih",
+            "Cene za dve osebi"
+          ],
+          "table": {
+            "caption": "Cene na noč za dve osebi s spletne strani posameznega avtokampa, preverjene 23. decembra 2026. Cene se lahko spremenijo.",
+            "head": [
+              "Avtokamp",
+              "Mesto z elektriko",
+              "Drugo"
+            ],
+            "rows": [
+              [
+                "Port Vincent Caravan Park",
+                "50 AUD v sezoni, 55 AUD ob plaži",
+                "Brez elektrike 30 AUD, ekonomske hišice od 95 AUD"
+              ],
+              [
+                "Edithburgh Caravan Park",
+                "47 AUD v sezoni, 52 AUD ob obali",
+                "Brez elektrike 34 AUD, enote od 125 AUD"
+              ],
+              [
+                "BIG4 Port Hughes Holiday Park, Moonta",
+                "Od 45 AUD",
+                "Hišice od 189 AUD"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Ognji, psi in poletna varnost",
+          "body": [
+            "Kuhajte na plin: <a data-guide=\"campfires-camping-australia\">taborni ognji</a> so v občinskih kampih v naravi in v Innes prepovedani vse poletje. Sezona požarne nevarnosti traja od 1. novembra 2026 do 30. aprila 2027, ognji na drva pa so v občinskih kampih prepovedani ves ta čas. V tem času je plinski ali električni kuhalnik tam dovoljen, če je območje 4 metre okoli čisto, ob njem ostane nekdo, ki ga lahko nadzoruje, je pri roki gasilnik in ni napovedana prepoved ognja Total Fire Ban.",
+            "V Innes so ognji na drva prepovedani od 1. novembra 2026 do 24. marca 2027, plin pa je dovoljen, razen na dan Total Fire Ban. Za te dni načrtujte hladen obrok. Nikoli ne jemljite drv ob cesti, v rezervatu ali narodnem parku.",
+            "Park je zaprt na dneve katastrofalne požarne nevarnosti in je lahko zaprt na dneve skrajne nevarnosti. Občina priporoča, da svoje kampe v naravi zapustite noč pred dnevom skrajne ali katastrofalne nevarnosti. Vsako jutro preverite oceno Country Fire Service. Park opozarja tudi na klope <a data-guide=\"australia-road-trip-fatigue-wildlife-safety\">kengurujev</a>, zato po sprehodu preglejte noge."
+          ],
+          "tips": [
+            "Plin, nikoli drva",
+            "Vsak dan preverite požarno oceno",
+            "Psi ne smejo v Innes"
+          ]
+        },
+        {
+          "heading": "Kratek načrt poti po Yorke Peninsula",
+          "body": [
+            "Tri noči zadostujejo za en konec polotoka, pet do sedem za krog. Iz Adelaide se odpeljite po vzhodni strani za prvo noč v Ardrossan ali Port Vincent, dve ali tri noči preživite okoli Marion Bay in Innes, nato se vrnite po zahodni strani skozi Point Turton, Balgowan in Moonta.",
+            "Z otroki prenočujte v avtokampih v mestih in na plaže hodite na dnevne izlete. Z desko za surfanje ali šotorom in polnim rezervoarjem vode noči preživite v Pondalowie in Gleesons Landing. Gorivo in hrano kupite v mestih, preden se odpravite na konico, ker v kampih v naravi ni ničesar za prodajo."
+          ],
+          "tips": [
+            "Tri noči za en konec",
+            "Teden za krog",
+            "Nakupi pred konico"
+          ]
+        },
+        {
+          "heading": "Kdaj iti",
+          "body": [
+            "Poletje je toplo, suho in najboljše za kopanje, prinaša pa <a data-guide=\"campfires-camping-australia\">prepoved ognja</a> in polna kampirišča v januarskih šolskih počitnicah. Jesen je hladnejša in primerna za pohodništvo in ribolov, pomlad v Innes prinese divje cvetje, zima pa velike valove in z klifov pri Stenhouse Bay in Cape Spencer možnost za opazovanje južnih kitov.",
+            "Innes in občinska dovoljenja rezervirajte čim prej za dolge vikende in veliko noč. Če je vaše kampirišče polno, druge možnosti obravnava <a data-guide=\"free-camping-south-australia\">vodnik po brezplačnem kampiranju v South Australia</a>, naša pravila o kampiranju v South Australia pa pojasnjujejo širšo zakonodajo."
+          ],
+          "tips": [
+            "Poletje za kopanje",
+            "Pomlad za divje cvetje",
+            "Zima za kite"
+          ]
+        },
+        {
+          "heading": "Načrtujte potovanje po Yorke Peninsula v AussieCamps",
+          "body": [
+            "AussieCamps združuje kraje za bivanje po polotoku na enem zemljevidu z objavljenimi podatki o vsakem, zato lahko <a data-guide=\"caravan-park-vs-holiday-park\">avtokampe</a> in kampe, ki so vam všeč, shranite v potovanje in vidite razdaljo med njimi. Dovoljenja in rezervacije v parkih urejate pri občini in National Parks.",
+            "AussieCamps deluje na iPhone."
+          ],
+          "tips": [
+            "Shranite kampe v potovanje",
+            "Dovoljenja rezervirajte posebej",
+            "Samo za iPhone"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Ali potrebujete dovoljenje za kampiranje na Yorke Peninsula?",
+          "Da, v 19 kampiriščih v naravi pri Yorke Peninsula Council. Kupite ga na spletu pred prihodom, 20 AUD na noč na vozilo plus rezervacijska pristojbina. Kampiranje drugje na občinskem zemljišču, na cestah ali ob obali ni dovoljeno, globa pa presega 300 AUD. Innes National Park in avtokampe rezervirate posebej."
+        ],
+        [
+          "Ali je na Yorke Peninsula brezplačno kampiranje?",
+          "Ne v občinskih kampih v naravi, ki vsi zahtevajo plačano dovoljenje. Pri 20 AUD na noč za vozilo so še vedno najcenejši način prenočevanja ob plaži na večjem delu polotoka. Avtokampi stanejo več, a dodajo vodo, prhe in elektriko."
+        ],
+        [
+          "Ali lahko na kampiranje na Yorke Peninsula peljete psa?",
+          "Da v občinskih kampih v naravi, kjer morajo biti psi pod učinkovitim nadzorom, na povodcu, ne daljšem od 2 metrov, ali blizu in na očeh znotraj kampirišča. Ne v Dhilba Guuranda-Innes National Park, kjer so dovoljeni samo psi pomočniki."
+        ],
+        [
+          "Ali smete na Yorke Peninsula poleti zakuriti taborni ogenj?",
+          "Ne. Sezona požarne nevarnosti na Yorke Peninsula traja od 1. novembra 2026 do 30. aprila 2027, ognji na drva pa so v občinskih kampih v naravi v tem času prepovedani. V Innes National Park so ognji na drva in trda goriva prepovedani od 1. novembra 2026 do 24. marca 2027."
+        ],
+        [
+          "Kako daleč je Yorke Peninsula od Adelaide?",
+          "Približno 2 uri do Moonta, dve uri in pol do Port Vincent, tri ure do Edithburgh ali Point Turton in približno štiri ure ali 305 km do Pondalowie Bay v Innes National Park."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Yorke Peninsula Council: kampiranje v naravi"
+        },
+        {
+          "label": "Yorke Peninsula Council: dovoljenja za kampiranje in pristojbine"
+        },
+        {
+          "label": "Yorke Peninsula Council: pogoji dovoljenja za kampiranje v naravi"
+        },
+        {
+          "label": "Visit Yorke Peninsula: lokacije kampirišč v naravi"
+        },
+        {
+          "label": "National Parks and Wildlife Service SA (Služba za nacionalne parke in divjino Južne Avstralije): narodni park Dhilba Guuranda-Innes"
+        },
+        {
+          "label": "National Parks and Wildlife Service SA: omejitve ognja v parkih 2026-27"
+        },
+        {
+          "label": "Country Fire Service: datumi sezone požarne nevarnosti"
+        },
+        {
+          "label": "Port Vincent Caravan Park: cene"
+        },
+        {
+          "label": "Edithburgh Caravan Park: cene"
+        },
+        {
+          "label": "BIG4 Port Hughes Holiday Park"
         }
       ]
     }

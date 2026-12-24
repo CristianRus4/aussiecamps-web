@@ -809,7 +809,9 @@
     "camping-narooma-merimbula-eden": "Pour comparer les camps de plage de Mimosa Rocks et de Beowa aux holiday parks des villes, ouvrez-les côte à côte dans l’<a>app AussieCamps</a> et enregistrez ceux qui conviennent à votre trajet le long de la côte.",
     "camping-kiama-wollongong": "Pour un week-end qui commence après le travail le vendredi, repérez les parcs de l'Illawarra adaptés à votre véhicule dans l'<a>app AussieCamps</a> et ajoutez-les à un voyage avec vos arrêts de la Grand Pacific Drive.",
     "east-gippsland-coast-camping": "Pour comparer un camp de plage de Cape Conran à un caravan park de Mallacoota ou de Lakes Entrance avant de prendre la route vers l’est, utilisez l’<a>app AussieCamps</a> et enregistrez vos choix dans un voyage.",
-    "camping-inverloch-south-gippsland": "Avant de choisir entre le front de mer d’Inverloch, Venus Bay et Walkerville, vérifiez quels parcs acceptent votre chien ou votre van dans l’<a>app AussieCamps</a>."
+    "camping-inverloch-south-gippsland": "Avant de choisir entre le front de mer d’Inverloch, Venus Bay et Walkerville, vérifiez quels parcs acceptent votre chien ou votre van dans l’<a>app AussieCamps</a>.",
+    "murray-river-camping-nsw-victoria": "Pour comparer les camps au bord du fleuve avec les caravan parks d’Echuca, de Cobram et de Yarrawonga, enregistrez-les côte à côte dans l’<a>app AussieCamps</a> avant de choisir une rive.",
+    "yorke-peninsula-camping": "Réunissez sur une seule carte les campings d’Innes, les camps de plage municipaux et les caravan parks des villes dans l’<a>app AussieCamps</a> avant de choisir quel bout de la Yorke Peninsula rejoindre en voiture."
   },
   "pitchUi": {
     "eyebrow": "AussieCamps pour iPhone",
@@ -66330,6 +66332,601 @@
         },
         {
           "label": "South Gippsland Shire : General Local Law 2024"
+        }
+      ]
+    },
+    "murray-river-camping-nsw-victoria": {
+      "title": "Camping le long du Murray 2027 : camps gratuits, NSW et Victoria",
+      "description": "Camps gratuits sous les eucalyptus rouges de rivière sur les deux rives du Murray, de Yarrawonga à Mildura, frais de réservation de 6 $ en NSW, règles sur les feux et les chiens, tarifs des caravan parks.",
+      "region": "Victoria",
+      "imageAlt": "Un large méandre brun du Murray River dans le Barmah National Park, bordé de grands eucalyptus rouges de rivière sous un ciel bleu dégagé, avec un tronc d’eucalyptus rouge à l’écorce qui s’écaille au premier plan",
+      "intro": "Choisissez la rive du Victoria pour camper gratuitement au bord de l’eau sans réserver, et celle de la New South Wales si vous acceptez de réserver un camping balisé moyennant 6 $ de frais de réservation, sans frais de camping. Echuca et Yarrawonga sont les bases les plus pratiques, Cobram a ses plages de sable au bord du fleuve, et Swan Hill et Mildura marquent le bout chaud et dégagé du fleuve. En été, les feux de camp sont interdits dans les parcs du Murray en New South Wales, et ne vous installez jamais sous un grand eucalyptus rouge de rivière.",
+      "sections": [
+        {
+          "heading": "Quelle partie du Murray choisir",
+          "body": [
+            "Choisissez Yarrawonga ou Cobram pour des vacances baignade, Echuca et Moama pour une ville avec des camps en forêt tout près, et Mildura pour une région de mallee sèche et tranquille, avec de grands bancs de sable. De Melbourne à Echuca, comptez environ 210 km, et <a data-guide=\"melbourne-to-mildura-drive\">de Melbourne à Mildura</a> environ 542 km : l’autre bout du fleuve représente une journée de route complète à l’aller comme au retour.",
+            "Pour un premier séjour avec une caravane ou de jeunes enfants, réservez dans un caravan park (camping privé avec sanitaires, souvent des bungalows) en ville et rejoignez le fleuve en journée. Pour quelques nuits dans le bush en 4x4 ou en voiture robuste, les forêts de Barmah et de Millewa, de chaque côté du fleuve près d’Echuca, sont le choix évident."
+          ],
+          "tips": [
+            "Yarrawonga pour la baignade",
+            "Echuca pour les camps en forêt",
+            "Mildura pour le calme et la chaleur"
+          ],
+          "table": {
+            "caption": "Distances routières par l’itinéraire le plus court d’après les données OpenStreetMap, arrondies. Prévoyez plus de temps avec une remorque ou en van.",
+            "head": [
+              "Ville",
+              "Depuis Melbourne",
+              "Ville suivante en aval",
+              "À choisir pour"
+            ],
+            "rows": [
+              [
+                "Yarrawonga et Mulwala",
+                "Environ 270 km, 3 h 30",
+                "Cobram, environ 38 km",
+                "Lac et fleuve, camps familiaux"
+              ],
+              [
+                "Cobram et Barooga",
+                "Environ 250 km, 3 h 30",
+                "Echuca, environ 100 km",
+                "Plages de sable au bord du fleuve"
+              ],
+              [
+                "Echuca et Moama",
+                "Environ 210 km, 3 h",
+                "Swan Hill, environ 155 km",
+                "Forêts, bateaux à aubes"
+              ],
+              [
+                "Swan Hill",
+                "Environ 335 km, 4 h 30",
+                "Mildura, environ 220 km",
+                "Une étape sur la route de l’ouest"
+              ],
+              [
+                "Mildura",
+                "Environ 542 km, 7 h",
+                "South Australia",
+                "Bancs de sable isolés, chaleur"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Camping gratuit sur la rive du Victoria",
+          "body": [
+            "La rive du <a data-guide=\"camping-rules-victoria\">Victoria</a> est l’endroit le plus simple pour camper gratuitement : d’après Parks Victoria (le service des parcs du Victoria), tous les emplacements de camping en bord de fleuve, de la frontière de la South Australia à Barnawartha, près de Wodonga, sont gratuits et sans réservation. Ce sont des camps sauvages dispersés, la plupart sans eau ni toilettes, avec peu ou pas de réseau mobile hors des villes : arrivez en autonomie complète.",
+            "Entre Echuca et Yarrawonga, repérez l’Echuca Regional Park près de la ville, le Barmah National Park, les plages de sable du Cobram Regional Park, le Tocumwal Regional Park et le Yarrawonga Regional Park. Les emplacements proches des mises à l’eau ou des toilettes, ou accessibles en deux-roues motrices, sont très demandés, et Barmah Lakes est le bon choix si vous voulez des équipements. À Barmah, les toilettes se trouvent à Barmah Lakes et à Ulupna Beach, et le Yarrawonga Regional Park dispose de toilettes sèches modernes.",
+            "En aval, les campeurs autonomes en 4x4 ont le Gunbower National Park et la réserve fluviale de Gunbower Island, puis le Nyah-Vinifera Park, juste au nord de Swan Hill. Autour de Mildura, on peut camper en dispersé le long du fleuve à Kings Billabong et à Merbein Common, et sur des sites isolés de Lindsay, Walpolla et Mulcra Islands, dans le Murray-Sunset National Park, où il n’y a ni eau potable ni poubelles. Notre <a data-guide=\"free-camping-echuca\">guide du camping gratuit à Echuca</a> détaille davantage le secteur de la ville."
+          ],
+          "tips": [
+            "Gratuit, sans réservation",
+            "Apportez de l’eau et des toilettes",
+            "Arrivez tôt pendant les vacances"
+          ]
+        },
+        {
+          "heading": "Camps en New South Wales et frais de réservation",
+          "body": [
+            "En <a data-guide=\"camping-rules-new-south-wales\">New South Wales</a>, vous réservez un camping balisé, ne payez aucun frais de camping et réglez 6 $ de frais de réservation, en ligne ou en appelant le 1300 072 757. Le Murray Valley Regional Park accepte les chiens en laisse, pas le Murray Valley National Park : vérifiez dans quel parc se trouve le camping avant de réserver.",
+            "La plupart de ces camps ont un accès non goudronné, et plusieurs précisent que les camping-cars ne sont pas recommandés. Mulwala et Benarca sont de bons choix pour les familles près d’une ville. Quicks Beach, à 3,5 km de Barooga, a des toilettes et une plage de sable, et sa voisine Kerrs Beach convient aux caravanes de moins de 19 pieds. Les forêts de Millewa près de Mathoura offrent le plus de choix, avec 20 campings de regional park, certains avec un seul emplacement. Apportez de <a data-guide=\"camping-water-planning\">l’eau potable</a> et remportez vos déchets."
+          ],
+          "tips": [
+            "6 $ de frais de réservation, pas de frais de camping",
+            "Chiens acceptés uniquement dans le regional park",
+            "Vérifiez l’accès routier pour votre attelage"
+          ],
+          "table": {
+            "caption": "Sélection de campings de la New South Wales, d’après les pages du National Parks and Wildlife Service consultées le 23 décembre 2026.",
+            "head": [
+              "Camping",
+              "Près de",
+              "Chiens",
+              "À savoir"
+            ],
+            "rows": [
+              [
+                "Mulwala (5 campings)",
+                "Yarrawonga et Mulwala",
+                "Oui",
+                "Hinches Beach est très fréquentée pendant les vacances ; aucun équipement"
+              ],
+              [
+                "Quicks Beach et Kerrs Beach",
+                "Barooga, 3,5 km",
+                "Non",
+                "Toilettes près de Quicks Beach ; plage de sable"
+              ],
+              [
+                "Boomanoomana (4 campings)",
+                "20 km à l’est de Barooga",
+                "Non",
+                "Accès non goudronné ; tous les emplacements ne conviennent pas aux camping-cars et caravanes"
+              ],
+              [
+                "Benarca (9 campings)",
+                "Moama, 15 km",
+                "Oui",
+                "Isolé, boueux après la pluie"
+              ],
+              [
+                "Bama (5 campings)",
+                "Moama, environ 30 minutes",
+                "Oui",
+                "Berges hautes ; camping-cars déconseillés"
+              ],
+              [
+                "Millewa (20 campings)",
+                "Mathoura",
+                "Oui",
+                "Accès non goudronné ; camping-cars déconseillés"
+              ],
+              [
+                "Moira North",
+                "Mathoura",
+                "Non",
+                "Accès non goudronné ; camping-cars déconseillés"
+              ],
+              [
+                "Corowa (4 campings)",
+                "Corowa",
+                "Non",
+                "Accès non goudronné ; 4x4 par temps humide"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Caravan parks, bungalows et tarifs",
+          "body": [
+            "Comptez de 30 $ à 70 $ la nuit pour un emplacement avec électricité pour deux personnes dans les caravan parks de ville ci-dessous, et à partir de 144 $ la nuit pour un bungalow à Swan Hill ou 188 $ à Echuca. En janvier, les caravan parks se remplissent tôt, et certains imposent un séjour minimum.",
+            "Moama, en face d’Echuca de l’autre côté du fleuve, et Tocumwal comptent d’autres <a data-guide=\"caravan-park-vs-holiday-park\">caravan parks</a>. Les prix varient selon la date : vérifiez celui qui vous intéresse pour vos nuits."
+          ],
+          "tips": [
+            "Réservez tôt pour janvier",
+            "Vérifiez les séjours minimum",
+            "Les emplacements en bord de fleuve coûtent plus cher"
+          ],
+          "table": {
+            "caption": "Prix pour deux personnes, relevés le 23 décembre 2026 sur le site ou la page de réservation de chaque parc. Les prix « à partir de » sont les plus bas affichés et varient selon la date.",
+            "head": [
+              "Caravan park",
+              "Emplacement avec électricité",
+              "Bungalows et autres emplacements"
+            ],
+            "rows": [
+              [
+                "Yarrawonga Riverlands Tourist Park",
+                "69 $ la nuit (du 18 au 20 janvier 2027, minimum deux nuits)",
+                "Voir sa page de réservation"
+              ],
+              [
+                "Cobram Willows Caravan Park",
+                "40 $ (18 janvier 2027)",
+                "Voir sa page de réservation"
+              ],
+              [
+                "NRMA Echuca Holiday Park",
+                "À partir de 55 $",
+                "Sans électricité à partir de 45 $, bungalows à partir de 188 $"
+              ],
+              [
+                "BIG4 Riverside Swan Hill",
+                "À partir de 53 $, emplacement en bord de fleuve à partir de 62 $",
+                "Bungalows à partir de 144 $"
+              ],
+              [
+                "Discovery Parks Mildura, Buronga Riverside",
+                "30 $, bord de fleuve 40 $ (fin décembre 2026)",
+                "Sans électricité 20 $"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Feux, réchauds et chiens",
+          "body": [
+            "Prévoyez un réchaud à gaz pour tout séjour d’été : les <a data-guide=\"campfires-camping-australia\">feux de camp</a> ne sont autorisés dans les parcs du Murray en New South Wales que d’avril à septembre. Là où les petits feux de camp sont permis, on ne peut ramasser que le bois tombé au sol et les tronçonneuses sont interdites.",
+            "Dans le <a data-guide=\"camping-rules-victoria\">Victoria</a>, c’est différent. Les feux sont toujours interdits un jour de Total Fire Ban (interdiction totale de feu), les règles varient d’un site à l’autre, et à Barmah on ne peut ramasser que le bois mort au sol. Dans les State Forests (forêts domaniales) du Victoria, comme le Gunbower State Forest, dégagez au moins trois mètres autour du feu de camp, limitez-le à un mètre de large, surveillez-le et éteignez-le avec de l’eau, pas avec de la terre. Un jour d’interdiction totale de feu, les réchauds à combustible solide ou chimique y sont interdits. Un réchaud à gaz peut encore servir à cuisiner un repas s’il est stable, si les trois mètres autour sont dégagés et si vous avez au moins 10 litres d’eau ou un tuyau d’arrosage.",
+            "Pour les chiens, restez dans les regional parks des deux rives. Les Barmah et Murray Valley National Parks interdisent les chiens et les autres animaux, tout comme Gadsen Bend près de Robinvale et quelques autres réserves. Notre guide des feux de camp et notre guide du <a data-guide=\"camping-with-dogs-australia\">camping avec chien</a> détaillent les règles plus générales."
+          ],
+          "tips": [
+            "Réchaud à gaz en été",
+            "Pas de feu les jours d’interdiction totale de feu",
+            "Chiens en laisse dans les regional parks"
+          ]
+        },
+        {
+          "heading": "Eucalyptus rouges, crues, baignade et moustiques",
+          "body": [
+            "Le plus grand risque dans beaucoup de camps vient d’en haut : ne vous garez, ne campez et ne vous reposez jamais sous ou près de grands eucalyptus rouges de rivière, car des branches peuvent tomber à tout moment et retomber loin du tronc, et des arbres entiers peuvent s’abattre sans prévenir. Levez les yeux avant de dételer.",
+            "Le fleuve déborde. Certaines parties de la réserve fluviale du Victoria ferment alors, les pluies d’hiver peuvent couper l’accès, et il ne faut jamais traverser une eau de crue à pied, à cheval, à vélo ou en voiture. Ne vous baignez qu’en entrant les pieds en premier et près de la berge, repérez les souches immergées et les dénivelés brusques, et surveillez les enfants. Les gilets de sauvetage sont recommandés, et l’alcool augmente le risque de noyade.",
+            "Les moustiques du Murray peuvent transmettre l’encéphalite japonaise et l’encéphalite de la Murray Valley. Portez des vêtements longs, amples et clairs, utilisez un répulsif à base de DEET ou de picaridine, et mettez la crème solaire avant le répulsif. Un vaccin gratuit contre l’encéphalite japonaise est proposé à certaines personnes : demandez conseil à votre médecin ou à votre pharmacien avant de partir."
+          ],
+          "tips": [
+            "Jamais sous les eucalyptus rouges",
+            "Ne traversez pas une eau de crue en voiture",
+            "Répulsif au crépuscule"
+          ]
+        },
+        {
+          "heading": "Quand partir",
+          "body": [
+            "L’automne est la meilleure période pour la plupart des campeurs, avec des journées chaudes, des nuits plus fraîches et Pâques comme exception très fréquentée. L’été est la haute saison pour la baignade et les sports nautiques : les meilleurs coins au bord du fleuve sont très demandés et les journées sont très chaudes dans le Mallee autour de Mildura, alors emportez beaucoup d’eau.",
+            "L’hiver est la période la plus calme et les feux de camp sont autorisés dans les parcs de la New South Wales, mais la pluie peut fermer des pistes. Au printemps, vérifiez les fermetures avant de partir, car certains secteurs ne rouvrent qu’une fois l’eau de l’hiver redescendue. La course de ski nautique Southern 80 attire une foule nombreuse dans les camps près d’Echuca : vérifiez sa date avant d’y réserver. Si vous poursuivez vers la South Australia, le <a data-guide=\"riverland-murray-river-camping-south-australia\">guide du camping dans le Riverland</a> prend le relais du fleuve après la frontière, et notre itinéraire de Melbourne à Mildura détaille la route."
+          ],
+          "tips": [
+            "L’automne, le bon moment",
+            "L’été est chaud et fréquenté",
+            "Vérifiez les fermetures au printemps"
+          ]
+        },
+        {
+          "heading": "Préparez votre voyage sur le Murray dans AussieCamps",
+          "body": [
+            "AussieCamps présente des lieux où dormir le long du fleuve, avec les informations publiées pour chacun : vous pouvez enregistrer dans un même voyage les caravan parks de ville et les camps publics qui vous plaisent, et voir la distance qui les sépare. Consultez la page de l’organisme gestionnaire du parc pour connaître les dernières fermetures avant de partir.",
+            "AussieCamps fonctionne sur iPhone."
+          ],
+          "tips": [
+            "Enregistrez des camps dans un voyage",
+            "Voyez les distances entre les étapes",
+            "iPhone uniquement"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Peut-on camper n’importe où le long du Murray ?",
+          "Non. Une grande partie de la rive du Victoria offre du camping gratuit au bord du fleuve sans réservation, alors que les parcs du Murray Valley en New South Wales ont des campings balisés à réserver, et dans certains secteurs comme celui de Benarca, on ne peut camper que dans ces campings. Les terrains privés, les parcs urbains et les zones signalées « camping interdit » sont exclus : lisez le panneau au début de la piste."
+        ],
+        [
+          "Le camping est-il gratuit sur le Murray ?",
+          "Oui, sur les terres publiques. Parks Victoria indique que tous les emplacements de camping en bord de fleuve sur ses tronçons du River Murray, entre la frontière de la South Australia et Barnawartha, sont gratuits et sans réservation. Les campings de la New South Wales n’ont pas de frais de camping, mais 6 $ de frais de réservation s’appliquent."
+        ],
+        [
+          "Peut-on camper avec un chien sur le Murray ?",
+          "Oui, si vous choisissez le bon parc. Les chiens en laisse sont acceptés dans les Cobram, Echuca, Tocumwal et Yarrawonga Regional Parks du Victoria et dans le Murray Valley Regional Park de la New South Wales. Ils sont interdits dans le Barmah National Park et le Murray Valley National Park."
+        ],
+        [
+          "Peut-on faire un feu de camp sur le Murray en été ?",
+          "Pas dans les parcs du Murray Valley en New South Wales, où les feux de camp ne sont autorisés qu’entre avril et septembre. Côté Victoria, les règles varient d’un site à l’autre, et aucun feu ne peut être allumé un jour d’interdiction totale de feu."
+        ],
+        [
+          "Peut-on se baigner dans le Murray en toute sécurité ?",
+          "Cela peut se faire, mais avec prudence. Parks Victoria met en garde contre les courants rapides, l’eau froide, les souches immergées, les berges instables et les trous profonds. Entrez lentement, les pieds en premier, ne plongez ni ne sautez jamais, ne nagez jamais seul ni dans une eau de crue, et gardez les enfants de moins de dix ans à portée de vue."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Parks Victoria : River Murray, d’Echuca East à Barnawartha"
+        },
+        {
+          "label": "Parks Victoria : River Murray, de Piangil à Echuca East"
+        },
+        {
+          "label": "Parks Victoria : River Murray, de la frontière de la South Australia à Piangil"
+        },
+        {
+          "label": "Parks Victoria : Barmah National Park"
+        },
+        {
+          "label": "Parks Victoria : Yarrawonga Regional Park"
+        },
+        {
+          "label": "Parks Victoria : camping dans le Murray-Sunset National Park"
+        },
+        {
+          "label": "NSW National Parks : Murray Valley National Park"
+        },
+        {
+          "label": "NSW National Parks : Murray Valley Regional Park"
+        },
+        {
+          "label": "NSW National Parks : campings de Millewa"
+        },
+        {
+          "label": "Gouvernement du Victoria : feux de camp, réchauds et barbecues"
+        },
+        {
+          "label": "Better Health Channel : se protéger des maladies transmises par les moustiques"
+        },
+        {
+          "label": "NSW Health : encéphalite japonaise"
+        },
+        {
+          "label": "NRMA Echuca Holiday Park : tarifs"
+        },
+        {
+          "label": "BIG4 Riverside Swan Hill Holiday Park"
+        },
+        {
+          "label": "G’Day Parks : Yarrawonga Riverlands Tourist Park"
+        },
+        {
+          "label": "G’Day Parks : Cobram Willows Caravan Park"
+        },
+        {
+          "label": "Discovery Parks : Mildura, Buronga Riverside"
+        }
+      ]
+    },
+    "yorke-peninsula-camping": {
+      "title": "Camping sur la Yorke Peninsula 2027 : Innes, plages et permis",
+      "description": "Camping sur la Yorke Peninsula : permis municipal à 20 $ la nuit, Innes National Park à 27,50 $ plus l’entrée du véhicule, caravan parks, chiens et feux.",
+      "region": "Australie-Méridionale",
+      "imageAlt": "La longue courbe de sable blanc de Pondalowie Bay dans le Dhilba Guuranda-Innes National Park, avec une eau turquoise, deux personnes qui pêchent en eau peu profonde et des dunes basses sous un ciel bleu dégagé",
+      "intro": "Campez dans le Dhilba Guuranda-Innes National Park pour les plus beaux paysages, dans un camping rustique municipal pour les nuits les moins chères en bord de plage, et dans un caravan park (camping privé avec sanitaires, souvent des bungalows) en ville pour les douches, l’électricité et l’eau. Les emplacements d’Innes coûtent 27,50 $ la nuit plus 14,40 $ d’entrée pour le véhicule, et les permis des camps rustiques municipaux 20 $ la nuit par véhicule, à réserver en ligne avant votre arrivée. En été, les feux de camp sont interdits dans les deux, et les sites les plus prisés affichent complet.",
+      "sections": [
+        {
+          "heading": "Où camper : parc national, camp rustique ou caravan park",
+          "body": [
+            "Choisissez Innes pour le surf, les falaises et la faune à la pointe sud-ouest, un camping rustique municipal pour votre bout de côte à vous partout ailleurs sur la péninsule, et un <a data-guide=\"caravan-park-vs-holiday-park\">caravan park</a> si vous voyagez avec de jeunes enfants ou sans toilettes ni eau à bord. Innes est tout au bout, à environ 305 km d’Adélaïde : mieux vaut y rester trois nuits ou plus.",
+            "Pour un week-end au départ d’Adélaïde, restez en haut de la péninsule : Moonta et Balgowan côté ouest, ou Ardrossan et Port Vincent côté est, sont à deux heures ou deux heures et demie de route. La côte sud et la pointe autour de Corny Point conviennent aux séjours plus longs."
+          ],
+          "tips": [
+            "Innes pour les paysages",
+            "Camps municipaux pour le prix",
+            "Caravan parks des villes pour le confort"
+          ],
+          "table": {
+            "caption": "Distances routières depuis Adélaïde par l’itinéraire le plus court d’après les données OpenStreetMap, arrondies. Prévoyez plus long avec une remorque.",
+            "head": [
+              "Base",
+              "Depuis Adélaïde",
+              "À choisir pour"
+            ],
+            "rows": [
+              [
+                "Ardrossan",
+                "Environ 150 km, 2 h",
+                "Camp rustique de Parara près de la ville"
+              ],
+              [
+                "Moonta",
+                "Environ 165 km, 2 h",
+                "Un court week-end sur la côte ouest"
+              ],
+              [
+                "Port Vincent",
+                "Environ 195 km, 2 h 30",
+                "Caravan park en bord de plage"
+              ],
+              [
+                "Edithburgh",
+                "Environ 230 km, 3 h",
+                "Emplacements en bord de mer et camps rustiques à proximité"
+              ],
+              [
+                "Point Turton",
+                "Environ 240 km, 3 h",
+                "Les camps de la côte nord et Corny Point"
+              ],
+              [
+                "Marion Bay",
+                "Environ 285 km, 3 h 30",
+                "Un hébergement en ville à côté d’Innes"
+              ],
+              [
+                "Pondalowie Bay, Innes",
+                "Environ 305 km, 4 h",
+                "Surf et camping en parc national"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Camper dans le Dhilba Guuranda-Innes National Park",
+          "body": [
+            "Réservez Innes en ligne avant de partir : l’emplacement coûte 27,50 $ la nuit, et chaque véhicule paie en plus 14,40 $ d’entrée (11,60 $ au tarif réduit), à ajouter à la réservation. Le parc compte sept campings, tous avec toilettes sèches, sans électricité et sans chiens, et tout le parc est accessible en deux-roues motrices.",
+            "Pondalowie est le favori pour le surf et la pêche, avec un camping réservé aux tentes de 26 emplacements et un autre pour les caravanes et les camper trailers (remorques tente). Stenhouse Bay est le plus grand, avec 27 emplacements près de la plage. Shell Beach n’a que cinq emplacements ombragés et abrités, au bord d’une plage de sable avec une piscine naturelle dans les rochers. Gym Beach, en bordure nord du parc, n’est accessible que par la route de Corny Point et c’est le meilleur choix pour le snorkeling.",
+            "Le réseau mobile est irrégulier. Le centre d’accueil des visiteurs est ouvert tous les jours de 10 h à 15 h. Entre deux baignades, allez voir l’épave de l’Ethel et l’ancienne bourgade d’Inneston, ou suivez le sentier du belvédère de Stenhouse Bay."
+          ],
+          "tips": [
+            "Réservez avant de prendre la route",
+            "Chiens interdits",
+            "Apportez votre eau"
+          ],
+          "table": {
+            "caption": "Campings d’Innes, d’après les pages du National Parks and Wildlife Service South Australia consultées le 23 décembre 2026. L’emplacement coûte 27,50 $ la nuit.",
+            "head": [
+              "Camping",
+              "Emplacements",
+              "Convient à"
+            ],
+            "rows": [
+              [
+                "Pondalowie Bay",
+                "26",
+                "Tentes uniquement"
+              ],
+              [
+                "Pondalowie, caravanes et remorques",
+                "26",
+                "Camper trailers et caravanes"
+              ],
+              [
+                "Stenhouse Bay",
+                "27",
+                "Tentes, caravanes, camper trailers"
+              ],
+              [
+                "Casuarina",
+                "10",
+                "Tentes et camper trailers"
+              ],
+              [
+                "Cable Bay",
+                "9",
+                "Tentes, vans, quelques caravanes"
+              ],
+              [
+                "Gym Beach",
+                "6",
+                "Tentes, camper trailers, quelques caravanes"
+              ],
+              [
+                "Shell Beach",
+                "5",
+                "Tentes et camper trailers"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Camps rustiques municipaux et permis",
+          "body": [
+            "Achetez un permis de camping rustique du Yorke Peninsula Council avant de vous installer : 20 $ la nuit plus des frais de réservation, pour un véhicule (avec sa caravane ou sa remorque) et un camping. Chaque camping a une limite fixe : une fois complet, plus aucun permis n’est vendu pour cette nuit. Réservez sur le site Visit Yorke Peninsula ou appelez le 1800 202 445. Vous pouvez réserver jusqu’à 30 nuits, et les frais ne sont pas remboursés à moins de sept jours du séjour.",
+            "Les 19 campings jalonnent la côte. Côté ouest, on trouve The Gap, The Bamboos et Tiparra Rocks à Balgowan, puis Wauraltee (pas sur la plage), Barkers Rocks et Port Minlacowie. Autour de la pointe : Len Barker Reserve, Burners Beach, Gravel Bay, Swincer Rocks, Gleesons Landing et Daly Head. La côte sud compte Foul Bay Boat Ramp, South Coast, Sturt Bay et Mozzie Flat, et la côte est Goldsmiths Beach, Wattle Point et Parara près d’Ardrossan.",
+            "Apportez de l’<a data-guide=\"camping-water-planning\">eau potable</a> et du papier toilette. Il n’y a ni électricité ni douche, et Foul Bay Boat Ramp, Tiparra Rocks et certaines parties de Burners Beach et de Port Minlacowie n’ont pas de toilettes : soyez autonome. Seuls Gleesons Landing et Burners Beach ont des bacs à déchets sur place."
+          ],
+          "tips": [
+            "Un permis par véhicule",
+            "20 $ la nuit",
+            "Mieux vaut être autonome"
+          ]
+        },
+        {
+          "heading": "Caravan parks et leurs tarifs",
+          "body": [
+            "Comptez environ 45 $ à 55 $ la nuit pour un emplacement avec électricité pour deux en janvier dans les caravan parks ci-dessous. Les tarifs de haute saison s’appliquent pendant les vacances scolaires, et l’été est en haute saison à Edithburgh du début des vacances de décembre jusqu’au week-end prolongé de mars.",
+            "Point Turton <a data-guide=\"caravan-park-vs-holiday-park\">Caravan Park</a>, sur la côte nord, et Marion Bay, la ville la plus proche d’Innes, méritent aussi un coup d’œil : demandez à chaque caravan park un prix pour vos dates."
+          ],
+          "tips": [
+            "Réservez tôt pour janvier",
+            "Renseignez-vous sur les séjours d’une nuit",
+            "Tarifs pour deux personnes"
+          ],
+          "table": {
+            "caption": "Tarifs par nuit pour deux personnes, d’après le site de chaque caravan park, consultés le 23 décembre 2026. Les tarifs peuvent changer.",
+            "head": [
+              "Caravan park",
+              "Emplacement avec électricité",
+              "Autres"
+            ],
+            "rows": [
+              [
+                "Port Vincent Caravan Park",
+                "50 $ en haute saison, 55 $ en bord de plage",
+                "Sans électricité 30 $, bungalows économiques dès 95 $"
+              ],
+              [
+                "Edithburgh Caravan Park",
+                "47 $ en haute saison, 52 $ en bord de mer",
+                "Sans électricité 34 $, logements dès 125 $"
+              ],
+              [
+                "BIG4 Port Hughes Holiday Park, Moonta",
+                "Dès 45 $",
+                "Bungalows dès 189 $"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Feux, chiens et sécurité en été",
+          "body": [
+            "Cuisinez au gaz : les <a data-guide=\"campfires-camping-australia\">feux de camp</a> sont interdits dans les camps rustiques municipaux et à Innes tout l’été. La saison de danger d’incendie court du 1er novembre 2026 au 30 avril 2027, et les feux de bois sont interdits dans les camps municipaux pendant toute cette période. Pendant celle-ci, un réchaud à gaz ou électrique y est autorisé si la zone dans un rayon de 4 mètres est dégagée, si une personne capable de le maîtriser reste à côté, si un extincteur est à portée de main et si aucun Total Fire Ban (interdiction totale de feu) n’est annoncé.",
+            "À Innes, les feux de bois sont interdits du 1er novembre 2026 au 24 mars 2027, et le gaz est autorisé sauf les jours d’interdiction totale de feu. Prévoyez un repas froid ces jours-là. Ne ramassez jamais de bois en bord de route, dans une réserve ou dans un parc national.",
+            "Le parc ferme les jours de danger d’incendie catastrophique et peut fermer les jours de danger extrême. La municipalité recommande de quitter ses camps rustiques la veille d’un jour de danger extrême ou catastrophique. Consultez chaque matin le niveau de danger du Country Fire Service (les pompiers volontaires). Le parc signale aussi des tiques de <a data-guide=\"australia-road-trip-fatigue-wildlife-safety\">kangourou</a>, alors vérifiez vos jambes après une balade."
+          ],
+          "tips": [
+            "Du gaz, jamais du bois",
+            "Vérifiez chaque jour le niveau de danger d’incendie",
+            "Chiens interdits à Innes"
+          ]
+        },
+        {
+          "heading": "Un court itinéraire sur la Yorke Peninsula",
+          "body": [
+            "Trois nuits suffisent pour un bout de la péninsule, cinq à sept pour une boucle. Depuis Adélaïde, longez le côté est pour une première nuit à Ardrossan ou Port Vincent, passez deux ou trois nuits autour de Marion Bay et d’Innes, puis remontez par le côté ouest via Point Turton, Balgowan et Moonta.",
+            "Avec des enfants, dormez dans les caravan parks des villes et faites des excursions à la journée vers les plages. Avec une planche de surf, ou une tente et un réservoir d’eau plein, passez les nuits à Pondalowie et à Gleesons Landing. Faites le plein de carburant et de provisions en ville avant de gagner la pointe, car les camps rustiques n’ont rien à vendre."
+          ],
+          "tips": [
+            "Trois nuits pour un bout",
+            "Une semaine pour une boucle",
+            "Faites vos courses avant la pointe"
+          ]
+        },
+        {
+          "heading": "Quand partir",
+          "body": [
+            "L’été est chaud, sec et idéal pour se baigner, mais il apporte l’<a data-guide=\"campfires-camping-australia\">interdiction de feu</a> et des campings pleins pendant les vacances scolaires de janvier. L’automne, plus frais, convient à la randonnée et à la pêche, le printemps fait fleurir les fleurs sauvages à Innes, et l’hiver offre un gros surf et, depuis les falaises de Stenhouse Bay et de Cape Spencer, une chance d’apercevoir des baleines franches australes.",
+            "Réservez Innes et les permis municipaux le plus tôt possible pour les week-ends prolongés et Pâques. Si votre camp est complet, le <a data-guide=\"free-camping-south-australia\">guide du camping gratuit en Australie-Méridionale</a> présente d’autres options, et nos règles du camping en Australie-Méridionale expliquent la loi de façon plus large."
+          ],
+          "tips": [
+            "L’été pour se baigner",
+            "Le printemps pour les fleurs sauvages",
+            "L’hiver pour les baleines"
+          ]
+        },
+        {
+          "heading": "Préparez votre voyage sur la Yorke Peninsula dans AussieCamps",
+          "body": [
+            "AussieCamps réunit sur une seule carte les hébergements de toute la péninsule, avec les détails publiés pour chacun : vous pouvez enregistrer dans un voyage les <a data-guide=\"caravan-park-vs-holiday-park\">caravan parks</a> et les camps qui vous plaisent et voir la distance qui les sépare. Les permis et les réservations de parc se font auprès de la municipalité et des National Parks.",
+            "AussieCamps fonctionne sur iPhone."
+          ],
+          "tips": [
+            "Enregistrez les camps dans un voyage",
+            "Réservez les permis à part",
+            "iPhone uniquement"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Faut-il un permis pour camper sur la Yorke Peninsula ?",
+          "Oui, dans les 19 campings rustiques du Yorke Peninsula Council. Achetez-le en ligne avant votre arrivée : 20 $ la nuit par véhicule plus des frais de réservation. Camper ailleurs sur les terrains municipaux, au bord des routes ou en bord de mer est interdit, et l’amende dépasse 300 $. Innes National Park et les caravan parks se réservent séparément."
+        ],
+        [
+          "Y a-t-il du camping gratuit sur la Yorke Peninsula ?",
+          "Non dans les camps rustiques municipaux, qui exigent tous un permis payant. À 20 $ la nuit par véhicule, ils restent le moyen le moins cher de dormir près de la plage sur la plus grande partie de la péninsule. Les caravan parks coûtent plus cher mais offrent l’eau, les douches et l’électricité."
+        ],
+        [
+          "Peut-on camper avec un chien sur la Yorke Peninsula ?",
+          "Oui dans les camps rustiques municipaux, où les chiens doivent rester sous contrôle effectif, en laisse de 2 mètres au maximum ou à proximité et en vue dans le camping. Non dans le Dhilba Guuranda-Innes National Park, où seuls les chiens d’assistance sont admis."
+        ],
+        [
+          "Peut-on faire un feu de camp sur la Yorke Peninsula en été ?",
+          "Non. La saison de danger d’incendie de la Yorke Peninsula court du 1er novembre 2026 au 30 avril 2027, et les feux de bois sont interdits dans les camps rustiques municipaux pendant cette période. Dans l’Innes National Park, les feux de bois et de combustible solide sont interdits du 1er novembre 2026 au 24 mars 2027."
+        ],
+        [
+          "À quelle distance d’Adélaïde se trouve la Yorke Peninsula ?",
+          "Environ 2 h jusqu’à Moonta, 2 h 30 jusqu’à Port Vincent, 3 h jusqu’à Edithburgh ou Point Turton, et environ 4 h, soit 305 km, jusqu’à Pondalowie Bay dans l’Innes National Park."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Yorke Peninsula Council : camping rustique"
+        },
+        {
+          "label": "Yorke Peninsula Council : permis et tarifs de camping"
+        },
+        {
+          "label": "Yorke Peninsula Council : conditions du permis de camping rustique"
+        },
+        {
+          "label": "Visit Yorke Peninsula : emplacements des campings rustiques"
+        },
+        {
+          "label": "National Parks and Wildlife Service SA : Dhilba Guuranda-Innes National Park"
+        },
+        {
+          "label": "National Parks and Wildlife Service SA : restrictions sur les feux dans les parcs 2026-27"
+        },
+        {
+          "label": "Country Fire Service : dates de la saison de danger d’incendie"
+        },
+        {
+          "label": "Port Vincent Caravan Park : tarifs"
+        },
+        {
+          "label": "Edithburgh Caravan Park : tarifs"
+        },
+        {
+          "label": "BIG4 Port Hughes Holiday Park"
         }
       ]
     }
