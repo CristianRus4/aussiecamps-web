@@ -70,7 +70,7 @@ const targets: LinkTarget[] = [
   { pattern: /\bswag camping guide\b/i, slug: "swag-camping-australia" },
   { pattern: /\bpowered vs unpowered sites guide\b/i, slug: "powered-vs-unpowered-sites-australia" },
   { pattern: /\bcar hire in Australia guide\b/i, slug: "car-hire-australia" },
-  { pattern: /\bovernight stays at rest areas\b/i, slug: "can-i-stay-overnight-at-a-rest-area-in-australia" },
+  { pattern: /(?<!with a tent, )\bovernight stays at rest areas\b/i, slug: "can-i-stay-overnight-at-a-rest-area-in-australia" },
   { pattern: /\bpetrol and diesel prices guide\b/i, slug: "petrol-diesel-prices-australia-2026" },
   { pattern: /\bSydney to Cairns road trip\b/i, slug: "east-coast-road-trip-sydney-cairns" },
   { pattern: /\b3 week campervan itinerary\b/i, slug: "australia-three-week-campervan-route" },
