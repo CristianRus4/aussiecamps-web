@@ -633,7 +633,9 @@
     "snakes-camping-australia": "Ko izbirate, kje boste spali v deželi kač, <a>aplikacija AussieCamps</a> prikaže objekte vsakega kampa in kako daleč je od zadnjega mesta.",
     "swag-camping-australia": "Preden swag pritrdite na streho, preverite, ali postajališče za nocoj sprejme šotore: <a>aplikacija AussieCamps</a> prikazuje objekte, pristojbine in pravila vsakega kampa.",
     "albany-to-esperance-drive": "Noč v Bremer Bay, kamp v Hopetoun in rezervacijo za Lucky Bay dajte na eno potovanje v <a>aplikaciji AussieCamps</a>, preden pri Albany zavijete proti vzhodu.",
-    "hobart-to-cradle-mountain-drive": "Primerjajte poti po Midlandu, Highland Lakes in zahodni obali v <a>aplikaciji AussieCamps</a> in izberite kraj za prenočitev, preden zapustite Hobart."
+    "hobart-to-cradle-mountain-drive": "Primerjajte poti po Midlandu, Highland Lakes in zahodni obali v <a>aplikaciji AussieCamps</a> in izberite kraj za prenočitev, preden zapustite Hobart.",
+    "pet-friendly-accommodation-australia": "Potujete s psom? V <a>aplikaciji AussieCamps</a> shranite vsako namestitev, primerno za ljubljenčke, v potovanje in poglejte, kako dolgo bo pes med njimi v avtomobilu.",
+    "car-hire-australia": "Načrtujete potovanje okoli najetega avtomobila? Svoja kampiranja označite na zemljevidu v <a>aplikaciji AussieCamps</a> in preverite vsako vožnjo, preden se strinjate s pogodbo."
   },
   "pitchUi": {
     "eyebrow": "AussieCamps za iPhone",
@@ -69694,6 +69696,544 @@
         },
         {
           "label": "Tasmania Fire Service"
+        }
+      ]
+    },
+    "pet-friendly-accommodation-australia": {
+      "title": "Namestitev za hišne ljubljenčke v Avstraliji 2027: stroški in pravila",
+      "description": "Počitniške hišice za pse od 71 AUD do 296 AUD na noč v 13 počitniških parkih. Koliko hoteli zaračunajo na psa, pristojbine, prepovedi v narodnih parkih in pot do Tasmania.",
+      "region": "Avstralija",
+      "imageAlt": "Majhen črno-bel pes sedi na zelenem zunanjem stolu na tlakovani terasi v kraju Albany v zvezni državi Western Australia",
+      "intro": "Iskanje namestitve za hišne ljubljenčke v Avstraliji začnite s počitniško hišico v počitniškem parku, ki sprejema pse, od 71 AUD do 296 AUD na noč v 13 spodaj primerjanih parkih. Nekateri mestni hoteli pse sprejemajo tudi, po višji ceni in pogosto z omejitvijo velikosti, številni parki pa živali brezplačno sprejmejo na mestu za šotor ali karavan. Izberite sobo ali hišico, ki se prodaja kot primerna za hišne ljubljenčke, ne le park ali hotel, ki živali omenja. Te pristojbine za živali in hišna pravila smo preverili 23. decembra 2026.",
+      "sections": [
+        {
+          "heading": "Koliko stanejo hišice, primerne za ljubljenčke",
+          "body": [
+            "Za dvosobno hišico, ki sprejema psa, računajte od približno 160 AUD do 230 AUD na noč, za studio v notranjosti ali v krajih na severu pa manj. Najcenejša sta studio v mestu Townsville za 71 AUD in hišica za dva v kraju Kerang ob Loddon River za 117 AUD. Najdražja je dvosobna hišica ob plaži v mestu Adelaide.",
+            "Stolpca s cenama nista iste vrste. Strani BIG4 prikazujejo najnižjo nočno ceno, preden izberete datum, zato jo štejte za spodnjo mejo. Cene Discovery Parks so običajna cena za eno noč, v torek, 16. februarja 2027, za dva odrasla; člani plačajo manj. Šolske počitnice in poletni vikendi stanejo več pri obeh.",
+            "Če sta vidva in en miren pes, vzemite studio. Z otroki ali dvema psoma vzemite dvosobno hišico s teraso in najprej preverite omejitev števila psov, saj jih veliko parkov dovoli največ dva."
+          ],
+          "tips": [
+            "Studii so najcenejši",
+            "Dva psa sta pogosta omejitev",
+            "Poleti in med počitnicami je dražje"
+          ],
+          "table": {
+            "caption": "Hišice, primerne za ljubljenčke, v 13 počitniških parkih, preverjeno 23. decembra 2026. Pristojbine za živali veljajo na noč, kjer jih park navede.",
+            "head": [
+              "Počitniški park in hišica",
+              "Hišica na noč",
+              "Pristojbina za žival"
+            ],
+            "rows": [
+              [
+                "Townsville Gateway, Qld: studio, samo psi",
+                "Od 71 AUD",
+                "Vprašajte počitniški park"
+              ],
+              [
+                "Kerang Riverfront, Vic: hišica za dva",
+                "Od 117 AUD",
+                "5 AUD na žival"
+              ],
+              [
+                "Tasman Nambucca Heads, NSW: studio z lastno kopalnico",
+                "Od 158 AUD",
+                "Vprašajte; med počitnicami brez psov"
+              ],
+              [
+                "BIG4 Tasman Bendigo, Vic: dvosobna",
+                "Od 162 AUD",
+                "Vprašajte počitniški park"
+              ],
+              [
+                "Tasman St Helens, Tas: dvosobna",
+                "Od 189 AUD",
+                "20 AUD na žival"
+              ],
+              [
+                "Discovery Parks Mount Isa, Qld: studio",
+                "190 AUD (16. feb.)",
+                "Preverite ob rezervaciji"
+              ],
+              [
+                "NRMA Phillip Island, Vic: dvosobna",
+                "Od 190 AUD",
+                "15 AUD na žival"
+              ],
+              [
+                "NRMA Ballarat, Vic: dvosobna",
+                "Od 198 AUD",
+                "15 AUD na žival"
+              ],
+              [
+                "Tasman Jervis Bay, NSW: dvosobna vila",
+                "Od 207 AUD",
+                "20 AUD za vsakega dodatnega psa"
+              ],
+              [
+                "Discovery Parks Alice Springs, NT: dvosobna",
+                "220 AUD (16. feb.)",
+                "Preverite ob rezervaciji"
+              ],
+              [
+                "Tasman Warrnambool, Vic: dvosobna Pet House",
+                "Od 227 AUD",
+                "Vprašajte počitniški park"
+              ],
+              [
+                "Discovery Parks Woodman Point, Perth: enosobna",
+                "232 AUD (16. feb.)",
+                "Preverite ob rezervaciji"
+              ],
+              [
+                "Discovery Parks Adelaide Beachfront, SA: dvosobna",
+                "296 AUD (16. feb.)",
+                "Preverite ob rezervaciji"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Pravila za hišice, ki marsikoga presenetijo",
+          "body": [
+            "Pravilo, ki ga preverite najprej: park, primeren za ljubljenčke, ni nujno hišica, primerna za ljubljenčke. V Townsville Gateway so psi dovoljeni v studiu, primernem za ljubljenčke, in v nobeni drugi hišici, z 200 AUD pristojbine za čiščenje, če so drugje sledovi psa. V Loxton Riverfront v zvezni državi <a data-guide=\"camping-rules-south-australia\">South Australia</a> dve vrsti hišic sprejemata pse, hišice executive ob reki in šotori za glamping pa ne.",
+            "Nekateri parki psom zaprejo vrata, ravno ko bi radi šli. Tasman Nambucca Heads ne sprejema psov med šolskimi počitnicami, podaljšanimi vikendi in prazniki, zato preverite datume v vodniku po šolskih počitnicah 2027, preden družinski izlet načrtujete okoli enega parka. Parki NRMA pravijo, da so živali dobrodošle vse leto v parkih, ki jih sprejemajo, nekateri parki NRMA pa živali sploh ne sprejemajo, med njimi Murramarang, Myall Shores, Port Arthur in Port Campbell.",
+            "Ljubljenčka navedite parku ob rezervaciji, ne na recepciji. NRMA pravi, da vaše bivanje morda ne bo uveljavljeno, če pridete z živaljo, ki ni na rezervaciji, hišic za ljubljenčke pa je malo. Pričakujte povodec povsod zunaj hišice, prepoved vstopa v skupne kuhinje, bazene in sanitarije ter račun za čiščenje, če hišico pustite umazano. Mount Compass <a data-guide=\"caravan-park-vs-holiday-park\">Caravan Park</a> v zvezni državi South Australia zaračuna 20 AUD na žival na noč v hišicah, živalim dovoli spanje v notranjosti na njihovi posteljnini, ne pa na posteljah ali pohištvu, in lahko zaračuna do 500 AUD, če se kršijo njegova pravila za živali."
+          ],
+          "tips": [
+            "Preverite natančno hišico",
+            "Nekateri počitniški parki med počitnicami psov ne sprejemajo",
+            "Ljubljenčka rezervirajte skupaj s sobo"
+          ]
+        },
+        {
+          "heading": "Hoteli, primerni za pse",
+          "body": [
+            "Hoteli, primerni za pse, so odlični za vikend v mestu, vendar preberite omejitev teže in pristojbino, preden vas prevzamejo fotografije. Štirje spodaj jih navajajo na lastnih straneh, razlike pa so velike.",
+            "QT prodaja paket Pup Yeah! s pasjo posteljo in posodami, za enega psa na sobo, po možnosti lažjega od 25 kg (za večjega pokličite vnaprej). Paket V.I.Pooch pri Ovolo zajema enega psa, drugi stane 120 AUD več. 1 Hotel Melbourne sprejme do dva psa, vsakega okoli 22 kg. To ne pomeni, da vsaka soba sprejema živali, zato izrecno rezervirajte sobo, primerno za pse."
+          ],
+          "tips": [
+            "Omejitve teže so pogoste",
+            "Pristojbine so pogosto na noč",
+            "Rezervirajte sobo, primerno za pse"
+          ],
+          "table": {
+            "caption": "Pasja pravila na straneh hotelov, preverjeno 23. decembra 2026. Cena sobe je dodatna.",
+            "head": [
+              "Hotel",
+              "Dovoljeni psi",
+              "Dodatni strošek"
+            ],
+            "rows": [
+              [
+                "Hoteli QT, paket Pup Yeah!",
+                "Eden na sobo, večji od 25 kg po dogovoru",
+                "40 AUD na noč po treh nočeh"
+              ],
+              [
+                "Ovolo, paket V.I.Pooch",
+                "Eden, drugi na zahtevo",
+                "120 AUD za drugega psa"
+              ],
+              [
+                "1 Hotel Melbourne",
+                "Do dva, vsak okoli 22 kg",
+                "400 AUD pristojbine za čiščenje, če se soba umaže"
+              ],
+              [
+                "Park Hyatt Melbourne",
+                "Sobe, primerne za pse",
+                "175 AUD na psa na noč, poleg tega vračljiv polog 100 AUD na noč"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Mesta za šotore in karavane, primerna za ljubljenčke",
+          "body": [
+            "Mesto je najcenejši način potovanja z ljubljenčkom, NRMA pa za živali na svojih mestih z elektriko in brez nje, primernih za ljubljenčke, ne zaračuna ničesar. Isti parki zaračunajo 15 AUD na žival na noč v hišicah. Tasman Jervis Bay navaja 10 AUD na psa na noč za dodatne živali na mestih, torej polovico cene za hišice.",
+            "Z lastno opremo se izognete tudi pomanjkanju hišic za ljubljenčke: pripeljite šotor ali kombi in lahko uporabite veliko več parkov. Žival imejte na povodcu in ne računajte, da jo boste pustili privezano na mestu, medtem ko greste ven. Naš vodnik o kampiranju s psi zajema parke, rezervate in državne gozdove, ki sprejemajo pse, ter vabe 1080, na katere morate paziti. Tudi kmetija je lahko primerna za psa, a le tam, kjer lastnik tako pravi, zato vprašajte, preden rezervirate katero od mest v <a data-guide=\"farm-stays-australia\">vodniku po bivanju na kmetijah</a>."
+          ],
+          "tips": [
+            "Mesta so za živali pogosto brezplačna",
+            "Živali ne puščajte privezanih",
+            "Državni gozdovi pogosto dovolijo pse"
+          ]
+        },
+        {
+          "heading": "Narodni parki in drugi kraji, ki jih izpustite",
+          "body": [
+            "Ne rezervirajte izhodišča, ki deluje le, če lahko pes v sosednji narodni park. <a data-guide=\"camping-rules-new-south-wales\">New South Wales</a> v večini narodnih parkov in rezervatov ne dovoljuje psov ali drugih ljubljenčkov, čeprav nekateri regionalni parki in vsi državni gozdovi dovoljujejo pse pod nadzorom. Queensland živali ne spušča v narodne parke, Victoria pa pravi, da psi v njih na splošno niso dovoljeni, z nekaj izjemami.",
+            "V zvezni državi <a data-guide=\"camping-rules-queensland\">Queensland</a> se lahko s psom skozi narodni park peljete samo po javnih cestah, pes pa mora ostati v vozilu, ustaviti pa se ne smete na območjih za dnevni obisk ali razglediščih. Prav tako se s psom ne smete voziti po plaži na rekreacijskih območjih K'gari, Moreton Island in Bribie Island. Tudi plaže v narodnih parkih v zvezni državi Victoria so za pse prepovedane.",
+            "Pomožne živali niso ljubljenčki, Australian Human Rights Commission pa jih opisuje kot visoko usposobljeno oporo invalidom, ki jo ureja Disability Discrimination Act. Parks <a data-guide=\"camping-rules-victoria\">Victoria</a> pomožne pse sprejema z dobrodošlico, z vstopnimi zahtevami za kraje, kjer so psi običajno prepovedani. Gostitelja obvestite pred prihodom in imejte pri sebi dokumente svojega psa."
+          ],
+          "tips": [
+            "Psi v večini narodnih parkov niso dovoljeni",
+            "Plaže preverite posebej",
+            "Pomožne živali niso ljubljenčki"
+          ]
+        },
+        {
+          "heading": "Z ljubljenčkom v Tasmania",
+          "body": [
+            "Psa ali mačko lahko v <a data-guide=\"camping-rules-tasmania\">Tasmania</a> pripeljete z ladjo Spirit of Tasmania, v kabini za ljubljenčke ali v boksu. Spirit of Tasmania IV in V imata vsaka 18 kabin za pse in mačke, največ dva ljubljenčka, ter 45 boksov s kontrolirano klimo na palubi 7. Ljubljenčki v kabinah lahko uporabljajo zunanji sanitarni prostor ob kabinah; ljubljenčkov v boksih med plovbo ni mogoče obiskati, razen v izjemnih okoliščinah. Psi pasem z omejitvami ne smejo potovati. Cene kabin za ljubljenčke in boksov se pokažejo, ko poiščete svojo plovbo, zato rezervirajte zgodaj in primerjajte.",
+            "Preden pes lahko vstopi v Tasmania, potrebujete dokaz, da je bil v 14 dneh pred vstopom zdravljen proti ehinokokni trakulji s prazikvantelom, 5 mg na kg telesne teže. Zadostuje potrdilo veterinarja, potrebna pa je tudi izjava, da je bil pes pregledan na klope. Brez dokaza <a data-guide=\"interstate-biosecurity-road-trip\">Biosecurity</a> Tasmania na meji da tablete, zaračuna pristojbino in vas lahko kaznuje. Naš vodnik Spirit of Tasmania zajema prevoz kombija ali karavana čez."
+          ],
+          "tips": [
+            "Kabine za ljubljenčke rezervirajte zgodaj",
+            "Zdravljenje proti trakulji v 14 dneh",
+            "Pregled na klope"
+          ]
+        },
+        {
+          "heading": "Letenje, vročina in kaj pakirati",
+          "body": [
+            "Virgin Australia v kabini na nekaterih letih prevaža majhne pse in mačke, pri čemer skupna teža živali in nosilke ne sme presegati 8 kg. Deluje na območjih Melbourne, Adelaide, Gold Coast, Sunshine Coast in Cairns, z rezervacijami za Melbourne do 30. aprila 2027 in za Adelaide do 23. marca 2027. Rezervirajte po telefonu na 13 67 89 več kot 72 ur vnaprej, z enim ljubljenčkom na gosta. Pristojbina se zaračuna za vsak let povrh vaše vozovnice.",
+            "Vročina je resna nevarnost na poletnem potovanju. RSPCA <a data-guide=\"camping-rules-queensland\">Queensland</a> opozarja, da se ob 30 stopinjah zunaj notranjost avtomobila v manj kot petih minutah lahko segreje precej čez 40 stopinj, zato za postanek na kosilu potrebujete senčno zunanjo mizo, ne parkiranega avtomobila.",
+            "Spakirajte psu lastno posteljo, povodec in dolg povodec, posodi, vrečke za iztrebke, sredstvo proti bolham in klopom ter dokazila o cepljenju. Gostitelja vprašajte o ograjeni terasi ali dvorišču, če vaš pes rad pobegne, in o morebitnih <a data-guide=\"australia-road-trip-fatigue-wildlife-safety\">kengurujih</a> na posestvu."
+          ],
+          "tips": [
+            "Ljubljenčki v kabini do 8 kg z nosilko",
+            "Ljubljenčka nikoli ne puščajte v avtomobilu",
+            "Vzemite dokazila in posteljnino"
+          ]
+        },
+        {
+          "heading": "Načrtujte postanke za ljubljenčke v AussieCamps",
+          "body": [
+            "AussieCamps združuje počitniške parke, kampe in druge namestitve na enem zemljevidu, tako da vidite, kaj je blizu vožnje za vsako noč, in kraje, o katerih razmišljate, shranite v potovanje. Pravila za živali vsakega kraja preverite na njegovi strani ali pri gostitelju, preden rezervirate.",
+            "AussieCamps deluje na iPhone."
+          ],
+          "tips": [
+            "Shranite kraje v potovanje",
+            "Primerjajte, kaj je v bližini",
+            "Pravila za živali potrdite pri gostitelju"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Koliko stane namestitev za ljubljenčke v Avstraliji?",
+          "Počitniške hišice, ki sprejemajo pse, so v 13 tukaj primerjanih parkih stale od 71 AUD do 296 AUD na noč, poleg pristojbine za žival od približno 5 AUD do 20 AUD na žival na noč, kjer jo park navede. Hoteli stanejo več: Park Hyatt Melbourne sobi doda 175 AUD na psa na noč."
+        ],
+        [
+          "Ali lahko moj pes spi v hišici v počitniškem parku?",
+          "Samo v hišici, ki se prodaja kot primerna za ljubljenčke, hišna pravila pa še vedno veljajo. Nekateri parki psom dovolijo spanje v notranjosti na lastni posteljnini, nikoli pa na posteljah ali pohištvu, v nobeni drugi hišici pa psi niso dovoljeni."
+        ],
+        [
+          "Ali lahko psa pustim samega v sobi ali hišici?",
+          "Običajno ne. Parki NRMA pravijo, da živali ne smejo ostati brez nadzora, tudi ne v karavanih, šotorih ali prikolicah, QT pa prosi, naj psov v sobi nikoli ne pustite samih. Obroke zunaj načrtujte v krajih, kamor lahko pride tudi pes."
+        ],
+        [
+          "Ali obstaja namestitev za ljubljenčke tudi za mačke?",
+          "Da, vendar je je manj. Parki NRMA, primerni za ljubljenčke, sprejemajo mačke in ptice ter pse, Spirit of Tasmania pa mačke sprejema v kabinah za ljubljenčke. Številne hišice v parkih in hotelski paketi so samo za pse, zato mačke izrecno navedite, preden plačate."
+        ],
+        [
+          "Ali lahko iz svoje namestitve psa peljem v narodni park?",
+          "Ne, v večini ne. New South Wales in Queensland ne spuščata živali v narodne parke, Victoria pa psov ne spušča v večino. Poiščite državne gozdove, regionalne parke in pasje plaže blizu kraja, kjer bivate."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "NRMA Parks and Resorts: pravila za ljubljenčke"
+        },
+        {
+          "label": "NRMA Parks and Resorts: parki, primerni za ljubljenčke"
+        },
+        {
+          "label": "BIG4 Holiday Parks: Townsville Gateway Holiday Park"
+        },
+        {
+          "label": "BIG4 Holiday Parks: Kerang Riverfront Holiday Park"
+        },
+        {
+          "label": "BIG4 Holiday Parks: Tasman Holiday Parks Nambucca Heads"
+        },
+        {
+          "label": "BIG4 Holiday Parks: BIG4 Tasman Holiday Parks Bendigo"
+        },
+        {
+          "label": "BIG4 Holiday Parks: Tasman Holiday Parks St Helens"
+        },
+        {
+          "label": "BIG4 Holiday Parks: NRMA Phillip Island Beachfront Holiday Park"
+        },
+        {
+          "label": "BIG4 Holiday Parks: NRMA Ballarat Holiday Park"
+        },
+        {
+          "label": "BIG4 Holiday Parks: Tasman Holiday Parks Jervis Bay"
+        },
+        {
+          "label": "BIG4 Holiday Parks: Tasman Holiday Parks Warrnambool"
+        },
+        {
+          "label": "BIG4 Holiday Parks: Loxton Riverfront Holiday Park"
+        },
+        {
+          "label": "BIG4 Holiday Parks: Mount Compass Caravan Park"
+        },
+        {
+          "label": "Discovery Parks: Mount Isa, studio, primeren za ljubljenčke"
+        },
+        {
+          "label": "Discovery Parks: Alice Springs, hišica, primerna za ljubljenčke"
+        },
+        {
+          "label": "Discovery Parks: Woodman Point, hišica, primerna za ljubljenčke"
+        },
+        {
+          "label": "Discovery Parks: Adelaide Beachfront, hišica, primerna za ljubljenčke"
+        },
+        {
+          "label": "QT Hotels: vprašanja o Pup Yeah!"
+        },
+        {
+          "label": "Ovolo Hotels: V.I.Pooch"
+        },
+        {
+          "label": "1 Hotel Melbourne: primeren za ljubljenčke"
+        },
+        {
+          "label": "Park Hyatt Melbourne: pravila hotela"
+        },
+        {
+          "label": "NSW National Parks: ljubljenčki in živali v narodnih parkih"
+        },
+        {
+          "label": "Queensland Parks and Forests: psi in ljubljenčki"
+        },
+        {
+          "label": "Parks Victoria: parki, primerni za pse"
+        },
+        {
+          "label": "Australian Human Rights Commission: pomožne živali"
+        },
+        {
+          "label": "Spirit of Tasmania: potovanje z ljubljenčki"
+        },
+        {
+          "label": "Spirit of Tasmania: kabine, primerne za ljubljenčke"
+        },
+        {
+          "label": "Spirit of Tasmania: boksi na ladji"
+        },
+        {
+          "label": "Spirit of Tasmania: pravila za ljubljenčke, varnost in vedenje"
+        },
+        {
+          "label": "Biosecurity Tasmania: pripeljati pse v Tasmania"
+        },
+        {
+          "label": "Virgin Australia: ljubljenčki v kabini"
+        },
+        {
+          "label": "RSPCA Queensland: vroče je, ne pozabite na ljubljenčke"
+        }
+      ]
+    },
+    "car-hire-australia": {
+      "title": "Najem avtomobila v Avstraliji 2027: stroški, starostne omejitve in cestna pravila",
+      "description": "Najem avtomobila v Avstraliji od 28 AUD na dan pri 28-dnevnem najemu v Sydneyju ali Perthu. Starostne omejitve, doplačila do 25. leta, odbitna franšiza, enosmerni najem in pravila za makadamske ceste.",
+      "region": "Avstralija",
+      "imageAlt": "Širok makadamski cesta, ki se vije proti skalnatim rdečim gorovjem na Brachina Gorge Road v Flinders Ranges v Južni Avstraliji",
+      "intro": "Najem avtomobila v Avstraliji je odprt večini voznikov od 21. leta naprej, dolgoročen najem majhnega hatchbacka v Sydneyju ali Perthu pa se lahko začne pri 28 AUD na dan. Cena, ki jo primerjate najprej, je redko cena, ki jo plačate, saj se ji pridružijo doplačila za mlade voznike, dodatnega voznika in registracijo ter zavarovanje, ki ga izberete. Preden načrtujete pot, preberite cestna pravila v pogodbi, saj so številne makadamske ceste prepovedane. Cene in pogoji so preverjeni 23. decembra 2026.",
+      "sections": [
+        {
+          "heading": "Koliko stane najeti avto na dan",
+          "body": [
+            "Za majhen avto pri štiritedenskem najemu v Sydneyju ali Perthu računajte od približno 28 AUD do 35 AUD na dan, brez dodatkov. No Birds, ki ga vodi Bayswater Car Rental, navaja svojo 28-dnevno akcijo po 28 AUD na dan za majhen hatchback, 33 AUD za petvratni hatchback ali majhen SUV, 35 AUD za hibridni hatchback in 58 AUD za sedemsedežnik ali hibridni SUV. Opozarja, da se cene v obdobjih povečanega povpraševanja lahko spremenijo.",
+            "Krajši najem se obračuna glede na vaše datume, štiritedenska cena zanj ne velja. Zahtevajte ponudbo za točna dneva prevzema in vrnitve ter primerjajte skupni znesek, ne dnevne cene.",
+            "Za dve osebi pride 28 dni z majhnim hatchbackom na 784 AUD, kar je 14 AUD na osebo na dan. Če dodate doplačilo 15 AUD na dan, ki zmanjša odbitno franšizo za škodo na 0 AUD, se znesek dvigne na 1.204 AUD. Gorivo, cestnine in morebitno doplačilo za enosmerni najem so dodatni strošek."
+          ],
+          "tips": [
+            "Primerjajte skupne zneske, ne dnevnih cen",
+            "Daljši najem je lahko na dan cenejši",
+            "Obdobja povečanega povpraševanja spremenijo ceno"
+          ]
+        },
+        {
+          "heading": "Doplačila, ki se seštevajo",
+          "body": [
+            "Preverite doplačilo za mlade voznike, doplačilo za dodatnega voznika in stroške registracije, saj se vsi obračunavajo na dan. Par, ki si deli vožnjo, naj pred izbiro podjetja preračuna ceno drugega voznika.",
+            "Hertz dodaja tudi upravno pristojbino v višini 3,50 odstotka in doplačilo za plačilo s kartico v višini 1,35 odstotka, pri nekaterih poslovalnicah pa zaračuna še pristojbino za lokacijo. Zahtevajte ponudbo, ki prikaže vsako postavko, nato pa primerjajte dve podjetji za iste datume."
+          ],
+          "tips": [
+            "Preračunajte drugega voznika",
+            "Iščite pristojbine za lokacijo"
+          ],
+          "table": {
+            "caption": "Objavljena dnevna doplačila z vključenim GST, preverjena 23. decembra 2026.",
+            "head": [
+              "Doplačilo",
+              "Hertz",
+              "Redspot",
+              "East Coast Car Rentals"
+            ],
+            "rows": [
+              [
+                "Voznik, mlajši od 25 let",
+                "16,50 AUD, do 7 dni v 30 dneh",
+                "28,31 AUD plus pristojbina za lokacijo, starost od 21 do 24 let",
+                "16,50 AUD na voznika"
+              ],
+              [
+                "Dodatni voznik",
+                "6,50 AUD, do 5 dni v 30 dneh",
+                "5,69 AUD plus pristojbina za lokacijo",
+                "11 AUD, največ 50 AUD"
+              ],
+              [
+                "Registracija vozila",
+                "7,50 AUD",
+                "7,97 AUD plus pristojbina za lokacijo",
+                "Preverite svojo ponudbo"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Starostne omejitve in vozniška dovoljenja",
+          "body": [
+            "Za večino najemnih avtomobilov morate imeti vsaj 21 let, za nižje doplačilo pa 25 let ali več. Avis omejuje voznike, mlajše od 25 let, na določene skupine avtomobilov in zahteva polno vozniško dovoljenje, ki ga imate vsaj 12 mesecev, ne učnega, omejenega ali provizoričnega. Redspot sprejema voznike s poskusnim vozniškim dovoljenjem, ki ga imajo vsaj 12 mesecev, in jim zaračuna 33,73 AUD na dan plus pristojbino za lokacijo. No Birds sprejema dovoljenja P1 in P2 ter voznike, stare od 21 do 84 let.",
+            "Nekateri avtomobili imajo višjo mejo. Thrifty za svoji <a data-guide=\"save-collections-aussiecamps\">zbirki</a> Adrenaline in Dream določa kot najnižjo starost 25 let.",
+            "Obiskovalci naj s seboj nosijo domače vozniško dovoljenje in potni list. Če dovoljenje ni v angleščini, East Coast Car Rentals zahteva tudi mednarodno vozniško dovoljenje ali uradni prevod. Vsaka zvezna država ima svoja pravila o tem, kako dolgo lahko vozite s tujim dovoljenjem, ta so opisana v vodniku o <a data-guide=\"driving-in-australia-overseas-licence\">vožnji po Avstraliji s tujim vozniškim dovoljenjem</a>."
+          ],
+          "tips": [
+            "21 let je običajna najnižja starost",
+            "Mlajši od 25 let plačajo več",
+            "Nosite s seboj izvirnik dovoljenja"
+          ]
+        },
+        {
+          "heading": "Odbitna franšiza, varščina in zavarovanje škode",
+          "body": [
+            "Najprej preverite odbitno franšizo, saj vam lahko pri standardnem najemu ostane več tisoč dolarjev dolga za škodo. No Birds jo določa pri 5.000 AUD in prodaja doplačilo 15 AUD na dan, ki jo zniža na 0 AUD, če upoštevate najemne pogoje. Standardna odgovornost pri Redspot je 5.200 AUD za skupine od ekonomskih avtomobilov do SUV in velja tudi, če nesreče niste povzročili vi. East Coast Car Rentals prodaja znižano franšizo od 550 AUD do 1.000 AUD in možnost ničelne franšize, katere cena se določi ob rezervaciji.",
+            "Računajte tudi na blokado sredstev na kartici. Thrifty zahteva varščino 500 AUD za osebne avtomobile in 1.000 AUD za vozila višjega razreda, East Coast Car Rentals pa blokira 1.000 AUD.",
+            "Zavarovanje ima vrzeli. Thrifty med primeri, ki vas lahko prisilijo v plačilo celotnega zneska, navaja škodo na podvozju avtomobila in škodo nad linijo vetrobranskega stekla, to pa vključuje tudi škodo zaradi prtljage na strehi. <a data-guide=\"campervan-hire-insurance-excess-australia\">Vodnik o zavarovanju in odbitni franšizi pri najemu kampirnega kombija</a> pojasnjuje, kako se zavarovanje podjetja razlikuje od ločenega zavarovanja franšize, ista vprašanja pa veljajo tudi za avtomobil."
+          ],
+          "tips": [
+            "Najprej preberite višino franšize",
+            "Računajte na blokado sredstev na kartici",
+            "Streha in podvozje sta tvegana"
+          ]
+        },
+        {
+          "heading": "Makadamske ceste in območja, kamor ne smete",
+          "body": [
+            "Predpostavite, da je standardni najemni avtomobil namenjen asfaltiranim cestam in dovozni cesti do priznanega kampa ali nastanitve. Thrifty in East Coast Car Rentals to izjemo zapišeta v svoje pogoje, skupaj s cestami v popravilu. No Birds dovoljuje samo asfaltirane ceste. Avis sprejema vsako pravilno urejeno cesto, bodisi asfaltirano, tlakovano ali makadamsko, vožnje zunaj cest pa ne.",
+            "Nekatere znane poti so izrecno omenjene. Avis prepoveduje vozila z dvokolesnim pogonom na Gibb River Road in v Karijini National Park, Tanami Road in Canning Stock Route pa prepoveduje povsem, razen če se pisno strinja. Thrifty prepoveduje K'gari in Moreton Island, razen z avtomobili 4X4 Adventure. Če je vaše potovanje odvisno od takšnih cest, najemite vozilo s štirikolesnim pogonom, namenjeno zanje, in najprej preberite <a data-guide=\"4wd-basics-hire-vehicles-australia\">vodnik o osnovah najema vozil 4WD</a>.",
+            "Kršitev teh pravil vas lahko naredi odgovorne za celotno škodo, tudi če ste plačali za znižanje franšize. Podjetje vprašajte o vsaki cesti, glede katere ste negotovi, in pridobite pritrdilen odgovor pisno."
+          ],
+          "tips": [
+            "Makadam je pogosto izključen",
+            "Znane ceste v notranjosti so prepovedane",
+            "Pridobite dovoljenje pisno"
+          ]
+        },
+        {
+          "heading": "Državne meje, trajekti in sneg",
+          "body": [
+            "Kraj prevzema avtomobila omejuje, kam z njim smete. East Coast Car Rentals ohranja avtomobile, prevzete v <a data-guide=\"camping-rules-western-australia\">Zahodni Avstraliji</a> ali Severnem ozemlju, znotraj te države ali tega ozemlja, avtomobilov, prevzetih drugje, pa v nobeno od njiju ne spusti. Na Severnem ozemlju prepoveduje tudi vožnjo zunaj naselij med sončnim zahodom in vzhodom. Preverite tudi omejitev kilometrov: nekatere cene East Coast imajo dnevno kvoto, navedeno v najemni pogodbi, za prekoračitev pa se zaračuna doplačilo.",
+            "Thrifty mora dati dovoljenje, preden gre avtomobil na trajekt. To preverite pred rezervacijo trajekta Spirit of <a data-guide=\"camping-rules-tasmania\">Tasmania</a>, v vodniku o Spirit of Tasmania pa preberite, kako poteka prečkanje.",
+            "Snežna območja imajo svoje datume. East Coast Car Rentals prepoveduje vožnjo nad snežno mejo, ki jo njegovi pogoji določajo pri vratih narodnih parkov in smučišč od 1. junija do 31. oktobra. Avis omejuje vožnjo nad snežno mejo pri Jindabyne in Bright od junija do konca septembra."
+          ],
+          "tips": [
+            "Vprašajte, preden prečkate mejo",
+            "Trajekti zahtevajo dovoljenje",
+            "Snežna območja so omejena"
+          ]
+        },
+        {
+          "heading": "Enosmerni najem avtomobila",
+          "body": [
+            "Enosmerni najem je široko na voljo, ali boste plačali doplačilo, pa je odvisno od podjetja, poti in avtomobila. Redspot omogoča prevzem v kateri koli poslovalnici v Sydneyju in vrnitev v poslovalnici v Melbournu, kar je po cesti okoli 870 km. East Coast Car Rentals prikaže morebitno doplačilo za enosmerni najem v razčlenitvi cene, Hertz pa ga navede ob rezervaciji.",
+            "Poslovalnico za vrnitev dogovorite ob rezervaciji. Znamka Firefly podjetja Hertz lahko zaračuna doplačilo za enosmerni najem, če je avtomobil pustjen na napačni lokaciji, Thrifty pa ga lahko zaračuna skupaj s stroški, ko se avtomobil vrne drugam.",
+            "Primerjajte ceno enosmerne poti s krožno potjo. Krožna pot običajno pomeni več goriva in dan ali dva več, enosmerna pa doplačilo, ki ga vidite, preden plačate."
+          ],
+          "tips": [
+            "Navedite točni poslovalnici",
+            "Primerjajte s krožno potjo"
+          ]
+        },
+        {
+          "heading": "Najemni avto in šotor",
+          "body": [
+            "Avto in šotor sta smiselna izbira za dve osebi, ki se želita pogosto premikati in obdržati stroške nizke. Hatchback po 28 AUD do 33 AUD na dan pri štiritedenskem najemu pusti denar za mesta z elektriko ali brez nje, SUV pa ponuja več prostora za šotor, dve torbi in hladilnik ali hladilno torbo. Vse spravite v avto, saj lahko tovor na strehi ni zajet v zavarovanju, No Birds pa predmete na strehi prepoveduje.",
+            "Pred rezervacijo to primerjajte s kampirnim kombijem v <a data-guide=\"campervan-vs-car-and-tent-australia\">vodniku o kampirnem kombiju v primerjavi z avtom in šotorom</a> ter si oglejte vodnik o brezplačnem kampiranju s šotorom za noči, ki ne stanejo nič. Spanje v najetem avtomobilu je drugačna zgodba: pravila se razlikujejo po zveznih državah in lokalnih oblasteh, določa pa jih vodnik o spanju v avtu. Na cestninskih cestah v Sydneyju, Melbournu in Brisbanu ni zapornic, zato pred odhodom preberite vodnik o cestninskih cestah."
+          ],
+          "tips": [
+            "SUV za več prostora",
+            "Opreme ne nalagajte na streho"
+          ]
+        },
+        {
+          "heading": "Načrtujte vožnjo med kampi",
+          "body": [
+            "Ko je avto rezerviran, je potovanje niz voženj in krajev za spanje. Aplikacija AussieCamps vam omogoča iskanje kampov in počitniških parkov na zemljevidu, shranjevanje priljubljenih na potovanje in ogled razdalje vožnje med njimi, še preden prevzamete avto.",
+            "AussieCamps deluje na iPhone."
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Koliko stane najem avtomobila na dan v Avstraliji?",
+          "Odvisno je od mesta, datumov in tega, kako dolgo avto obdržite. Za dolgoročni najem No Birds navaja majhen hatchback v Sydneyju in Perthu od 28 AUD na dan pri 28-dnevni akciji. Zahtevajte ponudbo za svoje datume in pred primerjavo prištejte dodatna doplačila."
+        ],
+        [
+          "Ali lahko v Avstraliji najamem avto pri 18, 19 ali 20 letih?",
+          "Običajno ne. Avis, Redspot in No Birds začnejo pri 21 letih, enako Thrifty, razen če pisno odobri drugače. Vozniki, stari od 21 do 24 let, običajno plačajo dnevno doplačilo za mlade voznike."
+        ],
+        [
+          "Ali lahko v Avstraliji najamem avto pri več kot 70 letih?",
+          "Da. No Birds navaja starostni razpon od 21 do 84 let. Druga podjetja določajo svoje pogoje, zato se, če ste starejši od 75 let, pred plačilom pozanimajte o najvišji starosti."
+        ],
+        [
+          "Ali lahko z najetim avtom vozim po makadamski cesti?",
+          "Običajno le do priznanega kampa ali nastanitve. Thrifty in East Coast Car Rentals prepovedujeta druge neasfaltirane ceste, No Birds dovoljuje samo asfaltirane ceste, Avis pa sprejema pravilno urejene makadamske ceste, vožnje zunaj cest pa ne."
+        ],
+        [
+          "Ali lahko najeti avto peljem na Tasmanijo s trajektom?",
+          "Najprej preverite. Thrifty zahteva, da vprašate, preden gre avto na kateri koli trajekt, East Coast Car Rentals pa ne krije škode, medtem ko avto prevaža trajekt. Druga možnost je prevzem avtomobila na Tasmaniji."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "No Birds: cene za Sydney in Perth"
+        },
+        {
+          "label": "No Birds: pogoji uporabe"
+        },
+        {
+          "label": "Hertz Australia: pojasnilo stroškov"
+        },
+        {
+          "label": "Redspot: standardna doplačila in pristojbine"
+        },
+        {
+          "label": "Redspot: pravilnik o škodi na vozilu"
+        },
+        {
+          "label": "Redspot: enosmerni najem, Sydney–Melbourne"
+        },
+        {
+          "label": "East Coast Car Rentals: doplačila in pristojbine"
+        },
+        {
+          "label": "East Coast Car Rentals: pogoji poslovanja"
+        },
+        {
+          "label": "Thrifty: pogoji najema"
+        },
+        {
+          "label": "Avis: zahteve za najem"
+        },
+        {
+          "label": "Avis: vozila in vožnja"
+        },
+        {
+          "label": "Firefly Australia: pogoji najema"
         }
       ]
     }
