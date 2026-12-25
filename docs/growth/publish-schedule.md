@@ -343,17 +343,11 @@ To preview a site as it will be on a given day: `BUILD_DATE=2026-11-05 npm run b
 | 2026-12-26 | aussiecamps-weather-street-view | scheduled |
 | 2026-12-26 | sydney-to-perth-drive | scheduled |
 | 2026-12-27 | aussiecamps-costs-in-your-currency | scheduled |
-| 2026-12-27 | adelaide-to-darwin-drive | scheduled |
 | 2026-12-28 | cooloola-teewah-beach-camping | scheduled |
-| 2026-12-29 | cairns-3-days-campervan | scheduled |
 | 2026-12-29 | best-offline-map-navigation-apps-australia | scheduled |
-| 2026-12-30 | daintree-cape-tribulation-camping | scheduled |
 | 2026-12-30 | best-campervan-hire-apps-australia | scheduled |
-| 2026-12-31 | cairns-to-port-douglas-cape-tribulation-drive | scheduled |
 | 2026-12-31 | hema-vs-exploroz | scheduled |
-| 2027-01-01 | ten-day-campervan-itinerary-cairns-tropical-north | scheduled |
 | 2027-01-01 | big4-vs-discovery-parks-vs-nrma | scheduled |
-| 2027-01-02 | townsville-to-cairns-drive | scheduled |
 | 2027-01-02 | bcf-vs-anaconda | scheduled |
 | 2027-01-03 | australia-in-january-february-camping | scheduled |
 | 2027-01-04 | camping-noosa-sunshine-coast | scheduled |
@@ -408,3 +402,9 @@ To preview a site as it will be on a given day: `BUILD_DATE=2026-11-05 npm run b
 | 2027-02-22 | camping-in-broome | scheduled |
 | 2027-02-23 | free-camping-near-broome-kimberley | scheduled |
 | 2027-02-24 | camping-in-cairns | scheduled |
+| 2027-02-25 | adelaide-to-darwin-drive | scheduled |
+| 2027-02-26 | cairns-3-days-campervan | scheduled |
+| 2027-02-27 | townsville-to-cairns-drive | scheduled |
+| 2027-02-28 | ten-day-campervan-itinerary-cairns-tropical-north | scheduled |
+| 2027-03-01 | cairns-to-port-douglas-cape-tribulation-drive | scheduled |
+| 2027-03-02 | daintree-cape-tribulation-camping | scheduled |

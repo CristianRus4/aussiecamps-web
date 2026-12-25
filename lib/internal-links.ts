@@ -163,7 +163,7 @@ const targets: LinkTarget[] = [
   { pattern: /\bWikiCamps\b/, slug: "wikicamps-alternatives" },
   { pattern: /\bCamperMate\b/, slug: "campermate-alternatives" },
   { pattern: /\bfilters\b/i, slug: "how-to-use-aussiecamps-filters" },
-  { pattern: /(?<!Dream )\bcollections\b/i, slug: "save-collections-aussiecamps" },
+  { pattern: /(?<!Dream |saved )\bcollections\b/i, slug: "save-collections-aussiecamps" },
   { pattern: /\btrip planner\b/i, slug: "how-to-plan-trip-aussiecamps" },
   { pattern: /\bwidgets?\b/i, slug: "aussiecamps-widgets-guide" },
   // State and territory rules, which are the phrases these guides use constantly.

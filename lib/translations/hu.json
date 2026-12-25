@@ -260,8 +260,8 @@
         "title": "Road trip üzemanyagköltség-kalkulátor Ausztráliához",
         "intro": "Add meg a távolságot, a megrakott jármű fogyasztását és a literenkénti árat. Megkapod az út során elégetett literek számát, az üzemanyagszámlát és a kilométerenkénti költséget, így az egész útvonalat be tudod költségvetni az első tankolás előtt.",
         "answer": [
-          "Egy út üzemanyagköltsége a távolság × liter/100 km ÷ 100 × a literenkénti ár. A 2026. december 6-áig tartó héten a benzin átlagosan A$1.89, a dízel A$2.43 volt literenként az öt legnagyobb fővárosban az Australian Institute of Petroleum szerint.",
-          "Ezeken az árakon egy 8 L/100 km-t fogyasztó autó benzinnel 100 km-en kb. A$15.10-ba kerül, egy lakókocsit vontató, 18 L/100 km-t fogyasztó 4WD dízellel 100 km-en kb. A$43.79-be."
+          "Egy út üzemanyagköltsége a távolság × liter/100 km ÷ 100 × a literenkénti ár. A 2026. december 6-áig tartó héten a benzin átlagosan A$1,89, a dízel A$2,43 volt literenként az öt legnagyobb fővárosban az Australian Institute of Petroleum szerint.",
+          "Ezeken az árakon egy 8 L/100 km-t fogyasztó autó benzinnel 100 km-en kb. A$15,10-ba kerül, egy lakókocsit vontató, 18 L/100 km-t fogyasztó 4WD dízellel 100 km-en kb. A$43,79-be."
         ],
         "tables": [
           {
@@ -312,9 +312,9 @@
         ],
         "formulaNote": "A kalkulátor a literszámot egy tizedesre, a pénzösszeget centre kerekíti. Mást nem ad hozzá: az útdíj, az olaj és a gumikopás külön tételek a költségvetésben.",
         "example": [
-          "Egy 1000 km-es út 12 L/100 km-t fogyasztó járművel, literenként A$1.89-ért, ami az öt legnagyobb város benzinátlaga az Australian Institute of Petroleum 2026. december 6-ával záruló heti adatai szerint.",
-          "1000 × 12 ÷ 100 = 120 liter. 120 × A$1.89 = A$226.80. A$226.80 ÷ 1000 km = kb. A$0.23 kilométerenként.",
-          "Ugyanez az út dízeles járművel, az adott hét literenkénti A$2.43-es dízelátlagán: 120 × A$2.43 = A$291.60. Új-Zélandra is mész? A KiwiCamping oldalán van <a data-sister=\"tools/fuel-cost-calculator\">üzemanyagköltség-kalkulátor új-zélandi utakhoz</a>."
+          "Egy 1000 km-es út 12 L/100 km-t fogyasztó járművel, literenként A$1,89-ért, ami az öt legnagyobb város benzinátlaga az Australian Institute of Petroleum 2026. december 6-ával záruló heti adatai szerint.",
+          "1000 × 12 ÷ 100 = 120 liter. 120 × A$1,89 = A$226,80. A$226,80 ÷ 1000 km = kb. A$0,23 kilométerenként.",
+          "Ugyanez az út dízeles járművel, az adott hét literenkénti A$2,43-es dízelátlagán: 120 × A$2,43 = A$291,60. Új-Zélandra is mész? A KiwiCamping oldalán van <a data-sister=\"tools/fuel-cost-calculator\">üzemanyagköltség-kalkulátor új-zélandi utakhoz</a>."
         ],
         "assumptions": [
           "A fogyasztás a megrakott érték. Egy lakóautó, egy tetőcsomag vagy egy vontatott lakókocsi többet fogyaszt a prospektusban szereplő számnál, ezért mérd meg a sajátodat, ha tudod.",
@@ -328,19 +328,19 @@
           ],
           [
             "Hogyan számolom ki az üzemanyagköltséget kilométerenként?",
-            "Oszd el az L/100 km értéket 100-zal, és szorozd meg a literenkénti árral. 12 L/100 km és literenként A$1.89 esetén ez 0.12 × 1.89, kb. A$0.23 kilométerenként."
+            "Oszd el az L/100 km értéket 100-zal, és szorozd meg a literenkénti árral. 12 L/100 km és literenként A$1,89 esetén ez 0.12 × 1.89, kb. A$0,23 kilométerenként."
           ],
           [
             "Melyik üzemanyagárat használjam?",
-            "Azt az üzemanyagot használd, amit a járműved fogyaszt, és a térségre található legfrissebb árat. A 2026. december 6-áig tartó héten az Australian Institute of Petroleum az ötvárosi átlagot A$1.89-ra állapította meg benzinre és A$2.43-re dízelre literenként, a regionális átlagokat pedig A$2.03-re és A$2.52-re; a távoli roadhouse-oknál számíts többre."
+            "Azt az üzemanyagot használd, amit a járműved fogyaszt, és a térségre található legfrissebb árat. A 2026. december 6-áig tartó héten az Australian Institute of Petroleum az ötvárosi átlagot A$1,89-ra állapította meg benzinre és A$2,43-re dízelre literenként, a regionális átlagokat pedig A$2,03-re és A$2,52-re; a távoli roadhouse-oknál számíts többre."
           ],
           [
             "Mennyibe kerül az üzemanyag kilométerenként Ausztráliában?",
-            "Kb. A$0.15 kilométerenként egy 8 L/100 km-t fogyasztó benzines autónál és A$0.29 egy 12 L/100 km-t fogyasztó dízeles lakóautónál, a 2026. december 6-áig tartó hét ötvárosi átlagán. A saját értékedhez szorozd meg az L/100 km-t a literenkénti árral, és oszd el 100-zal."
+            "Kb. A$0,15 kilométerenként egy 8 L/100 km-t fogyasztó benzines autónál és A$0,29 egy 12 L/100 km-t fogyasztó dízeles lakóautónál, a 2026. december 6-áig tartó hét ötvárosi átlagán. A saját értékedhez szorozd meg az L/100 km-t a literenkénti árral, és oszd el 100-zal."
           ],
           [
             "Mennyibe kerül az üzemanyag Sydney és Melbourne között?",
-            "Kb. A$131 egy 8 L/100 km-t fogyasztó benzines autóval: 865 km × 8 ÷ 100 = 69.2 liter az ötvárosi átlagon, literenként A$1.89-ért. Egy 12 L/100 km-es dízeles lakóautó 103.8 litert fogyaszt, ami kb. A$252 literenkénti A$2.43-nél."
+            "Kb. A$131 egy 8 L/100 km-t fogyasztó benzines autóval: 865 km × 8 ÷ 100 = 69.2 liter az ötvárosi átlagon, literenként A$1,89-ért. Egy 12 L/100 km-es dízeles lakóautó 103.8 litert fogyaszt, ami kb. A$252 literenkénti A$2,43-nél."
           ]
         ],
         "ctaTitle": "Tervezd meg a megállókat a tankolások között.",
@@ -481,8 +481,8 @@
         "formulaNote": "Az ausztrál dolláron keresztüli átváltás minden párt következetesen tart: az NZD-USD átváltás ugyanazt a két árfolyamot használja, mint az AUD-átváltások.",
         "example": [
           "A$100 átváltva 1.2033 NZD/ausztrál dollár árfolyamon.",
-          "100 ÷ 1 × 1.2033 = NZ$120.33.",
-          "Fordítva, NZ$100 ÷ 1.2033 × 1 = A$83.10."
+          "100 ÷ 1 × 1.2033 = NZ$120,33.",
+          "Fordítva, NZ$100 ÷ 1.2033 × 1 = A$83,10."
         ],
         "assumptions": [
           "A referenciaárfolyamok tervezéshez használt középárfolyamok. A bankok, kártyatársaságok és pénzváltók saját árrést vagy díjat számítanak fel.",
@@ -3724,12 +3724,12 @@
         {
           "heading": "A parkbérletek kötelezőek",
           "body": [
-            "Az árak 2026. július 1-től: a napi bérlet járművenként legfeljebb nyolc fővel $49.15, gyalogosan, busszal vagy kerékpárral érkezőknek személyenként $24.55, és nem fedi a Cradle Mountaint. Az ünnepi bérlet minden nemzeti parkot lefed legfeljebb két hónapig $98.35-ért járművenként, az éves bérlet pedig $104.75.",
+            "Az árak 2026. július 1-től: a napi bérlet járművenként legfeljebb nyolc fővel $49,15, gyalogosan, busszal vagy kerékpárral érkezőknek személyenként $24,55, és nem fedi a Cradle Mountaint. Az ünnepi bérlet minden nemzeti parkot lefed legfeljebb két hónapig $98,35-ért járművenként, az éves bérlet pedig $104,75.",
             "Két napi bérlet nagyjából annyiba kerül, mint egy ünnepi bérlet, így a harmadik parklátogatási naptól megtérül. Vedd meg online a passes.parks.tas.gov.au oldalon az utazás előtt.",
-            "A Cradle Mountain a látogatóközponttól shuttle-t üzemeltet, és a magánjárművek nem hajthatnak be a parkba, amíg az működik. A Cradle Mountain napi bérlete felnőttenként $30.70, és tartalmazza a shuttle-t; az ünnepi bérlettel rendelkezők a shuttle-jegyet külön vásárolják."
+            "A Cradle Mountain a látogatóközponttól shuttle-t üzemeltet, és a magánjárművek nem hajthatnak be a parkba, amíg az működik. A Cradle Mountain napi bérlete felnőttenként $30,70, és tartalmazza a shuttle-t; az ünnepi bérlettel rendelkezők a shuttle-jegyet külön vásárolják."
           ],
           "tips": [
-            "Ünnepi bérlet: $98.35 két hónapra",
+            "Ünnepi bérlet: $98,35 két hónapra",
             "A napi bérlet nem fedi a Cradle Mountaint",
             "A magánautók a shuttle-re várnak"
           ]
@@ -3791,7 +3791,7 @@
       "faq": [
         [
           "Kell parkbérlet a kempingezéshez Tasmaniában?",
-          "Igen, nemzeti parkon belül. A bérlet a belépést fedezi, és a legtöbb parki kemping ezen felül díjat számol. Az ünnepi bérlet, járművenként $98.35 legfeljebb két hónapra, a harmadik naptól veri a napi bérleteket, a parkokon kívüli önkormányzati kempingekhez pedig nem kell bérlet."
+          "Igen, nemzeti parkon belül. A bérlet a belépést fedezi, és a legtöbb parki kemping ezen felül díjat számol. Az ünnepi bérlet, járművenként $98,35 legfeljebb két hónapra, a harmadik naptól veri a napi bérleteket, a parkokon kívüli önkormányzati kempingekhez pedig nem kell bérlet."
         ],
         [
           "Kempingezhetsz ingyen Tasmaniában?",
@@ -5127,7 +5127,7 @@
           "heading": "Aludhatsz az autódban egy nemzeti parkban?",
           "body": [
             "Csak ott, ahol a park engedi a kempingezést, ami szinte mindig egy előre lefoglalt vagy engedélyezett kijelölt kempinget jelent. Egy napközbeni használatú területen, kilátónál vagy túraútvonal kezdőpontján éjszakára hagyott autó engedély nélküli kempingezés, akár állított valaki sátrat, akár nem.",
-            "<a data-guide=\"camping-rules-queensland\">Queensland</a> 2026-ban minden park- és erdei kempinghelyért személyenként és éjszakánként $7.75-öt számol, és az engedély akkor is érvényes, ha sátorban vagy az autóban alszol. A Northern Territory parkjai csak online fogadnak foglalást, a dél-ausztráliai parkok online vagy ügynökökön keresztül, az NSW pedig bármely parkban 21 napra korlátozza a tartózkodást.",
+            "<a data-guide=\"camping-rules-queensland\">Queensland</a> 2026-ban minden park- és erdei kempinghelyért személyenként és éjszakánként $7,75-öt számol, és az engedély akkor is érvényes, ha sátorban vagy az autóban alszol. A Northern Territory parkjai csak online fogadnak foglalást, a dél-ausztráliai parkok online vagy ügynökökön keresztül, az NSW pedig bármely parkban 21 napra korlátozza a tartózkodást.",
             "Néhány park engedi a szabad kempingezést. A <a data-guide=\"camping-rules-victoria\">Victoria</a> Alpine National Parkja a park nagy részén megengedi, de a Parks Victoria kéri, hogy a kempingezők vigyenek sátrat, és minden park maga határozza meg a határait, ezért előbb olvasd el a park oldalát."
           ],
           "tips": [
@@ -7745,7 +7745,7 @@
         {
           "heading": "A rövid ítélet",
           "body": [
-            "iPhone-on kezdd az AussieCamps-szel: hivatalos kemping-, pihenőhely- és <a data-guide=\"dump-points-australia-guide\">ürítőpont</a>-adatok, amelyek térerő nélkül is olvashatók, egy útitervező minden megálló távolságával, menetidejével és előrejelzésével, és nincs fiók vagy hirdetés az utadban. A több mint 60 000 helyet tartalmazó, közösségi építésű, utazói értékelésekkel teli adatbázishoz a WikiCamps Australia a régi kedvenc, egyszeri A$9.99 áron, bár ma már fiókot kér és hirdetéseket mutat. A kiadói csapat által személyesen ellenőrzött helyekhez a CAMPS a szakértő.",
+            "iPhone-on kezdd az AussieCamps-szel: hivatalos kemping-, pihenőhely- és <a data-guide=\"dump-points-australia-guide\">ürítőpont</a>-adatok, amelyek térerő nélkül is olvashatók, egy útitervező minden megálló távolságával, menetidejével és előrejelzésével, és nincs fiók vagy hirdetés az utadban. A több mint 60 000 helyet tartalmazó, közösségi építésű, utazói értékelésekkel teli adatbázishoz a WikiCamps Australia a régi kedvenc, egyszeri A$9,99 áron, bár ma már fiókot kér és hirdetéseket mutat. A kiadói csapat által személyesen ellenőrzött helyekhez a CAMPS a szakértő.",
             "Az Android-felhasználók a <a data-guide=\"wikicamps-alternatives\">WikiCamps</a>szel vagy a CAMPS-szel induljanak, mert az AussieCamps csak iPhone-on fut. Ha egy éjszakát szeretnél lefoglalni egy farmon vagy szőlészetben, a Hipcamp az, amit meg kell nyitni. Az aszfalton túlra tartó terepjárósok adjanak hozzá egy topográfiai navigációs appot, mint az ExplorOz Traveller, bármelyik kemping appot is választják."
           ],
           "tips": [],
@@ -7762,7 +7762,7 @@
             "rows": [
               [
                 "AussieCamps",
-                "Ingyenes letöltés; Pass A$3.99-től",
+                "Ingyenes letöltés; Pass A$3,99-től",
                 "iPhone",
                 "Még nincs elég értékelés a megjelenítéshez",
                 "A helyadatok a telefonon tárolva",
@@ -7770,7 +7770,7 @@
               ],
               [
                 "WikiCamps Australia",
-                "A$9.99 egyszer platformonként",
+                "A$9,99 egyszer platformonként",
                 "iPhone, iPad, Android",
                 "4.5 (kb. 17 000 értékelés)",
                 "Letöltött tartalom és legfeljebb három út",
@@ -7778,7 +7778,7 @@
               ],
               [
                 "CAMPS Australia Wide",
-                "7 napos próba, utána éves csomag (A$14.99 az oldalukon)",
+                "7 napos próba, utána éves csomag (A$14,99 az oldalukon)",
                 "iPhone, iPad, Android",
                 "4.4 (kb. 3 500 értékelés)",
                 "Letöltött térképek és helyek",
@@ -7810,7 +7810,7 @@
               ],
               [
                 "ExplorOz Traveller",
-                "A$59.99, plusz offline térképek A$59.99-től évente",
+                "A$59,99, plusz offline térképek A$59,99-től évente",
                 "iPhone, iPad, Android",
                 "4.3 (kb. 1 400 értékelés)",
                 "Teljes ausztrál topo térkép vásárlás után",
@@ -7825,7 +7825,7 @@
             "Az AussieCamps a saját appunk, azoknak az utazóknak készült, akik egy helyen szeretnék kiválasztani az esti megállót és megtervezni az út többi részét. A kemping-, pihenőhely- és szolgáltatásadatok az állami parkhivataloktól, az útügyi hatóságoktól és nyilvános létesítményi adatbázisokból származnak, például a NSW National Parks and Wildlife Service, a Parks Victoria, a Main Roads WA és a National Public Toilet Map. Az aktuális kiadás 1 838 kempinget, 5 552 pihenőhelyet, 1 393 <a data-guide=\"dump-points-australia-guide\">ürítőpontot</a> (ebből 230-nál van lemosóhely), 3 004 ivóvízpontot és 1 186 nyilvános mosdót tartalmaz.",
             "Nincs fiók, bejelentkezés vagy e-mailes kód, és az app soha nem mutat hirdetést. Rögtön a térképre nyílik. A szűrők arra szűkítik, amire ma estére szükséged van: ingyenes helyek, <a data-guide=\"camping-water-planning\">ivóvíz</a>, mosdók, zuhanyzók, áram, kutyabarát hely vagy 4WD-hozzáférés. Minden hely megnyílik a szolgáltatásaival, díjaival, szabályaival, megközelítési jegyzeteivel, aktuális figyelmeztetéseivel és az időjárással, az útvonaltervet pedig átadja az Apple Mapsnek vagy a Google Mapsnek.",
             "A helykatalógus a telefonon van tárolva, így a részletek az utolsó térerősáv után is olvashatók, és semmit nem kell előre letölteni. A térképcsempék, az útvonalak, az időjárás és a fotók továbbra is kapcsolatot igényelnek, és offline térkép nincs. Az útitervező sorba rendezi a megállóidat, megmutatja az egyes szakaszok autós távolságát és idejét, érkezési dátumokat és előrejelzést ad minden megállóhoz, ellenőrzőlistát és <a data-guide=\"camping-packing-list-australia\">pakolási listát</a> vezet, és szinkronizálja az utat a naptáraddal. A mentett helyek és utak a saját iCloudodon keresztül szinkronizálódnak, és a társad a saját iPhone-járól szerkesztheti ugyanazt az utat.",
-            "A letöltés ingyenes, és ingyenesek a foglalható szállodák, motelek, B&B-k, holiday parkok és túrák is a foglalási partnerünktől, a BookEasytől. A kempingek, pihenőhelyek, ürítőpontok, a víz, a parkok, az útmutatók, a <a data-guide=\"save-collections-aussiecamps\">gyűjtemények</a> és az utak az AussieCamps Passhoz kötöttek, amely heti előfizetés vagy egyszeri, élethosszig tartó vásárlás; az ausztrál App Store az appon belüli vásárlásokat A$3.99 és A$15.99 között listázza.",
+            "A letöltés ingyenes, és ingyenesek a foglalható szállodák, motelek, B&B-k, holiday parkok és túrák is a foglalási partnerünktől, a BookEasytől. A kempingek, pihenőhelyek, ürítőpontok, a víz, a parkok, az útmutatók, a <a data-guide=\"save-collections-aussiecamps\">gyűjtemények</a> és az utak az AussieCamps Passhoz kötöttek, amely heti előfizetés vagy egyszeri, élethosszig tartó vásárlás; az ausztrál App Store az appon belüli vásárlásokat A$3,99 és A$15,99 között listázza.",
             "Ami tetszik: név szerint megjelölt hivatalos forrással rendelkező adatok, nincs elveszíthető bejelentkezés egy térerő nélküli kempingben, nincs hirdetés, és offline is működő részletek régiók előzetes letöltése nélkül. Amit mérlegelj: csak iPhone-ra van, kevesebb helyet listáz, mint a WikiCamps, és nincsenek utazói értékelések, így nem látsz majd egy múlt heti megjegyzést egy sáros bekötőútról."
           ],
           "tips": [
@@ -7838,14 +7838,14 @@
           "heading": "2. WikiCamps Australia: a legjobb a legnagyobb közösségi adatbázishoz",
           "body": [
             "A WikiCamps több mint egy évtizede része az ausztráliai road tripeknek, és az erőssége a közösség. A listákat, fotókat és értékeléseket a felhasználók adják, a fejlesztő pedig az App Store-oldalán több mint 60 000 helyet, a weboldalán 1,3 millió értékelést és 900 000 fotót említ. Ekkora mennyiség friss megjegyzéseket jelent az útviszonyokról, a szúnyogokról vagy egy elromlott csapról egy <a data-guide=\"is-free-camping-legal-australia\">ingyenes kempingben</a>, amit semmilyen hivatalos adatkészlet nem tartalmaz.",
-            "Egyszeri A$9.99-be kerül, előfizetés nélkül, de külön kell fizetni iPhone-on és Androidon, és számítógépes verzió nincs. Az útitervező megbecsüli a helyek közötti <a data-guide=\"australia-road-trip-fuel-cost-2026\">üzemanyagköltséget</a>, és néhány hely foglalható az appban. Térerő nélkül az előre letöltött tartalomból működik, legfeljebb három megtervezett úttal offline.",
+            "Egyszeri A$9,99-be kerül, előfizetés nélkül, de külön kell fizetni iPhone-on és Androidon, és számítógépes verzió nincs. Az útitervező megbecsüli a helyek közötti <a data-guide=\"australia-road-trip-fuel-cost-2026\">üzemanyagköltséget</a>, és néhány hely foglalható az appban. Térerő nélkül az előre letöltött tartalomból működik, legfeljebb három megtervezett úttal offline.",
             "A 6-os verzió, az újraépített app, a vásárlásodat egy <a data-guide=\"wikicamps-alternatives\">WikiCamps</a>-fiókhoz köti e-mailben küldött bejelentkezési kóddal, az App Store pedig már hirdetéseket jelöl az appban. A friss ausztrál értékelések kijelentkezéseket, valamint megváltozott vagy eltűnt szűrőket említenek, a fejlesztő szerint pedig idővel visszahozza a funkciókat.",
             "Ami tetszik: a puszta lefedettség, az őszinte friss értékelések és az egyetlen tisztességes ár. Amit mérlegelj: a pontosság azon múlik, hogy a felhasználók naprakészen tartják-e a listákat, a fiók és a hirdetések egy fizetős appban, és az offline korlát, ami három megtervezett út."
           ],
           "tips": [
             "Legjobb: a legszélesebb lefedettség és friss értékelések",
             "Gyenge pont: fiók, hirdetések és felhasználók által fenntartott pontosság",
-            "Ár: A$9.99 egyszer platformonként"
+            "Ár: A$9,99 egyszer platformonként"
           ]
         },
         {
@@ -7853,13 +7853,13 @@
           "body": [
             "A CAMPS a Camps Australia Wide-tól származik, amelynek csapata 1992 óta ellenőrzi a helyeket. Az app több mint 16 000 kempinget és <a data-guide=\"caravan-park-vs-holiday-park\">lakókocsiparkot</a> listáz, amelyeket a cég szerint ellenőriztek, fizetett listák nélkül, és szűr a felszereltség szerint, a sátortól a nagy lakóautókig, valamint a háziállatok szerint. A közösségi értékelések a szerkesztői adatok mellett állnak, az app pedig élő üzemanyagárakat és appon belüli foglalást is ad.",
             "A legújabb funkciója a Camps Legend, egy <a data-guide=\"brisbane-to-cairns-drive\">útitervező</a>, amelynek egyszerű szavakkal írod le az utat, például két hét Brisbane-től Cairnsig, napi legfeljebb 200 km, és az útvonalat a járművedhez illő helyekkel tölti fel. Egy út legfeljebb 100 pontot tartalmazhat.",
-            "A hozzáférés 7 napos ingyenes próbával indul, utána éves csomag kell, amelyet a cég oldala évi A$14.99-ben ad meg. A fizetős csomag offline térképeket tölt le helyadatokkal, így a részletek letöltés után térerő nélkül is elérhetők.",
+            "A hozzáférés 7 napos ingyenes próbával indul, utána éves csomag kell, amelyet a cég oldala évi A$14,99-ben ad meg. A fizetős csomag offline térképeket tölt le helyadatokkal, így a részletek letöltés után térerő nélkül is elérhetők.",
             "Ami tetszik: a helyeket ténylegesen felkeresők válogatott listája, a hosszú múlt, a járműszűrők és az alacsony éves ár. Amit mérlegelj: az egész app előfizetést kér a próba után, kisebb a lista, mint a <a data-guide=\"wikicamps-alternatives\">WikiCamps</a>-é, és nincs számítógépes verzió a laptopon való tervezéshez."
           ],
           "tips": [
             "Legjobb: a válogatott adatokban bízó utazóknak",
             "Gyenge pont: éves előfizetés a 7 napos próba után",
-            "Ár: A$14.99 évente a próba után"
+            "Ár: A$14,99 évente a próba után"
           ]
         },
         {
@@ -7891,27 +7891,27 @@
         {
           "heading": "6. Full Range Camping: a legjobb a tagi kedvezményekhez",
           "body": [
-            "A Full Range Camping a FreeRange Camping jelenlegi neve, egy több mint 11 000 kempinghelyet és vállalkozást tartalmazó jegyzék, nagy taglétszámmal. Az app ingyenes, az App Store pedig a Premiumot évi A$49.99-ért vagy élethosszig A$99.99-ért listázza. 2026 októberében a weboldala szerint az új Premium-tagságokat szüneteltették, amíg az app térképszoftverét frissítik, ezért ellenőrizd, mielőtt rá építenél.",
+            "A Full Range Camping a FreeRange Camping jelenlegi neve, egy több mint 11 000 kempinghelyet és vállalkozást tartalmazó jegyzék, nagy taglétszámmal. Az app ingyenes, az App Store pedig a Premiumot évi A$49,99-ért vagy élethosszig A$99,99-ért listázza. 2026 októberében a weboldala szerint az új Premium-tagságokat szüneteltették, amíg az app térképszoftverét frissítik, ezért ellenőrizd, mielőtt rá építenél.",
             "A Premium offline hozzáférést ad a listákhoz, tagi kedvezményeket, amelyeket a cég néhány kempingnél legfeljebb 30 százalékra tesz, és időjárási radart. Ugyanez a tagság házőrzési és munkacsere-listákat is megnyit, amelyeket a hosszú távú utazók a <a data-guide=\"accommodation-costs-australia-2026\">szállásköltségek</a> csökkentésére használnak.",
             "Ami tetszik: egy tagság, amely megtérülhet, ha használod a kedvezményeket, és extrák hosszú utakra. Amit mérlegelj: az offline hozzáféréshez Premium kell, és az appnak sokkal kevesebb App Store-értékelése van, mint az éllovasoknak, az ellenőrzés idején 263."
           ],
           "tips": [
             "Legjobb: kedvezményeket használó hosszú utak",
             "Gyenge pont: az offline fizetős funkció",
-            "Ár: ingyenes, Premium A$49.99 évente"
+            "Ár: ingyenes, Premium A$49,99 évente"
           ]
         },
         {
           "heading": "7. ExplorOz Traveller: a legjobb outbacki ösvényekhez és 4WD túrázáshoz",
           "body": [
             "Az ExplorOz Traveller elsősorban navigációs és túrázós app, az EOTopo köré építve, egy egész Ausztráliát lefedő topográfiai térkép elnevezett utakkal, 4WD ösvényekkel, valamint gyalogos és hegyikerékpáros útvonalakkal. A fejlesztő több mint 100 000 helyet listáz, köztük kempingeket, üzemanyagot és vizet, így kempingkeresőként is szolgál, ha egy távoli ösvényen vagy.",
-            "Az app A$59.99-be kerül, az offline használathoz pedig egy alkalmazáson belüli opció kell: az EOTopo éves hozzáférés évi A$59.99-ért, az EOTopo 2026 4 éves hozzáférés A$79.99-ért, vagy a Pro hozzáférés évi A$99.99-ért, amely élő követést, megosztást és GPX-exportot is ad. Letöltés után az egész ausztrál térkép térerő nélkül működik, éppen amire egy sivatagi átkelésnek szüksége van.",
+            "Az app A$59,99-be kerül, az offline használathoz pedig egy alkalmazáson belüli opció kell: az EOTopo éves hozzáférés évi A$59,99-ért, az EOTopo 2026 4 éves hozzáférés A$79,99-ért, vagy a Pro hozzáférés évi A$99,99-ért, amely élő követést, megosztást és GPX-exportot is ad. Letöltés után az egész ausztrál térkép térerő nélkül működik, éppen amire egy sivatagi átkelésnek szüksége van.",
             "Ami tetszik: az ország teljes topográfiai térképe a telefonon és komoly részletesség olyan ösvényekről, amelyeket a legtöbb app nem rajzol. Amit mérlegelj: itt ennek van a legmagasabb előzetes és első éves költsége, és több, mint amire a legtöbb burkolt utakon utazónak szüksége van."
           ],
           "tips": [
             "Legjobb: távoli ösvények és sivatagi átkelések",
             "Gyenge pont: itt a legmagasabb első éves költség",
-            "Ár: A$59.99 plusz egy offline térkép"
+            "Ár: A$59,99 plusz egy offline térkép"
           ]
         },
         {
@@ -7947,7 +7947,7 @@
               [
                 "Ár",
                 "Ingyenes letöltés, Pass a kempingadatokhoz",
-                "A$9.99 egyszer platformonként",
+                "A$9,99 egyszer platformonként",
                 "Éves csomag 7 napos próba után",
                 "Ingyenes"
               ],
@@ -8015,19 +8015,19 @@
                 "AussieCamps",
                 "Ingyenes",
                 "Pass: heti előfizetés vagy egyszeri élethosszig tartó vásárlás",
-                "A$3.99-től, a Passtól függően"
+                "A$3,99-től, a Passtól függően"
               ],
               [
                 "WikiCamps Australia",
-                "A$9.99",
+                "A$9,99",
                 "Semmi; másik platformon újra kell fizetni",
-                "A$9.99"
+                "A$9,99"
               ],
               [
                 "CAMPS Australia Wide",
                 "Ingyenes 7 napos próba",
-                "Évi A$14.99 (a cég oldala)",
-                "A$14.99"
+                "Évi A$14,99 (a cég oldala)",
+                "A$14,99"
               ],
               [
                 "CamperMate",
@@ -8044,14 +8044,14 @@
               [
                 "Full Range Camping",
                 "Ingyenes",
-                "Premium A$49.99 évente vagy A$99.99 örökre",
-                "A$0-tól A$49.99-ig"
+                "Premium A$49,99 évente vagy A$99,99 örökre",
+                "A$0-tól A$49,99-ig"
               ],
               [
                 "ExplorOz Traveller",
-                "A$59.99",
-                "EOTopo Annual Access évi A$59.99 offline térképekért",
-                "A$119.98"
+                "A$59,99",
+                "EOTopo Annual Access évi A$59,99 offline térképekért",
+                "A$119,98"
               ]
             ]
           }
@@ -8059,7 +8059,7 @@
         {
           "heading": "Szintén érdemes tudni",
           "body": [
-            "A TerrainOne egy újabb ausztrál kemping app, amely a kempingezők által felvett rövid kempingvideókra épül, <a data-guide=\"how-to-use-aussiecamps-filters\">szűrőkkel</a> kutyákhoz, 4WD-hozzáféréshez és lakókocsikhoz. 7 napos ingyenes próbája van, utána havi A$6.99 vagy évi A$59.99, és 4,3 csillagot kapott 45 ausztrál értékelésből. A fejlesztő szerint a listái egyes helyeken még vékonyak, és hétről hétre nőnek, az oldala pedig nem állít offline működést.",
+            "A TerrainOne egy újabb ausztrál kemping app, amely a kempingezők által felvett rövid kempingvideókra épül, <a data-guide=\"how-to-use-aussiecamps-filters\">szűrőkkel</a> kutyákhoz, 4WD-hozzáféréshez és lakókocsikhoz. 7 napos ingyenes próbája van, utána havi A$6,99 vagy évi A$59,99, és 4,3 csillagot kapott 45 ausztrál értékelésből. A fejlesztő szerint a listái egyes helyeken még vékonyak, és hétről hétre nőnek, az oldala pedig nem állít offline működést.",
             "A Park4Night népszerű Európában, világszerte több mint 370 000 hellyel, de ausztrál számot nem közöl, ezért itt nem hagyatkoznánk rá. Az állami parkappok, például a NSW National Parks, ingyenesek és jók a saját kempingjeik foglalásához, de az állam határánál véget érnek.",
             "Bármelyik kemping appot is választod, tedd mellé az ingyenes BOM Weather appot a figyelmeztetésekhez és a tűzveszélyi besorolásokhoz, valamint egy üzemanyagár-appot a városok közötti hosszú utakhoz."
           ],
@@ -8155,11 +8155,11 @@
       "faq": [
         [
           "Melyik a legjobb kemping app Ausztráliában?",
-          "Attól függ, milyen telefonod van és hogyan utazol. iPhone-on az AussieCamps hivatalos kemping-, pihenőhely- és ürítőpont-adatokat, amelyek térerő nélkül is olvashatók, egy teljes útitervezővel párosít, és nem kér fiókot. A WikiCamps Australia közösségi építésű, több mint 60 000 helyet tartalmazó adatbázist ad egyszeri A$9.99-ért, a CAMPS pedig a saját csapata által ellenőrzött helyeket listáz."
+          "Attól függ, milyen telefonod van és hogyan utazol. iPhone-on az AussieCamps hivatalos kemping-, pihenőhely- és ürítőpont-adatokat, amelyek térerő nélkül is olvashatók, egy teljes útitervezővel párosít, és nem kér fiókot. A WikiCamps Australia közösségi építésű, több mint 60 000 helyet tartalmazó adatbázist ad egyszeri A$9,99-ért, a CAMPS pedig a saját csapata által ellenőrzött helyeket listáz."
         ],
         [
           "Ingyenes a WikiCamps?",
-          "Nem. 2026 decemberében a WikiCamps Australia egyszeri vásárlásként A$9.99-be kerül platformonként, előfizetés nélkül, és az App Store hirdetéseket jelöl az appban. A CamperMate ingyenes alternatíva."
+          "Nem. 2026 decemberében a WikiCamps Australia egyszeri vásárlásként A$9,99-be kerül platformonként, előfizetés nélkül, és az App Store hirdetéseket jelöl az appban. A CamperMate ingyenes alternatíva."
         ],
         [
           "Melyik kemping app működik térerő nélkül?",
@@ -8407,11 +8407,11 @@
       }
     },
     "australia-grocery-prices-2026": {
-      "title": "Élelmiszerárak Ausztráliában 2027: tej $2.45, tojás $7.19",
-      "description": "2026 októberi árak: tej literenként $1.60-tól $4-ig, egy tucat tojás $4.48-tól $10-ig, csirke kilónként $9-től $18-ig. Egy egyszemélyes hét alapvető élelmiszere kb. $85.",
+      "title": "Élelmiszerárak Ausztráliában 2027: tej $2,45, tojás $7,19",
+      "description": "2026 októberi árak: tej literenként $1,60-tól $4-ig, egy tucat tojás $4,48-tól $10-ig, csirke kilónként $9-től $18-ig. Egy egyszemélyes hét alapvető élelmiszere kb. $85.",
       "region": "Ausztrália",
       "imageAlt": "Friss élelmiszerek és bevásárlás egy ausztrál piacon",
-      "intro": "A Numbeo közösség által jelentett átlagárai 2026 októberében egy liter tejet $2.45-re, egy 500 g-os kenyeret $3.96-ra, egy tucat tojást $7.19-re és egy kiló csirkemellfilét $13.14-re tesznek. Az önellátás továbbra is a legegyszerűbb módja egy hosszú utazási költségvetés kordában tartásának, feltéve, hogy a bevásárlókosarat egy kis hűtőhöz igazítod.",
+      "intro": "A Numbeo közösség által jelentett átlagárai 2026 októberében egy liter tejet $2,45-re, egy 500 g-os kenyeret $3,96-ra, egy tucat tojást $7,19-re és egy kiló csirkemellfilét $13,14-re tesznek. Az önellátás továbbra is a legegyszerűbb módja egy hosszú utazási költségvetés kordában tartásának, feltéve, hogy a bevásárlókosarat egy kis hűtőhöz igazítod.",
       "sections": [
         {
           "heading": "Mire van szüksége egy road trip bevásárlókosarának",
@@ -8444,7 +8444,7 @@
         {
           "heading": "A szupermarketek tája",
           "body": [
-            "A Coles és a Woolworths az egész országban működik, az Aldi pedig ott, ahol van, az alapvető élelmiszereknél általában olcsóbb (a CHOICE 2026 júniusi kosara $68.60 volt az Aldiban, szemben a Woolworths $77.53-jával és a Coles $78.58-jával), de nincs üzlete <a data-guide=\"camping-rules-tasmania\">Tasmaniában</a> és a Northern Territoryban. Az IGA és más független boltok kisebb városokban töltik ki a réseket, gyakran magasabb áron.",
+            "A Coles és a Woolworths az egész országban működik, az Aldi pedig ott, ahol van, az alapvető élelmiszereknél általában olcsóbb (a CHOICE 2026 júniusi kosara $68,60 volt az Aldiban, szemben a Woolworths $77,53-jával és a Coles $78,58-jával), de nincs üzlete <a data-guide=\"camping-rules-tasmania\">Tasmaniában</a> és a Northern Territoryban. Az IGA és más független boltok kisebb városokban töltik ki a réseket, gyakran magasabb áron.",
             "A távoli területeken az egyetlen lehetőség gyakran egy roadhouse vagy egy közösségi bolt, ahol a fuvardíj és az alacsony forgalom az árakat jóval a városi szint fölé nyomja. Ez számtan, nem fosztogatás.",
             "A nagy bevásárlást az utolsó nagy központban végezd el egy távoli szakasz előtt, a kisvárosokban pedig azt vedd helyben, amit érdemes ott venni. Mindkettő számít: az egyik a költségvetésednek, a másik a városnak."
           ],
@@ -8497,7 +8497,7 @@
       "faq": [
         [
           "Mennyibe kerül az élelmiszer Ausztráliában?",
-          "A Numbeo közösség által jelentett országos átlagai szerint 2026 októberében a tej literenként $2.45, a kenyér $3.96 cipónként, a tojás $7.19 tucatonként és a csirkemellfilé $13.14 kilónként. Egy egyszemélyes hét alapvető élelmiszere kb. $85 a kamratételek előtt, a távoli boltok pedig többet kérnek."
+          "A Numbeo közösség által jelentett országos átlagai szerint 2026 októberében a tej literenként $2,45, a kenyér $3,96 cipónként, a tojás $7,19 tucatonként és a csirkemellfilé $13,14 kilónként. Egy egyszemélyes hét alapvető élelmiszere kb. $85 a kamratételek előtt, a távoli boltok pedig többet kérnek."
         ],
         [
           "Hol a legolcsóbb élelmiszert venni Ausztráliában?",
@@ -8716,19 +8716,19 @@
             "rows": [
               [
                 "Jövedéki adó a csomagolt, normál erősségű sörön",
-                "$63.75 alkohol literenként február 2-tól, $65.03 augusztus 3-tól",
+                "$63,75 alkohol literenként február 2-tól, $65,03 augusztus 3-tól",
                 "Az inflációval nő februárban és augusztusban",
                 "Australian Taxation Office"
               ],
               [
                 "Jövedéki adó a 48 liternél nagyobb hordós csapolt sörön",
-                "$43.39 alkohol literenként, 2025. augusztus 4. óta befagyasztva",
+                "$43,39 alkohol literenként, 2025. augusztus 4. óta befagyasztva",
                 "2027 augusztusáig befagyasztva, utána ismét indexálják",
                 "Australian Taxation Office"
               ],
               [
                 "Jövedéki adó a röviditalokon",
-                "$107.99 alkohol literenként február 2-tól, $110.15 augusztus 3-tól",
+                "$107,99 alkohol literenként február 2-tól, $110,15 augusztus 3-tól",
                 "Az inflációval nő februárban és augusztusban",
                 "Australian Taxation Office"
               ],
@@ -8784,8 +8784,8 @@
               ],
               [
                 "Melbourne",
-                "$9.50-$14",
-                "$14-$18.50",
+                "$9,50-$14",
+                "$14-$18,50",
                 "$21-$28",
                 "$57-$72"
               ],
@@ -8805,7 +8805,7 @@
               ],
               [
                 "Adelaide",
-                "$8.50-$12",
+                "$8,50-$12",
                 "$12-$16",
                 "$20-$27",
                 "$55-$70"
@@ -8910,7 +8910,7 @@
           "heading": "A bolti és a vendéglátói ár két különböző termék",
           "body": [
             "A kocsmai ár a helyszínt, a személyzetet és a kiszolgálást is tartalmazza, nem csak az italt. Hasonlítsd az egyformát az egyformához, és ne add ki az italbolti megfelelőt a felszolgált ital árának. A standard ital segít a tisztességes összevetésben: a Healthy WA szerint egy standard ital 10 gramm alkoholt jelent, ennyi van 285 ml normál erősségű sörben vagy 100 ml borban, így egy 500 ml-es sör kb. 1,75, egy 750 ml-es üveg bor kb. 7,5 standard ital.",
-            "Standard italonként a kocsmai sör kb. $4-$9, az italboltból vett slab kb. $1.60-$2.20, egy közepes árú üveg bor pedig kb. $1.60-$4. A szinte mindenhol csapolt mid-strength sörben nagyjából negyedével kevesebb az alkohol, az ára mégis majdnem ugyanannyi."
+            "Standard italonként a kocsmai sör kb. $4-$9, az italboltból vett slab kb. $1,60-$2,20, egy közepes árú üveg bor pedig kb. $1,60-$4. A szinte mindenhol csapolt mid-strength sörben nagyjából negyedével kevesebb az alkohol, az ára mégis majdnem ugyanannyi."
           ],
           "tips": [
             "285 ml normál erősségű: egy standard ital",
@@ -8990,7 +8990,7 @@
         ],
         [
           "Mennyibe kerül egy pint Ausztráliában?",
-          "Egy városi kocsmában 570 ml átlagos sör kb. $12-$18, Perth és a vidéki kocsmák az olcsó, Melbourne és Sydney belvárosa a drága végén. South Australiában a pint a 425 ml-es pohár, ami kb. $8.50-$12; 570 ml-hez imperial pintet kérj."
+          "Egy városi kocsmában 570 ml átlagos sör kb. $12-$18, Perth és a vidéki kocsmák az olcsó, Melbourne és Sydney belvárosa a drága végén. South Australiában a pint a 425 ml-es pohár, ami kb. $8,50-$12; 570 ml-hez imperial pintet kérj."
         ],
         [
           "Mennyibe kerül egy schooner sör?",
@@ -9605,10 +9605,10 @@
     },
     "public-transport-costs-australia-2026": {
       "title": "Ausztrál tömegközlekedési költségek 2027: viteldíjak 50 centtől",
-      "description": "Queenslandben egységesen 50 cent a viteldíj, Perth DayRider jegye $7, Melbourne napi plafonja 2027. január 1-ig $5.70, Sydneyé $19.30 hétfőtől csütörtökig. Repülőtéri díjak is.",
+      "description": "Queenslandben egységesen 50 cent a viteldíj, Perth DayRider jegye $7, Melbourne napi plafonja 2027. január 1-ig $5,70, Sydneyé $19,30 hétfőtől csütörtökig. Repülőtéri díjak is.",
       "region": "Fővárosok",
       "imageAlt": "Tömegközlekedés egy ausztrál városban",
-      "intro": "Queensland egységesen 50 centet számol utanként, Perth egy napot $7-ban plafonoz, Melbourne teljes díjas napi plafonja $5.70 a 2027. január 1-ig tartó féláras viteldíjak mellett, Sydney pedig a felnőtt Opal-utazást hétfőtől csütörtökig napi $19.30-ban korlátozza. Minden város másként számol, ezért egy teljes nap utazását hasonlítsd össze, ne egyetlen jegyet.",
+      "intro": "Queensland egységesen 50 centet számol utanként, Perth egy napot $7-ban plafonoz, Melbourne teljes díjas napi plafonja $5,70 a 2027. január 1-ig tartó féláras viteldíjak mellett, Sydney pedig a felnőtt Opal-utazást hétfőtől csütörtökig napi $19,30-ban korlátozza. Minden város másként számol, ezért egy teljes nap utazását hasonlítsd össze, ne egyetlen jegyet.",
       "sections": [
         {
           "heading": "Ugyanazt az egységet hasonlítsd",
@@ -9654,7 +9654,7 @@
         {
           "heading": "Repülőtéri kapcsolatok",
           "body": [
-            "A sydney-i repülőtéri állomások felnőtt utanként $18.61 állomás-hozzáférési díjat számítanak a vasúti viteldíjra, heti $37.75-ös plafonnal, így a repülőtéri vonat jóval többe kerül egy szokásos útnál. A Brisbane Airtrain külön szolgáltatásként van árazva.",
+            "A sydney-i repülőtéri állomások felnőtt utanként $18,61 állomás-hozzáférési díjat számítanak a vasúti viteldíjra, heti $37,75-ös plafonnal, így a repülőtéri vonat jóval többe kerül egy szokásos útnál. A Brisbane Airtrain külön szolgáltatásként van árazva.",
             "Perth Airport vonalának vonatai a szokásos Transperth viteldíjakon közlekednek. Mivel ez normál viteldíj, a fuvarmegosztás csak nagyobb, csomagos csoportoknak versenyképes, ezért árazd mindkettőt.",
             "Sydney állomás-hozzáférési díja kívül esik az Opal napi és heti plafonjain, a Brisbane Airtrain kívül az 50 centes viteldíjon, de Perth Airport vonalát a szokásos Transperth viteldíjak és a DayRider lefedik. A lehetőségek összehasonlításakor árazd külön a repülőtéri szakaszt."
           ],
@@ -9698,7 +9698,7 @@
         ],
         [
           "Mennyibe kerül a tömegközlekedés az ausztrál városokban?",
-          "Queensland egységesen 50 centet számol utanként, Perth egy napot $7-ban plafonoz, és a vasárnapok ingyenesek SmartRider-rel vagy bankkártyával, Melbourne napi plafonja 2027. január 1-ig $5.70, Sydney felnőtt Opal-plafonja pedig $19.30 hétfőtől csütörtökig és $9.65 pénteken, hétvégén és ünnepnapokon."
+          "Queensland egységesen 50 centet számol utanként, Perth egy napot $7-ban plafonoz, és a vasárnapok ingyenesek SmartRider-rel vagy bankkártyával, Melbourne napi plafonja 2027. január 1-ig $5,70, Sydney felnőtt Opal-plafonja pedig $19,30 hétfőtől csütörtökig és $9,65 pénteken, hétvégén és ünnepnapokon."
         ]
       ],
       "sources": [
@@ -11007,7 +11007,7 @@
             "rows": [
               [
                 "WikiCamps Australia (referencia)",
-                "A$9.99 egyszer platformonként",
+                "A$9,99 egyszer platformonként",
                 "Felhasználók: listázások, fotók és értékelések",
                 "Letöltött térképek, helyek és legfeljebb három út",
                 "Ez az app, amelyről váltasz"
@@ -11021,7 +11021,7 @@
               ],
               [
                 "CAMPS Australia Wide",
-                "7 napos próba, majd A$14.99 évente",
+                "7 napos próba, majd A$14,99 évente",
                 "Saját csapat, plusz értékelések",
                 "Letöltött térképek és helyadatok",
                 "Olyan helyeket szeretnél, amelyeket meglátogató emberek ellenőriztek"
@@ -11049,7 +11049,7 @@
               ],
               [
                 "ExplorOz Traveller",
-                "A$59.99, offline térkép A$59.99-től évente",
+                "A$59,99, offline térkép A$59,99-től évente",
                 "Saját térképek és helyadatbázis",
                 "Teljes ausztrál topo térkép vásárlás után",
                 "Távoli 4WD ösvényeken vezetsz"
@@ -11075,12 +11075,12 @@
           "heading": "2. CAMPS Australia Wide: a válogatott alternatíva",
           "body": [
             "Ha az zavar a WikiCamps-ben, hogy bárki felvehet vagy szerkeszthet egy helyet, a CAMPS a legközelebbi válasz. A csapata személyesen ellenőrzi a helyeket, nem fogad el fizetett bejegyzéseket, és a szerkesztett adatok mellett felhasználói értékelések is vannak.",
-            "Az árazás a fő különbség. A 7 napos ingyenes próba után az app évi A$14.99 előfizetést igényel, amely offline térképeket helyinformációkkal, élő üzemanyagárakat, egy <a data-guide=\"how-to-plan-trip-aussiecamps\">útitervezőt</a> és foglalást tartalmaz.",
+            "Az árazás a fő különbség. A 7 napos ingyenes próba után az app évi A$14,99 előfizetést igényel, amely offline térképeket helyinformációkkal, élő üzemanyagárakat, egy <a data-guide=\"how-to-plan-trip-aussiecamps\">útitervezőt</a> és foglalást tartalmaz.",
             "Válaszd a WikiCamps helyett, ha fontosak az ellenőrzött bejegyzések, és nem bánod az éves díjat."
           ],
           "tips": [
             "A saját csapata által ellenőrzött helyek",
-            "A$14.99 évente a próba után",
+            "A$14,99 évente a próba után",
             "Nincs laptopos vagy webes verzió"
           ]
         },
@@ -11105,7 +11105,7 @@
             "Válaszd a WikiCamps helyett, ha tényleg kihasználod a kedvezményeket vagy a házőrzést. Csak helykeresésre kisebb adatbázis."
           ],
           "tips": [
-            "Premium A$49.99 évente vagy A$99.99 örökre",
+            "Premium A$49,99 évente vagy A$99,99 örökre",
             "A kedvezmények ellensúlyozhatják a díjat",
             "Kisebb jegyzék, mint a WikiCamps"
           ]
@@ -11402,7 +11402,7 @@
               [
                 "Petrol Spy",
                 "Magán",
-                "Ingyenes hirdetésekkel; Premium A$2.89 évente",
+                "Ingyenes hirdetésekkel; Premium A$2,89 évente",
                 "4.8 (kb. 185,000 értékelés)",
                 "QLD, SA, NSW, WA, TAS, NT; Victoria felhasználói jelentésekből",
                 "Államok közötti utak"
@@ -11442,7 +11442,7 @@
               [
                 "Fuel Map Australia",
                 "WikiCamps",
-                "Ingyenes hirdetésekkel; hirdetések eltávolítása A$2.99",
+                "Ingyenes hirdetésekkel; hirdetések eltávolítása A$2,99",
                 "4.5 (kb. 6,900 értékelés)",
                 "Közösségi forrású, hivatalos adatforrások WA, NSW, QLD esetén",
                 "Egyszerű árakat mutató térkép üzemanyagnaplóval"
@@ -11462,13 +11462,13 @@
           "heading": "1. Petrol Spy: egy térkép az ország nagy részéhez",
           "body": [
             "A Petrol Spy valós idejű árakat mutat Queenslandre, Dél-Ausztráliára, <a data-guide=\"camping-rules-new-south-wales\">New South Walesre</a>, Nyugat-Ausztráliára, Tasmaniára és a Northern Territoryra, hivatalos adatforrásokból, mint a FuelCheck és a FuelWatch, valamint Queensland jelentési rendszeréből. Több App Store-értékelése van, mint bármelyik más appnak itt, kb. 185,000, átlagosan 4.8, és a felhasználók is jelentenek árakat.",
-            "A listázása még mindig felhasználók által beküldöttként írja le a viktoriai árakat, noha <a data-guide=\"camping-rules-victoria\">Victoria</a> ma már kötelező jelentést futtat a Servo Saveren keresztül, ezért Victoriában hasonlítsd össze a hivatalos appal. A nyolc fővárosra szóló ármenet-grafikonok segítenek eldönteni, hogy ma tankolj-e vagy várj. Az app hirdetésekkel ingyenes; a Premium évi A$2.89-ért vagy egyszeri A$14.99-ért eltávolítja őket.",
+            "A listázása még mindig felhasználók által beküldöttként írja le a viktoriai árakat, noha <a data-guide=\"camping-rules-victoria\">Victoria</a> ma már kötelező jelentést futtat a Servo Saveren keresztül, ezért Victoriában hasonlítsd össze a hivatalos appal. A nyolc fővárosra szóló ármenet-grafikonok segítenek eldönteni, hogy ma tankolj-e vagy várj. Az app hirdetésekkel ingyenes; a Premium évi A$2,89-ért vagy egyszeri A$14,99-ért eltávolítja őket.",
             "Ami tetszik: egy app az államhatárokon át, ármenet-grafikonok és sok árakat jelentő felhasználó. Amit mérlegelj: hirdetések az ingyenes verzióban, és az utolsó frissítés 2025 júliusában."
           ],
           "tips": [
             "A legjobb egyetlen app államok közötti utakhoz",
             "A victoriai adatok felhasználói jelentések",
-            "Ingyenes, vagy A$2.89 évente hirdetések nélkül"
+            "Ingyenes, vagy A$2,89 évente hirdetések nélkül"
           ]
         },
         {
@@ -11522,13 +11522,13 @@
         {
           "heading": "6. Fuel Map Australia: egyszerű térkép a WikiCamps csapatától",
           "body": [
-            "A Fuel Map Australia egy közösségi forrású állomásadatbázist egyesít Nyugat-Ausztrália, <a data-guide=\"camping-rules-new-south-wales\">New South Wales</a> és Queensland hivatalos valós idejű áraival, beleértve WA másnapi árait is. Üzemanyagnaplót is vezet. Hirdetésekkel ingyenes, vagy egyszeri A$2.99-ért eltávolíthatók.",
+            "A Fuel Map Australia egy közösségi forrású állomásadatbázist egyesít Nyugat-Ausztrália, <a data-guide=\"camping-rules-new-south-wales\">New South Wales</a> és Queensland hivatalos valós idejű áraival, beleértve WA másnapi árait is. Üzemanyagnaplót is vezet. Hirdetésekkel ingyenes, vagy egyszeri A$2,99-ért eltávolíthatók.",
             "Amit mérlegelj: az utolsó frissítése 2022 októberében volt, és a három államon kívül az árak a felhasználóktól függnek."
           ],
           "tips": [
             "Hivatalos árak WA-ban, NSW-ben és QLD-ben",
             "Utoljára 2022-ben frissítve",
-            "A$2.99 egyszer a hirdetések eltávolításához"
+            "A$2,99 egyszer a hirdetések eltávolításához"
           ]
         },
         {
@@ -11713,7 +11713,7 @@
             "rows": [
               [
                 "AussieCamps",
-                "Ingyenes letöltés; az utakhoz Pass kell (A$3.99-től)",
+                "Ingyenes letöltés; az utakhoz Pass kell (A$3,99-től)",
                 "Nincs megadott korlát",
                 "Helyadatok a telefonon",
                 "Átadja az Apple Maps vagy a Google Maps felé",
@@ -11737,7 +11737,7 @@
               ],
               [
                 "Wanderlog",
-                "Ingyenes; a Pro csomagok évi A$50.99-től",
+                "Ingyenes; a Pro csomagok évi A$50,99-től",
                 "Korlátlan, a listázása szerint",
                 "Teljes offline hozzáférés Pro csomaggal",
                 "Nem",
@@ -11745,7 +11745,7 @@
               ],
               [
                 "WikiCamps Australia",
-                "A$9.99 egyszer platformonként",
+                "A$9,99 egyszer platformonként",
                 "Szakaszok és helyek, nincs megadott korlát",
                 "Legfeljebb három letöltött út",
                 "Nem",
@@ -11753,7 +11753,7 @@
               ],
               [
                 "CAMPS Australia Wide",
-                "7 napos próba, utána éves csomag (A$14.99 az oldalukon)",
+                "7 napos próba, utána éves csomag (A$14,99 az oldalukon)",
                 "Legfeljebb 100 pont",
                 "Letöltött térképek és helyek",
                 "Nincs megadva",
@@ -11761,7 +11761,7 @@
               ],
               [
                 "ExplorOz Traveller",
-                "A$59.99, offline térkép A$59.99-től évente",
+                "A$59,99, offline térkép A$59,99-től évente",
                 "Útvonaltervezés ösvényeken",
                 "Teljes ausztrál topo térkép EOTopo hozzáféréssel",
                 "Igen, a saját térképein (az útvonalakat online számolja, majd offline használhatók)",
@@ -11776,7 +11776,7 @@
             "Az AussieCamps az utat helyek listájaként kezeli, nem egy vonalként a térképen. Kempingeket, <a data-guide=\"caravan-park-vs-holiday-park\">lakókocsiparkokat</a>, pihenőhelyeket vagy bármely mentett helyet felveszel megállónak, sorba rendezed őket, és látod az autós távolságot és időt minden szakaszra és az egész útra. Minden megállóhoz tartozhat érkezési dátum, és az app az előrejelzési tartományon belüli érkezési dátumokhoz megmutatja az előrejelzést, ami Ausztráliában a legtöbbször megváltoztatja a terveket. Add meg egyszer az otthoni címedet, és egy út ott kezdődhet vagy végződhet.",
             "Az útvonal körül ellenőrzőlistát és <a data-guide=\"camping-packing-list-australia\">pakolási listát</a>, jegyzeteket, borítófotót és az út közbeni látogatási haladást vezet. A társad az iCloudon keresztül élőben szerkesztheti ugyanazt az utat a saját iPhone-járól, a Másolat küldése pedig olyan linket készít, amelyet bárki megnyithat böngészőben. Az út a megállókkal és dátumokkal együtt szinkronizálódik a naptáraddal is, a kezdőképernyős widget pedig a következő megállót mutatja. Mivel a helykatalógus a telefonon van, minden megálló részletei térerő nélkül is olvashatók, míg a térképhez, az útvonalakhoz és az előrejelzésekhez kapcsolat kell. Amikor indulni kell, az útvonal az Apple Mapsben vagy a Google Mapsben nyílik meg.",
             "Nincs fiók, bejelentkezés vagy e-mailes kód, és nincsenek hirdetések. Indulhatsz az appban lévő 21 kész ausztráliai road tripből, vagy építhetsz sajátot, 5 552 pihenőhellyel, 1 393 <a data-guide=\"dump-points-australia-guide\">ürítőponttal</a> és 1 838 kempinggel a parkhivataloktól és útügyi hatóságoktól, hogy kitöltsd a városok közötti hézagokat.",
-            "A letöltés ingyenes, ahogy a BookEasy foglalható szállodái, motelei, B&B-i, holiday parkjai és túrái is. Az utakhoz, a <a data-guide=\"save-collections-aussiecamps\">gyűjteményekhez</a> és a kemping-, pihenőhely- és ürítőpont-adatokhoz AussieCamps Pass kell, amelyet heti előfizetésként vagy egyszeri, élethosszig tartó vásárlásként árulnak, az appon belüli vásárlások pedig A$3.99 és A$15.99 között szerepelnek az ausztrál App Store-ban.",
+            "A letöltés ingyenes, ahogy a BookEasy foglalható szállodái, motelei, B&B-i, holiday parkjai és túrái is. Az utakhoz, a <a data-guide=\"save-collections-aussiecamps\">gyűjteményekhez</a> és a kemping-, pihenőhely- és ürítőpont-adatokhoz AussieCamps Pass kell, amelyet heti előfizetésként vagy egyszeri, élethosszig tartó vásárlásként árulnak, az appon belüli vásárlások pedig A$3,99 és A$15,99 között szerepelnek az ausztrál App Store-ban.",
             "Válassz mást, ha fordulónkénti navigációra van szükséged a tervezőn belül, ha Androidon vagy, vagy ha az utad többnyire városokról szól, ahol egy általános útiterv-app jobban illik."
           ],
           "tips": [
@@ -11813,7 +11813,7 @@
           "heading": "4. Wanderlog: útiterv-építő vegyes utakhoz",
           "body": [
             "A Wanderlog általános utazástervező, 4,9-es értékeléssel, körülbelül 5 500 ausztrál értékelésből. Az App Store-oldala szerint korlátlan számú megállót adhatsz hozzá ingyen, és láthatod a helyek közötti időket és távolságokat, ami olyan útra jó, amely az autózást a Sydney-ben vagy Melbourne-ben töltött napokkal és a köztük lévő repülőutakkal keveri.",
-            "Az oldala szerint a tervek automatikusan offline tárolódnak, míg a súgóközpontja az útterv offline hozzáférésre való letöltését és az útvonal-optimalizálást Pro funkcióként sorolja fel. Az ausztrál App Store több Pro árat listáz, évi A$50.99-től A$99.99-ig és havi A$25.99-ig, ezért ellenőrizd a neked mutatott árat. Nincs külön kemping- vagy pihenőhely-katalógusa, és nincs appon belüli navigációja."
+            "Az oldala szerint a tervek automatikusan offline tárolódnak, míg a súgóközpontja az útterv offline hozzáférésre való letöltését és az útvonal-optimalizálást Pro funkcióként sorolja fel. Az ausztrál App Store több Pro árat listáz, évi A$50,99-től A$99,99-ig és havi A$25,99-ig, ezért ellenőrizd a neked mutatott árat. Nincs külön kemping- vagy pihenőhely-katalógusa, és nincs appon belüli navigációja."
           ],
           "tips": [
             "Ingyenes tervezés korlátlan megállóval",
@@ -11825,19 +11825,19 @@
           "heading": "5. WikiCamps Australia: útitervezés egy kemping appon belül",
           "body": [
             "A <a data-guide=\"wikicamps-alternatives\">WikiCamps</a> tartalmaz egy Trip Plannert: létrehozol egy utat, hozzáadsz szakaszokat, például régiókat vagy napokat, majd helyeket és jegyzeteket, és utazás közben húzol egy haladássávot. Add meg a járműved fogyasztását és a literenkénti árat, és megbecsüli az üzemanyag-felhasználást és költséget az utad helyei között.",
-            "Egyszeri A$9.99-be kerül platformonként, és legfeljebb három megtervezett út tölthető le térerő nélküli használatra. A súgóoldalai nem említik a szakaszonkénti menetidőt, ezért az időzítéshez párosítsd navigációs appal. A 6-os verzióhoz WikiCamps-fiók kell e-mailben küldött bejelentkezési kóddal, az App Store pedig hirdetéseket jelöl az appban."
+            "Egyszeri A$9,99-be kerül platformonként, és legfeljebb három megtervezett út tölthető le térerő nélküli használatra. A súgóoldalai nem említik a szakaszonkénti menetidőt, ezért az időzítéshez párosítsd navigációs appal. A 6-os verzióhoz WikiCamps-fiók kell e-mailben küldött bejelentkezési kóddal, az App Store pedig hirdetéseket jelöl az appban."
           ],
           "tips": [
             "Üzemanyagköltség-becslés a helyek között",
             "Három út offline",
-            "A$9.99 egyszer platformonként"
+            "A$9,99 egyszer platformonként"
           ]
         },
         {
           "heading": "6. CAMPS Australia Wide: egy tervező, amely ismeri a járművedet",
           "body": [
             "A CAMPS hozzáadta a Camps Legendet, egy <a data-guide=\"brisbane-to-cairns-drive\">útitervezőt</a>, amellyel beszélgetsz. Írd le az utat egyszerű szavakkal, például két hét Brisbane-től Cairnsig, napi legfeljebb 200 km, áramos helyek és egy 7 m-es lakóautó, és olyan útvonalat épít, amelyet a cég saját, ellenőrzött listájából való, a járművedhez és a felszereltségi igényeidhez illő helyekkel tölt fel. Egy út legfeljebb 100 pontot tartalmazhat, és az app tervezés közben figyelmeztet a dátumütközésekre.",
-            "Az app élő üzemanyagárakat is mutat az út mentén, és offline térképeket tölt le helyadatokkal. A 7 napos ingyenes próba után éves csomag kell, amelyet a cég oldala évi A$14.99-ben ad meg, valamint e-mail-címmel és jelszóval létrehozott fiók. iPhone-on és Androidon fut, számítógépen nem."
+            "Az app élő üzemanyagárakat is mutat az út mentén, és offline térképeket tölt le helyadatokkal. A 7 napos ingyenes próba után éves csomag kell, amelyet a cég oldala évi A$14,99-ben ad meg, valamint e-mail-címmel és jelszóval létrehozott fiók. iPhone-on és Androidon fut, számítógépen nem."
           ],
           "tips": [
             "Írd le az utat, és kapsz egy útvonalat",
@@ -11849,12 +11849,12 @@
           "heading": "7. ExplorOz Traveller: útvonaltervezés az aszfalton túl",
           "body": [
             "Outbacki és 4WD utakhoz az ExplorOz Traveller a saját EOTopo topográfiai térképén tervez és navigál, amely elnevezett utakat és 4WD ösvényeket mutat ösvény-megközelítési jegyzetekkel. Letöltött EOTopo hozzáféréssel egész Ausztráliában működik <a data-guide=\"camping-without-phone-signal\">térerő nélkül</a>.",
-            "Az app A$59.99, és az offline használathoz az EOTopo kell évi A$59.99-ért, a 2026-os kiadás négy évre A$79.99-ért, vagy a Pro Access évi A$99.99-ért. Ez jóval több, mint amire egy burkolt úton haladó útnak szüksége van, és pontosan az, amit egy Simpson-sivatagi átkelés igényel."
+            "Az app A$59,99, és az offline használathoz az EOTopo kell évi A$59,99-ért, a 2026-os kiadás négy évre A$79,99-ért, vagy a Pro Access évi A$99,99-ért. Ez jóval több, mint amire egy burkolt úton haladó útnak szüksége van, és pontosan az, amit egy Simpson-sivatagi átkelés igényel."
           ],
           "tips": [
             "4WD ösvényeken navigál",
             "Offline topo térkép EOTopo hozzáféréssel",
-            "Itt a legmagasabb előzetes ár (A$59.99)"
+            "Itt a legmagasabb előzetes ár (A$59,99)"
           ]
         },
         {
@@ -11961,7 +11961,7 @@
         ],
         [
           "Van ingyenes road trip tervező app Ausztráliához?",
-          "A Google Maps és az Apple Maps ingyenes, de egy útvonalat 9, illetve 14 megállóra korlátoz. A Wanderlog korlátlan megállót tervez ingyen, az offline hozzáférés Prót igényel. Az AussieCamps ingyen letölthető, az útitervezője pedig a Passal jár, A$3.99-től."
+          "A Google Maps és az Apple Maps ingyenes, de egy útvonalat 9, illetve 14 megállóra korlátoz. A Wanderlog korlátlan megállót tervez ingyen, az offline hozzáférés Prót igényel. Az AussieCamps ingyen letölthető, az útitervezője pedig a Passal jár, A$3,99-től."
         ],
         [
           "Tervezhet két ember ugyanazt a road tripet?",
@@ -12021,7 +12021,7 @@
             "rows": [
               [
                 "AussieCamps",
-                "Ingyenes letöltés; a kempingadatokhoz a Pass kell (A$3.99-től A$15.99-ig)",
+                "Ingyenes letöltés; a kempingadatokhoz a Pass kell (A$3,99-től A$15,99-ig)",
                 "Kempingek, pihenőhelyek, ürítőállomások és víz hivatalos forrásokból, költségszűrővel",
                 "Helyadatok a telefonon",
                 "Hivatalos adatok iPhone-on"
@@ -12035,21 +12035,21 @@
               ],
               [
                 "Full Range Camping",
-                "Ingyenes jegyzék; a Premium A$49.99 évente",
+                "Ingyenes jegyzék; a Premium A$49,99 évente",
                 "Ingyenes kempingek kategória a jegyzékében",
                 "Offline csak Premiummal",
                 "Egy ingyenes jegyzék böngészése"
               ],
               [
                 "WikiCamps Australia",
-                "A$9.99 egyszer platformonként",
+                "A$9,99 egyszer platformonként",
                 "Ingyenes kemping szűrő és utazói értékelések",
                 "Letöltött térképek és legfeljebb három út",
                 "Utazói értékelések ingyenes kempingekről"
               ],
               [
                 "CAMPS Australia Wide",
-                "7 napos próba, majd A$14.99 évente",
+                "7 napos próba, majd A$14,99 évente",
                 "A saját csapata által ellenőrzött helyek",
                 "Letöltött térképek és helyadatok",
                 "Ellenőrzött olcsó helyek"
@@ -12069,7 +12069,7 @@
           "body": [
             "Az AussieCamps a kempingjeit, pihenőhelyeit, ürítőállomásait, ivóvizét és mosdóit állami parkhatóságoktól, útkezelőktől és nyilvános létesítményi adatkészletekből meríti, és lehetővé teszi a helyek költség szerinti szűrését. Ez az <a data-guide=\"is-free-camping-legal-australia\">ingyenes kempingezésnél</a> számít, mert a szabályok a területkezelőnél vannak: ezek különböző dolgok, és az app külön kategóriában tartja a kempingeket, nemzeti parkokat és útmenti pihenőhelyeket, minden hely díjaival. Az aktuális adatban 1,838 kemping és 5,552 pihenőhely van.",
             "Azért áll itt az élen, mert az ingyenes kempingek általában ott vannak, ahol a térerő a leggyengébb, és a helyadatai a telefonon tárolódnak, letöltendő régió nélkül. A térképhez, útvonalakhoz és időjáráshoz továbbra is kapcsolat kell.",
-            "Kempingezéshez nem ingyenes a használata. A letöltés, a térkép és a keresés ingyenes, ahogy a BookEasy foglalható szállodái, motelei, nyaralóparkjai és túrái is, de a kempingekhez, pihenőhelyekhez, <a data-guide=\"dump-points-australia-guide\">ürítőállomásokhoz</a> és vízhez az AussieCamps Pass kell, heti előfizetés vagy egyszeri örökös vásárlás A$3.99-től A$15.99-ig terjedő alkalmazáson belüli vásárlásokkal. Csak iPhone-ra van, és nincsenek utazói értékelések, amelyekre az ingyenes kempingezők gyakran támaszkodnak, hogy meghallják, nyitva van-e még egy hely."
+            "Kempingezéshez nem ingyenes a használata. A letöltés, a térkép és a keresés ingyenes, ahogy a BookEasy foglalható szállodái, motelei, nyaralóparkjai és túrái is, de a kempingekhez, pihenőhelyekhez, <a data-guide=\"dump-points-australia-guide\">ürítőállomásokhoz</a> és vízhez az AussieCamps Pass kell, heti előfizetés vagy egyszeri örökös vásárlás A$3,99-től A$15,99-ig terjedő alkalmazáson belüli vásárlásokkal. Csak iPhone-ra van, és nincsenek utazói értékelések, amelyekre az ingyenes kempingezők gyakran támaszkodnak, hogy meghallják, nyitva van-e még egy hely."
           ],
           "tips": [
             "Hivatalos források, költség szerinti szűrés",
@@ -12093,7 +12093,7 @@
           "heading": "3. Full Range Camping: ingyenes jegyzék Ingyenes kempingek kategóriával",
           "body": [
             "A Full Range Camping, korábban FreeRange Camping, a kempinghelyek és vállalkozások jegyzékét ingyen böngészhetővé teszi, és van <a data-guide=\"is-free-camping-legal-australia\">Ingyenes kempingek</a> kategóriája. Az appja online térképeket használ, hacsak nincs Premiumod, amely offline gyorsítótárazást, időjárási radart és tagi kedvezményeket ad.",
-            "A Premium az App Store-on évi A$49.99-ért vagy örökre A$99.99-ért szerepel, de az ellenőrzésünkkor a cég weboldala szerint az új Premium-tagságok nem voltak elérhetők, amíg az app térképét frissítik."
+            "A Premium az App Store-on évi A$49,99-ért vagy örökre A$99,99-ért szerepel, de az ellenőrzésünkkor a cég weboldala szerint az új Premium-tagságok nem voltak elérhetők, amíg az app térképét frissítik."
           ],
           "tips": [
             "Ingyen böngészhető",
@@ -12104,11 +12104,11 @@
         {
           "heading": "4. WikiCamps Australia: nem ingyenes, de az ingyenes kempingek jól értékeltek",
           "body": [
-            "A WikiCamps egyszer kerül A$9.99-be platformonként, tehát nem ingyenes app. Az <a data-guide=\"is-free-camping-legal-australia\">ingyenes kemping</a> szűrője és az értékelései miatt érdemel helyet, a saját számolása szerint 1,3 millió, amelyek megmondják, hogy egy ingyenes hely csendes, zsúfolt vagy zárva van-e.",
+            "A WikiCamps egyszer kerül A$9,99-be platformonként, tehát nem ingyenes app. Az <a data-guide=\"is-free-camping-legal-australia\">ingyenes kemping</a> szűrője és az értékelései miatt érdemel helyet, a saját számolása szerint 1,3 millió, amelyek megmondják, hogy egy ingyenes hely csendes, zsúfolt vagy zárva van-e.",
             "Az offline használathoz előbb le kell tölteni a fő Ausztrália-tartalmat, legfeljebb három tervezett úttal térerő nélküli használatra elmentve."
           ],
           "tips": [
-            "A$9.99 egyszer platformonként",
+            "A$9,99 egyszer platformonként",
             "Ingyenes kemping szűrő",
             "Nagy értékelésbázis"
           ]
@@ -12116,11 +12116,11 @@
         {
           "heading": "5. CAMPS Australia Wide: olcsó, ellenőrzött helyek",
           "body": [
-            "A CAMPS több mint 16 000 olyan kempinget listáz, amelyeket a Camps Australia Wide szerint a csapata személyesen ellenőrzött, fizetett listázások nélkül. 7 napig ingyenes, majd évi A$14.99; a cég 2024 decemberében megszüntette az ingyenes app-hozzáférést, így a próba után nincs ingyenes szint."
+            "A CAMPS több mint 16 000 olyan kempinget listáz, amelyeket a Camps Australia Wide szerint a csapata személyesen ellenőrzött, fizetett listázások nélkül. 7 napig ingyenes, majd évi A$14,99; a cég 2024 decemberében megszüntette az ingyenes app-hozzáférést, így a próba után nincs ingyenes szint."
           ],
           "tips": [
             "7 napos ingyenes próba",
-            "A$14.99 évente utána",
+            "A$14,99 évente utána",
             "Személyesen ellenőrzött helyek"
           ]
         },
@@ -12197,7 +12197,7 @@
       "faq": [
         [
           "Melyik a legjobb ingyenes kemping app Ausztráliában?",
-          "Ha magának az appnak semmibe sem szabad kerülnie, a CamperMate ingyenes alkalmazáson belüli vásárlások nélkül, és az ingyenes kempingeket a helyei között listázza. Az AussieCamps ingyenesen letölthető, de a hivatalos kemping- és pihenőhelyadataihoz a Pass kell, a WikiCamps pedig egyszer kerül A$9.99-be platformonként."
+          "Ha magának az appnak semmibe sem szabad kerülnie, a CamperMate ingyenes alkalmazáson belüli vásárlások nélkül, és az ingyenes kempingeket a helyei között listázza. Az AussieCamps ingyenesen letölthető, de a hivatalos kemping- és pihenőhelyadataihoz a Pass kell, a WikiCamps pedig egyszer kerül A$9,99-be platformonként."
         ],
         [
           "Van ingyenes app az ingyenes kempingekhez Ausztráliában?",
@@ -12507,7 +12507,7 @@
               [
                 "AussieCamps",
                 "Szállások, nyaralóparkok és kempingek az állások között",
-                "Ingyenes letöltés; a kempingadatokhoz Pass kell (A$3.99–A$15.99)",
+                "Ingyenes letöltés; a kempingadatokhoz Pass kell (A$3,99–A$15,99)",
                 "Mi",
                 "Még nincs értékelés"
               ],
@@ -12556,14 +12556,14 @@
               [
                 "The 88th Day",
                 "Gazdaságok és munkáltatók megjelölt munkához, főleg Dél-Ausztráliában",
-                "Ingyenes; alkalmazáson belüli vásárlások A$6.99–A$19.99",
+                "Ingyenes; alkalmazáson belüli vásárlások A$6,99–A$19,99",
                 "The 88th Day",
                 "4.6 (459)"
               ],
               [
                 "Hostelworld",
                 "Hosztel-foglalások",
-                "Ingyenes letöltés; alkalmazáson belüli vásárlások A$5.99–A$89.99",
+                "Ingyenes letöltés; alkalmazáson belüli vásárlások A$5,99–A$89,99",
                 "Hostelworld",
                 "4.8 (28,649)"
               ],
@@ -12588,7 +12588,7 @@
           "heading": "1. AussieCamps: hol szálljon meg az állások között",
           "body": [
             "A vidéki munka hosszú vezetést jelent olyan városok között, ahol kevés a szállás. Az AussieCamps a BookEasy foglalható szállodáit, motelleit, hátizsákos <a data-guide=\"accommodation-costs-australia-2026\">hosztelleit</a>, nyaralóparkjait és túráit egyetlen iPhone-alkalmazásban hozza, ingyenes böngészéssel és foglalással, így találhat ágyat a következő gazdaság közelében anélkül, hogy előbb az alkalmazásért fizetne.",
-            "Ha autóval vagy furgonnal utazik, az AussieCamps Pass hozzáadja az állami parkhatóságok, útkezelő hatóságok és nyilvános létesítményi adatkészletek 1,838 kempingjét, 5,552 pihenőhelyét, 3,004 <a data-guide=\"camping-water-planning\">ivóvízvételi</a> pontját és 1,186 mosdóját, valamint a megállók közötti távolsággal és vezetési idővel ellátott utakat. A hely adatai a telefonon tárolódnak, és térerő nélkül is olvashatók; a térkép, az útvonalak és az időjárás kapcsolatot igényelnek. A Pass heti előfizetés vagy egyszeri élethosszig tartó vásárlás, az alkalmazáson belüli vásárlások A$3.99–A$15.99 között szerepelnek.",
+            "Ha autóval vagy furgonnal utazik, az AussieCamps Pass hozzáadja az állami parkhatóságok, útkezelő hatóságok és nyilvános létesítményi adatkészletek 1,838 kempingjét, 5,552 pihenőhelyét, 3,004 <a data-guide=\"camping-water-planning\">ivóvízvételi</a> pontját és 1,186 mosdóját, valamint a megállók közötti távolsággal és vezetési idővel ellátott utakat. A hely adatai a telefonon tárolódnak, és térerő nélkül is olvashatók; a térkép, az útvonalak és az időjárás kapcsolatot igényelnek. A Pass heti előfizetés vagy egyszeri élethosszig tartó vásárlás, az alkalmazáson belüli vásárlások A$3,99–A$15,99 között szerepelnek.",
             "Az alkalmazás csak iPhone-on fut, és nincsenek benne utazói értékelések. Ha csak városi hosztelekben száll meg, a Hostelworld többet fed le belőlük, más hátizsákosok értékeléseivel."
           ],
           "tips": [
@@ -12672,7 +12672,7 @@
         {
           "heading": "8. The 88th Day: megjelölt munka keresése",
           "body": [
-            "A The 88th Day azoknak a working holiday-eseknek készült, akik a második vagy harmadik vízumhoz szükséges vidéki munkát hajszolják. Van egy gazdaság- és üzemadatbázisa a megjelölt munka kereséséhez, főleg Adelaide és <a data-guide=\"camping-rules-south-australia\">South Australia</a> körül, és egy számológépe a napok számolásához. 4.6-os értékelése van 459 ausztrál értékelésből, és ingyen letölthető, az országos, teljes vagy prémium hozzáféréshez A$6.99–A$19.99 közötti alkalmazáson belüli vásárlásokkal.",
+            "A The 88th Day azoknak a working holiday-eseknek készült, akik a második vagy harmadik vízumhoz szükséges vidéki munkát hajszolják. Van egy gazdaság- és üzemadatbázisa a megjelölt munka kereséséhez, főleg Adelaide és <a data-guide=\"camping-rules-south-australia\">South Australia</a> körül, és egy számológépe a napok számolásához. 4.6-os értékelése van 459 ausztrál értékelésből, és ingyen letölthető, az országos, teljes vagy prémium hozzáféréshez A$6,99–A$19,99 közötti alkalmazáson belüli vásárlásokkal.",
             "Az, hogy egy munkáltató megjelenik egy alkalmazásban, nem teszi jogosulttá a munkát. A jogosultság az ágazattól, az irányítószámtól és a vízumától függ, ezért minden munkát vessen össze a Home Affairs listájával."
           ],
           "tips": [
@@ -12856,7 +12856,7 @@
               ],
               [
                 "Weatherzone",
-                "Reklámokkal ingyenes; Pro A$5.99 havonta, reklámmentes A$5.99 évente",
+                "Reklámokkal ingyenes; Pro A$5,99 havonta, reklámmentes A$5,99 évente",
                 "Súlyos időjárási riasztások listázva",
                 "Villámréteg és 10 napos előrejelzés",
                 "Nem hirdetett",
@@ -12864,7 +12864,7 @@
               ],
               [
                 "Windy.com",
-                "Ingyenes; Premium alkalmazáson belüli vásárlások A$4.99-tól",
+                "Ingyenes; Premium alkalmazáson belüli vásárlások A$4,99-tól",
                 "Nincs megadva; előrejelzések globális és regionális modellekből",
                 "Szél, széllökések és modellösszehasonlítás",
                 "Nem hirdetett",
@@ -12872,7 +12872,7 @@
               ],
               [
                 "Elders Weather",
-                "Ingyenes; Silver A$2.99 évente",
+                "Ingyenes; Silver A$2,99 évente",
                 "Időjárási figyelmeztetések listázva",
                 "Fagykockázat és hosszú távú eső",
                 "Nem hirdetett",
@@ -12880,7 +12880,7 @@
               ],
               [
                 "AUS Rain Radar (Old BoM Radar)",
-                "Ingyenes; reklámmentesítés A$4.99",
+                "Ingyenes; reklámmentesítés A$4,99",
                 "Nincs feltüntetve",
                 "Gyors radarkép",
                 "Nem hirdetett",
@@ -12926,18 +12926,18 @@
           "heading": "3. Weatherzone: villámlás és a hosszú távú kép",
           "body": [
             "A Weatherzone ingyenes alkalmazásában van radar villámréteggel, 10 napos előrejelzés, 28 napos hőmérsékleti és csapadékkilátások, tengeri körülmények és widgetek, és listázza a hivatalos <a data-guide=\"camping-weather-safety-australia\">súlyos időjárási</a> riasztásokat. Itt neki van a legtöbb ausztrál értékelése, 598 996, átlagosan 4,6.",
-            "A Pro havonta A$5.99, és esőre, viharra és villámlásra vonatkozó riasztásokat, valamint egyedi villámcsapásokat ad hozzá; a reklámok eltávolítása évi A$5.99. Az előrejelzései az Elders Weather adatforrás-oldala szerint, amely Weatherzone-tartalmat használ, egyre inkább a Weatherzone saját előrejelzései, nem a Bureau-éi, a radar és a figyelmeztetések viszont még mindig a Bureau-tól jönnek."
+            "A Pro havonta A$5,99, és esőre, viharra és villámlásra vonatkozó riasztásokat, valamint egyedi villámcsapásokat ad hozzá; a reklámok eltávolítása évi A$5,99. Az előrejelzései az Elders Weather adatforrás-oldala szerint, amely Weatherzone-tartalmat használ, egyre inkább a Weatherzone saját előrejelzései, nem a Bureau-éi, a radar és a figyelmeztetések viszont még mindig a Bureau-tól jönnek."
           ],
           "tips": [
             "Ingyenes villámréteg",
             "10 napos előrejelzés",
-            "Pro riasztások A$5.99 havonta"
+            "Pro riasztások A$5,99 havonta"
           ]
         },
         {
           "heading": "4. Windy.com: szél és viharok részletesen",
           "body": [
-            "A Windy több mint 50 térképréteget mutat globális és regionális modellekből, köztük az ECMWF-ből, a GFS-ből, az ICON-ból és az ausztrál ACCESS-C-ből, villámkövetővel és riasztásokkal, amikor a villámok közel csapnak be. 4,8-as értékelése van 22 509 ausztrál értékelésből. A Premium alkalmazáson belüli vásárlások A$4.99-tól szerepelnek, és 15 napos kilátást és gyakoribb frissítéseket adnak hozzá.",
+            "A Windy több mint 50 térképréteget mutat globális és regionális modellekből, köztük az ECMWF-ből, a GFS-ből, az ICON-ból és az ausztrál ACCESS-C-ből, villámkövetővel és riasztásokkal, amikor a villámok közel csapnak be. 4,8-as értékelése van 22 509 ausztrál értékelésből. A Premium alkalmazáson belüli vásárlások A$4,99-tól szerepelnek, és 15 napos kilátást és gyakoribb frissítéseket adnak hozzá.",
             "Ez a szél alkalmazása: széllökések egy szélnek kitett fokon, egy tetősátornál vagy egy napellenzőnél. Az előrejelzései a saját modellkeverékéből származnak, nem a Bureau-tól, ezért a BOM Weather mellett használd a hivatalos figyelmeztetésekhez, ne helyette."
           ],
           "tips": [
@@ -12949,24 +12949,24 @@
         {
           "heading": "5. Elders Weather: a bozótra építve",
           "body": [
-            "Az Elders Weather az Elders vidéki szolgáltató cégtől származik, és Bureau-adatokat és Weatherzone-tartalmat használ, és a részletessége ezt mutatja: 7 napos előrejelzés fagykockázattal és reggel 9 órai meg délután 3 órai széllel, 48 órás előrejelzés, radar, figyelmeztetések és hosszú távú esőtérképek. A Silver tagság évi A$2.99, és 28 napos és 12 hónapos csapadékkilátásokat meg villámlást ad hozzá az országos radaron. 4,5-ös értékelése van 67 905 ausztrál értékelésből.",
+            "Az Elders Weather az Elders vidéki szolgáltató cégtől származik, és Bureau-adatokat és Weatherzone-tartalmat használ, és a részletessége ezt mutatja: 7 napos előrejelzés fagykockázattal és reggel 9 órai meg délután 3 órai széllel, 48 órás előrejelzés, radar, figyelmeztetések és hosszú távú esőtérképek. A Silver tagság évi A$2,99, és 28 napos és 12 hónapos csapadékkilátásokat meg villámlást ad hozzá az országos radaron. 4,5-ös értékelése van 67 905 ausztrál értékelésből.",
             "A szárazföld belsejében és vidéki utakon való utazásokhoz illik, ahol a fagy és a földutakon az eső fontosabb, mint az árapály."
           ],
           "tips": [
             "Fagykockázat és vidéki részletek",
-            "Silver A$2.99 évente",
+            "Silver A$2,99 évente",
             "Bureau-adatok és Weatherzone-tartalom"
           ]
         },
         {
           "heading": "6. AUS Rain Radar (Old BoM Radar): csak a radar",
           "body": [
-            "Az AUS Rain Radar független alkalmazás, nem a Bureau-tól való, amely a régi BoM radar stílusában mutat helyi és országos esőradart, 7 napos előrejelzéssel. Egyes adatai a Bureau-tól jönnek. Reklámokkal ingyenes, vagy egyszeri A$4.99 a reklámok eltávolításáért, és 4,6-os értékelése van 70 290 ausztrál értékelésből.",
+            "Az AUS Rain Radar független alkalmazás, nem a Bureau-tól való, amely a régi BoM radar stílusában mutat helyi és országos esőradart, 7 napos előrejelzéssel. Egyes adatai a Bureau-tól jönnek. Reklámokkal ingyenes, vagy egyszeri A$4,99 a reklámok eltávolításáért, és 4,6-os értékelése van 70 290 ausztrál értékelésből.",
             "A leírása nem említ figyelmeztetéseket, ezért kezeld gyors radarellenőrzésként."
           ],
           "tips": [
             "Egyszerű radar",
-            "Egyszeri A$4.99 a reklámok eltávolításáért",
+            "Egyszeri A$4,99 a reklámok eltávolításáért",
             "Nincsenek feltüntetett figyelmeztetések"
           ]
         },
@@ -13163,7 +13163,7 @@
               [
                 "Petrol Spy",
                 "Üzemanyag, a legtöbb államban",
-                "Ingyenes; reklámmentes A$2.89 évente",
+                "Ingyenes; reklámmentes A$2,89 évente",
                 "A victoriai árakat a felhasználók adják",
                 "4,8 (184 903)"
               ],
@@ -13191,7 +13191,7 @@
               [
                 "WiseList",
                 "Élelmiszer: összehasonlítja a Colest, a Woolworthst és az ALDI-t",
-                "Ingyenes; WiseList+ A$7.99 havonta vagy A$49.99 évente",
+                "Ingyenes; WiseList+ A$7,99 havonta vagy A$49,99 évente",
                 "A legjobb funkciók fizetősek",
                 "4,4 (1805)"
               ],
@@ -13211,7 +13211,7 @@
               ],
               [
                 "Too Good To Go",
-                "Étel: felesleg-csomagok A$6.99-tól",
+                "Étel: felesleg-csomagok A$6,99-tól",
                 "Ingyenes",
                 "Rögzített átvételi idők, többnyire a városokban",
                 "4,9 (58 393)"
@@ -13256,7 +13256,7 @@
         {
           "heading": "2. Petrol Spy: üzemanyagárak az államhatárokon át",
           "body": [
-            "Az üzemanyag a második nagy számla. A Petrol Spy térképen mutatja az árakat Queenslandben, Dél-Ausztráliában, <a data-guide=\"camping-rules-new-south-wales\">Új-Dél-Walesben</a>, Nyugat-Ausztráliában, Tasmaniában és a Northern Territoryban, hivatalos csatornákat, például a FuelCheck-et és a FuelWatch-ot használva, a nyolc fővárosra árciklus-grafikonokkal és értesítésekkel a jó vásárlási időpontról. Reklámokkal ingyenes, reklám nélkül évi A$2.89, és 4,8-as értékelése van 184 903 ausztrál értékelésből.",
+            "Az üzemanyag a második nagy számla. A Petrol Spy térképen mutatja az árakat Queenslandben, Dél-Ausztráliában, <a data-guide=\"camping-rules-new-south-wales\">Új-Dél-Walesben</a>, Nyugat-Ausztráliában, Tasmaniában és a Northern Territoryban, hivatalos csatornákat, például a FuelCheck-et és a FuelWatch-ot használva, a nyolc fővárosra árciklus-grafikonokkal és értesítésekkel a jó vásárlási időpontról. Reklámokkal ingyenes, reklám nélkül évi A$2,89, és 4,8-as értékelése van 184 903 ausztrál értékelésből.",
             "<a data-guide=\"camping-rules-victoria\">Victoriában</a> az árait a felhasználók adják, ezért ott az állam saját Servo Saver alkalmazása a jobb forrás. Az üzemanyagár-alkalmazások összehasonlításunk államonként részletesen bemutatja őket."
           ],
           "tips": [
@@ -13304,7 +13304,7 @@
         {
           "heading": "6. WiseList: hasonlítsd össze a szupermarketeket",
           "body": [
-            "A WiseList összehasonlítja a Coles, a Woolworths és az ALDI árait, ahogy tételeket adsz a bevásárlólistához, értesít, ha a figyelőlistádon lévő tételek akcióba kerülnek, és jelzi a ritka akciókat. Reklámokkal ingyenes. A WiseList+ A$7.99 havonta vagy A$49.99 évente, és hozzáadja a lista bolt szerinti felosztását, a vonalkód beolvasását és összehasonlítását, valamint a lista elküldését egy Coles vagy Woolworths online kosárba. 4,4-es értékelése van 1805 ausztrál értékelésből.",
+            "A WiseList összehasonlítja a Coles, a Woolworths és az ALDI árait, ahogy tételeket adsz a bevásárlólistához, értesít, ha a figyelőlistádon lévő tételek akcióba kerülnek, és jelzi a ritka akciókat. Reklámokkal ingyenes. A WiseList+ A$7,99 havonta vagy A$49,99 évente, és hozzáadja a lista bolt szerinti felosztását, a vonalkód beolvasását és összehasonlítását, valamint a lista elküldését egy Coles vagy Woolworths online kosárba. 4,4-es értékelése van 1805 ausztrál értékelésből.",
             "Egy road tripen az ingyenes listaösszehasonlítás az, ami pénzt spórol: egy nagyobb városban végzett nagybevásárlás általában kevesebbe kerül, mint egy útszéli étteremnél pótolni."
           ],
           "tips": [
@@ -13340,11 +13340,11 @@
         {
           "heading": "9. Too Good To Go: olcsó étel, amit különben kidobnának",
           "body": [
-            "A Too Good To Go meglepetéscsomagokat árul eladatlan ételből kávézókból, pékségekből, éttermekből és zöldségesektől, A$6.99-tól csomagonként, megadott időpontban átvehetően. Melbourne-ben indult, majd Sydneyben. Ingyenes, alkalmazáson belüli vásárlások nélkül, és 4,9-es értékelése van 58 393 ausztrál értékelésből.",
+            "A Too Good To Go meglepetéscsomagokat árul eladatlan ételből kávézókból, pékségekből, éttermekből és zöldségesektől, A$6,99-tól csomagonként, megadott időpontban átvehetően. Melbourne-ben indult, majd Sydneyben. Ingyenes, alkalmazáson belüli vásárlások nélkül, és 4,9-es értékelése van 58 393 ausztrál értékelésből.",
             "A tartalom meglepetés, az átvételi idősávok rögzítettek, ezért inkább néhány városi napra illik, mint egy autópályás napra."
           ],
           "tips": [
-            "Csomagok A$6.99-tól",
+            "Csomagok A$6,99-tól",
             "Ingyenesen használható",
             "Rögzített átvételi idők"
           ]
@@ -13352,7 +13352,7 @@
         {
           "heading": "10. EatClub: kedvezmények étteremben",
           "body": [
-            "Az EatClub akár 50% kedvezményt kínál a számlából olyan éttermekben, ahol szabad asztalok vannak, a digitális kártyájával fizetve, foglalási díjak vagy kuponok nélkül. A legtöbb szárazföldi államban lát el helyeket, és több mint 10 000 éttermet listáz Ausztráliában, az Egyesült Királyságban és Új-Zélandon. Az alkalmazás ingyenes, opcionális előfizetéssel havi A$11.90 áron, és 4,8-as értékelése van 9482 ausztrál értékelésből.",
+            "Az EatClub akár 50% kedvezményt kínál a számlából olyan éttermekben, ahol szabad asztalok vannak, a digitális kártyájával fizetve, foglalási díjak vagy kuponok nélkül. A legtöbb szárazföldi államban lát el helyeket, és több mint 10 000 éttermet listáz Ausztráliában, az Egyesült Királyságban és Új-Zélandon. Az alkalmazás ingyenes, opcionális előfizetéssel havi A$11,90 áron, és 4,8-as értékelése van 9482 ausztrál értékelésből.",
             "Az ajánlatok attól függnek, mely helyeken van éppen szabad asztal, ezért a választék napközben változik."
           ],
           "tips": [
@@ -13425,7 +13425,7 @@
         ],
         [
           "Van alkalmazás olcsó ételhez az ausztrál városokban?",
-          "A Too Good To Go meglepetéscsomagokat árul eladatlan ételből kávézókból és pékségekből A$6.99-tól, az EatClub pedig akár 50% kedvezményt kínál a számlából olyan éttermekben, ahol szabad asztalok vannak."
+          "A Too Good To Go meglepetéscsomagokat árul eladatlan ételből kávézókból és pékségekből A$6,99-tól, az EatClub pedig akár 50% kedvezményt kínál a számlából olyan éttermekben, ahol szabad asztalok vannak."
         ]
       ],
       "sources": [
@@ -13510,14 +13510,14 @@
               ],
               [
                 "WikiCamps Australia",
-                "A$9.99 egyszer platformonként",
+                "A$9,99 egyszer platformonként",
                 "Kempingek, ingyenes kempingek és lakókocsiparkok felhasználóktól",
                 "4000+ foglalható hely és élmény",
                 "Minden fajta helyről szeretnél utazói értékeléseket"
               ],
               [
                 "CAMPS Australia Wide",
-                "7 napos próba, majd A$14.99 évente",
+                "7 napos próba, majd A$14,99 évente",
                 "A saját csapata által ellenőrzött olcsó helyek",
                 "Néhány hely foglalható",
                 "Ellenőrzött olcsó helyeket szeretnél"
@@ -13604,11 +13604,11 @@
         {
           "heading": "3. WikiCamps Australia: értékelések minden fajta helyről",
           "body": [
-            "A WikiCamps egyszer kerül A$9.99-be platformonként, és a saját számolása szerint több mint 65 000 helyet listáz, az <a data-guide=\"is-free-camping-legal-australia\">ingyenes kempingektől</a> és nemzeti parki kempingektől a lakókocsiparkokig, 1,3 millió felhasználók által írt értékeléssel. Több mint 4000 hely és élmény foglalható rajta keresztül, a foglalásokat a BookEasy kezeli. 4.5-re értékelik 16,663 ausztrál értékelésből.",
+            "A WikiCamps egyszer kerül A$9,99-be platformonként, és a saját számolása szerint több mint 65 000 helyet listáz, az <a data-guide=\"is-free-camping-legal-australia\">ingyenes kempingektől</a> és nemzeti parki kempingektől a lakókocsiparkokig, 1,3 millió felhasználók által írt értékeléssel. Több mint 4000 hely és élmény foglalható rajta keresztül, a foglalásokat a BookEasy kezeli. 4.5-re értékelik 16,663 ausztrál értékelésből.",
             "A listái felhasználóktól származnak, ezért egy hely adatait ellenőrizd a területkezelőnél, mielőtt rájuk hagyatkozol."
           ],
           "tips": [
-            "A$9.99 egyszer platformonként",
+            "A$9,99 egyszer platformonként",
             "Értékelések nyilvános és magán helyekről",
             "Felhasználók által hozzájárult listák"
           ]
@@ -13616,12 +13616,12 @@
         {
           "heading": "4. CAMPS Australia Wide: a csapata által ellenőrzött olcsó helyek",
           "body": [
-            "A CAMPS több mint 16 000 olyan helyet listáz, amelyeket a csapata állítása szerint személyesen ellenőrzött, fizetett listázások nélkül, és az olcsó kempingezés felé hajlik. 7 napig ingyenes, majd évi A$14.99, letölthető térképekkel és helyinformációkkal, mielőtt elveszted a térerőt. 4.4-re értékelik 3,476 ausztrál értékelésből.",
+            "A CAMPS több mint 16 000 olyan helyet listáz, amelyeket a csapata állítása szerint személyesen ellenőrzött, fizetett listázások nélkül, és az olcsó kempingezés felé hajlik. 7 napig ingyenes, majd évi A$14,99, letölthető térképekkel és helyinformációkkal, mielőtt elveszted a térerőt. 4.4-re értékelik 3,476 ausztrál értékelésből.",
             "Előfizetés a próba utáni ingyenes szint nélkül, ami inkább a rendszeres kempingezőknek illik, mint egy egyszeri hétvégének."
           ],
           "tips": [
             "Személyesen ellenőrzött helyek",
-            "A$14.99 évente a próba után",
+            "A$14,99 évente a próba után",
             "Nincs ingyenes szint"
           ]
         },
@@ -13727,12 +13727,12 @@
         {
           "heading": "Mit tud a CAMPS, és miért néznek mások után",
           "body": [
-            "A CAMPS több mint 16 000 helyet listáz, amelyeket a csapata állítása szerint személyesen ellenőrzött, fizetett listázás nélkül, és <a data-guide=\"how-to-use-aussiecamps-filters\">szűrni</a> lehet ár, háziállat és az szerint, hogy egy hely megfelel-e lakóautónak, kempingpótkocsinak vagy nagy járműnek. Az app ingyen letölthető és 7 napig ingyenes, utána évi A$14.99, és a használat folytatásához elő kell fizetni. Értékelése 4.4 3478 ausztrál értékelés alapján.",
+            "A CAMPS több mint 16 000 helyet listáz, amelyeket a csapata állítása szerint személyesen ellenőrzött, fizetett listázás nélkül, és <a data-guide=\"how-to-use-aussiecamps-filters\">szűrni</a> lehet ár, háziállat és az szerint, hogy egy hely megfelel-e lakóautónak, kempingpótkocsinak vagy nagy járműnek. Az app ingyen letölthető és 7 napig ingyenes, utána évi A$14,99, és a használat folytatásához elő kell fizetni. Értékelése 4.4 3478 ausztrál értékelés alapján.",
             "A szokásos okok az alternatíva keresésére: az éves díj, a legnagyobb utazói értékelés-katalógus iránti igény, az ingyenes app, vagy a hivatalos parkadatok iPhone-on."
           ],
           "tips": [
             "16 000+ ellenőrzött hely",
-            "Évi A$14.99 a 7 napos próba után",
+            "Évi A$14,99 a 7 napos próba után",
             "Csak előfizetéssel"
           ]
         },
@@ -13761,7 +13761,7 @@
               ],
               [
                 "WikiCamps Australia",
-                "A$9.99 egyszer platformonként",
+                "A$9,99 egyszer platformonként",
                 "Utazók",
                 "Offline mód helyekhez és utakhoz",
                 "Egyszeri árat és utazói értékeléseket szeretnél"
@@ -13813,11 +13813,11 @@
         {
           "heading": "2. WikiCamps Australia: a legnagyobb katalógus, egyetlen ár",
           "body": [
-            "A <a data-guide=\"wikicamps-alternatives\">WikiCamps</a> egyszeri A$9.99-be kerül platformonként, és saját bevallása szerint több mint 65 000 helyet listáz, amelyeknek minden bejegyzését, fotóját és értékelését utazók írták. Értékelése 4.5 16 662 ausztrál értékelés alapján, és több mint 4000 helyhez tartalmaz foglalást. Az Offline módja révén helyeket és útitervet böngészhetsz térerő nélkül.",
+            "A <a data-guide=\"wikicamps-alternatives\">WikiCamps</a> egyszeri A$9,99-be kerül platformonként, és saját bevallása szerint több mint 65 000 helyet listáz, amelyeknek minden bejegyzését, fotóját és értékelését utazók írták. Értékelése 4.5 16 662 ausztrál értékelés alapján, és több mint 4000 helyhez tartalmaz foglalást. Az Offline módja révén helyeket és útitervet böngészhetsz térerő nélkül.",
             "Az app hirdetéseket mutat, a bejegyzések pedig felhasználóktól származnak, ezért a földkezelőnél ellenőrizd a helyet, mielőtt rá hagyatkozol. A fejlesztő 6-os verzióként újraépítette az appot, és azt mondja, hogy a kulcsfunkciókat idővel visszahozza; néhány friss vélemény hiányzó <a data-guide=\"how-to-use-aussiecamps-filters\">szűrőket</a> említ."
           ],
           "tips": [
-            "A$9.99 egyszer platformonként",
+            "A$9,99 egyszer platformonként",
             "Utazói értékelések",
             "Hirdetések; felhasználók által feltöltött bejegyzések"
           ]
@@ -13837,7 +13837,7 @@
         {
           "heading": "4. Full Range Camping: ingyenes kempingek, amelyeket fizetés nélkül böngészhetsz",
           "body": [
-            "A Full Range Camping nemzeti parkoktól, közlekedési minisztériumoktól, önkormányzatoktól és állami hatóságoktól, valamint magántulajdonosoktól származó kempingeket listáz, és a katalógus ingyen böngészhető. A Premium tagság az App Store-on évi A$49.99 vagy élethosszig A$99.99, és az összes bejegyzés offline elérése Premium funkció. Értékelése 4.0 262 ausztrál értékelés alapján.",
+            "A Full Range Camping nemzeti parkoktól, közlekedési minisztériumoktól, önkormányzatoktól és állami hatóságoktól, valamint magántulajdonosoktól származó kempingeket listáz, és a katalógus ingyen böngészhető. A Premium tagság az App Store-on évi A$49,99 vagy élethosszig A$99,99, és az összes bejegyzés offline elérése Premium funkció. Értékelése 4.0 262 ausztrál értékelés alapján.",
             "Amikor ellenőriztük, a Premium oldala szerint a tagságok nem elérhetők, amíg a fejlesztő frissíti a térképszoftvert, bár az App Store még mutatta az árakat, ezért fizetés előtt győződj meg róla."
           ],
           "tips": [
@@ -13873,7 +13873,7 @@
         {
           "heading": "Mikor jobb választás még mindig a CAMPS",
           "body": [
-            "Ha olyan helyeket szeretnél, amelyeket egy csapat felkeresett, <a data-guide=\"how-to-use-aussiecamps-filters\">szűrőket</a> lakóautóhoz, kempingpótkocsihoz vagy nagy járműhöz, és államonként letölthető offline térképeket, a CAMPS erre készült. Az offline módja bekapcsol, amikor elhagyod a lefedettséget, és egy állam térképeit és helyadatait előbb Wi-Fi-n szinkronizálja. Üzemanyagárakat is mutat és foglalást is fogad, az évi A$14.99 pedig inkább a rendszeres utazóknak éri meg, mint egyetlen hétvégére.",
+            "Ha olyan helyeket szeretnél, amelyeket egy csapat felkeresett, <a data-guide=\"how-to-use-aussiecamps-filters\">szűrőket</a> lakóautóhoz, kempingpótkocsihoz vagy nagy járműhöz, és államonként letölthető offline térképeket, a CAMPS erre készült. Az offline módja bekapcsol, amikor elhagyod a lefedettséget, és egy állam térképeit és helyadatait előbb Wi-Fi-n szinkronizálja. Üzemanyagárakat is mutat és foglalást is fogad, az évi A$14,99 pedig inkább a rendszeres utazóknak éri meg, mint egyetlen hétvégére.",
             "A CAMPS térképeit kézzel kell frissíteni, hogy naprakészek maradjanak, és ha nem töltöttél le egy államot, korlátozott nagyítású alaptérképekre vált vissza, ezért indulás előtt tölts le."
           ],
           "tips": [
@@ -13898,7 +13898,7 @@
       "faq": [
         [
           "Mi a legjobb alternatíva a CAMPS Australia Wide helyett?",
-          "Attól függ, mit vársz az apptól. A WikiCamps rendelkezik a legnagyobb utazói értékelés-katalógussal A$9.99-ért egyszer platformonként, a CamperMate ingyenes offline térképekkel, az AussieCamps pedig parkhatósági adatokat és útitervet ad iPhone-on."
+          "Attól függ, mit vársz az apptól. A WikiCamps rendelkezik a legnagyobb utazói értékelés-katalógussal A$9,99-ért egyszer platformonként, a CamperMate ingyenes offline térképekkel, az AussieCamps pedig parkhatósági adatokat és útitervet ad iPhone-on."
         ],
         [
           "Van ingyenes alternatíva a CAMPS helyett?",
@@ -13906,7 +13906,7 @@
         ],
         [
           "Mennyibe kerül a CAMPS app?",
-          "Ingyen letölthető és az első 7 napban ingyenes, utána évi A$14.99. A próba indításához fizetési mód kell, ezért mondd le a vége előtt, ha nem szeretnéd, hogy levonják."
+          "Ingyen letölthető és az első 7 napban ingyenes, utána évi A$14,99. A próba indításához fizetési mód kell, ezért mondd le a vége előtt, ha nem szeretnéd, hogy levonják."
         ],
         [
           "Működik a CAMPS térerő nélkül?",
@@ -14644,11 +14644,11 @@
         {
           "heading": "Mit kínál az ExplorOz, és miért keresnek mást az emberek",
           "body": [
-            "Az ExplorOz Traveller A$59.99 az ára, értékelése 4,3 az 1353 ausztrál értékelés alapján, és több mint 100 000 helyet és 190 útvonalat tölt le a telefonra, például a Canning Stock Route-ot, a Simpson-sivatagi French Line-t és a Great Central Roadot. A fejlesztő szerint az alapapp offline tartalmazza az egész Ausztráliát lefedő áttekintő térképeket, míg az App Store-os leírás szerint az offline használathoz EOTopo térképek kellenek; a teljes, részletes EOTopo térképek alkalmazáson belüli vásárlások: Pro Access A$99.99 évente, EOTopo Annual Access A$59.99 évente, vagy egy 4 éves kiadás egyszeri A$79.99 áron, frissítések nélkül.",
-            "Az app és egy év EOTopo Annual Access együtt A$119.98, és inkább térképekre és útvonalakra épül, mint kempinglistákra. A különálló ExplorOz Membership A$49.95 évente a webes tervezőt, a tracker-szinkront és a GPX-exportot adja hozzá, offline térképeket nem tartalmaz."
+            "Az ExplorOz Traveller A$59,99 az ára, értékelése 4,3 az 1353 ausztrál értékelés alapján, és több mint 100 000 helyet és 190 útvonalat tölt le a telefonra, például a Canning Stock Route-ot, a Simpson-sivatagi French Line-t és a Great Central Roadot. A fejlesztő szerint az alapapp offline tartalmazza az egész Ausztráliát lefedő áttekintő térképeket, míg az App Store-os leírás szerint az offline használathoz EOTopo térképek kellenek; a teljes, részletes EOTopo térképek alkalmazáson belüli vásárlások: Pro Access A$99,99 évente, EOTopo Annual Access A$59,99 évente, vagy egy 4 éves kiadás egyszeri A$79,99 áron, frissítések nélkül.",
+            "Az app és egy év EOTopo Annual Access együtt A$119,98, és inkább térképekre és útvonalakra épül, mint kempinglistákra. A különálló ExplorOz Membership A$49,95 évente a webes tervezőt, a tracker-szinkront és a GPX-exportot adja hozzá, offline térképeket nem tartalmaz."
           ],
           "tips": [
-            "A$59.99 plusz térképvásárlások",
+            "A$59,99 plusz térképvásárlások",
             "Offline térképek, útvonalak és túrák",
             "Nem kempingközpontú katalógus"
           ]
@@ -14678,28 +14678,28 @@
               ],
               [
                 "Hema 4WD Maps",
-                "A$99.99; az állami topo térképek külön kaphatók",
+                "A$99,99; az állami topo térképek külön kaphatók",
                 "Topográfiai és 4WD térképek",
                 "Offline navigáció",
                 "3,9 az 1787 értékelésből"
               ],
               [
                 "Newtracs",
-                "Ingyenes; Premium A$19.99 havonta vagy A$129.99 évente",
+                "Ingyenes; Premium A$19,99 havonta vagy A$129,99 évente",
                 "Felmért 4x4 útvonalak és helyek",
                 "Offline keresés és vektoros térképek",
                 "4,7 a 8237 értékelésből"
               ],
               [
                 "CAMPS Australia Wide",
-                "Ingyenes letöltés; 7 napos próba után A$14.99 évente",
+                "Ingyenes letöltés; 7 napos próba után A$14,99 évente",
                 "Ellenőrzött kempingek 4WD- és száraz idős megjegyzésekkel",
                 "Offline térképek államonként",
                 "4,4 a 3478 értékelésből"
               ],
               [
                 "WikiCamps Australia",
-                "A$9.99 egyszer, platformonként",
+                "A$9,99 egyszer, platformonként",
                 "Utazók által értékelt kempingek",
                 "Offline mód a helyekhez és az utakhoz",
                 "4,5 a 16 662 értékelésből"
@@ -14730,11 +14730,11 @@
         {
           "heading": "2. Hema 4WD Maps: egyszeri ár a topográfiai térképekért",
           "body": [
-            "A Hema 4WD Maps A$99.99, és az áruházi leírás szerint az egyszeri ár tartalmaz minden Hema 4WD térképet előfizetés nélkül, offline navigációval, útvonaltervezéssel, útpontokkal és nyomrögzítéssel, valamint előre letöltött túratérképekkel a Simpson-sivatagra, a Kimberleyre és a Cape Yorkra. Az állami topográfiai térképek külön alkalmazáson belüli vásárlások, darabonként A$99.99. Értékelése 3,9 az 1787 ausztrál értékelés alapján.",
+            "A Hema 4WD Maps A$99,99, és az áruházi leírás szerint az egyszeri ár tartalmaz minden Hema 4WD térképet előfizetés nélkül, offline navigációval, útvonaltervezéssel, útpontokkal és nyomrögzítéssel, valamint előre letöltött túratérképekkel a Simpson-sivatagra, a Kimberleyre és a Cape Yorkra. Az állami topográfiai térképek külön alkalmazáson belüli vásárlások, darabonként A$99,99. Értékelése 3,9 az 1787 ausztrál értékelés alapján.",
             "Az App Store-os bejegyzését utoljára 2022 szeptemberében frissítették, és a Hema megszüntette az Explorer Cloud platformot, ezért vásárlás előtt nézd meg, melyik Hema app az aktuális."
           ],
           "tips": [
-            "Egyszeri A$99.99",
+            "Egyszeri A$99,99",
             "Offline navigáció",
             "Utolsó frissítés 2022 szeptemberében"
           ]
@@ -14742,7 +14742,7 @@
         {
           "heading": "3. Newtracs: felmért 4x4 útvonalak, ingyenes kezdés",
           "body": [
-            "A Newtracs ingyenesen letölthető, a Premium A$19.99 havonta vagy A$129.99 évente, és több mint 13 000 felmért 4x4 útvonalat, valamint több mint 8000 kempinget, parkot, települést és helyet listáz, amelyekben offline is kereshetsz; offline vektoros térképekkel és közösségi útvonal-értékelésekkel. Napi hírfolyamot is mutat a victoriai útlezárásokról, a topográfiai részletek pedig Premium funkciók. Értékelése 4,7 a 8237 ausztrál értékelés alapján, és Androidon is fut.",
+            "A Newtracs ingyenesen letölthető, a Premium A$19,99 havonta vagy A$129,99 évente, és több mint 13 000 felmért 4x4 útvonalat, valamint több mint 8000 kempinget, parkot, települést és helyet listáz, amelyekben offline is kereshetsz; offline vektoros térképekkel és közösségi útvonal-értékelésekkel. Napi hírfolyamot is mutat a victoriai útlezárásokról, a topográfiai részletek pedig Premium funkciók. Értékelése 4,7 a 8237 ausztrál értékelés alapján, és Androidon is fut.",
             "A 4WD útvonalakra fókuszál, nem általános kempingkatalógus."
           ],
           "tips": [
@@ -14754,7 +14754,7 @@
         {
           "heading": "4. CAMPS Australia Wide: ellenőrzött kempingek és állami offline térképek",
           "body": [
-            "A CAMPS olyan kempingeket listáz, amelyeket a csapata szerint személyesen ellenőriztek, olyan megjegyzésekkel, mint a csak 4WD-vel megközelíthető helyek és a száraz idős viszonyok, a helyek oldalain pedig mobilfedettségi adatokkal. A térképeket egyenként, államonként töltheted le Wi-Fi-n, és ha egy államot nem töltöttél le, az app korlátozott nagyítású alap offline térképekre vált. A letöltés ingyenes, az első 7 nap nem kerül semmibe, utána A$14.99 évente; az értékelés 4,4 a 3478 ausztrál értékelés alapján.",
+            "A CAMPS olyan kempingeket listáz, amelyeket a csapata szerint személyesen ellenőriztek, olyan megjegyzésekkel, mint a csak 4WD-vel megközelíthető helyek és a száraz idős viszonyok, a helyek oldalain pedig mobilfedettségi adatokkal. A térképeket egyenként, államonként töltheted le Wi-Fi-n, és ha egy államot nem töltöttél le, az app korlátozott nagyítású alap offline térképekre vált. A letöltés ingyenes, az első 7 nap nem kerül semmibe, utána A$14,99 évente; az értékelés 4,4 a 3478 ausztrál értékelés alapján.",
             "Ez egy <a data-guide=\"best-camping-app-australia\">kempingapp</a>, nem útvonalnavigációs vagy topográfiai app."
           ],
           "tips": [
@@ -14766,11 +14766,11 @@
         {
           "heading": "5. WikiCamps Australia: értékelések távoli kempingekről",
           "body": [
-            "A <a data-guide=\"wikicamps-alternatives\">WikiCamps</a> A$9.99 egyszer, platformonként, és saját bevallása szerint több mint 65 000 helyet listáz, az utazók értékeléseivel és fotóival. Az Offline módja lehetővé teszi, hogy térerő nélkül böngészd a helyeket és az útitervedet. Értékelése 4,5 a 16 662 ausztrál értékelés alapján.",
+            "A <a data-guide=\"wikicamps-alternatives\">WikiCamps</a> A$9,99 egyszer, platformonként, és saját bevallása szerint több mint 65 000 helyet listáz, az utazók értékeléseivel és fotóival. Az Offline módja lehetővé teszi, hogy térerő nélkül böngészd a helyeket és az útitervedet. Értékelése 4,5 a 16 662 ausztrál értékelés alapján.",
             "Hirdetéseket mutat, a bejegyzéseket utazók írják, és nem topográfiai térképapp."
           ],
           "tips": [
-            "A$9.99 egyszer, platformonként",
+            "A$9,99 egyszer, platformonként",
             "Offline mód",
             "Nem topográfiai térkép"
           ]
@@ -14819,7 +14819,7 @@
         ],
         [
           "Mennyibe kerül az ExplorOz?",
-          "Az ExplorOz Traveller ára A$59.99. A teljes offline EOTopo térképek alkalmazáson belüli vásárlások: Pro Access A$99.99 évente, EOTopo Annual Access A$59.99 évente, vagy egy 4 éves kiadás egyszeri A$79.99 áron."
+          "Az ExplorOz Traveller ára A$59,99. A teljes offline EOTopo térképek alkalmazáson belüli vásárlások: Pro Access A$99,99 évente, EOTopo Annual Access A$59,99 évente, vagy egy 4 éves kiadás egyszeri A$79,99 áron."
         ],
         [
           "Van ingyenes alternatíva az ExplorOz helyett?",
@@ -15535,7 +15535,7 @@
         {
           "heading": "Mit kínál a FreeRange Camping, és miért néznek mások után",
           "body": [
-            "A FreeRange Camping több mint 11 000 kempinghelyet és helyi vállalkozást tartalmazó címtárat üzemeltet iPhone-ra és Androidra, és az oldala Full Range Camping néven is megjelenik. Az alkalmazás ingyenesen letölthető, az online térképek ingyenesek. A Premium Club hozzáadja a listák offline gyorsítótárazását, a listákon a hétnapos időjárást, a radarrétegeket, a mentett <a data-guide=\"save-collections-aussiecamps\">gyűjteményeket</a> és a tagi kedvezményeket, és éves vagy élethosszig tartó tagságként kapható. Az elolvasott oldalakon ár nem szerepelt.",
+            "A FreeRange Camping több mint 11 000 kempinghelyet és helyi vállalkozást tartalmazó címtárat üzemeltet iPhone-ra és Androidra, és az oldala Full Range Camping néven is megjelenik. Az alkalmazás ingyenesen letölthető, az online térképek ingyenesek. A Premium Club hozzáadja a listák offline gyorsítótárazását, a listákon a hétnapos időjárást, a radarrétegeket, a mentett gyűjteményeket és a tagi kedvezményeket, és éves vagy élethosszig tartó tagságként kapható. Az elolvasott oldalakon ár nem szerepelt.",
             "A szokásos okok, hogy valaki máshol keres: olyan árat szeretne látni, mielőtt feliratkozik, több utazói értékelést, csapat vagy parkhatóságok által ellenőrzött listákat, vagy lehetőséget arra, hogy ugyanabban az alkalmazásban foglaljon éjszakát."
           ],
           "tips": [
@@ -15569,14 +15569,14 @@
               ],
               [
                 "WikiCamps Australia",
-                "A$9.99 egyszer platformonként",
+                "A$9,99 egyszer platformonként",
                 "Utazók által értékelt helyek minden fajtából",
                 "Offline mód helyekhez és utakhoz",
                 "A legtöbb értékelést szeretné"
               ],
               [
                 "CAMPS Australia Wide",
-                "7 napig ingyenes, utána A$14.99 évente",
+                "7 napig ingyenes, utána A$14,99 évente",
                 "Olcsó helyek, amelyeket a csapata ellenőrzött",
                 "Térképek és helyek államonként letöltve",
                 "Ellenőrzött olcsó kempingeket szeretne"
@@ -15614,11 +15614,11 @@
         {
           "heading": "2. WikiCamps Australia: a legnagyobb értékelésbank",
           "body": [
-            "Egyetlen A$9.99-es vásárlás platformonként feloldja a WikiCampset, amely több mint 65 000 helyet számlál mindenféle fajtából, az útszéli <a data-guide=\"is-free-camping-legal-australia\">ingyenes kempingektől</a> a lakókocsiparkokig, mindegyikhez utazói fényképekkel és értékelésekkel. Az Offline mód térerő nélkül is használhatóvá teszi a helyeket és a saját útitervét, és néhány ezer hely és élmény foglalást is fogad benne.",
+            "Egyetlen A$9,99-es vásárlás platformonként feloldja a WikiCampset, amely több mint 65 000 helyet számlál mindenféle fajtából, az útszéli <a data-guide=\"is-free-camping-legal-australia\">ingyenes kempingektől</a> a lakókocsiparkokig, mindegyikhez utazói fényképekkel és értékelésekkel. Az Offline mód térerő nélkül is használhatóvá teszi a helyeket és a saját útitervét, és néhány ezer hely és élmény foglalást is fogad benne.",
             "Mivel a listák azoktól származnak, akik ott szálltak meg, a hozzáférést és a díjakat egyeztesse a területkezelővel, mielőtt egyre támaszkodna."
           ],
           "tips": [
-            "A$9.99 egyszer platformonként",
+            "A$9,99 egyszer platformonként",
             "Értékelések és fényképek",
             "A listákat utazók írják"
           ]
@@ -15626,12 +15626,12 @@
         {
           "heading": "3. CAMPS Australia Wide: a csapata által ellenőrzött helyek",
           "body": [
-            "A CAMPS csapata azt mondja, hogy meglátogatta mind a több mint 16 000 helyét, és a listázásért nem fogad el pénzt, a címtár pedig az olcsó kempingezést részesíti előnyben. A térképek államonként tölthetők le Wi-Fi-n. Egy ingyenes hét után évi A$14.99-be kerül.",
+            "A CAMPS csapata azt mondja, hogy meglátogatta mind a több mint 16 000 helyét, és a listázásért nem fogad el pénzt, a címtár pedig az olcsó kempingezést részesíti előnyben. A térképek államonként tölthetők le Wi-Fi-n. Egy ingyenes hét után évi A$14,99-be kerül.",
             "A próbaidő lejárta után nincs ingyenes szint, ezért inkább a gyakran kempingezőknek éri meg, mint egyetlen hétvégi kiruccanásra."
           ],
           "tips": [
             "Személyesen ellenőrizve",
-            "A$14.99 évente a próbaidő után",
+            "A$14,99 évente a próbaidő után",
             "Nincs ingyenes szint"
           ]
         },
@@ -15770,7 +15770,7 @@
               ],
               [
                 "WikiCamps Australia",
-                "Egyszeri A$9.99 platformonként",
+                "Egyszeri A$9,99 platformonként",
                 "Szakaszok és helyek",
                 "Offline mód, legfeljebb három út",
                 "Kempinges utak üzemanyag-becsléssel"
@@ -15830,13 +15830,13 @@
         {
           "heading": "5. WikiCamps Australia: tervezés egy kempingapp belsejében",
           "body": [
-            "A WikiCampsnek van Trip Plannerje, ahol szakaszokat, helyeket és jegyzeteket adsz hozzá, majd megadod a járműved fogyasztását és a literenkénti árat, hogy megbecsüld a helyek közötti <a data-guide=\"australia-road-trip-fuel-cost-2026\">üzemanyagköltséget</a>. Platformonként egyszeri A$9.99-be kerül, és legfeljebb három út tölthető le jel nélküli használatra.",
+            "A WikiCampsnek van Trip Plannerje, ahol szakaszokat, helyeket és jegyzeteket adsz hozzá, majd megadod a járműved fogyasztását és a literenkénti árat, hogy megbecsüld a helyek közötti <a data-guide=\"australia-road-trip-fuel-cost-2026\">üzemanyagköltséget</a>. Platformonként egyszeri A$9,99-be kerül, és legfeljebb három út tölthető le jel nélküli használatra.",
             "Súgóoldalai nem írják le az egyes szakaszok vezetési idejét, ezért párosítsd egy navigációs appal."
           ],
           "tips": [
             "Üzemanyagköltség-becslés",
             "Három út offline",
-            "Egyszeri A$9.99 platformonként"
+            "Egyszeri A$9,99 platformonként"
           ]
         },
         {
@@ -17005,13 +17005,13 @@
               [
                 "Victoria",
                 "Igen, a victoriai vizeken folytatott szabadidős horgászathoz",
-                "$10 (3 nap), $24.70 (28 nap), $43.30 (1 év), $117.40 (3 év)",
+                "$10 (3 nap), $24,70 (28 nap), $43,30 (1 év), $117,40 (3 év)",
                 "Victorian Government"
               ],
               [
                 "Queensland",
                 "Nincs általános engedély; a telepített víztározókhoz Stocked Impoundment Permit kell",
-                "$13.60 egy hétre, $64.58 egy évre",
+                "$13,60 egy hétre, $64,58 egy évre",
                 "Queensland Government"
               ],
               [
@@ -17029,7 +17029,7 @@
               [
                 "Tasmania",
                 "Belvizi horgászat: igen. Tengeri bottal és zsinórral: nem. Csapdák, hálók és fenekező zsinórok: igen",
-                "Belvizi felnőtt szezonengedély $96, 48 óra $29; tengeri engedélyek $68.60-tól",
+                "Belvizi felnőtt szezonengedély $96, 48 óra $29; tengeri engedélyek $68,60-tól",
                 "Inland Fisheries Service, Tasmanian Government"
               ],
               [
@@ -18360,7 +18360,7 @@
         {
           "heading": "Queensland bírságai és jogkörei",
           "body": [
-            "Korlátozott területre a korlátnál több alkohollal belépni szabálysértés. A legnagyobb büntetés első kihágásnál 375 büntetési egység, másodiknál 525 egység vagy hat hónap börtön, harmadiknál 750 egység vagy 18 hónap, az egység értéke 2026. július 1-jétől $172.70. A korlát feletti alkohol behozatalának kísérlete legfeljebb 375 egységgel jár.",
+            "Korlátozott területre a korlátnál több alkohollal belépni szabálysértés. A legnagyobb büntetés első kihágásnál 375 büntetési egység, másodiknál 525 egység vagy hat hónap börtön, harmadiknál 750 egység vagy 18 hónap, az egység értéke 2026. július 1-jétől $172,70. A korlát feletti alkohol behozatalának kísérlete legfeljebb 375 egységgel jár.",
             "A rendőrség megállíthatja és átvizsgálhatja a korlátozott területre belépő vagy ott lévő járműveket, elveheti az alkoholt, és elveheti a behozatalhoz használt járművet. Mapoon, Hope Vale, Cherbourg, Palm Island, Woorabinda és Yarrabah is korlátozásokkal bír, ezért indulás előtt olvasd el a közösség oldalát."
           ],
           "tips": [
@@ -18443,7 +18443,7 @@
         ],
         [
           "Mekkora a bírság az alkohol korlátozott közösségbe viteléért?",
-          "Queenslandben az első kihágás legfeljebb 375 büntetési egységgel jár, ez a 2026. július 1-jei $172.70-es egységértéken $64,762, és a jármű elkobozható. A Kimberleyben a szállítási korlát túllépése $40,000 bírsággal jár, a western australiai korlátozott közösségekben pedig a legtöbb embernek $2,000 ($5,000 az engedélyeseknek). Az Északi Terület legfeljebb 200 büntetési egységet vagy 12 hónap börtönt ír elő."
+          "Queenslandben az első kihágás legfeljebb 375 büntetési egységgel jár, ez a 2026. július 1-jei $172,70-es egységértéken $64,762, és a jármű elkobozható. A Kimberleyben a szállítási korlát túllépése $40,000 bírsággal jár, a western australiai korlátozott közösségekben pedig a legtöbb embernek $2,000 ($5,000 az engedélyeseknek). Az Északi Terület legfeljebb 200 büntetési egységet vagy 12 hónap börtönt ír elő."
         ],
         [
           "Ihatok egy kempingben egy távoli területen?",
@@ -24593,8 +24593,8 @@
         {
           "heading": "Átírási díjak, illeték és regisztrációs költségek",
           "body": [
-            "Az átírási díjat és a bélyegilletéket a vevő fizeti. <a data-guide=\"camping-rules-new-south-wales\">New South Wales</a> a vételár vagy a piaci érték után számol illetéket, amelyik magasabb. Queensland ugyanezt teszi, az ÁFÁ-t is tartalmazó eladási árat használva, és a 4.5 tonnáig terjedő könnyű járművekre 1–4 hengerig $3-t számol $100-onként, 5–6 hengerig $3.50-et, 7 vagy több hengerig $4-t. Egy $10,000-os négyhengeres furgon tehát $300 illetéket visel. Queensland nem számol illetéket pótkocsikra és lakókocsikra, Western Australia pedig bizonyos lakókocsikat mentesít az illeték alól, de az átírási díj alól nem.",
-            "A működési költségek következnek. <a data-guide=\"camping-rules-queensland\">Queensland</a> közzétett költsége 2026. október 1-jei állapot szerint egy magáncélú négyhengeres könnyű járműre $385.45 regisztráció, $67.25 forgalomjavítási díj és $411.80–$427.80 kötelező felelősségbiztosítás, összesen 12 hónapra $864.50–$880.50. Egy kempingautó kategóriája és motorja ezt megváltoztathatja, ezért a pontos furgonhoz használja a queenslandi költségszámológépet. New South Walesben az érvényes green slip átszáll az új tulajdonosra, kivéve, ha lejárt, vagy az eladó lemondta és visszatérítést igényelt."
+            "Az átírási díjat és a bélyegilletéket a vevő fizeti. <a data-guide=\"camping-rules-new-south-wales\">New South Wales</a> a vételár vagy a piaci érték után számol illetéket, amelyik magasabb. Queensland ugyanezt teszi, az ÁFÁ-t is tartalmazó eladási árat használva, és a 4.5 tonnáig terjedő könnyű járművekre 1–4 hengerig $3-t számol $100-onként, 5–6 hengerig $3,50-et, 7 vagy több hengerig $4-t. Egy $10,000-os négyhengeres furgon tehát $300 illetéket visel. Queensland nem számol illetéket pótkocsikra és lakókocsikra, Western Australia pedig bizonyos lakókocsikat mentesít az illeték alól, de az átírási díj alól nem.",
+            "A működési költségek következnek. <a data-guide=\"camping-rules-queensland\">Queensland</a> közzétett költsége 2026. október 1-jei állapot szerint egy magáncélú négyhengeres könnyű járműre $385,45 regisztráció, $67,25 forgalomjavítási díj és $411,80–$427,80 kötelező felelősségbiztosítás, összesen 12 hónapra $864,50–$880,50. Egy kempingautó kategóriája és motorja ezt megváltoztathatja, ezért a pontos furgonhoz használja a queenslandi költségszámológépet. New South Walesben az érvényes green slip átszáll az új tulajdonosra, kivéve, ha lejárt, vagy az eladó lemondta és visszatérítést igényelt."
           ],
           "tips": [
             "Az illeték a vételár vagy a piaci érték után",
@@ -24676,7 +24676,7 @@
         {
           "heading": "Amikor elhagyja Ausztráliát",
           "body": [
-            "Távozás előtt el kell adnia a furgont vagy le kell mondania a regisztrációját, és a szabályok államonként eltérnek. <a data-guide=\"camping-rules-queensland\">Queensland</a> lemondáskor visszatéríti a fel nem használt regisztrációt és a kötelező felelősségbiztosítási díjat, levonva a $22.00 adminisztrációs díjat, és a rendszámtáblákat le kell adni. Western Australia azt mondja, hogy eladás előtt adja vissza a rendszámtáblákat, hogy a hátralévő engedélyezési időszak visszatérítésére szóba jöhessen.",
+            "Távozás előtt el kell adnia a furgont vagy le kell mondania a regisztrációját, és a szabályok államonként eltérnek. <a data-guide=\"camping-rules-queensland\">Queensland</a> lemondáskor visszatéríti a fel nem használt regisztrációt és a kötelező felelősségbiztosítási díjat, levonva a $22,00 adminisztrációs díjat, és a rendszámtáblákat le kell adni. Western Australia azt mondja, hogy eladás előtt adja vissza a rendszámtáblákat, hogy a hátralévő engedélyezési időszak visszatérítésére szóba jöhessen.",
             "A furgon eladásáról szóló útmutató a távozás előtt az eladási értesítéseket, a rendszámtáblákat és az időzítést tárgyalja."
           ],
           "tips": [
@@ -24819,7 +24819,7 @@
               [
                 "Queensland",
                 "Töltse ki az átírási nyomtatványt, és őrizze meg a Part B-t, amíg az átírás meg nem történik; az eladó nem fizet átírási díjat",
-                "Érvényes biztonsági tanúsítvány, 2026. július 1-jétől $102.70 a legfeljebb 4,500 kg-os járműre, és 3 hónapnál nem régebbi gáztanúsítvány, ha van gázszerelvény"
+                "Érvényes biztonsági tanúsítvány, 2026. július 1-jétől $102,70 a legfeljebb 4,500 kg-os járműre, és 3 hónapnál nem régebbi gáztanúsítvány, ha van gázszerelvény"
               ],
               [
                 "Western Australia",
@@ -24865,7 +24865,7 @@
           "heading": "Mondja le a regisztrációt, vagy adja el vele",
           "body": [
             "Ha a furgont regisztrációjával adja el, a vevő fizeti az átírási díjat és az illetéket, Ön pedig megadja a hatóságnak azt a dátumot, amikor a furgon kikerült a nevéből. A <a data-guide=\"camping-rules-queensland\">Queensland</a> oldala szerint az eladó az átírás véglegesítéséig felelős maradhat a vevő szabálysértéseiért, ezért a késői értesítés kockázatnak teszi ki.",
-            "Ha inkább lemondja, Queensland visszatéríti a fel nem használt regisztrációt és a kötelező felelősségbiztosítási díjat, levon $22.00 díjat, és megköveteli a rendszámtáblák leadását. A <a data-guide=\"camping-rules-new-south-wales\">New South Wales</a>-i lemondáshoz egy Service NSW központban az űrlap és a rendszámtáblák kellenek, és lemondási díjat von le. Western Australia szerint nincs visszatérítés, ha a járművet már másik államban újra forgalomba helyezték."
+            "Ha inkább lemondja, Queensland visszatéríti a fel nem használt regisztrációt és a kötelező felelősségbiztosítási díjat, levon $22,00 díjat, és megköveteli a rendszámtáblák leadását. A <a data-guide=\"camping-rules-new-south-wales\">New South Wales</a>-i lemondáshoz egy Service NSW központban az űrlap és a rendszámtáblák kellenek, és lemondási díjat von le. Western Australia szerint nincs visszatérítés, ha a járművet már másik államban újra forgalomba helyezték."
           ],
           "tips": [
             "A visszatérítéshez vissza kell adni a rendszámtáblákat",
@@ -27100,7 +27100,7 @@
               ],
               [
                 "Queenslandi büntetőegység",
-                "2026. július 1. óta $172.70",
+                "2026. július 1. óta $172,70",
                 "2027. július 1-jén emelkedik",
                 "Queensland Government"
               ]
@@ -29054,20 +29054,20 @@
     },
     "free-camping-queensland": {
       "title": "Ingyenes kempingezés Queenslandben 2027: önkormányzati kempek, pihenőhelyek és olcsó parki helyek",
-      "description": "Hol kempingezhetsz ingyen Queenslandben: önkormányzati kempek, az outback, 20 órás pihenőhelyek és az útszéli szabály, valamint $7.75 éjszakánkénti parki engedélyek, amikor az ingyenes véget ér.",
+      "description": "Hol kempingezhetsz ingyen Queenslandben: önkormányzati kempek, az outback, 20 órás pihenőhelyek és az útszéli szabály, valamint $7,75 éjszakánkénti parki engedélyek, amikor az ingyenes véget ér.",
       "region": "Queensland",
       "imageAlt": "Piknikfedett hely és mosdóépület vörös kavicson a Peak Creek pihenőhelyen Boulia északi részén, Queensland outbackjében, ahol éjszakai megállás megengedett",
-      "intro": "Queenslandben rengeteg ingyenes kempingezés van, de egyik sem parkokban vagy erdőkben: minden ottani kemping engedélyt igényel, 2026-ban $7.75 fejenként éjszakánként. Az ingyenes kempeket önkormányzatok üzemeltetik, többnyire a szárazföld belsejében és az outbackben, ahol sok város fenntart egy folyóparti kempingező területet az utazók vonzására. Az útmenti pihenőhelyeken akár 20 órára megállhatsz, hacsak egy tábla mást nem mond, ami lefedi egy éjszaka alvást egy hosszú úton. A part más: a nagy turistavárosok, mint Cairns, tiltják a kempingezést önkormányzati földön.",
+      "intro": "Queenslandben rengeteg ingyenes kempingezés van, de egyik sem parkokban vagy erdőkben: minden ottani kemping engedélyt igényel, 2026-ban $7,75 fejenként éjszakánként. Az ingyenes kempeket önkormányzatok üzemeltetik, többnyire a szárazföld belsejében és az outbackben, ahol sok város fenntart egy folyóparti kempingező területet az utazók vonzására. Az útmenti pihenőhelyeken akár 20 órára megállhatsz, hacsak egy tábla mást nem mond, ami lefedi egy éjszaka alvást egy hosszú úton. A part más: a nagy turistavárosok, mint Cairns, tiltják a kempingezést önkormányzati földön.",
       "sections": [
         {
           "heading": "Miért nem ingyenesek a parkok Queenslandben",
           "body": [
             "A legtöbb államban a legolcsóbb éjszaka egy állami erdőben van. <a data-guide=\"camping-rules-queensland\">Queenslandben</a> nem: a Queensland Parks and Wildlife körülbelül 525 kempingező területet üzemeltet a parkjaiban, erdeiben és szabadidős területein, és mindegyikhez az érkezés előtt lefoglalt és kifizetett engedély kell. Ez magában foglalja az egy tisztásnál semmi többet nem kínáló bozótkempeket is.",
-            "A díj alacsony, $7.75 fejenként vagy $31 egy családnak éjszakánként 2026. július 1-jétől, öt év alattiaknak ingyenes, így egy parki kemping még mindig olcsó éjszaka, amikor nincs a közelben ingyenes hely. Foglalj online a Queensland National Parks Booking Service-en keresztül akár 12 hónappal előre."
+            "A díj alacsony, $7,75 fejenként vagy $31 egy családnak éjszakánként 2026. július 1-jétől, öt év alattiaknak ingyenes, így egy parki kemping még mindig olcsó éjszaka, amikor nincs a közelben ingyenes hely. Foglalj online a Queensland National Parks Booking Service-en keresztül akár 12 hónappal előre."
           ],
           "tips": [
             "Minden parki kempinghez engedély kell",
-            "$7.75 fejenként éjszakánként",
+            "$7,75 fejenként éjszakánként",
             "Foglalj érkezés előtt"
           ],
           "table": {
@@ -29099,7 +29099,7 @@
               ],
               [
                 "Nemzeti parkok és állami erdők",
-                "$7.75 fejenként éjszakánként",
+                "$7,75 fejenként éjszakánként",
                 "Lefoglalt engedély",
                 "Egyáltalán nincs ingyenes kempingezés"
               ]
@@ -29178,7 +29178,7 @@
         ],
         [
           "Mennyibe kerül a kempingezés egy queenslandi nemzeti parkban?",
-          "2026. július 1-jétől egy kempingezési engedély $7.75 fejenként éjszakánként, vagy $31 egy családnak, és az öt év alatti gyerekek ingyen kempingeznek. Nem ingyenes, de alacsony díj, és az engedélyeket érkezés előtt foglalják."
+          "2026. július 1-jétől egy kempingezési engedély $7,75 fejenként éjszakánként, vagy $31 egy családnak, és az öt év alatti gyerekek ingyen kempingeznek. Nem ingyenes, de alacsony díj, és az engedélyeket érkezés előtt foglalják."
         ],
         [
           "Kempingezhetek ingyen a tengerparton Queenslandben?",
@@ -30209,13 +30209,13 @@
               [
                 "WikiCamps Australia",
                 "Bejegyzések és értékelések közösségi adatbázisa",
-                "A$9.99 egyszeri, előfizetés nélkül",
+                "A$9,99 egyszeri, előfizetés nélkül",
                 "A legnagyobb választék helyekből és véleményekből"
               ],
               [
                 "CAMPS Australia Wide",
                 "Egy csapat, amely felkeresi a helyeket, fizetett bejegyzések nélkül",
-                "7 napig ingyenes, utána A$14.99 évente",
+                "7 napig ingyenes, utána A$14,99 évente",
                 "Ellenőrzött helyek járműtípus szerinti szűrőkkel"
               ],
               [
@@ -30534,13 +30534,13 @@
               ],
               [
                 "Jövedéki adó egy 20-as dobozon",
-                "Kb. $31.05 szeptember 1-jétől, a 10% GST előtt",
+                "Kb. $31,05 szeptember 1-jétől, a 10% GST előtt",
                 "Minden indexálással emelkedik",
                 "Australian Taxation Office"
               ],
               [
                 "Jövedéki adó a sodródohányon",
-                "$2,587.90 kilogrammonként szeptember 1-jétől, kb. $77.64 egy 30 g-os zacskón",
+                "$2 587,90 kilogrammonként szeptember 1-jétől, kb. $77,64 egy 30 g-os zacskón",
                 "A fokozatos emelés véget ért, már csak a bérekkel nő",
                 "Australian Taxation Office"
               ],
@@ -30655,7 +30655,7 @@
           "heading": "Sodródohány-zacskók",
           "body": [
             "A sodródohányt csak 30 g-os zacskóban árulják, egy zacskóból kb. 50 vékony cigaretta lesz. Az olcsó zacskók kb. $90-ba, a prémiumok kb. $115-be vagy kicsit többe kerülnek, így a sodrás szálanként nem sokkal olcsóbb egy 20-as doboznál, ha hozzászámolod a papírt és a <a data-guide=\"how-to-use-aussiecamps-filters\">szűrőket</a>.",
-            "A sodródohány jövedéki adóját tömeg alapján vetik ki, 2026. szeptember 1-jétől kilogrammonként $2,587.90. Ez minden 30 g-os zacskóban kb. $78 adó az áfa előtt, ezért olyan közel a polcár egy dobozos cigarettához."
+            "A sodródohány jövedéki adóját tömeg alapján vetik ki, 2026. szeptember 1-jétől kilogrammonként $2 587,90. Ez minden 30 g-os zacskóban kb. $78 adó az áfa előtt, ezért olyan közel a polcár egy dobozos cigarettához."
           ],
           "tips": [
             "A 30 g az egyetlen méret",
@@ -30788,7 +30788,7 @@
         {
           "heading": "A szabályok 2026-ban és 2027-ben egy pillantásra",
           "body": [
-            "A táblázat egy helyen mutatja a látogatók által leggyakrabban érintett szabályokat: mi érvényes most, és mit tudni 2027-ről. Minden sort 2026. december 19-én ellenőriztünk a benne megnevezett hivatalos forrásnál. <a data-guide=\"camping-rules-queensland\">Queensland</a> a bírságait büntetőegységekben szabja meg, amelyek minden július 1-jén emelkednek; egy egység 2026. július 1. óta $172.70.",
+            "A táblázat egy helyen mutatja a látogatók által leggyakrabban érintett szabályokat: mi érvényes most, és mit tudni 2027-ről. Minden sort 2026. december 19-én ellenőriztünk a benne megnevezett hivatalos forrásnál. <a data-guide=\"camping-rules-queensland\">Queensland</a> a bírságait büntetőegységekben szabja meg, amelyek minden július 1-jén emelkednek; egy egység 2026. július 1. óta $172,70.",
             "A hivatalos oldalak szerint ezek közül egyik szabály sem változik 2027-ben az utazók számára, de a büntetőegységekhez kötött bírságok minden júliusban nőnek. Ha dohányzol, tedd be az útiköltségvetésbe az üzemanyag és a <a data-guide=\"camping-fees-australia-2026\">kempingdíjak</a> mellé: a cigarettaárak útmutatóban megtalálod a 2026-os és 2027-es adószámokat."
           ],
           "tips": [
@@ -30837,7 +30837,7 @@
               ],
               [
                 "Dohányzás füstmentes helyen, Queensland",
-                "2 büntetőegység a helyszínen, $345.40; bíróságon legfeljebb 20 egység",
+                "2 büntetőegység a helyszínen, $345,40; bíróságon legfeljebb 20 egység",
                 "A büntetőegység 2027. július 1-jén emelkedik",
                 "Queensland Government"
               ],
@@ -30919,7 +30919,7 @@
               [
                 "Queensland",
                 "Őrzött strandokon a zászlók között, nemzeti parki kempingek és létesítmények 10 m-es, tömegközlekedési megállók 5 m-es és játszóterek 10 m-es körzetében",
-                "Két büntetőegység, 2026. július 1. óta $345.40"
+                "Két büntetőegység, 2026. július 1. óta $345,40"
               ],
               [
                 "South Australia",
@@ -39749,7 +39749,7 @@
               ],
               [
                 "ExplorOz Traveller",
-                "A$59.99 előre; a topográfiai térképek az appon belül vásárolhatók",
+                "A$59,99 előre; a topográfiai térképek az appon belül vásárolhatók",
                 "Távoli ösvények és outback térképek",
                 "A térerő nélkül használható topográfiai térképeket az appban kell megvenni"
               ],
@@ -39795,12 +39795,12 @@
         {
           "heading": "2. ExplorOz Traveller: távoli ösvények és topográfiai térképek",
           "body": [
-            "Az ExplorOz Traveller azoknak a túrázóknak és autósoknak való, akik a népszerű ösvényeken túl is eljutnak. Több mint 100,000 helyet listáz Ausztrália-szerte, és a topográfiai térképeken megnevezett utak, ösvények és túraútvonalak vannak. A$59.99 előre, a térerő nélkül működő EOTopo térképeket pedig az appban kell megvenni, évi A$59.99-tól vagy négyéves kiadásként A$79.99-ért.",
+            "Az ExplorOz Traveller azoknak a túrázóknak és autósoknak való, akik a népszerű ösvényeken túl is eljutnak. Több mint 100,000 helyet listáz Ausztrália-szerte, és a topográfiai térképeken megnevezett utak, ösvények és túraútvonalak vannak. A$59,99 előre, a térerő nélkül működő EOTopo térképeket pedig az appban kell megvenni, évi A$59,99-tól vagy négyéves kiadásként A$79,99-ért.",
             "Ez komoly kiadás néhány napi túrához, és jó ár annak, aki átszeli az outbacket. Az ExplorOz-alternatívákról szóló útmutatónk összeveti az olcsóbb appokkal."
           ],
           "tips": [
             "Távoli ösvények topográfiai térképei",
-            "A$59.99 előre, a térképek külön",
+            "A$59,99 előre, a térképek külön",
             "Outbackhez és hosszú utakhoz a legjobb"
           ]
         },
@@ -40292,7 +40292,7 @@
           "heading": "Költség: hová megy a pénz",
           "body": [
             "A lakóautó költsége nagyrészt a jármű, amelyet minden nap fizetsz, akár vezetsz, akár nem, plusz a körülötte lévő kiegészítők. Például az Apollo és a Maui közzétett High Road fedezete $67 naponta, ami 14 napra $938, a napi díj, az egyirányú díj, a további sofőrök vagy egy felszerelés előtt. Egy sátornál ezek egyike sincs.",
-            "Az üzemanyag az a tétel, amely az ausztráliai távolságokon dominál. Az Australian Institute of Petroleum szerint az öt legnagyobb város átlaga 2026. december 6-ával záruló héten $1.89 literenként benzinre és $2.43 dízelre. Ezeken az árakon 1,000 km kb. $227 egy 100 km-en 12 litert fogyasztó benzines lakóautóval, és kb. $151 egy 8 litert fogyasztó autóval, így egy nehezebb lakóautó minden üzemnapon többe kerül."
+            "Az üzemanyag az a tétel, amely az ausztráliai távolságokon dominál. Az Australian Institute of Petroleum szerint az öt legnagyobb város átlaga 2026. december 6-ával záruló héten $1,89 literenként benzinre és $2,43 dízelre. Ezeken az árakon 1,000 km kb. $227 egy 100 km-en 12 litert fogyasztó benzines lakóautóval, és kb. $151 egy 8 litert fogyasztó autóval, így egy nehezebb lakóautó minden üzemnapon többe kerül."
           ],
           "tips": [
             "A bérleti kiegészítők több száz dollárt tehetnek ki",
@@ -41097,12 +41097,12 @@
       "description": "Mennyibe kerül a WikiCamps? 2027-ben platformonként egyszeri A$9,99, nem ingyenes és nem előfizetéses, mégis reklámot mutat és bejelentkezést kér. Ezt kapod az árért.",
       "region": "Ausztrália",
       "imageAlt": "Sátor, hálózsák és hátizsák egy ausztrál kempingben",
-      "intro": "Ingyenes a WikiCamps? Nem. A WikiCamps A$9.99, egyszer iPhone-ra vagy egyszer Androidra, és nem előfizetés. A kempingezőket az árnál jobban zavarja, ami vele jár: hirdetések egy kifizetett appban, és egy fiók, amelybe újra és újra be kell jelentkezni. Mi készítjük az AussieCamps alkalmazást: ingyen letölthető kempingapp, hirdetés nélkül, bejelentkezés nélkül.",
+      "intro": "Ingyenes a WikiCamps? Nem. A WikiCamps A$9,99, egyszer iPhone-ra vagy egyszer Androidra, és nem előfizetés. A kempingezőket az árnál jobban zavarja, ami vele jár: hirdetések egy kifizetett appban, és egy fiók, amelybe újra és újra be kell jelentkezni. Mi készítjük az AussieCamps alkalmazást: ingyen letölthető kempingapp, hirdetés nélkül, bejelentkezés nélkül.",
       "sections": [
         {
           "heading": "Ingyenes a WikiCamps? Mennyibe kerül",
           "body": [
-            "Nem. A <a data-guide=\"wikicamps-alternatives\">WikiCamps</a> ára A$9.99. Egyszer fizetsz, és nálad marad, havi vagy éves díj nélkül.",
+            "Nem. A <a data-guide=\"wikicamps-alternatives\">WikiCamps</a> ára A$9,99. Egyszer fizetsz, és nálad marad, havi vagy éves díj nélkül.",
             "A bökkenő, hogy egy vásárlás egy platformot fed le. Ha Android telefonról iPhone-ra váltasz, újra meg kell venned. Új-Zéland külön app, saját árral, így a Tasmanon átívelő út két vásárlást jelent."
           ],
           "tips": [
@@ -41120,7 +41120,7 @@
             "rows": [
               [
                 "Az induláshoz",
-                "A$9.99",
+                "A$9,99",
                 "Ingyen letölthető, alkalmazáson belüli vásárlásokkal"
               ],
               [
@@ -41204,15 +41204,15 @@
       "faq": [
         [
           "A WikiCamps előfizetés?",
-          "Nem. A WikiCamps platformonként A$9.99 egyszeri vásárlás, és semmi sem újul meg."
+          "Nem. A WikiCamps platformonként A$9,99 egyszeri vásárlás, és semmi sem újul meg."
         ],
         [
           "A WikiCamps egyszeri fizetés?",
-          "Igen. Egyszer fizetsz A$9.99 összeget iPhone-ra vagy egyszer Androidra. A másik platformra váltás újabb vásárlást jelent."
+          "Igen. Egyszer fizetsz A$9,99 összeget iPhone-ra vagy egyszer Androidra. A másik platformra váltás újabb vásárlást jelent."
         ],
         [
           "Mennyibe kerül a WikiCamps Ausztráliában?",
-          "A$9.99, platformonként egyszer fizetve. Az új-zélandi app külön vásárlás."
+          "A$9,99, platformonként egyszer fizetve. Az új-zélandi app külön vásárlás."
         ],
         [
           "Vannak hirdetések a WikiCampsben fizetés után is?",
@@ -41340,7 +41340,7 @@
             "rows": [
               [
                 "A kezdéshez",
-                "A$9.99",
+                "A$9,99",
                 "Ingyenesen letölthető, alkalmazáson belüli vásárlásokkal"
               ],
               [
