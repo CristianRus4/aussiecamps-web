@@ -92,7 +92,8 @@ for (const article of articles) if (article.priceTable) assert.match(article.pri
  * "the app") passes by default and fails under --strict, so the translator aligns it.
  */
 const MARK = String.raw`(?:A\$|AU\$|NZ\$|US\$|\$|AUD|NZD)`;
-const NUM = String.raw`\d[\d.,   ]*\d|\d`;
+// A comma or full stop joins digits only when nothing follows it: "$96, 48 hours" is two numbers.
+const NUM = String.raw`\d+(?:[.,]\d+|[ \u00a0\u202f]\d{3}(?!\d))*`;
 // A range joiner: a dash or tilde, or a word such as "to", "bis", "tot" standing alone.
 const JOIN = String.raw`\s*[–\-～〜~至]\s*|\s+(?:to|bis|tot|tot en met|à|a|até|e|og|och|til|do|až|und)\s+`;
 const RANGE = String.raw`(?:${NUM})(?:${JOIN}(?:${NUM}))?`;
