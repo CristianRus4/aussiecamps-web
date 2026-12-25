@@ -12,6 +12,32 @@ import { startProdServer } from "vinext/server/prod-server";
  * Two articles sharing a skeleton sentence is the signal that matters.
  */
 
+/**
+ * Every guide, whichever file it lives in: no paragraph of 12 words or more may repeat another guide's,
+ * word for word or with half its five-word pieces in common. The rendered checks below cover only the
+ * guides in site.ts and expanded-articles.ts, which is how 230 app paragraphs ended up near-identical.
+ */
+const sourceArticles = JSON.parse(await readFile(new URL("../lib/translations/en.json", import.meta.url), "utf8")).articles;
+/** Our own disclosure line may read the same wherever we rank AussieCamps ourselves. */
+const sharedDisclosure = /^We make AussieCamps and put it first;/;
+const words = (text) => text.replace(/<[^>]+>/g, "").toLowerCase().match(/[a-z0-9']+/g) ?? [];
+const sourceParagraphs = Object.entries(sourceArticles).flatMap(([slug, article]) => [article.intro ?? "", ...article.sections.flatMap((section) => section.body), ...(article.faq ?? []).map((entry) => entry[1])]
+  .filter((text) => words(text).length >= 12 && !sharedDisclosure.test(text))
+  .map((text) => ({ slug, text, pieces: new Set(words(text).slice(4).map((_, index) => words(text).slice(index, index + 5).join(" "))) })));
+const seenIn = new Map();
+sourceParagraphs.forEach((paragraph, index) => paragraph.pieces.forEach((piece) => seenIn.set(piece, [...(seenIn.get(piece) ?? []), index])));
+const repeated = [];
+sourceParagraphs.forEach((paragraph, index) => {
+  const shared = new Map();
+  for (const piece of paragraph.pieces) for (const other of seenIn.get(piece)) if (other > index && sourceParagraphs[other].slug !== paragraph.slug) shared.set(other, (shared.get(other) ?? 0) + 1);
+  for (const [other, count] of shared) {
+    const ratio = count / (paragraph.pieces.size + sourceParagraphs[other].pieces.size - count);
+    if (ratio >= 0.5) repeated.push(`${paragraph.slug} and ${sourceParagraphs[other].slug} (${Math.round(ratio * 100)}% alike): ${paragraph.text.replace(/<[^>]+>/g, "").slice(0, 120)}`);
+  }
+});
+assert.deepEqual(repeated, [], `Guides repeat each other's paragraphs:\n- ${repeated.join("\n- ")}`);
+console.log(`Repeated text: ${sourceParagraphs.length} paragraphs in ${Object.keys(sourceArticles).length} guides, none alike.`);
+
 const libDirectory = new URL("../lib/", import.meta.url);
 const sources = await Promise.all((await readdir(libDirectory)).filter((name) => name === "site.ts" || name === "expanded-articles.ts").map((name) => readFile(new URL(name, libDirectory), "utf8")));
 const slugs = sources.flatMap((source) => [...source.matchAll(/slug:\s*"([^"]+)"/g)].map((match) => match[1]));
