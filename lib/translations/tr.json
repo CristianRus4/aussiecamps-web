@@ -260,8 +260,8 @@
         "title": "Avustralya için yol gezisi yakıt maliyeti hesaplayıcı",
         "intro": "Mesafeyi, aracınızın yüklü yakıt tüketimini ve litre fiyatını girin. Sürüşün yakacağı litreyi, yakıt faturasını ve kilometre başına maliyeti alırsınız; böylece ilk depodan önce tüm rota bütçelenebilir.",
         "answer": [
-          "Bir gezinin yakıt maliyeti şudur: mesafe × 100 km başına litre ÷ 100 × litre fiyatı. Australian Institute of Petroleum’a göre 6 Aralık 2026’ya kadar olan haftada, en büyük beş başkent şehirde benzin ortalama litre başına A$1.89, dizel A$2.43 oldu.",
-          "Bu fiyatlarla 8 L/100 km tüketen bir araba benzinle 100 km başına yaklaşık A$15.10, karavan çeken 18 L/100 km’lik bir 4WD ise dizelle 100 km başına yaklaşık A$43.79 tutar."
+          "Bir gezinin yakıt maliyeti şudur: mesafe × 100 km başına litre ÷ 100 × litre fiyatı. Australian Institute of Petroleum’a göre 6 Aralık 2026’ya kadar olan haftada, en büyük beş başkent şehirde benzin ortalama litre başına A$1,89, dizel A$2,43 oldu.",
+          "Bu fiyatlarla 8 L/100 km tüketen bir araba benzinle 100 km başına yaklaşık A$15,10, karavan çeken 18 L/100 km’lik bir 4WD ise dizelle 100 km başına yaklaşık A$43,79 tutar."
         ],
         "tables": [
           {
@@ -312,9 +312,9 @@
         ],
         "formulaNote": "Hesaplayıcı litreyi bir ondalık basamağa, parayı kuruşa yuvarlar. Başka hiçbir şey eklenmez: ücretli yollar, yağ ve lastik aşınması bütçede ayrı kalemlerdir.",
         "example": [
-          "12 L/100 km tüketen bir araçla 1,000 km sürüş, litre başına A$1.89 ile; bu, Australian Institute of Petroleum’un 6 Aralık 2026’da biten hafta rakamlarında en büyük beş şehrin benzin ortalamasıdır.",
-          "1,000 × 12 ÷ 100 = 120 litre. 120 × A$1.89 = A$226.80. A$226.80 ÷ 1,000 km = kilometre başına yaklaşık A$0.23.",
-          "Aynı sürüş, o haftanın litre başına A$2.43’lik dizel ortalamasıyla dizel bir araçta 120 × A$2.43 = A$291.60 tutar. Yeni Zelanda’ya da mı gidiyorsunuz? KiwiCamping’in <a data-sister=\"tools/fuel-cost-calculator\">Yeni Zelanda yolları için yakıt maliyeti hesaplayıcısı</a> var."
+          "12 L/100 km tüketen bir araçla 1,000 km sürüş, litre başına A$1,89 ile; bu, Australian Institute of Petroleum’un 6 Aralık 2026’da biten hafta rakamlarında en büyük beş şehrin benzin ortalamasıdır.",
+          "1,000 × 12 ÷ 100 = 120 litre. 120 × A$1,89 = A$226,80. A$226,80 ÷ 1,000 km = kilometre başına yaklaşık A$0,23.",
+          "Aynı sürüş, o haftanın litre başına A$2,43’lik dizel ortalamasıyla dizel bir araçta 120 × A$2,43 = A$291,60 tutar. Yeni Zelanda’ya da mı gidiyorsunuz? KiwiCamping’in <a data-sister=\"tools/fuel-cost-calculator\">Yeni Zelanda yolları için yakıt maliyeti hesaplayıcısı</a> var."
         ],
         "assumptions": [
           "Yakıt tüketimi yüklü rakamdır. Kampervan, tavan yükü ya da arkadaki karavan broşürdeki rakamdan fazla yakar; mümkünse kendi değerinizi ölçün.",
@@ -328,19 +328,19 @@
           ],
           [
             "Kilometre başına yakıt maliyetini nasıl hesaplarım?",
-            "L/100 km değerini 100’e bölüp litre fiyatıyla çarpın. 12 L/100 km ve litre başına A$1.89’te bu 0.12 × 1.89, yani kilometre başına yaklaşık A$0.23 eder."
+            "L/100 km değerini 100’e bölüp litre fiyatıyla çarpın. 12 L/100 km ve litre başına A$1,89’te bu 0.12 × 1.89, yani kilometre başına yaklaşık A$0,23 eder."
           ],
           [
             "Hangi yakıt fiyatını kullanmalıyım?",
-            "Aracınızın kullandığı yakıtı ve bölge için bulabildiğiniz en güncel fiyatı kullanın. 6 Aralık 2026’ya kadar olan haftada Australian Institute of Petroleum, beş şehir ortalamalarını benzin için litre başına A$1.89, dizel için A$2.43, bölgesel ortalamaları ise A$2.03 ve A$2.52 olarak verdi; uzak yol üstü tesislerinde daha fazlasını bekleyin."
+            "Aracınızın kullandığı yakıtı ve bölge için bulabildiğiniz en güncel fiyatı kullanın. 6 Aralık 2026’ya kadar olan haftada Australian Institute of Petroleum, beş şehir ortalamalarını benzin için litre başına A$1,89, dizel için A$2,43, bölgesel ortalamaları ise A$2,03 ve A$2,52 olarak verdi; uzak yol üstü tesislerinde daha fazlasını bekleyin."
           ],
           [
             "Avustralya’da kilometre başına yakıt ne kadar tutar?",
-            "6 Aralık 2026’ya kadar olan haftanın beş şehir ortalamalarıyla, 8 L/100 km tüketen benzinli bir arabada kilometre başına yaklaşık A$0.15 ve 12 L/100 km tüketen dizel bir kampervanda A$0.29. Kendi rakamınız için L/100 km değerini litre fiyatıyla çarpıp 100’e bölün."
+            "6 Aralık 2026’ya kadar olan haftanın beş şehir ortalamalarıyla, 8 L/100 km tüketen benzinli bir arabada kilometre başına yaklaşık A$0,15 ve 12 L/100 km tüketen dizel bir kampervanda A$0,29. Kendi rakamınız için L/100 km değerini litre fiyatıyla çarpıp 100’e bölün."
           ],
           [
             "Sydney’den Melbourne’a yakıt ne kadar tutar?",
-            "8 L/100 km tüketen benzinli bir arabada yaklaşık A$131: 865 km × 8 ÷ 100 = 69.2 litre, litre başına A$1.89’lük beş şehir ortalamasıyla. 12 L/100 km tüketen dizel bir kampervan 103.8 litre yakar, A$2.43 ile yaklaşık A$252."
+            "8 L/100 km tüketen benzinli bir arabada yaklaşık A$131: 865 km × 8 ÷ 100 = 69.2 litre, litre başına A$1,89’lük beş şehir ortalamasıyla. 12 L/100 km tüketen dizel bir kampervan 103.8 litre yakar, A$2,43 ile yaklaşık A$252."
           ]
         ],
         "ctaTitle": "Depo doldurmalar arasındaki durakları planlayın.",
@@ -481,8 +481,8 @@
         "formulaNote": "Avustralya doları üzerinden dönüştürmek her çifti tutarlı tutar: NZD’den USD’ye dönüşüm, AUD dönüşümleriyle aynı iki kuru kullanır.",
         "example": [
           "Avustralya doları başına 1.2033 NZD kuruyla A$100.",
-          "100 ÷ 1 × 1.2033 = NZ$120.33.",
-          "Ters yönde, NZ$100 ÷ 1.2033 × 1 = A$83.10."
+          "100 ÷ 1 × 1.2033 = NZ$120,33.",
+          "Ters yönde, NZ$100 ÷ 1.2033 × 1 = A$83,10."
         ],
         "assumptions": [
           "Referans kurlar planlama için orta piyasa rakamlarıdır. Bankalar, kart ağları ve döviz büroları kendi marjlarını ya da ücretlerini ekler.",
@@ -3724,12 +3724,12 @@
         {
           "heading": "Park geçişleri zorunludur",
           "body": [
-            "1 Temmuz 2026’dan fiyatlar: günlük geçiş sekiz kişiye kadar taşıyan araç başı $49.15, yürüyerek, otobüsle ya da bisikletle gelenler için kişi başı $24.55 tutar ve Cradle Mountain’ı kapsamaz. Tatil geçişi her milli parkı iki aya kadar araç başı $98.35’e kapsar ve yıllık geçiş $104.75 tutar.",
+            "1 Temmuz 2026’dan fiyatlar: günlük geçiş sekiz kişiye kadar taşıyan araç başı $49,15, yürüyerek, otobüsle ya da bisikletle gelenler için kişi başı $24,55 tutar ve Cradle Mountain’ı kapsamaz. Tatil geçişi her milli parkı iki aya kadar araç başı $98,35’e kapsar ve yıllık geçiş $104,75 tutar.",
             "İki günlük geçiş yaklaşık bir tatil geçişi kadar eder; bu yüzden park ziyaretlerinin üçüncü gününden itibaren karşılığını verir. Seyahatten önce passes.parks.tas.gov.au adresinden çevrimiçi satın alın.",
-            "Cradle Mountain ziyaretçi merkezinden bir servis işletir ve çalıştığı sürece özel araçlar parka giremez. Cradle Mountain günlük geçişi yetişkin başı $30.70 tutar ve servisi içerir; tatil geçişi sahipleri servis biletini ayrıca satın alır."
+            "Cradle Mountain ziyaretçi merkezinden bir servis işletir ve çalıştığı sürece özel araçlar parka giremez. Cradle Mountain günlük geçişi yetişkin başı $30,70 tutar ve servisi içerir; tatil geçişi sahipleri servis biletini ayrıca satın alır."
           ],
           "tips": [
-            "Tatil geçişi: iki ay için $98.35",
+            "Tatil geçişi: iki ay için $98,35",
             "Günlük geçiş Cradle Mountain’ı içermez",
             "Özel arabalar servisi bekler"
           ]
@@ -3791,7 +3791,7 @@
       "faq": [
         [
           "Tasmania’da kamp yapmak için park geçişi gerekir mi?",
-          "Evet, bir milli parkın içinde. Geçiş girişi kapsar ve çoğu park kamp alanı bunun üstüne ücret alır. İki aya kadar araç başı $98.35 olan tatil geçişi üçüncü günden itibaren günlük geçişleri geçer ve parkların dışındaki belediye kamp alanları geçiş gerektirmez."
+          "Evet, bir milli parkın içinde. Geçiş girişi kapsar ve çoğu park kamp alanı bunun üstüne ücret alır. İki aya kadar araç başı $98,35 olan tatil geçişi üçüncü günden itibaren günlük geçişleri geçer ve parkların dışındaki belediye kamp alanları geçiş gerektirmez."
         ],
         [
           "Tasmania’da ücretsiz kamp yapabilir misiniz?",
@@ -5127,7 +5127,7 @@
           "heading": "Bir milli parkta arabanızda uyuyabilir misiniz?",
           "body": [
             "Yalnızca parkın kampa izin verdiği yerlerde; bu neredeyse her zaman önceden rezerve edilmiş ya da izin alınmış belirlenmiş bir kamp alanı demektir. Günübirlik bir alanda, manzara noktasında ya da patika başında bir gece bırakılan bir araba, kimse çadır kurmuş olsun olmasın, izinsiz kamptır.",
-            "<a data-guide=\"camping-rules-queensland\">Queensland</a> 2026’da her park ve orman kamp yeri için gecelik kişi başı $7.75 alır ve izin, çadırda ya da arabada uyusanız da geçerlidir. Northern Territory parkları yalnızca çevrimiçi rezervasyon alır, South Australia parkları çevrimiçi ya da acenteler aracılığıyla ve NSW herhangi bir parkta konaklamayı 21 günle sınırlar.",
+            "<a data-guide=\"camping-rules-queensland\">Queensland</a> 2026’da her park ve orman kamp yeri için gecelik kişi başı $7,75 alır ve izin, çadırda ya da arabada uyusanız da geçerlidir. Northern Territory parkları yalnızca çevrimiçi rezervasyon alır, South Australia parkları çevrimiçi ya da acenteler aracılığıyla ve NSW herhangi bir parkta konaklamayı 21 günle sınırlar.",
             "Birkaç park dağınık kampa izin verir. <a data-guide=\"camping-rules-victoria\">Victoria</a>’nın Alpine National Park’ı parkın büyük bölümünde buna izin verir, ancak Parks Victoria kampçılardan bir çadır taşımasını ister ve her park kendi sınırlarını belirler; bu yüzden önce park sayfasını okuyun."
           ],
           "tips": [
@@ -7745,7 +7745,7 @@
         {
           "heading": "Kısa karar",
           "body": [
-            "iPhone’da AussieCamps ile başlayın: sinyal olmadan da okunabilen resmi kamp alanı, dinlenme alanı ve <a data-guide=\"dump-points-australia-guide\">boşaltım noktası</a> verileri, her durak için mesafe, sürüş süresi ve hava tahmini sunan bir gezi planlayıcı ve yolunuza çıkan hesap ya da reklam yok. Gezginlerin yorumlarıyla birlikte 60,000’den fazla alandan oluşan, topluluğun kurduğu bir veritabanı için WikiCamps Australia, bir kereye mahsus A$9.99 ile uzun süredir favori; ancak artık hesap gerektiriyor ve reklam gösteriyor. Bir yayın ekibinin yerinde kontrol ettiği alanlar için uzman CAMPS.",
+            "iPhone’da AussieCamps ile başlayın: sinyal olmadan da okunabilen resmi kamp alanı, dinlenme alanı ve <a data-guide=\"dump-points-australia-guide\">boşaltım noktası</a> verileri, her durak için mesafe, sürüş süresi ve hava tahmini sunan bir gezi planlayıcı ve yolunuza çıkan hesap ya da reklam yok. Gezginlerin yorumlarıyla birlikte 60,000’den fazla alandan oluşan, topluluğun kurduğu bir veritabanı için WikiCamps Australia, bir kereye mahsus A$9,99 ile uzun süredir favori; ancak artık hesap gerektiriyor ve reklam gösteriyor. Bir yayın ekibinin yerinde kontrol ettiği alanlar için uzman CAMPS.",
             "Android kullanıcıları <a data-guide=\"wikicamps-alternatives\">WikiCamps</a> ya da CAMPS ile başlamalı; çünkü AussieCamps yalnızca iPhone’da çalışır. Bir çiftlikte ya da bağda bir gece rezerve etmek istiyorsanız açılacak olan Hipcamp’tir. Asfaltın ötesine giden arazi sürücüleri, seçtikleri kamp uygulamasına ExplorOz Traveller gibi bir topografik navigasyon uygulaması da eklemelidir."
           ],
           "tips": [],
@@ -7762,7 +7762,7 @@
             "rows": [
               [
                 "AussieCamps",
-                "Ücretsiz indirme; Pass A$3.99’dan başlar",
+                "Ücretsiz indirme; Pass A$3,99’dan başlar",
                 "iPhone",
                 "Henüz gösterilecek kadar puan yok",
                 "Mekan detayları telefonda saklanır",
@@ -7770,7 +7770,7 @@
               ],
               [
                 "WikiCamps Australia",
-                "Platform başına bir kez A$9.99",
+                "Platform başına bir kez A$9,99",
                 "iPhone, iPad, Android",
                 "4.5 (yaklaşık 17,000 puan)",
                 "İndirilen içerik ve en fazla üç gezi",
@@ -7778,7 +7778,7 @@
               ],
               [
                 "CAMPS Australia Wide",
-                "7 günlük deneme, ardından yıllık plan (sitesinde A$14.99)",
+                "7 günlük deneme, ardından yıllık plan (sitesinde A$14,99)",
                 "iPhone, iPad, Android",
                 "4.4 (yaklaşık 3,500 puan)",
                 "İndirilen haritalar ve alanlar",
@@ -7810,7 +7810,7 @@
               ],
               [
                 "ExplorOz Traveller",
-                "A$59.99, artı yılda A$59.99’dan çevrimdışı haritalar",
+                "A$59,99, artı yılda A$59,99’dan çevrimdışı haritalar",
                 "iPhone, iPad, Android",
                 "4.3 (yaklaşık 1,400 puan)",
                 "Satın alındıktan sonra tam Avustralya topo haritası",
@@ -7825,7 +7825,7 @@
             "AussieCamps bizim kendi uygulamamız; bu gece nerede duracağını seçmek ve gezinin geri kalanını tek yerde planlamak isteyen gezginler için yapıldı. Kamp alanı, dinlenme alanı ve tesis kayıtları eyalet park kurumlarından, yol otoritelerinden ve NSW National Parks and Wildlife Service, Parks Victoria, Main Roads WA ve National Public Toilet Map gibi kamuya açık tesis veri kümelerinden geliyor. Güncel sürüm 1,838 kamp alanı, 5,552 dinlenme alanı, 1,393 <a data-guide=\"dump-points-australia-guide\">boşaltım noktası</a> (230’unda yıkama alanı var), 3,004 içme suyu noktası ve 1,186 genel tuvalet içeriyor.",
             "Hesap, oturum açma ya da e-posta kodu yok ve uygulama hiçbir zaman reklam göstermez. Doğrudan haritaya açılır. Filtreler sonuçları bu gece ihtiyacınız olana daraltır: ücretsiz alanlar, <a data-guide=\"camping-water-planning\">içme suyu</a>, tuvaletler, duşlar, elektrik, evcil hayvana izin ya da 4WD erişimi. Her yer; tesisleri, ücretleri, kuralları, erişim notları, güncel uyarıları ve hava durumuyla açılır ve yol tarifi Apple Maps ya da Google Maps’e devredilir.",
             "Yer rehberi telefonda saklanır; bu yüzden ayrıntılar son sinyal çubuğu kaybolduktan sonra da okunabilir ve önce bir şey indirmeniz gerekmez. Harita karoları, yol tarifleri, hava durumu ve fotoğraflar hâlâ bağlantı ister ve çevrimdışı harita yoktur. Gezi planlayıcı duraklarınızı sıralar, her etap için sürüş mesafesini ve süresini gösterir, her durak için tahminli varış tarihleri ekler, bir kontrol listesi ve <a data-guide=\"camping-packing-list-australia\">paket listesi</a> tutar ve geziyi takviminizle eşitler. Kayıtlı yerler ve geziler kendi iCloud’unuz üzerinden eşitlenir ve bir eş aynı geziyi iPhone’undan düzenleyebilir.",
-            "İndirme ücretsizdir; rezervasyon ortağı BookEasy üzerinden ayrılabilen oteller, moteller, B&B’ler, tatil parkları ve turlar da öyle. Kamp alanları, dinlenme alanları, boşaltım noktaları, su, parklar, rehberler, <a data-guide=\"save-collections-aussiecamps\">koleksiyonlar</a> ve geziler AussieCamps Pass gerektirir; bu, haftalık bir abonelik ya da bir kereye mahsus ömür boyu satın alma seçeneğidir. Avustralya App Store uygulama içi satın alımlarını A$3.99’dan A$15.99’a kadar listeler.",
+            "İndirme ücretsizdir; rezervasyon ortağı BookEasy üzerinden ayrılabilen oteller, moteller, B&B’ler, tatil parkları ve turlar da öyle. Kamp alanları, dinlenme alanları, boşaltım noktaları, su, parklar, rehberler, <a data-guide=\"save-collections-aussiecamps\">koleksiyonlar</a> ve geziler AussieCamps Pass gerektirir; bu, haftalık bir abonelik ya da bir kereye mahsus ömür boyu satın alma seçeneğidir. Avustralya App Store uygulama içi satın alımlarını A$3,99’dan A$15,99’a kadar listeler.",
             "Sevdiklerimiz: adı belli resmi kaynaklı veriler, sinyalsiz bir kampta kaybedilecek bir giriş olmaması, reklam olmaması ve bölgeleri önce indirmeden çevrimdışı çalışan ayrıntılar. Tartılması gerekenler: yalnızca iPhone’da var, WikiCamps’ten daha az yer listeliyor ve gezgin yorumları yok; bu yüzden çamurlu bir erişim yolu hakkında geçen haftadan bir yorum görmezsiniz."
           ],
           "tips": [
@@ -7838,14 +7838,14 @@
           "heading": "2. WikiCamps Australia: en büyük topluluk veritabanı için en iyisi",
           "body": [
             "WikiCamps on yılı aşkın süredir Avustralya yol gezilerinin parçası ve gücü topluluğunda yatıyor. Listeler, fotoğraflar ve yorumlar kullanıcılardan geliyor; geliştirici App Store sayfasında 60,000’den fazla alan, web sitesinde ise 1.3 milyon yorum ve 900,000 fotoğraf bildiriyor. Bu hacim; yol durumu, sivrisinekler ya da bir <a data-guide=\"is-free-camping-legal-australia\">ücretsiz kampta</a> bozuk bir musluk hakkında, hiçbir resmi veri kümesinde bulunmayan güncel yorumlar demek.",
-            "Bir kereye mahsus A$9.99 tutar, abonelik yoktur; ancak iPhone ve Android için ayrı ayrı ödersiniz ve bilgisayar sürümü yoktur. Gezi planlayıcı yerler arasındaki <a data-guide=\"australia-road-trip-fuel-cost-2026\">yakıt maliyetini</a> tahmin eder ve bazı alanlar uygulama içinden rezerve edilebilir. Sinyal olmadığında önceden indirilen içerikle çalışır; planlanmış en fazla üç gezi çevrimdışı tutulur.",
+            "Bir kereye mahsus A$9,99 tutar, abonelik yoktur; ancak iPhone ve Android için ayrı ayrı ödersiniz ve bilgisayar sürümü yoktur. Gezi planlayıcı yerler arasındaki <a data-guide=\"australia-road-trip-fuel-cost-2026\">yakıt maliyetini</a> tahmin eder ve bazı alanlar uygulama içinden rezerve edilebilir. Sinyal olmadığında önceden indirilen içerikle çalışır; planlanmış en fazla üç gezi çevrimdışı tutulur.",
             "Yeniden yazılan uygulama olan 6. sürüm, satın alımınızı e-postayla gelen bir giriş koduyla oturum açılan bir <a data-guide=\"wikicamps-alternatives\">WikiCamps</a> hesabına bağlıyor ve App Store artık uygulamada reklam olduğunu belirtiyor. Avustralya’dan son yorumlarda oturumun kapanmasından ve değişen ya da kaybolan filtrelerden söz ediliyor; geliştirici özellikleri zamanla geri getirdiğini söylüyor.",
             "Sevdiklerimiz: kapsamın genişliği, dürüst güncel yorumlar ve tek, adil bir fiyat. Tartılması gerekenler: doğruluğun kullanıcıların listeleri güncel tutmasına bağlı olması, ücretli bir uygulamada hesap ve reklamlar ve planlanmış üç gezilik çevrimdışı sınır."
           ],
           "tips": [
             "En uygun: en geniş kapsam ve yakın tarihli yorumlar",
             "Zayıf nokta: hesap, reklamlar ve kullanıcıların güncel tuttuğu doğruluk",
-            "Fiyat: platform başına bir kez A$9.99"
+            "Fiyat: platform başına bir kez A$9,99"
           ]
         },
         {
@@ -7853,13 +7853,13 @@
           "body": [
             "CAMPS, ekibi alanları 1992’den beri kontrol eden Camps Australia Wide’dan geliyor. Uygulama, şirketin doğrulandığını söylediği 16,000’den fazla kamp alanı ve <a data-guide=\"caravan-park-vs-holiday-park\">karavan parkını</a> listeliyor; ücretli listeleme yok ve çadırdan büyük karavana kadar donanıma ve evcil hayvanlara göre filtreleme yapıyor. Topluluk yorumları editoryal verilerin yanında yer alıyor ve uygulama canlı yakıt fiyatları ile uygulama içi rezervasyon ekliyor.",
             "En yeni özelliği, sade sözlerle anlattığınız bir <a data-guide=\"brisbane-to-cairns-drive\">gezi planlayıcı</a> olan Camps Legend; örneğin günde 200 km’yi aşmadan Brisbane’den Cairns’e iki hafta dediğinizde rotayı aracınıza uygun alanlarla doldurur. Bir gezi en fazla 100 nokta içerebilir.",
-            "Erişim 7 günlük ücretsiz denemeyle başlar, ardından şirketin sitesinde yılda A$14.99 olarak belirtilen bir yıllık plan gerekir. Ücretli plan, alan bilgileriyle birlikte çevrimdışı haritaları indirir; böylece ayrıntılar indirildikten sonra sinyal olmadan da elinizde olur.",
+            "Erişim 7 günlük ücretsiz denemeyle başlar, ardından şirketin sitesinde yılda A$14,99 olarak belirtilen bir yıllık plan gerekir. Ücretli plan, alan bilgileriyle birlikte çevrimdışı haritaları indirir; böylece ayrıntılar indirildikten sonra sinyal olmadan da elinizde olur.",
             "Sevdiklerimiz: alanları gezen insanların derlediği seçilmiş bir liste, uzun geçmiş, araca göre filtreler ve düşük yıllık fiyat. Tartılması gerekenler: denemeden sonra tüm uygulamanın abonelik gerektirmesi, <a data-guide=\"wikicamps-alternatives\">WikiCamps</a>’ten daha küçük bir liste ve dizüstü bilgisayarda planlamak için bilgisayar sürümünün olmaması."
           ],
           "tips": [
             "En uygun: derlenmiş verilere güvenen gezginler",
             "Zayıf nokta: 7 günlük deneme bitince yıllık abonelik şart",
-            "Fiyat: denemeden sonra yılda A$14.99"
+            "Fiyat: denemeden sonra yılda A$14,99"
           ]
         },
         {
@@ -7891,27 +7891,27 @@
         {
           "heading": "6. Full Range Camping: üye indirimleri için en iyisi",
           "body": [
-            "Full Range Camping, 11,000’den fazla kamp yeri ve işletmeden oluşan, geniş bir üyeliği olan FreeRange Camping’in güncel adı. Uygulama ücretsiz; App Store Premium’u yılda A$49.99 ya da ömür boyu A$99.99 olarak listeliyor. Ekim 2026’da web sitesi, uygulamanın harita yazılımı güncellenirken yeni Premium üyeliklerin durdurulduğunu söylüyordu; bu yüzden plan yapmadan önce kontrol edin.",
+            "Full Range Camping, 11,000’den fazla kamp yeri ve işletmeden oluşan, geniş bir üyeliği olan FreeRange Camping’in güncel adı. Uygulama ücretsiz; App Store Premium’u yılda A$49,99 ya da ömür boyu A$99,99 olarak listeliyor. Ekim 2026’da web sitesi, uygulamanın harita yazılımı güncellenirken yeni Premium üyeliklerin durdurulduğunu söylüyordu; bu yüzden plan yapmadan önce kontrol edin.",
             "Premium, listelere çevrimdışı erişim, şirketin bazı kamp alanlarında yüzde 30’a kadar olarak belirttiği üye indirimleri ve hava durumu radarı ekler. Aynı üyelik, uzun süreli gezginlerin <a data-guide=\"accommodation-costs-australia-2026\">konaklama maliyetlerini</a> düşürmek için kullandığı ev bakıcılığı ve iş takası listelerini açar.",
             "Sevdiklerimiz: indirimlerden yararlanırsanız kendini amorti edebilecek bir üyelik ve uzun geziler için ekstralar. Tartılması gerekenler: çevrimdışı erişimin Premium gerektirmesi ve uygulamanın liderlere kıyasla çok daha az App Store puanı olması; kontrol sırasında 263."
           ],
           "tips": [
             "En uygun: indirimlerden yararlanan uzun geziler",
             "Zayıf nokta: çevrimdışı ücretli bir özellik",
-            "Fiyat: ücretsiz, Premium yılda A$49.99"
+            "Fiyat: ücretsiz, Premium yılda A$49,99"
           ]
         },
         {
           "heading": "7. ExplorOz Traveller: ücra patikalar ve 4WD turları için en iyisi",
           "body": [
             "ExplorOz Traveller her şeyden önce bir navigasyon ve tur uygulamasıdır; adlandırılmış yollar, 4WD patikaları ve yürüyüş ve dağ bisikleti parkurlarıyla Avustralya genelinde bir topografik harita olan EOTopo etrafında kuruludur. Geliştirici kamplar, yakıt ve su dahil 100,000’den fazla yer listeler; yani ücra bir patikadayken kamp bulucu olarak da iş görür.",
-            "Uygulama A$59.99 tutar ve çevrimdışı kullanım bir uygulama içi seçenek gerektirir: yılda A$59.99’luk EOTopo Annual Access, A$79.99’luk EOTopo 2026 4-Year Access ya da canlı takip, paylaşım ve GPX dışa aktarma da ekleyen yılda A$99.99’luk Pro Access. İndirildikten sonra tüm Avustralya haritası sinyal olmadan çalışır; bir çöl geçişinin tam olarak ihtiyaç duyduğu şey budur.",
+            "Uygulama A$59,99 tutar ve çevrimdışı kullanım bir uygulama içi seçenek gerektirir: yılda A$59,99’luk EOTopo Annual Access, A$79,99’luk EOTopo 2026 4-Year Access ya da canlı takip, paylaşım ve GPX dışa aktarma da ekleyen yılda A$99,99’luk Pro Access. İndirildikten sonra tüm Avustralya haritası sinyal olmadan çalışır; bir çöl geçişinin tam olarak ihtiyaç duyduğu şey budur.",
             "Sevdiklerimiz: ülkenin tam topografik haritası telefonda ve çoğu uygulamanın çizmediği patikalarda ciddi ayrıntı. Tartılması gerekenler: buradaki uygulamaların en yüksek baştan ve ilk yıl maliyetine sahip ve asfalt yollardaki çoğu gezginin ihtiyacından fazlası."
           ],
           "tips": [
             "En uygun: ücra patikalar ve çöl geçişleri",
             "Zayıf nokta: buradaki en yüksek ilk yıl maliyeti",
-            "Fiyat: A$59.99 artı çevrimdışı harita"
+            "Fiyat: A$59,99 artı çevrimdışı harita"
           ]
         },
         {
@@ -7947,7 +7947,7 @@
               [
                 "Fiyat",
                 "Ücretsiz indirme, kamp verileri için Pass",
-                "Platform başına bir kez A$9.99",
+                "Platform başına bir kez A$9,99",
                 "7 günlük denemeden sonra yıllık plan",
                 "Ücretsiz"
               ],
@@ -8015,19 +8015,19 @@
                 "AussieCamps",
                 "Ücretsiz",
                 "Pass: haftalık abonelik ya da bir kereye mahsus ömür boyu satın alma",
-                "A$3.99’dan, Pass’e göre"
+                "A$3,99’dan, Pass’e göre"
               ],
               [
                 "WikiCamps Australia",
-                "A$9.99",
+                "A$9,99",
                 "Yok; başka platformda yeniden ödenir",
-                "A$9.99"
+                "A$9,99"
               ],
               [
                 "CAMPS Australia Wide",
                 "7 günlük ücretsiz deneme",
-                "Yılda A$14.99 (şirket sitesi)",
-                "A$14.99"
+                "Yılda A$14,99 (şirket sitesi)",
+                "A$14,99"
               ],
               [
                 "CamperMate",
@@ -8044,14 +8044,14 @@
               [
                 "Full Range Camping",
                 "Ücretsiz",
-                "Premium yılda A$49.99 ya da ömür boyu A$99.99",
-                "A$0 ile A$49.99 arası"
+                "Premium yılda A$49,99 ya da ömür boyu A$99,99",
+                "A$0 ile A$49,99 arası"
               ],
               [
                 "ExplorOz Traveller",
-                "A$59.99",
-                "Çevrimdışı haritalar için yılda A$59.99 EOTopo Annual Access",
-                "A$119.98"
+                "A$59,99",
+                "Çevrimdışı haritalar için yılda A$59,99 EOTopo Annual Access",
+                "A$119,98"
               ]
             ]
           }
@@ -8059,7 +8059,7 @@
         {
           "heading": "Bilmeye değer diğerleri",
           "body": [
-            "TerrainOne, kampçıların kaydettiği kısa kamp alanı videoları etrafında kurulu, daha yeni bir Avustralya kamp uygulaması; köpekler, 4WD erişimi ve karavanlar için <a data-guide=\"how-to-use-aussiecamps-filters\">filtreleri</a> var. 7 günlük ücretsiz denemesi, ardından aylık A$6.99 ya da yıllık A$59.99 fiyatı ve Avustralya’dan 45 puanla 4.3 yıldızı var. Geliştirici, listelerinin bazı yerlerde hâlâ seyrek olduğunu ve her hafta büyüdüğünü söylüyor; sayfasında çevrimdışı kullanıma dair bir iddia yok.",
+            "TerrainOne, kampçıların kaydettiği kısa kamp alanı videoları etrafında kurulu, daha yeni bir Avustralya kamp uygulaması; köpekler, 4WD erişimi ve karavanlar için <a data-guide=\"how-to-use-aussiecamps-filters\">filtreleri</a> var. 7 günlük ücretsiz denemesi, ardından aylık A$6,99 ya da yıllık A$59,99 fiyatı ve Avustralya’dan 45 puanla 4.3 yıldızı var. Geliştirici, listelerinin bazı yerlerde hâlâ seyrek olduğunu ve her hafta büyüdüğünü söylüyor; sayfasında çevrimdışı kullanıma dair bir iddia yok.",
             "Park4Night Avrupa’da popüler ve dünya genelinde 370,000’den fazla yeri var, ancak Avustralya için bir rakam yayımlamıyor; bu yüzden burada ona güvenmezdik. NSW National Parks gibi eyalet park uygulamaları ücretsiz ve kendi kamp alanlarını rezerve etmek için iyi, ama eyalet sınırında bitiyor.",
             "Hangi kamp uygulamasını seçerseniz seçin, uyarılar ve yangın tehlikesi dereceleri için ücretsiz BOM Weather uygulamasını ve kasabalar arasındaki uzun sürüşler için bir yakıt fiyatı uygulamasını ekleyin."
           ],
@@ -8155,11 +8155,11 @@
       "faq": [
         [
           "Avustralya’daki en iyi kamp uygulaması hangisi?",
-          "Telefonunuza ve nasıl gezdiğinize bağlı. iPhone’da AussieCamps, sinyal olmadan da okunabilen resmi kamp alanı, dinlenme alanı ve boşaltım noktası verilerini tam bir gezi planlayıcıyla birleştirir ve hesap gerektirmez. WikiCamps Australia, bir kereye mahsus A$9.99 karşılığında 60,000’den fazla alanlık, topluluğun kurduğu bir veritabanına sahiptir; CAMPS ise kendi ekibinin kontrol ettiği alanları listeler."
+          "Telefonunuza ve nasıl gezdiğinize bağlı. iPhone’da AussieCamps, sinyal olmadan da okunabilen resmi kamp alanı, dinlenme alanı ve boşaltım noktası verilerini tam bir gezi planlayıcıyla birleştirir ve hesap gerektirmez. WikiCamps Australia, bir kereye mahsus A$9,99 karşılığında 60,000’den fazla alanlık, topluluğun kurduğu bir veritabanına sahiptir; CAMPS ise kendi ekibinin kontrol ettiği alanları listeler."
         ],
         [
           "WikiCamps ücretsiz mi?",
-          "Hayır. Aralık 2026 itibarıyla WikiCamps Australia her platformda bir kereye mahsus satın alma olarak A$9.99 tutar, abonelik yoktur ve App Store uygulamada reklam olduğunu belirtir. CamperMate ücretsiz bir alternatiftir."
+          "Hayır. Aralık 2026 itibarıyla WikiCamps Australia her platformda bir kereye mahsus satın alma olarak A$9,99 tutar, abonelik yoktur ve App Store uygulamada reklam olduğunu belirtir. CamperMate ücretsiz bir alternatiftir."
         ],
         [
           "Hangi kamp uygulaması telefon sinyali olmadan çalışır?",
@@ -8407,11 +8407,11 @@
       }
     },
     "australia-grocery-prices-2026": {
-      "title": "Avustralya Market Fiyatları 2027: Süt $2.45, Yumurta $7.19",
-      "description": "Ekim 2026 fiyatları: süt litre başına $1.60 ila $4, bir düzine yumurta $4.48 ila $10, tavuk kilo başına $9 ila $18. Tek kişilik bir haftalık temel gıda yaklaşık $85 tutar.",
+      "title": "Avustralya Market Fiyatları 2027: Süt $2,45, Yumurta $7,19",
+      "description": "Ekim 2026 fiyatları: süt litre başına $1,60 ila $4, bir düzine yumurta $4,48 ila $10, tavuk kilo başına $9 ila $18. Tek kişilik bir haftalık temel gıda yaklaşık $85 tutar.",
       "region": "Avustralya",
       "imageAlt": "Bir Avustralya pazarında taze yiyecek ve market ürünleri",
-      "intro": "Numbeo’nun Ekim 2026’da topluluk tarafından bildirilen ortalama fiyatlarına göre 500 g’lık bir somun ekmek $3.96, bir litre süt $2.45, bir düzine yumurta $7.19 ve bir kilo tavuk fileto $13.14’tür. Sepet küçük bir buzdolabına göre planlandığı sürece, kendi yemeğini yapmak uzun bir seyahat bütçesini kontrol etmenin hâlâ en basit yoludur.",
+      "intro": "Numbeo’nun Ekim 2026’da topluluk tarafından bildirilen ortalama fiyatlarına göre 500 g’lık bir somun ekmek $3,96, bir litre süt $2,45, bir düzine yumurta $7,19 ve bir kilo tavuk fileto $13,14’tür. Sepet küçük bir buzdolabına göre planlandığı sürece, kendi yemeğini yapmak uzun bir seyahat bütçesini kontrol etmenin hâlâ en basit yoludur.",
       "sections": [
         {
           "heading": "Bir yol gezisi sepetinin ihtiyaçları",
@@ -8444,7 +8444,7 @@
         {
           "heading": "Market manzarası",
           "body": [
-            "Coles ve Woolworths ülke genelinde faaliyet gösterir; Aldi ise faaliyet gösterdiği yerlerde temel ürünlerde genellikle daha ucuzdur (CHOICE’un Haziran 2026 sepeti Aldi’de $68.60, Woolworths’te $77.53, Coles’ta $78.58 tuttu), ancak <a data-guide=\"camping-rules-tasmania\">Tasmania</a>’da ya da Northern Territory’de mağazası yoktur. IGA ve diğer bağımsız marketler daha küçük kasabalardaki boşlukları, çoğu zaman daha yüksek fiyatlarla doldurur.",
+            "Coles ve Woolworths ülke genelinde faaliyet gösterir; Aldi ise faaliyet gösterdiği yerlerde temel ürünlerde genellikle daha ucuzdur (CHOICE’un Haziran 2026 sepeti Aldi’de $68,60, Woolworths’te $77,53, Coles’ta $78,58 tuttu), ancak <a data-guide=\"camping-rules-tasmania\">Tasmania</a>’da ya da Northern Territory’de mağazası yoktur. IGA ve diğer bağımsız marketler daha küçük kasabalardaki boşlukları, çoğu zaman daha yüksek fiyatlarla doldurur.",
             "Ücra bölgelerde tek seçenek çoğu zaman bir yol üstü tesisi ya da bir topluluk mağazasıdır; burada nakliye ve düşük devir fiyatları şehir seviyelerinin çok üzerine çıkarır. Bu, fahiş fiyat değil aritmetiktir.",
             "Asıl alışverişi ücra bir etaptan önceki son büyük merkezde yapın ve küçük kasabalarda orada almaya değer şeyleri yerelden alın. İkisi de önemlidir: biri bütçeniz, diğeri kasaba için."
           ],
@@ -8497,7 +8497,7 @@
       "faq": [
         [
           "Avustralya’da market alışverişi ne kadar tutar?",
-          "Numbeo’nun Ekim 2026 için topluluk tarafından bildirilen ulusal ortalamalarına göre süt litre başına $2.45, ekmek somun başına $3.96, yumurta düzine başına $7.19 ve tavuk fileto kilo başına $13.14’tür. Tek kişilik bir haftalık temel gıda, kiler ürünleri hariç yaklaşık $85 tutar ve ücra mağazalar daha fazlasını ister."
+          "Numbeo’nun Ekim 2026 için topluluk tarafından bildirilen ulusal ortalamalarına göre süt litre başına $2,45, ekmek somun başına $3,96, yumurta düzine başına $7,19 ve tavuk fileto kilo başına $13,14’tür. Tek kişilik bir haftalık temel gıda, kiler ürünleri hariç yaklaşık $85 tutar ve ücra mağazalar daha fazlasını ister."
         ],
         [
           "Avustralya’da yiyecek almak için en ucuz yer neresi?",
@@ -8716,19 +8716,19 @@
             "rows": [
               [
                 "Ambalajlı tam alkollü biraya excise",
-                "Alkolün litresi başına $63.75 (2 Şubat'tan itibaren), $65.03 (3 Ağustos'tan itibaren)",
+                "Alkolün litresi başına $63,75 (2 Şubat'tan itibaren), $65,03 (3 Ağustos'tan itibaren)",
                 "Şubat ve Ağustos'ta enflasyonla artıyor",
                 "Australian Taxation Office"
               ],
               [
                 "48 litreden büyük fıçılardaki fıçı biraya excise",
-                "Alkolün litresi başına $43.39 (4 Ağustos 2025'ten beri dondurulmuş)",
+                "Alkolün litresi başına $43,39 (4 Ağustos 2025'ten beri dondurulmuş)",
                 "Ağustos 2027'ye kadar dondurulmuş, sonra yeniden endeksleniyor",
                 "Australian Taxation Office"
               ],
               [
                 "Sert içkilere excise",
-                "Alkolün litresi başına $107.99 (2 Şubat'tan itibaren), $110.15 (3 Ağustos'tan itibaren)",
+                "Alkolün litresi başına $107,99 (2 Şubat'tan itibaren), $110,15 (3 Ağustos'tan itibaren)",
                 "Şubat ve Ağustos'ta enflasyonla artıyor",
                 "Australian Taxation Office"
               ],
@@ -8784,8 +8784,8 @@
               ],
               [
                 "Melbourne",
-                "$9.50 ile $14",
-                "$14 ile $18.50",
+                "$9,50 ile $14",
+                "$14 ile $18,50",
                 "$21 ile $28",
                 "$57 ile $72"
               ],
@@ -8805,7 +8805,7 @@
               ],
               [
                 "Adelaide",
-                "$8.50 ile $12",
+                "$8,50 ile $12",
                 "$12 ile $16",
                 "$20 ile $27",
                 "$55 ile $70"
@@ -8910,7 +8910,7 @@
           "heading": "Market ve mekân fiyatları farklı ürünlerdir",
           "body": [
             "Pub fiyatı yalnızca içeceği değil, mekânı, personeli ve servisi de kapsar. Aynı şeyleri karşılaştırın ve bir bottle shop karşılığını servis edilen içeceğin fiyatı gibi anlatmayın. Standart içki, karşılaştırmayı adil kılar: Healthy WA bir standart içkiyi 10 gram alkol olarak tanımlıyor; bu, 285 ml tam alkollü bira ya da 100 ml şarapta bulunan miktardır. Dolayısıyla 500 ml'lik bir bira yaklaşık 1,75 standart içki, 750 ml'lik bir şişe şarap ise yaklaşık 7,5 standart içkidir.",
-            "Standart içki başına pub birası yaklaşık $4 ile $9, bottle shop'tan slab yaklaşık $1.60 ile $2.20, orta segment bir şişe şarap ise yaklaşık $1.60 ile $4 tutar. Neredeyse her yerde fıçıdan satılan mid-strength bira, hemen hemen aynı fiyata yaklaşık dörtte bir daha az alkol içerir."
+            "Standart içki başına pub birası yaklaşık $4 ile $9, bottle shop'tan slab yaklaşık $1,60 ile $2,20, orta segment bir şişe şarap ise yaklaşık $1,60 ile $4 tutar. Neredeyse her yerde fıçıdan satılan mid-strength bira, hemen hemen aynı fiyata yaklaşık dörtte bir daha az alkol içerir."
           ],
           "tips": [
             "285 ml tam alkollü: bir standart içki",
@@ -8990,7 +8990,7 @@
         ],
         [
           "Avustralya'da bir pint ne kadar?",
-          "Şehir pub'ında 570 ml sıradan bira için yaklaşık $12 ile $18; Perth ve kırsal pub'lar ucuz uçta, iç Melbourne ve Sydney en üstte. Güney Avustralya'da pint 425 ml'lik bardaktır ve yaklaşık $8.50 ile $12 tutar; 570 ml için imperial pint isteyin."
+          "Şehir pub'ında 570 ml sıradan bira için yaklaşık $12 ile $18; Perth ve kırsal pub'lar ucuz uçta, iç Melbourne ve Sydney en üstte. Güney Avustralya'da pint 425 ml'lik bardaktır ve yaklaşık $8,50 ile $12 tutar; 570 ml için imperial pint isteyin."
         ],
         [
           "Bir schooner bira kaç para?",
@@ -9605,10 +9605,10 @@
     },
     "public-transport-costs-australia-2026": {
       "title": "Avustralya Toplu Taşıma Maliyetleri 2027: Ücretler 50c’den",
-      "description": "Queensland ücretleri sabit 50c, Perth’ün DayRider’ı $7, Melbourne’un günlük tavanı 1 Ocak 2027’ye kadar $5.70 ve Sydney’in Pzt-Per $19.30. Havalimanı ücretleri de.",
+      "description": "Queensland ücretleri sabit 50c, Perth’ün DayRider’ı $7, Melbourne’un günlük tavanı 1 Ocak 2027’ye kadar $5,70 ve Sydney’in Pzt-Per $19,30. Havalimanı ücretleri de.",
       "region": "Başkent şehirler",
       "imageAlt": "Bir Avustralya şehrinde toplu taşıma",
-      "intro": "Queensland yolculuk başına sabit 50 sent alır, Perth bir günü $7’de sınırlar, Melbourne’un tam ücretli günlük tavanı 1 Ocak 2027’ye kadar süren yarı fiyatlı ücretler kapsamında $5.70’tir ve Sydney Pazartesi’den Perşembe’ye yetişkin Opal seyahatini günlük $19.30’da sınırlar. Her şehir farklı sayar; bu yüzden tek bir bilet yerine tam bir seyahat gününü karşılaştırın.",
+      "intro": "Queensland yolculuk başına sabit 50 sent alır, Perth bir günü $7’de sınırlar, Melbourne’un tam ücretli günlük tavanı 1 Ocak 2027’ye kadar süren yarı fiyatlı ücretler kapsamında $5,70’tir ve Sydney Pazartesi’den Perşembe’ye yetişkin Opal seyahatini günlük $19,30’da sınırlar. Her şehir farklı sayar; bu yüzden tek bir bilet yerine tam bir seyahat gününü karşılaştırın.",
       "sections": [
         {
           "heading": "Aynı birimi karşılaştırın",
@@ -9654,7 +9654,7 @@
         {
           "heading": "Havalimanı bağlantıları",
           "body": [
-            "Sydney’in havalimanı istasyonları demiryolu ücretinin üstüne yetişkin yolculuğu başına $18.61 istasyon erişim ücreti alır ve haftada $37.75 ile sınırlıdır; bu yüzden havalimanı treni olağan bir yolculuktan çok daha pahalıdır. Brisbane’in Airtrain’i ayrı bir hizmet olarak fiyatlandırılır.",
+            "Sydney’in havalimanı istasyonları demiryolu ücretinin üstüne yetişkin yolculuğu başına $18,61 istasyon erişim ücreti alır ve haftada $37,75 ile sınırlıdır; bu yüzden havalimanı treni olağan bir yolculuktan çok daha pahalıdır. Brisbane’in Airtrain’i ayrı bir hizmet olarak fiyatlandırılır.",
             "Perth’ün Airport line trenleri olağan Transperth ücretleriyle çalışır. Normal bir ücret olduğu için rideshare yalnızca bagajlı daha büyük gruplar için rekabet eder; bu yüzden ikisinin de fiyatını alın.",
             "Sydney’in istasyon erişim ücreti Opal günlük ve haftalık tavanlarının dışında kalır ve Brisbane’in Airtrain’i 50 sentlik ücretin dışında kalır, ancak Perth’ün Airport line’ı olağan Transperth ücretleri ve DayRider kapsamındadır. Seçenekleri karşılaştırırken havalimanı etabının fiyatını ayrı alın."
           ],
@@ -9698,7 +9698,7 @@
         ],
         [
           "Avustralya şehirlerinde toplu taşıma ne kadar tutar?",
-          "Queensland yolculuk başına sabit 50 sent alır, Perth bir günü $7’de sınırlar ve Pazar günleri SmartRider ya da banka kartıyla ücretsizdir, Melbourne’un günlük tavanı 1 Ocak 2027’ye kadar $5.70’tir ve Sydney’in yetişkin Opal tavanı Pazartesi’den Perşembe’ye $19.30, Cuma’dan Pazar’a ve resmi tatillerde $9.65’tir."
+          "Queensland yolculuk başına sabit 50 sent alır, Perth bir günü $7’de sınırlar ve Pazar günleri SmartRider ya da banka kartıyla ücretsizdir, Melbourne’un günlük tavanı 1 Ocak 2027’ye kadar $5,70’tir ve Sydney’in yetişkin Opal tavanı Pazartesi’den Perşembe’ye $19,30, Cuma’dan Pazar’a ve resmi tatillerde $9,65’tir."
         ]
       ],
       "sources": [
@@ -11007,7 +11007,7 @@
             "rows": [
               [
                 "WikiCamps Australia (referans)",
-                "Platform başına bir kez A$9.99",
+                "Platform başına bir kez A$9,99",
                 "Kullanıcılar: listeler, fotoğraflar ve yorumlar",
                 "İndirilmiş haritalar, alanlar ve en fazla üç gezi",
                 "Ayrıldığın uygulama"
@@ -11021,7 +11021,7 @@
               ],
               [
                 "CAMPS Australia Wide",
-                "7 günlük deneme, sonra yılda A$14.99",
+                "7 günlük deneme, sonra yılda A$14,99",
                 "Kendi ekibi ve incelemeleri",
                 "İndirilmiş haritalar ve alan verileri",
                 "Alanların onları ziyaret eden insanlar tarafından kontrol edilmesini istiyorsanız"
@@ -11049,7 +11049,7 @@
               ],
               [
                 "ExplorOz Traveller",
-                "A$59.99, çevrimdışı harita yılda A$59.99’dan",
+                "A$59,99, çevrimdışı harita yılda A$59,99’dan",
                 "Kendi haritaları ve mekan veritabanı",
                 "Satın alındıktan sonra tam Avustralya topo haritası",
                 "Ücra 4WD patikalarında sürüyorsanız"
@@ -11075,12 +11075,12 @@
           "heading": "2. CAMPS Australia Wide: derlenmiş alternatif",
           "body": [
             "WikiCamps'tki endişe, herkesin bir listeyi ekleyebilmesi veya düzenleyebilmesi ise CAMPS en yakın cevaptır. Ekibi yerinde siteleri kontrol ediyor ve ücretli listeler almıyor; kullanıcı yorumları bu editoryal temel ile birlikte yer alıyor.",
-            "Fiyatlandırma ana farktır. 7 günlük ücretsiz denemeden sonra uygulama, çevrimdışı haritaları alan bilgisiyle, canlı yakıt fiyatlarını, bir <a data-guide=\"how-to-plan-trip-aussiecamps\">gezi planlayıcıyı</a> ve rezervasyonu içeren A$14.99’luk yıllık bir abonelik gerektirir.",
+            "Fiyatlandırma ana farktır. 7 günlük ücretsiz denemeden sonra uygulama, çevrimdışı haritaları alan bilgisiyle, canlı yakıt fiyatlarını, bir <a data-guide=\"how-to-plan-trip-aussiecamps\">gezi planlayıcıyı</a> ve rezervasyonu içeren A$14,99’luk yıllık bir abonelik gerektirir.",
             "Kontrol edilmiş listelere değer veriyorsanız ve bunun için yıllık ücret ödemekten çekinmiyorsanız WikiCamps yerine bunu seçin."
           ],
           "tips": [
             "Kendi ekibinin kontrol ettiği alanlar",
-            "Denemeden sonra yılda A$14.99",
+            "Denemeden sonra yılda A$14,99",
             "Dizüstü ya da web sürümü yok"
           ]
         },
@@ -11105,7 +11105,7 @@
             "İndirimleri veya ev sahipliği yapma özelliğini gerçekten kullanacaksan WikiCamps yerine bunu seç. Sadece yer bulmak için daha küçük bir dizin."
           ],
           "tips": [
-            "Premium yılda A$49.99 ya da ömür boyu A$99.99",
+            "Premium yılda A$49,99 ya da ömür boyu A$99,99",
             "İndirimler ücreti dengeleyebilir",
             "WikiCamps’ten daha küçük rehber"
           ]
@@ -11226,21 +11226,21 @@
               ],
               [
                 "AussieCamps",
-                "Ücretsiz indirme; Pass A$3.99 ila A$15.99",
+                "Ücretsiz indirme; Pass A$3,99 ila A$15,99",
                 "Henüz gösterilecek kadar puan yok",
                 "Her yer detayları, indirme adımı yok",
                 "Park ajansı verisi ve iPhone'da tam bir gezi planlayıcısı istiyorsunuz"
               ],
               [
                 "WikiCamps Australia",
-                "Platform başına bir kez A$9.99",
+                "Platform başına bir kez A$9,99",
                 "4.5 (16,663 puan)",
                 "Haritalar, siteler ve indirme sonrası üç güne kadar seyahatler",
                 "Çok daha fazla gezgin yorumu istiyorsunuz"
               ],
               [
                 "CAMPS Australia Geniş",
-                "7 günlük deneme, sonra yılda A$14.99",
+                "7 günlük deneme, sonra yılda A$14,99",
                 "4.4 (3,476 puan)",
                 "İndirilmiş haritalar ve alan verileri",
                 "Sitelerin şahsen kontrol edilmesini istiyorsunuz"
@@ -11254,7 +11254,7 @@
               ],
               [
                 "Tam Kapsamlı Kamp",
-                "Ücretsiz; Premium yılda A$49.99 (kayıtlar durduruldu)",
+                "Ücretsiz; Premium yılda A$49,99 (kayıtlar durduruldu)",
                 "4.0 (262 puan)",
                 "Premium ile Listelemeler",
                 "Daha uzun geziler için üye indirimleri istiyorsunuz"
@@ -11280,10 +11280,10 @@
           "heading": "2. WikiCamps Australia: tek seferlik fiyatla daha fazla yorum",
           "body": [
             "<a data-guide=\"wikicamps-alternatives\">WikiCamps</a> CamperMate ile aynı topluluk ilkesiyle çalışıyor ancak Avustralya için daha büyük bir ölçekte, geliştiricinin rakamlarına göre 65.000'den fazla alan ve 1,3 milyon incelemeye sahip. Eğer CamperMate'ten ayrılma nedeniniz ilgi duyduğunuz kamplardaki ince veya eski yorumlar ise, denemeniz gereken uygulama budur.",
-            "Her platformda bir kez A$9.99 tutar, abonelik gerektirmez. Çevrimdışı kullanım, öncelikle Avustralya içeriğini indirmenizi ve sinyal olmadan kullanılabilecek üç plana kadar seyahatinizi saklamanızı gerektirir. 2024'ün sonlarında yayınlanan 6. sürüm, birkaç özelliği değiştirdi, bu yüzden satın almadan önce son App Store yorumlarını okuyun. Yeni Zelanda'yı kapsayan ayrı bir uygulama, ayrı satın alınır."
+            "Her platformda bir kez A$9,99 tutar, abonelik gerektirmez. Çevrimdışı kullanım, öncelikle Avustralya içeriğini indirmenizi ve sinyal olmadan kullanılabilecek üç plana kadar seyahatinizi saklamanızı gerektirir. 2024'ün sonlarında yayınlanan 6. sürüm, birkaç özelliği değiştirdi, bu yüzden satın almadan önce son App Store yorumlarını okuyun. Yeni Zelanda'yı kapsayan ayrı bir uygulama, ayrı satın alınır."
           ],
           "tips": [
-            "Platform başına bir kez A$9.99",
+            "Platform başına bir kez A$9,99",
             "Büyük Avustralyalı inceleme tabanı",
             "New Zealand ayrı bir uygulamadır"
           ]
@@ -11296,7 +11296,7 @@
           ],
           "tips": [
             "Editörce kontrol edilmiş siteler",
-            "Denemeden sonra yılda A$14.99",
+            "Denemeden sonra yılda A$14,99",
             "Ücretli ilan yok"
           ]
         },
@@ -11402,7 +11402,7 @@
               [
                 "Petrol Spy",
                 "Özel",
-                "Reklamlı ücretsiz; Premium yılda A$2.89",
+                "Reklamlı ücretsiz; Premium yılda A$2,89",
                 "4.8 (yaklaşık 185,000 puan)",
                 "QLD, SA, NSW, WA, TAS, NT; Victoria kullanıcı bildirimlerinden",
                 "Eyaletler arası geziler"
@@ -11442,7 +11442,7 @@
               [
                 "Fuel Map Australia",
                 "WikiCamps",
-                "Reklamlı ücretsiz; reklamları kaldırmak A$2.99",
+                "Reklamlı ücretsiz; reklamları kaldırmak A$2,99",
                 "4.5 (yaklaşık 6,900 puan)",
                 "Kitle kaynaklı, WA, NSW, QLD için resmi kaynaklar",
                 "Yakıt günlüklü basit bir fiyat haritası"
@@ -11462,13 +11462,13 @@
           "heading": "1. Petrol Spy: ülkenin çoğu için tek harita",
           "body": [
             "Petrol Spy; Queensland, South Australia, <a data-guide=\"camping-rules-new-south-wales\">New South Wales</a>, Western Australia, Tasmania ve Northern Territory için FuelCheck ve FuelWatch gibi resmi kaynaklardan ve Queensland’in bildirim şemasından yararlanarak gerçek zamanlı fiyatlar gösterir. Buradaki diğer her uygulamadan daha fazla App Store puanı vardır; ortalama 4.8 ile yaklaşık 185,000, ve kullanıcılar da fiyat bildirir.",
-            "Listesi, <a data-guide=\"camping-rules-victoria\">Victoria</a> artık Servo Saver üzerinden zorunlu bildirim yürütse de Victoria fiyatlarını hâlâ kullanıcı bildirimi olarak tanımlar; bu yüzden Victoria’da resmi uygulamayla karşılaştırın. Sekiz başkent için fiyat döngüsü grafikleri bugün mü doldurmanız yoksa beklemeniz mi gerektiğine karar vermenize yardımcı olur. Uygulama reklamlı ücretsizdir; Premium bunları yılda A$2.89 ya da tek seferlik A$14.99 karşılığında kaldırır.",
+            "Listesi, <a data-guide=\"camping-rules-victoria\">Victoria</a> artık Servo Saver üzerinden zorunlu bildirim yürütse de Victoria fiyatlarını hâlâ kullanıcı bildirimi olarak tanımlar; bu yüzden Victoria’da resmi uygulamayla karşılaştırın. Sekiz başkent için fiyat döngüsü grafikleri bugün mü doldurmanız yoksa beklemeniz mi gerektiğine karar vermenize yardımcı olur. Uygulama reklamlı ücretsizdir; Premium bunları yılda A$2,89 ya da tek seferlik A$14,99 karşılığında kaldırır.",
             "Sevdiklerimiz: eyalet sınırlarını aşan tek uygulama, döngü grafikleri ve fiyat bildiren çok sayıda kullanıcı. Tartılması gerekenler: ücretsiz sürümdeki reklamlar ve Temmuz 2025’teki son güncelleme."
           ],
           "tips": [
             "Eyaletler arası geziler için en iyi tek uygulama",
             "Victoria verileri kullanıcı bildirimlidir",
-            "Ücretsiz ya da reklamsız yılda A$2.89"
+            "Ücretsiz ya da reklamsız yılda A$2,89"
           ]
         },
         {
@@ -11522,13 +11522,13 @@
         {
           "heading": "6. Fuel Map Australia: WikiCamps ekibinden basit bir harita",
           "body": [
-            "Fuel Map Australia, kitle kaynaklı bir istasyon veritabanını Western Australia, <a data-guide=\"camping-rules-new-south-wales\">New South Wales</a> ve Queensland için resmi gerçek zamanlı fiyatlarla, WA’nın ertesi gün fiyatları dahil, birleştirir. Ayrıca bir yakıt günlüğü tutar. Reklamlı ücretsizdir ya da reklamları kaldırmak için tek seferlik A$2.99.",
+            "Fuel Map Australia, kitle kaynaklı bir istasyon veritabanını Western Australia, <a data-guide=\"camping-rules-new-south-wales\">New South Wales</a> ve Queensland için resmi gerçek zamanlı fiyatlarla, WA’nın ertesi gün fiyatları dahil, birleştirir. Ayrıca bir yakıt günlüğü tutar. Reklamlı ücretsizdir ya da reklamları kaldırmak için tek seferlik A$2,99.",
             "Tartılması gerekenler: son güncellemesi Ekim 2022’deydi ve bu üç eyaletin dışında fiyatlar kullanıcılara bağlıdır."
           ],
           "tips": [
             "WA, NSW ve QLD’de resmi fiyatlar",
             "Son güncelleme 2022",
-            "Reklamları kaldırmak için bir kez A$2.99"
+            "Reklamları kaldırmak için bir kez A$2,99"
           ]
         },
         {
@@ -11713,7 +11713,7 @@
             "rows": [
               [
                 "AussieCamps",
-                "Ücretsiz indirme; geziler için Pass gerekir (A$3.99’dan)",
+                "Ücretsiz indirme; geziler için Pass gerekir (A$3,99’dan)",
                 "Belirtilmiş sınır yok",
                 "Mekan detayları telefonda",
                 "Apple Maps ya da Google Maps’e devreder",
@@ -11737,7 +11737,7 @@
               ],
               [
                 "Wanderlog",
-                "Ücretsiz; Pro planlar yılda A$50.99’dan listelenir",
+                "Ücretsiz; Pro planlar yılda A$50,99’dan listelenir",
                 "Listesine göre sınırsız",
                 "Pro ile tam çevrimdışı erişim",
                 "Hayır",
@@ -11745,7 +11745,7 @@
               ],
               [
                 "WikiCamps Australia",
-                "Platform başına bir kez A$9.99",
+                "Platform başına bir kez A$9,99",
                 "Bölümler ve mekanlar, belirtilmiş sınır yok",
                 "En fazla üç indirilmiş gezi",
                 "Hayır",
@@ -11753,7 +11753,7 @@
               ],
               [
                 "CAMPS Australia Wide",
-                "7 günlük deneme, ardından yıllık plan (sitesinde A$14.99)",
+                "7 günlük deneme, ardından yıllık plan (sitesinde A$14,99)",
                 "En fazla 100 nokta",
                 "İndirilen haritalar ve alanlar",
                 "Belirtilmemiş",
@@ -11761,7 +11761,7 @@
               ],
               [
                 "ExplorOz Traveller",
-                "A$59.99, çevrimdışı harita yılda A$59.99’dan",
+                "A$59,99, çevrimdışı harita yılda A$59,99’dan",
                 "Patikalarda rota planlama",
                 "EOTopo erişimiyle tam Avustralya topo haritası",
                 "Evet, kendi haritalarında (rotalar çevrimiçi hesaplanır, sonra çevrimdışı kullanılabilir)",
@@ -11776,7 +11776,7 @@
             "AussieCamps bir geziyi haritadaki bir çizgi olarak değil, bir yer listesi olarak ele alır. Kamp alanlarını, <a data-guide=\"caravan-park-vs-holiday-park\">karavan parklarını</a>, dinlenme alanlarını ya da kayıtlı herhangi bir yeri durak olarak eklersiniz, sıralarsınız ve her etap ile tüm yolculuk için sürüş mesafesini ve süresini görürsünüz. Her durak bir varış tarihi taşıyabilir ve uygulama, tahmin aralığı içindeki varış tarihleri için hava tahminini gösterir; bu, Avustralya’da planları en sık değiştiren ayrıntıdır. Ev adresinizi bir kez ayarlayın; gezi oradan başlayıp orada bitebilir.",
             "Rotanın çevresinde bir gezi kontrol listesi ve <a data-guide=\"camping-packing-list-australia\">paket listesi</a>, notlar, bir kapak fotoğrafı ve ilerledikçe ziyaret edilenlerin takibini tutar. Bir eş aynı geziyi kendi iPhone’undan iCloud üzerinden canlı düzenleyebilir ve Send copy, herkesin tarayıcıda açabileceği bir bağlantı oluşturur. Bir gezi, durakları ve tarihleriyle takviminizle de eşitlenir ve ana ekran widget’ı bir sonraki durağı gösterir. Yer rehberi telefonda durduğu için her durağın ayrıntıları sinyal dışında da okunabilir; harita, yol tarifleri ve hava tahminleri ise bağlantı ister. Sürme zamanı geldiğinde yol tarifi Apple Maps ya da Google Maps’te açılır.",
             "Hesap, oturum açma ya da e-posta kodu yok ve reklam yok. Uygulamadaki 21 hazır Avustralya yol gezisinden birinden başlayabilir ya da kendinizinkini kurabilirsiniz; kasabalar arasındaki boşlukları doldurmak için park kurumlarından ve yol otoritelerinden 5,552 dinlenme alanı, 1,393 <a data-guide=\"dump-points-australia-guide\">boşaltım noktası</a> ve 1,838 kamp alanı var.",
-            "İndirme ücretsizdir; BookEasy üzerinden ayrılabilen oteller, moteller, B&B’ler, tatil parkları ve turlar da öyle. Geziler, <a data-guide=\"save-collections-aussiecamps\">koleksiyonlar</a> ile kamp alanı, dinlenme alanı ve boşaltım noktası verileri AussieCamps Pass gerektirir; bu, haftalık abonelik ya da bir kereye mahsus ömür boyu satın alma olarak satılır ve uygulama içi satın alımlar Avustralya App Store’da A$3.99’dan A$15.99’a kadar listelenir.",
+            "İndirme ücretsizdir; BookEasy üzerinden ayrılabilen oteller, moteller, B&B’ler, tatil parkları ve turlar da öyle. Geziler, <a data-guide=\"save-collections-aussiecamps\">koleksiyonlar</a> ile kamp alanı, dinlenme alanı ve boşaltım noktası verileri AussieCamps Pass gerektirir; bu, haftalık abonelik ya da bir kereye mahsus ömür boyu satın alma olarak satılır ve uygulama içi satın alımlar Avustralya App Store’da A$3,99’dan A$15,99’a kadar listelenir.",
             "Planlayıcının içinde adım adım navigasyona ihtiyacınız varsa, Android kullanıyorsanız ya da geziniz çoğunlukla şehirlerden oluşuyorsa, genel bir program uygulamasının daha uygun olduğu durumlarda başka bir şey seçin."
           ],
           "tips": [
@@ -11813,7 +11813,7 @@
           "heading": "4. Wanderlog: karma geziler için bir program oluşturucu",
           "body": [
             "Wanderlog, Avustralya’dan yaklaşık 5,500 puanla 4.9 puanı olan genel bir seyahat planlayıcı. App Store sayfası, ücretsiz sınırsız durak ekleyebileceğinizi ve yerler arasındaki süre ile mesafeleri görebileceğinizi söylüyor; bu, sürüşleri Sydney ya da Melbourne’deki günler ve aradaki uçuşlarla karıştıran bir geziye uygun.",
-            "Sayfası planların otomatik olarak çevrimdışı saklandığını söylerken, yardım merkezi bir gezi planını çevrimdışı erişim için indirmeyi ve rota optimizasyonunu Pro özellikleri olarak listeliyor. Avustralya App Store yılda A$50.99’dan A$99.99’a ve ayda A$25.99 olmak üzere birkaç Pro fiyatı listeliyor; bu yüzden size gösterilen fiyata bakın. Özel bir kamp ya da dinlenme alanı rehberi ve uygulama içi navigasyonu yok."
+            "Sayfası planların otomatik olarak çevrimdışı saklandığını söylerken, yardım merkezi bir gezi planını çevrimdışı erişim için indirmeyi ve rota optimizasyonunu Pro özellikleri olarak listeliyor. Avustralya App Store yılda A$50,99’dan A$99,99’a ve ayda A$25,99 olmak üzere birkaç Pro fiyatı listeliyor; bu yüzden size gösterilen fiyata bakın. Özel bir kamp ya da dinlenme alanı rehberi ve uygulama içi navigasyonu yok."
           ],
           "tips": [
             "Sınırsız duraklı ücretsiz planlama",
@@ -11825,19 +11825,19 @@
           "heading": "5. WikiCamps Australia: bir kamp uygulamasının içinde gezi planlama",
           "body": [
             "<a data-guide=\"wikicamps-alternatives\">WikiCamps</a> bir Trip Planner içerir: bir gezi oluşturur, bölgeler ya da günler gibi bölümler, sonra mekanlar ve notlar eklersiniz ve seyahat ederken bir ilerleme çubuğunu sürüklersiniz. Aracınızın yakıt tüketimini ve litre fiyatını girin; gezinizdeki yerler arasındaki yakıt kullanımını ve maliyetini tahmin eder.",
-            "Platform başına bir kez A$9.99 tutar ve planlanmış en fazla üç gezi sinyal olmadan kullanılmak üzere indirilebilir. Yardım sayfaları etap başına sürüş süresinden söz etmiyor; süreler için bir navigasyon uygulamasıyla eşleştirin. 6. sürüm, e-postayla gelen bir giriş koduyla bir WikiCamps hesabı gerektiriyor ve App Store uygulamada reklam olduğunu belirtiyor."
+            "Platform başına bir kez A$9,99 tutar ve planlanmış en fazla üç gezi sinyal olmadan kullanılmak üzere indirilebilir. Yardım sayfaları etap başına sürüş süresinden söz etmiyor; süreler için bir navigasyon uygulamasıyla eşleştirin. 6. sürüm, e-postayla gelen bir giriş koduyla bir WikiCamps hesabı gerektiriyor ve App Store uygulamada reklam olduğunu belirtiyor."
           ],
           "tips": [
             "Yerler arası yakıt maliyeti tahmini",
             "Çevrimdışı üç gezi",
-            "Platform başına bir kez A$9.99"
+            "Platform başına bir kez A$9,99"
           ]
         },
         {
           "heading": "6. CAMPS Australia Wide: aracınızı tanıyan bir planlayıcı",
           "body": [
             "CAMPS, konuştuğunuz bir <a data-guide=\"brisbane-to-cairns-drive\">gezi planlayıcı</a> olan Camps Legend’i ekledi. Geziyi sade sözlerle anlatın; örneğin Brisbane’den Cairns’e iki hafta, günde 200 km’yi aşmayan, elektrikli alanlar ve 7 m’lik bir van; o da şirketin kendi kontrol ettiği listeden aracınıza ve tesis ihtiyaçlarınıza uygun alanlarla dolu bir rota kurar. Bir gezi en fazla 100 nokta içerebilir ve uygulama siz planlarken tarih çakışmaları konusunda uyarır.",
-            "Uygulama ayrıca yol boyunca canlı yakıt fiyatlarını gösterir ve alan bilgileriyle birlikte çevrimdışı haritaları indirir. 7 günlük ücretsiz denemeden sonra şirketin sitesinde yılda A$14.99 olarak belirtilen bir yıllık plan gerekir ve e-posta ile parolayla bir hesap şarttır. iPhone ve Android’de çalışır, bilgisayarda çalışmaz."
+            "Uygulama ayrıca yol boyunca canlı yakıt fiyatlarını gösterir ve alan bilgileriyle birlikte çevrimdışı haritaları indirir. 7 günlük ücretsiz denemeden sonra şirketin sitesinde yılda A$14,99 olarak belirtilen bir yıllık plan gerekir ve e-posta ile parolayla bir hesap şarttır. iPhone ve Android’de çalışır, bilgisayarda çalışmaz."
           ],
           "tips": [
             "Geziyi anlatın, rotayı alın",
@@ -11849,12 +11849,12 @@
           "heading": "7. ExplorOz Traveller: asfaltın ötesinde rota planlama",
           "body": [
             "Ücra bölge ve 4WD gezileri için ExplorOz Traveller, adlandırılmış yolları ve 4WD patikalarını patika erişim notlarıyla gösteren kendi EOTopo topografik haritasında planlama ve navigasyon yapar. EOTopo erişimi indirildiğinde Avustralya genelinde <a data-guide=\"camping-without-phone-signal\">sinyal olmadan</a> çalışır.",
-            "Uygulama A$59.99’dur ve çevrimdışı kullanım için yılda A$59.99’luk EOTopo, dört yıl için A$79.99’luk 2026 sürümü ya da yılda A$99.99’luk Pro Access gerekir. Bu, asfalt yollu bir gezinin ihtiyacından çok daha fazlasıdır ve bir Simpson Desert geçişinin tam olarak yaptığı şeydir."
+            "Uygulama A$59,99’dur ve çevrimdışı kullanım için yılda A$59,99’luk EOTopo, dört yıl için A$79,99’luk 2026 sürümü ya da yılda A$99,99’luk Pro Access gerekir. Bu, asfalt yollu bir gezinin ihtiyacından çok daha fazlasıdır ve bir Simpson Desert geçişinin tam olarak yaptığı şeydir."
           ],
           "tips": [
             "4WD patikalarında navigasyon",
             "EOTopo erişimiyle çevrimdışı topo harita",
-            "Buradaki en yüksek baştan fiyat (A$59.99)"
+            "Buradaki en yüksek baştan fiyat (A$59,99)"
           ]
         },
         {
@@ -11961,7 +11961,7 @@
         ],
         [
           "Avustralya için ücretsiz bir yol gezisi planlayıcı uygulaması var mı?",
-          "Google Maps ve Apple Maps ücretsizdir ancak bir rotayı 9 ve 14 durakla sınırlar. Wanderlog sınırsız durağı ücretsiz planlar, çevrimdışı erişim Pro’dadır. AussieCamps ücretsiz indirilir ve gezi planlayıcısı A$3.99’dan başlayan Pass ile gelir."
+          "Google Maps ve Apple Maps ücretsizdir ancak bir rotayı 9 ve 14 durakla sınırlar. Wanderlog sınırsız durağı ücretsiz planlar, çevrimdışı erişim Pro’dadır. AussieCamps ücretsiz indirilir ve gezi planlayıcısı A$3,99’dan başlayan Pass ile gelir."
         ],
         [
           "İki kişi aynı yol gezisini birlikte planlayabilir mi?",
@@ -12021,7 +12021,7 @@
             "rows": [
               [
                 "AussieCamps",
-                "Ücretsiz indirme; kamp verileri Pass gerektirir (A$3.99 ila A$15.99)",
+                "Ücretsiz indirme; kamp verileri Pass gerektirir (A$3,99 ila A$15,99)",
                 "Resmi kaynaklardan kamp alanları, dinlenme alanları, boşaltım noktaları ve su, maliyet filtresiyle",
                 "Mekan detayları telefonda",
                 "iPhone’da resmi veriler"
@@ -12035,21 +12035,21 @@
               ],
               [
                 "Full Range Camping",
-                "Ücretsiz rehber; Premium yılda A$49.99 olarak listelenir",
+                "Ücretsiz rehber; Premium yılda A$49,99 olarak listelenir",
                 "Rehberinde Ücretsiz Kamplar kategorisi",
                 "Yalnızca Premium ile çevrimdışı",
                 "Ücretsiz bir rehbere göz atmak"
               ],
               [
                 "WikiCamps Australia",
-                "Platform başına bir kez A$9.99",
+                "Platform başına bir kez A$9,99",
                 "Ücretsiz kamp filtresi ve gezgin yorumları",
                 "İndirilmiş haritalar ve en fazla üç gezi",
                 "Ücretsiz kamplar için gezgin yorumları"
               ],
               [
                 "CAMPS Australia Wide",
-                "7 günlük deneme, sonra yılda A$14.99",
+                "7 günlük deneme, sonra yılda A$14,99",
                 "Kendi ekibinin kontrol ettiği alanlar",
                 "İndirilmiş haritalar ve alan verileri",
                 "Kontrol edilmiş düşük maliyetli alanlar"
@@ -12069,7 +12069,7 @@
           "body": [
             "AussieCamps kamp alanlarını, dinlenme alanlarını, boşaltım noktalarını, içme suyunu ve tuvaletleri eyalet park kurumlarından, yol makamlarından ve kamuya açık tesis veri kümelerinden alır ve mekanları maliyete göre filtrelemenize izin verir. Bu <a data-guide=\"is-free-camping-legal-australia\">ücretsiz kamp</a> için önemlidir; çünkü kurallar arazi yöneticisindedir: bu yerler farklı şeylerdir ve uygulama kamp alanlarını, milli parkları ve yol kenarı dinlenme alanlarını, her mekanın ücretleri listelenerek ayrı kategoriler olarak tutar. Mevcut veride 1,838 kamp alanı ve 5,552 dinlenme alanı var.",
             "Burada ilk sırada, çünkü ücretsiz kamplar sinyalin en zayıf olduğu yerlerde olma eğilimindedir ve mekan detayları, indirilecek bir bölge olmadan telefonda saklanır. Harita, yol tarifi ve hava durumu için yine bağlantı gerekir.",
-            "Kamp için kullanımı ücretsiz değildir. İndirme, harita ve arama ücretsizdir; BookEasy’den rezerve edilebilen oteller, moteller, tatil parkları ve turlar da öyle, ancak kamp alanları, dinlenme alanları, <a data-guide=\"dump-points-australia-guide\">boşaltım noktaları</a> ve su, A$3.99 ile A$15.99 arası uygulama içi satın almalarla haftalık bir abonelik ya da tek seferlik ömür boyu satın alma olan AussieCamps Pass gerektirir. Yalnızca iPhone’da çalışır ve ücretsiz kampçıların bir alanın hâlâ açık olup olmadığını duymak için sıkça güvendiği gezgin yorumları yoktur."
+            "Kamp için kullanımı ücretsiz değildir. İndirme, harita ve arama ücretsizdir; BookEasy’den rezerve edilebilen oteller, moteller, tatil parkları ve turlar da öyle, ancak kamp alanları, dinlenme alanları, <a data-guide=\"dump-points-australia-guide\">boşaltım noktaları</a> ve su, A$3,99 ile A$15,99 arası uygulama içi satın almalarla haftalık bir abonelik ya da tek seferlik ömür boyu satın alma olan AussieCamps Pass gerektirir. Yalnızca iPhone’da çalışır ve ücretsiz kampçıların bir alanın hâlâ açık olup olmadığını duymak için sıkça güvendiği gezgin yorumları yoktur."
           ],
           "tips": [
             "Resmi kaynaklar, maliyete göre filtre",
@@ -12093,7 +12093,7 @@
           "heading": "3. Full Range Camping: Ücretsiz Kamplar kategorili ücretsiz bir rehber",
           "body": [
             "Eskiden FreeRange Camping olan Full Range Camping, kamp yerleri ve işletmeleri rehberini göz atmak için ücretsiz tutar ve bir <a data-guide=\"is-free-camping-legal-australia\">Ücretsiz Kamplar</a> kategorisi vardır. Uygulaması, çevrimdışı önbellekleme, hava durumu radarı ve üye indirimleri ekleyen Premium olmadıkça çevrimiçi haritaları kullanır.",
-            "Premium App Store’da yılda A$49.99 ya da ömür boyu A$99.99 olarak listelenir, ancak biz kontrol ettiğimizde şirketin web sitesi, uygulama haritalaması güncellenirken yeni Premium üyeliklerin kullanılamadığını söylüyordu."
+            "Premium App Store’da yılda A$49,99 ya da ömür boyu A$99,99 olarak listelenir, ancak biz kontrol ettiğimizde şirketin web sitesi, uygulama haritalaması güncellenirken yeni Premium üyeliklerin kullanılamadığını söylüyordu."
           ],
           "tips": [
             "Göz atmak ücretsiz",
@@ -12104,11 +12104,11 @@
         {
           "heading": "4. WikiCamps Australia: ücretsiz değil, ama ücretsiz kampları iyi değerlendirilmiş",
           "body": [
-            "WikiCamps platform başına bir kez A$9.99 tutar, yani ücretsiz bir uygulama değildir. Yerini <a data-guide=\"is-free-camping-legal-australia\">ücretsiz kamp</a> filtresine ve kendi sayımına göre 1.3 milyon olan yorumlarına borçludur; bunlar ücretsiz bir yerin sessiz, kalabalık ya da kapalı olup olmadığını söyler.",
+            "WikiCamps platform başına bir kez A$9,99 tutar, yani ücretsiz bir uygulama değildir. Yerini <a data-guide=\"is-free-camping-legal-australia\">ücretsiz kamp</a> filtresine ve kendi sayımına göre 1.3 milyon olan yorumlarına borçludur; bunlar ücretsiz bir yerin sessiz, kalabalık ya da kapalı olup olmadığını söyler.",
             "Çevrimdışı kullanım için önce ana Avustralya içeriğinin indirilmesi gerekir; sinyal olmadan kullanılmak üzere en fazla üç planlı gezi kaydedilir."
           ],
           "tips": [
-            "Platform başına bir kez A$9.99",
+            "Platform başına bir kez A$9,99",
             "Ücretsiz kamp filtresi",
             "Geniş yorum tabanı"
           ]
@@ -12116,11 +12116,11 @@
         {
           "heading": "5. CAMPS Australia Wide: düşük maliyetli, kontrol edilmiş alanlar",
           "body": [
-            "CAMPS, Camps Australia Wide’ın ekibinin şahsen kontrol ettiğini söylediği, ücretli liste içermeyen 16,000’den fazla kamp alanı listeler. 7 gün ücretsizdir, sonra yılda A$14.99’dur; şirket ücretsiz uygulama erişimini Aralık 2024’te sonlandırdı, bu yüzden denemeden sonra ücretsiz bir kademe yoktur."
+            "CAMPS, Camps Australia Wide’ın ekibinin şahsen kontrol ettiğini söylediği, ücretli liste içermeyen 16,000’den fazla kamp alanı listeler. 7 gün ücretsizdir, sonra yılda A$14,99’dur; şirket ücretsiz uygulama erişimini Aralık 2024’te sonlandırdı, bu yüzden denemeden sonra ücretsiz bir kademe yoktur."
           ],
           "tips": [
             "7 günlük ücretsiz deneme",
-            "Sonrasında yılda A$14.99",
+            "Sonrasında yılda A$14,99",
             "Yerinde kontrol edilmiş alanlar"
           ]
         },
@@ -12197,7 +12197,7 @@
       "faq": [
         [
           "Avustralya’daki en iyi ücretsiz kamp uygulaması hangisi?",
-          "Uygulamanın kendisi hiçbir şeye mal olmayacaksa, CamperMate uygulama içi satın alma olmadan ücretsizdir ve ücretsiz kampları mekanları arasında listeler. AussieCamps ücretsiz indirilir ancak resmi kamp alanı ve dinlenme alanı verileri için Pass gerektirir; WikiCamps ise platform başına bir kez A$9.99 tutar."
+          "Uygulamanın kendisi hiçbir şeye mal olmayacaksa, CamperMate uygulama içi satın alma olmadan ücretsizdir ve ücretsiz kampları mekanları arasında listeler. AussieCamps ücretsiz indirilir ancak resmi kamp alanı ve dinlenme alanı verileri için Pass gerektirir; WikiCamps ise platform başına bir kez A$9,99 tutar."
         ],
         [
           "Avustralya’da ücretsiz kamplar için ücretsiz bir uygulama var mı?",
@@ -12281,14 +12281,14 @@
               ],
               [
                 "CAMPS Australia Geniş",
-                "7 günlük deneme, sonra yılda A$14.99",
+                "7 günlük deneme, sonra yılda A$14,99",
                 "Kurulum türüne göre filtrele, karavan, motorhome ve büyük kamyon dahil",
                 "İndirilmiş haritalar ve alan verileri",
                 "Büyük kamyonlar ve kontrol edilen alanlar"
               ],
               [
                 "WikiCamps Australia",
-                "Platform başına bir kez A$9.99",
+                "Platform başına bir kez A$9,99",
                 "Araç erişimi için site özellikleri ve gezgin yorumları",
                 "İndirilmiş haritalar ve en fazla üç gezi",
                 "Diğer gezginlerden yorumlar"
@@ -12309,7 +12309,7 @@
               ],
               [
                 "Sygic GPS Kamyon ve Karavan",
-                "Ücretsiz indirme; Camper Australia A$79.99'a listelenmiştir",
+                "Ücretsiz indirme; Camper Australia A$79,99'a listelenmiştir",
                 "Araç boyutuna ve ağırlığına göre belirlenen güzergahlar",
                 "İndirilen haritalar",
                 "Uzun bir rig'de gezinmek"
@@ -12346,18 +12346,18 @@
           ],
           "tips": [
             "Büyük kamyon ve kurulum filtreleri",
-            "7 günlük deneme, sonra yılda A$14.99",
+            "7 günlük deneme, sonra yılda A$14,99",
             "Kendi ekibinin kontrol ettiği alanlar"
           ]
         },
         {
           "heading": "3. WikiCamps Australia: diğer karavan kullanıcıları ne diyor",
           "body": [
-            "WikiCamps platform başına bir kez A$9.99 ücretlendirilir ve 16.663 Avustralyalı derecelendirmeden 4,5 puan almıştır. Kendi sayısına göre 65.000'den fazla alan ve 1,3 milyon inceleme listeler; bu incelemelerin tamamı kullanıcılar tarafından katkıda bulunulmuştur ve burada bir dönüşün keskin olup olmadığını veya bir alanın bir karavan için çok eğimli olup olmadığını öğrenirsiniz. Filtreleri arasında erişim için insanlar, evcil hayvanlar ve araçlar için alan özellikleri bulunur ve Seyahat Planlayıcısı duraklar arasındaki <a data-guide=\"australia-road-trip-fuel-cost-2026\">yakıt maliyetini</a> tahmin eder.",
+            "WikiCamps platform başına bir kez A$9,99 ücretlendirilir ve 16.663 Avustralyalı derecelendirmeden 4,5 puan almıştır. Kendi sayısına göre 65.000'den fazla alan ve 1,3 milyon inceleme listeler; bu incelemelerin tamamı kullanıcılar tarafından katkıda bulunulmuştur ve burada bir dönüşün keskin olup olmadığını veya bir alanın bir karavan için çok eğimli olup olmadığını öğrenirsiniz. Filtreleri arasında erişim için insanlar, evcil hayvanlar ve araçlar için alan özellikleri bulunur ve Seyahat Planlayıcısı duraklar arasındaki <a data-guide=\"australia-road-trip-fuel-cost-2026\">yakıt maliyetini</a> tahmin eder.",
             "Haritalar ve en fazla üç planlanmış gezi sinyal olmadan kullanılmak üzere indirilebilir. Geliştirici, incelemeler, ücretler ve fotoğraflar bölümlerine az sayıda reklam eklemiştir. Araç erişimi kullanıcılar tarafından kaydedildiği için, uzun bir kamyonla girmeden önce bir yerin erişilebilirlik özelliklerini ve incelemelerini kontrol edin."
           ],
           "tips": [
-            "Platform başına bir kez A$9.99",
+            "Platform başına bir kez A$9,99",
             "Gezgin yorumları",
             "Ücretli bir uygulamadaki bazı reklamlar"
           ]
@@ -12394,7 +12394,7 @@
           ],
           "tips": [
             "Boy ve ağırlığa göre rotalar",
-            "Camper Australia A$79.99'a listelendi",
+            "Camper Australia A$79,99'a listelendi",
             "Kamp alanı dizini yok"
           ]
         },
@@ -12414,7 +12414,7 @@
           "heading": "Bilmeye değer diğerleri",
           "body": [
             "G'day Parks, listesine göre 350'den fazla tatil parkına sahip kendi park ağını işletiyor ve G'day Rewards üyeliği 2 yıl için 50 Avustralya doları karşılığında rezervasyonlarda %10 indirimle, kişi başına 50 Avustralya dolara kadar geçerli. Caravan Helper 4,99 Avustralya doları tutarında olup Ulusal Halk Tuvalet Haritası'ndan ve gezginlerden <a data-guide=\"dump-points-australia-guide\">dökme noktalarını</a> ödeme ve anahtar gereksinimleriyle listeliyor.",
-            "Ağırlıklar için Loadmate bir rig'i derecelendirilmiş limitlerine karşı kontrol ediyor ancak şu ana kadar sadece birkaç derecelendirmesi var ve ExplorOz Traveller, A$59.99 fiyatla, sinyal olmadan tam detaylı topo haritalar için uygulama içi bir yükseltme ile uzaktaki patikalardaki arazi araçlarına uygun, (yılda A$59.99 veya dört yıllık bir sürüm için A$79.99)."
+            "Ağırlıklar için Loadmate bir rig'i derecelendirilmiş limitlerine karşı kontrol ediyor ancak şu ana kadar sadece birkaç derecelendirmesi var ve ExplorOz Traveller, A$59,99 fiyatla, sinyal olmadan tam detaylı topo haritalar için uygulama içi bir yükseltme ile uzaktaki patikalardaki arazi araçlarına uygun, (yılda A$59,99 veya dört yıllık bir sürüm için A$79,99)."
           ],
           "tips": [
             "Tatil parkları için G'day Parks",
@@ -12507,7 +12507,7 @@
               [
                 "AussieCamps",
                 "İşler arasında hosteller, tatil parkları ve kamp alanları",
-                "Ücretsiz indirme; kamp verileri Pass gerektirir (A$3.99 ile A$15.99)",
+                "Ücretsiz indirme; kamp verileri Pass gerektirir (A$3,99 ile A$15,99)",
                 "Biz",
                 "Henüz puan yok"
               ],
@@ -12556,14 +12556,14 @@
               [
                 "The 88th Day",
                 "Belirli işler için çiftlikler ve işverenler, çoğunlukla South Australia'da",
-                "Ücretsiz; uygulama içi satın almalar A$6.99 ile A$19.99",
+                "Ücretsiz; uygulama içi satın almalar A$6,99 ile A$19,99",
                 "The 88th Day",
                 "4.6 (459)"
               ],
               [
                 "Hostelworld",
                 "Hostel rezervasyonları",
-                "Ücretsiz indirme; uygulama içi satın almalar A$5.99 ile A$89.99",
+                "Ücretsiz indirme; uygulama içi satın almalar A$5,99 ile A$89,99",
                 "Hostelworld",
                 "4.8 (28,649)"
               ],
@@ -12588,7 +12588,7 @@
           "heading": "1. AussieCamps: işler arasında nerede kalmalı",
           "body": [
             "Bölgesel iş, konaklamanın az olduğu kasabalar arasında uzun sürüşler demek. AussieCamps, rezerve edilebilir otelleri, motelleri, sırt çantalı gezgin <a data-guide=\"accommodation-costs-australia-2026\">hostellerini</a>, tatil parklarını ve turları BookEasy'den tek bir iPhone uygulamasında, göz atması ve rezervasyonu ücretsiz olarak sunar; böylece uygulama için önce ödeme yapmadan bir sonraki çiftliğin yakınında bir yatak bulabilirsiniz.",
-            "Bir araba veya minibüsle seyahat ediyorsanız, AussieCamps Pass; eyalet park kurumlarından, karayolu otoritelerinden ve kamu olanakları veri setlerinden 1,838 kamp alanı, 5,552 dinlenme alanı, 3,004 <a data-guide=\"camping-water-planning\">içme suyu</a> noktası ve 1,186 tuvalet ile duraklar arasındaki mesafe ve sürüş süresini içeren gezileri ekler. Yer ayrıntıları telefonda saklanır ve sinyal olmadan da okunabilir; harita, yol tarifi ve hava durumu bağlantı gerektirir. Pass haftalık bir abonelik veya tek seferlik ömür boyu satın alımdır; uygulama içi satın almalar A$3.99 ile A$15.99 arasında listelenmiştir.",
+            "Bir araba veya minibüsle seyahat ediyorsanız, AussieCamps Pass; eyalet park kurumlarından, karayolu otoritelerinden ve kamu olanakları veri setlerinden 1,838 kamp alanı, 5,552 dinlenme alanı, 3,004 <a data-guide=\"camping-water-planning\">içme suyu</a> noktası ve 1,186 tuvalet ile duraklar arasındaki mesafe ve sürüş süresini içeren gezileri ekler. Yer ayrıntıları telefonda saklanır ve sinyal olmadan da okunabilir; harita, yol tarifi ve hava durumu bağlantı gerektirir. Pass haftalık bir abonelik veya tek seferlik ömür boyu satın alımdır; uygulama içi satın almalar A$3,99 ile A$15,99 arasında listelenmiştir.",
             "Uygulama yalnızca iPhone'da çalışır ve gezgin yorumu içermez. Yalnızca şehirlerde hostellerde kalıyorsanız, Hostelworld onların daha fazlasını diğer sırt çantalı gezginlerin yorumlarıyla kapsıyor."
           ],
           "tips": [
@@ -12672,7 +12672,7 @@
         {
           "heading": "8. The 88th Day: belirtilen işi bulmak",
           "body": [
-            "The 88th Day, ikinci veya üçüncü vize için bölgesel işin peşindeki çalışma tatili yapanlar için yapıldı. Belirtilen işi bulmak için, çoğunlukla Adelaide ve <a data-guide=\"camping-rules-south-australia\">South Australia</a> çevresinde bir çiftlik ve fabrika veri tabanı ve günlerinizi saymak için bir hesaplayıcısı var. 459 Avustralya puanından 4.6 puanı var ve indirmesi ücretsiz; ülke çapında, tam veya premium erişim için A$6.99 ile A$19.99 arasında uygulama içi satın almalar var.",
+            "The 88th Day, ikinci veya üçüncü vize için bölgesel işin peşindeki çalışma tatili yapanlar için yapıldı. Belirtilen işi bulmak için, çoğunlukla Adelaide ve <a data-guide=\"camping-rules-south-australia\">South Australia</a> çevresinde bir çiftlik ve fabrika veri tabanı ve günlerinizi saymak için bir hesaplayıcısı var. 459 Avustralya puanından 4.6 puanı var ve indirmesi ücretsiz; ülke çapında, tam veya premium erişim için A$6,99 ile A$19,99 arasında uygulama içi satın almalar var.",
             "Bir uygulamada bir işverenin görünmesi işi uygun yapmaz. Uygunluk sektöre, posta koduna ve vizenize bağlıdır; bu yüzden her işi Home Affairs listesiyle karşılaştırın."
           ],
           "tips": [
@@ -12864,7 +12864,7 @@
               ],
               [
                 "Windy.com",
-                "Ücretsiz; A$4.99'dan başlayan Premium uygulama içi satın alımlar",
+                "Ücretsiz; A$4,99'dan başlayan Premium uygulama içi satın alımlar",
                 "Belirtilmemiş; küresel ve bölgesel modellerden tahminler",
                 "Rüzgar, rüzgar türbülansları ve model karşılaştırması",
                 "Reklam edilmiyor",
@@ -12880,7 +12880,7 @@
               ],
               [
                 "AUS Yağmur Radarı (Eski BoM Radarı)",
-                "Ücretsiz; reklamları kaldır A$4.99",
+                "Ücretsiz; reklamları kaldır A$4,99",
                 "Listelenmemiş",
                 "Hızlı radar görünümü",
                 "Reklam edilmiyor",
@@ -13211,7 +13211,7 @@
               ],
               [
                 "Too Good To Go",
-                "Yiyecek: A$6.99'dan fazla paketler",
+                "Yiyecek: A$6,99'dan fazla paketler",
                 "Ücretsiz",
                 "Alışveriş saatleri sabitlendi, çoğunlukla şehirlerde",
                 "4.9 (58,393)"
@@ -13344,7 +13344,7 @@
             "İçerik sürpriz ve teslim alma pencereleri sabit olduğu için, otoyolda bir günden ziyade bir şehirde birkaç gün daha iyi uyuyor."
           ],
           "tips": [
-            "A$6.99'dan çantalar",
+            "A$6,99'dan çantalar",
             "Kullanımı ücretsiz",
             "Alış saatleri düzeltildi"
           ]
@@ -13510,14 +13510,14 @@
               ],
               [
                 "WikiCamps Australia",
-                "Platform başına bir kez A$9.99",
+                "Platform başına bir kez A$9,99",
                 "Kullanıcılardan kamp alanları, ücretsiz kamplar ve karavan parkları",
                 "4,000+ rezerve edilebilen alan ve deneyim",
                 "Her türden alan için gezgin yorumları istiyorsanız"
               ],
               [
                 "CAMPS Australia Wide",
-                "7 günlük deneme, sonra yılda A$14.99",
+                "7 günlük deneme, sonra yılda A$14,99",
                 "Kendi ekibinin kontrol ettiği düşük maliyetli alanlar",
                 "Bazı alanlar rezerve edilebilir",
                 "Kontrol edilmiş bütçe alanları istiyorsanız"
@@ -13604,11 +13604,11 @@
         {
           "heading": "3. WikiCamps Australia: her türden alan için yorumlar",
           "body": [
-            "WikiCamps platform başına bir kez A$9.99 tutar ve kendi sayımına göre <a data-guide=\"is-free-camping-legal-australia\">ücretsiz kamplardan</a> ve milli park kamp alanlarından karavan parklarına, kullanıcıların yazdığı 1.3 milyon yorumla 65,000’den fazla alan listeler. 4,000’den fazla alan ve deneyim, rezervasyonları BookEasy tarafından yürütülerek üzerinden rezerve edilebilir. 16,663 Avustralya puanından 4.5 almıştır.",
+            "WikiCamps platform başına bir kez A$9,99 tutar ve kendi sayımına göre <a data-guide=\"is-free-camping-legal-australia\">ücretsiz kamplardan</a> ve milli park kamp alanlarından karavan parklarına, kullanıcıların yazdığı 1.3 milyon yorumla 65,000’den fazla alan listeler. 4,000’den fazla alan ve deneyim, rezervasyonları BookEasy tarafından yürütülerek üzerinden rezerve edilebilir. 16,663 Avustralya puanından 4.5 almıştır.",
             "Listeleri kullanıcılardan gelir; bu yüzden bir alanın detaylarına güvenmeden önce arazi yöneticisiyle doğrulayın."
           ],
           "tips": [
-            "Platform başına bir kez A$9.99",
+            "Platform başına bir kez A$9,99",
             "Kamuya açık ve özel alanlar için yorumlar",
             "Kullanıcı katkılı listeler"
           ]
@@ -13616,12 +13616,12 @@
         {
           "heading": "4. CAMPS Australia Wide: ekibinin kontrol ettiği bütçe alanları",
           "body": [
-            "CAMPS, ekibinin şahsen kontrol ettiğini söylediği, ücretli liste içermeyen 16,000’den fazla alan listeler ve düşük maliyetli kampa yönelir. 7 gün ücretsizdir, sonra yılda A$14.99’dur; sinyali kaybetmeden önce indirebileceğiniz haritalar ve alan bilgisiyle. 3,476 Avustralya puanından 4.4 almıştır.",
+            "CAMPS, ekibinin şahsen kontrol ettiğini söylediği, ücretli liste içermeyen 16,000’den fazla alan listeler ve düşük maliyetli kampa yönelir. 7 gün ücretsizdir, sonra yılda A$14,99’dur; sinyali kaybetmeden önce indirebileceğiniz haritalar ve alan bilgisiyle. 3,476 Avustralya puanından 4.4 almıştır.",
             "Denemeden sonra ücretsiz kademesi olmayan bir aboneliktir; bu, tek seferlik bir hafta sonundan çok düzenli kampçılara uyar."
           ],
           "tips": [
             "Yerinde kontrol edilmiş alanlar",
-            "Denemeden sonra yılda A$14.99",
+            "Denemeden sonra yılda A$14,99",
             "Ücretsiz kademe yok"
           ]
         },
@@ -13761,7 +13761,7 @@
               ],
               [
                 "WikiCamps Australia",
-                "Platform başına bir kez A$9.99",
+                "Platform başına bir kez A$9,99",
                 "Seyahat edenler",
                 "Siteler ve geziler için Çevrimdışı Mod",
                 "Tek seferlik fiyat ve gezgin yorumları istiyorsunuz"
@@ -13817,7 +13817,7 @@
             "Uygulama reklam gösteriyor ve listeler kullanıcılar tarafından geldiği için ona güvenmeden önce arazi yöneticisi ile bir site kontrol edin. Geliştirici uygulamayı 6. sürüm olarak yeniden yaptı ve zamanla temel özelliklerin geri geleceğini söylüyor; bazı son yorumlar eksik olan <a data-guide=\"how-to-use-aussiecamps-filters\">filtrelerden</a> bahsediyor."
           ],
           "tips": [
-            "Platform başına bir kez A$9.99",
+            "Platform başına bir kez A$9,99",
             "Gezgin yorumları",
             "Reklamlar; kullanıcı tarafından katkıda bulunulan listeler"
           ]
@@ -13964,7 +13964,7 @@
               ],
               [
                 "WikiCamps Australia",
-                "Platform başına bir kez A$9.99",
+                "Platform başına bir kez A$9,99",
                 "Ücretsiz ve düşük maliyetli kampların topluluk dizini",
                 "16.662'den 4,5",
                 "iPhone, iPad, Android"
@@ -14023,11 +14023,11 @@
         {
           "heading": "2. WikiCamps Australia: büyük topluluk dizini",
           "body": [
-            "WikiCamps kendi sayısına göre 65.000'den fazla site listeliyor; gezginlerden gelen yorumlar ve fotoğraflar ile platform başına tek seferlik A$9.99 maliyetinde. Trip Planner'ı duraklar arasındaki seyahat süresini ve mesafeyi <a data-guide=\"australia-road-trip-fuel-cost-2026\">yakıt maliyeti</a> tahminleriyle gösteriyor ve Offline Mode, sinyal olmadan siteleri ve planları keşfetmenize olanak tanıyor. 16.662 Avustralyalı oylamadan 4.5 puan aldı.",
+            "WikiCamps kendi sayısına göre 65.000'den fazla site listeliyor; gezginlerden gelen yorumlar ve fotoğraflar ile platform başına tek seferlik A$9,99 maliyetinde. Trip Planner'ı duraklar arasındaki seyahat süresini ve mesafeyi <a data-guide=\"australia-road-trip-fuel-cost-2026\">yakıt maliyeti</a> tahminleriyle gösteriyor ve Offline Mode, sinyal olmadan siteleri ve planları keşfetmenize olanak tanıyor. 16.662 Avustralyalı oylamadan 4.5 puan aldı.",
             "Reklamlar gösteriyor, listeler kullanıcılar tarafından yazılıyor ve 6. sürüm, özelliklerin geri getirildiği bir yeniden yapılanma olduğu için, bunu nihai söz olarak değil, bir sitedeki ikinci bir görüş olarak ele alın."
           ],
           "tips": [
-            "Platform başına bir kez A$9.99",
+            "Platform başına bir kez A$9,99",
             "Ücretsiz ve düşük maliyetli kamplar hakkında yorumlar",
             "Reklamlar; kullanıcı tarafından katkıda bulunulan listeler"
           ]
@@ -14047,13 +14047,13 @@
         {
           "heading": "4. ExplorOz Traveller ve Hema: uzak bölgeler için haritalar",
           "body": [
-            "Telefon sinyalinin bittiği yerde, indirilmiş bir topo harita sizi yolda tutar. ExplorOz Traveller A$59.99'a mal oluyor, esas olarak indirilen haritalarla çevrimdışı seyahat için tasarlanmıştır, 100.000'den fazla yeri listeler ve Canning Stock Route ile Great Central Road gibi güzergahları içerir. Tam çevrimdışı EOTopo haritaları uygulama içi satın alımdır ve 1.353 Avustralyalı dereceden 4.3 puan almıştır.",
+            "Telefon sinyalinin bittiği yerde, indirilmiş bir topo harita sizi yolda tutar. ExplorOz Traveller A$59,99'a mal oluyor, esas olarak indirilen haritalarla çevrimdışı seyahat için tasarlanmıştır, 100.000'den fazla yeri listeler ve Canning Stock Route ile Great Central Road gibi güzergahları içerir. Tam çevrimdışı EOTopo haritaları uygulama içi satın alımdır ve 1.353 Avustralyalı dereceden 4.3 puan almıştır.",
             "Hema 4WD Maps App Store'da 99,99 A$ fiyatla satılmakta olup, eyalet topo haritaları ayrı satılmaktadır ve listesi son olarak Eylül 2022'de güncellendiği için satın almadan güncel olup olmadığını kontrol edin. Her ikisi de kıyı yolu yerine çöl, Kimberley ve Cape York bölümleri içindir."
           ],
           "tips": [
             "Çevrimdışı topo haritalar",
             "Uzaktan rotalar ve izler",
-            "A$59.99 artı harita satın alımları"
+            "A$59,99 artı harita satın alımları"
           ]
         },
         {
@@ -14229,7 +14229,7 @@
               ],
               [
                 "WikiCamps Australia",
-                "Platform başına bir kez A$9.99",
+                "Platform başına bir kez A$9,99",
                 "Döküm noktası filtresi",
                 "Belirtilmemiş",
                 "16.662'den 4,5"
@@ -14279,7 +14279,7 @@
         {
           "heading": "3. Kolaylık: anahtarlı ve ödeme filtreli tuvaletler",
           "body": [
-            "Convenience ücretsiz indirilebilir ve hükümet verilerinden 23.000'den fazla tesisi anahtar ve ödeme gereksinimleri, park yeri ve erişilebilirlik ile Apple Haritalar veya Google Haritalar üzerinden güzergahları gösterir. Karavan ve RV <a data-guide=\"dump-points-australia-guide\">döküm noktaları</a> dahil Convenience Plus özelliğidir ve ayrı A$2.99 satın alım olarak da satılır ve uygulama A$1.99'dan başka satın alımlar içerir. 78 Avustralyalı derecelendirmeden 4.3 puan almıştır.",
+            "Convenience ücretsiz indirilebilir ve hükümet verilerinden 23.000'den fazla tesisi anahtar ve ödeme gereksinimleri, park yeri ve erişilebilirlik ile Apple Haritalar veya Google Haritalar üzerinden güzergahları gösterir. Karavan ve RV <a data-guide=\"dump-points-australia-guide\">döküm noktaları</a> dahil Convenience Plus özelliğidir ve ayrı A$2,99 satın alım olarak da satılır ve uygulama A$1,99'dan başka satın alımlar içerir. 78 Avustralyalı derecelendirmeden 4.3 puan almıştır.",
             "Mağaza sayfasında çevrimdışı çalışıp çalışmadığı belirtilmemiş."
           ],
           "tips": [
@@ -14296,7 +14296,7 @@
           ],
           "tips": [
             "Topluluk tarafından doğrulanmış atık noktaları",
-            "Peşin A$4.99",
+            "Peşin A$4,99",
             "Sadece döküm noktaları"
           ]
         },
@@ -14307,7 +14307,7 @@
             "Yayınlanmış bir döküm noktası sayısına ulaşamadık, listeler gezginler tarafından yazılıyor ve sürüm 6 bir yeniden yapılandırma, ayrıca bazı son yorumlar eksik olan <a data-guide=\"how-to-use-aussiecamps-filters\">filtrelerden</a> bahsediyor, bu yüzden neye güvendiğinizi kontrol edin."
           ],
           "tips": [
-            "Platform başına bir kez A$9.99",
+            "Platform başına bir kez A$9,99",
             "Çevrimdışı Mod",
             "Döküm noktası sayısı bulunamadı"
           ]
@@ -14364,7 +14364,7 @@
       "faq": [
         [
           "Avustralya'da atık toplama noktaları bulmak için en iyi uygulama hangisidir?",
-          "Tek bir özel uygulama için Caravan Helper, topluluk kontrolleriyle birlikte A$4.99'luk bir atık noktası bulucudur. AussieCamps, WikiCamps ve CAMPS gibi kamp uygulamaları, kamp alanlarının yanına atık noktaları listeler ve National Public Toilet Map ücretsiz resmi kaynaktır."
+          "Tek bir özel uygulama için Caravan Helper, topluluk kontrolleriyle birlikte A$4,99'luk bir atık noktası bulucudur. AussieCamps, WikiCamps ve CAMPS gibi kamp uygulamaları, kamp alanlarının yanına atık noktaları listeler ve National Public Toilet Map ücretsiz resmi kaynaktır."
         ],
         [
           "Avustralya'daki halka açık tuvaletler için ücretsiz bir uygulama var mı?",
@@ -14645,10 +14645,10 @@
           "heading": "ExplorOz'un sundukları ve insanların neden başka yerlere baktığı",
           "body": [
             "ExplorOz Traveller 59,99 Avustralya Doları tutarında, 1.353 Avustralyalı derecelendirmeden 4,3 puan alıyor ve Canning Stock Route, Simpson Desert French Line ve Great Central Road gibi 100.000'den fazla yer ve 190 güzergah telefonunu indiriyor. Geliştirici, temel uygulamanın Avustralya genelinde çevrimdışı genel haritaları içerdiğini söylerken, App Store listesi çevrimdışı kullanım için EOTopo haritalarının gerekli olduğunu belirtiyor; tam detaylı EOTopo haritaları uygulama içi satın alımlardır: Pro Access yılda 99,99 Avustralya Doları, EOTopo Annual Access yılda 59,99 Avustralya Doları veya bir kerelik 4 yıllık sürüm 79,99 Avustralya Doları (güncelleme yok).",
-            "Uygulama artı bir yıllık EOTopo Yıllık Erişim A$119.98'a geliyor ve kamp listelerinden çok haritalar ve rotalar üzerine inşa edilmiştir. A$49.95 yıllık ayrı ExplorOz Üyeliği web planlayıcıyı, izleyici senkronizasyonunu ve GPX dışa aktarmayı ekler ve çevrimdışı haritaları içermez."
+            "Uygulama artı bir yıllık EOTopo Yıllık Erişim A$119,98'a geliyor ve kamp listelerinden çok haritalar ve rotalar üzerine inşa edilmiştir. A$49,95 yıllık ayrı ExplorOz Üyeliği web planlayıcıyı, izleyici senkronizasyonunu ve GPX dışa aktarmayı ekler ve çevrimdışı haritaları içermez."
           ],
           "tips": [
-            "A$59.99 artı harita satın alımları",
+            "A$59,99 artı harita satın alımları",
             "Çevrimdışı haritalar, izler ve güzergahlar",
             "Kamp öncelikli bir dizin değil"
           ]
@@ -14699,7 +14699,7 @@
               ],
               [
                 "WikiCamps Australia",
-                "Platform başına bir kez A$9.99",
+                "Platform başına bir kez A$9,99",
                 "Gezginlerin incelediği kamplar",
                 "Siteler ve geziler için Çevrimdışı Mod",
                 "16.662'den 4,5"
@@ -14770,7 +14770,7 @@
             "Reklamlar ve listelerin gezginler tarafından yazıldığını gösteriyor ve bu bir topografik harita uygulaması değil."
           ],
           "tips": [
-            "Platform başına bir kez A$9.99",
+            "Platform başına bir kez A$9,99",
             "Çevrimdışı Mod",
             "Topografik harita değil"
           ]
@@ -15535,7 +15535,7 @@
         {
           "heading": "FreeRange Camping'in sundukları ve insanların neden başka yerlere baktığı",
           "body": [
-            "FreeRange Camping, 11.000'den fazla kamp alanı ve yerel işletme dizinine iPhone ve Android'de sahip olup, sitesi Full Range Camping olarak da görünmektedir. Uygulama ücretsiz olarak indirilebilir ve ücretsiz çevrimiçi haritalar sunar. Premium Club, listelerin çevrimdışı önbelleğe alınmasını, listelerde yedi günlük hava durumunu, radar katmanlarını, kaydedilmiş <a data-guide=\"save-collections-aussiecamps\">koleksiyonları</a> ve üye indirimlerini ekler ve yıllık veya ömür boyu üyelik olarak sunulur. Sayfalarda bir fiyat gösterilmedi.",
+            "FreeRange Camping, 11.000'den fazla kamp alanı ve yerel işletme dizinine iPhone ve Android'de sahip olup, sitesi Full Range Camping olarak da görünmektedir. Uygulama ücretsiz olarak indirilebilir ve ücretsiz çevrimiçi haritalar sunar. Premium Club, listelerin çevrimdışı önbelleğe alınmasını, listelerde yedi günlük hava durumunu, radar katmanlarını, kaydedilmiş koleksiyonları ve üye indirimlerini ekler ve yıllık veya ömür boyu üyelik olarak sunulur. Sayfalarda bir fiyat gösterilmedi.",
             "Başka yerlere bakma nedenleri genellikle kaydolmadan önce görebileceğiniz bir fiyat istemek, daha geniş bir gezgin yorumları seti, bir ekip veya park ajansları tarafından kontrol edilen listeler veya aynı uygulamada bir gece rezervasyonu yapma yoludur."
           ],
           "tips": [
@@ -15569,7 +15569,7 @@
               ],
               [
                 "WikiCamps Australia",
-                "Platform başına bir kez A$9.99",
+                "Platform başına bir kez A$9,99",
                 "Her türlü gezgin incelemeli siteler",
                 "Siteler ve geziler için Çevrimdışı Mod",
                 "En çok yorumları istiyorsunuz"
@@ -15618,7 +15618,7 @@
             "Listelemeler orada kalan kişilerden geldiği için, birine güvenmeden önce erişimi ve ücretleri ara yönetici ile kontrol edin."
           ],
           "tips": [
-            "Platform başına bir kez A$9.99",
+            "Platform başına bir kez A$9,99",
             "Yorumlar ve fotoğraflar",
             "Gezginler tarafından yazılan listeler"
           ]
@@ -15631,7 +15631,7 @@
           ],
           "tips": [
             "Şahsen kontrol ettim",
-            "Denemeden sonra yılda A$14.99",
+            "Denemeden sonra yılda A$14,99",
             "Ücretsiz kademe yok"
           ]
         },
@@ -15770,7 +15770,7 @@
               ],
               [
                 "WikiCamps Australia",
-                "Platform başına bir kez A$9.99",
+                "Platform başına bir kez A$9,99",
                 "Bölümler ve yerler",
                 "Çevrimdışı Mod, üç yolculuğa kadar",
                 "Yakıt tahminli kamp gezileri"
@@ -15836,7 +15836,7 @@
           "tips": [
             "Yakıt maliyeti tahmini",
             "Çevrimdışı üç gezi",
-            "Platform başına bir kez A$9.99"
+            "Platform başına bir kez A$9,99"
           ]
         },
         {
@@ -17029,7 +17029,7 @@
               [
                 "Tasmania",
                 "İç sularda olta: evet. Denizde olta: hayır. Sepet, ağ ve sabit misina: evet",
-                "İç su yetişkin sezonu $96, 48 saat $29; deniz ruhsatları $68.60'tan başlar",
+                "İç su yetişkin sezonu $96, 48 saat $29; deniz ruhsatları $68,60'tan başlar",
                 "Inland Fisheries Service, Tasmanian Government"
               ],
               [
@@ -24593,8 +24593,8 @@
         {
           "heading": "Devir ücretleri, vergi ve tescil maliyetleri",
           "body": [
-            "Devir ücretini ve damga vergisini alıcı öder. <a data-guide=\"camping-rules-new-south-wales\">New South Wales</a>, satın alma fiyatı veya piyasa değerinden hangisi yüksekse onun üzerinden vergi alır. Queensland aynısını yapar, GST dahil satış fiyatını kullanır ve 4.5 tona kadar hafif araçlardan 1 ila 4 silindir için $100 başına $3 (1 ila 4 silindir), $3.50 (5 ila 6 silindir) veya $4 (7 veya daha fazla silindir) alır. Dolayısıyla $10,000'lık dört silindirli bir minibüs $300 vergi taşır. Queensland römork ve karavanlardan vergi almaz ve Western Australia belirli karavanları vergiden muaf tutar ama devir ücretinden değil.",
-            "İşletme maliyetleri takip eder. <a data-guide=\"camping-rules-queensland\">Queensland</a>'in 1 Ekim 2026 itibarıyla yayımlanan, özel kullanım için dört silindirli hafif bir araç maliyeti $385.45 tescil, $67.25 trafik iyileştirme ücreti ve $411.80 ile $427.80 zorunlu üçüncü şahıs sigortası, 12 ay için toplam $864.50 ile $880.50. Bir kamp minibüsünün sınıfı ve motoru bunu değiştirebilir; bu yüzden tam minibüs için Queensland maliyet hesaplayıcısını kullanın. New South Wales'te geçerli bir green slip, süresi dolmadıkça veya satıcı iptal edip iade talep etmedikçe yeni sahibe devredilir."
+            "Devir ücretini ve damga vergisini alıcı öder. <a data-guide=\"camping-rules-new-south-wales\">New South Wales</a>, satın alma fiyatı veya piyasa değerinden hangisi yüksekse onun üzerinden vergi alır. Queensland aynısını yapar, GST dahil satış fiyatını kullanır ve 4.5 tona kadar hafif araçlardan 1 ila 4 silindir için $100 başına $3 (1 ila 4 silindir), $3,50 (5 ila 6 silindir) veya $4 (7 veya daha fazla silindir) alır. Dolayısıyla $10,000'lık dört silindirli bir minibüs $300 vergi taşır. Queensland römork ve karavanlardan vergi almaz ve Western Australia belirli karavanları vergiden muaf tutar ama devir ücretinden değil.",
+            "İşletme maliyetleri takip eder. <a data-guide=\"camping-rules-queensland\">Queensland</a>'in 1 Ekim 2026 itibarıyla yayımlanan, özel kullanım için dört silindirli hafif bir araç maliyeti $385,45 tescil, $67,25 trafik iyileştirme ücreti ve $411,80 ile $427,80 zorunlu üçüncü şahıs sigortası, 12 ay için toplam $864,50 ile $880,50. Bir kamp minibüsünün sınıfı ve motoru bunu değiştirebilir; bu yüzden tam minibüs için Queensland maliyet hesaplayıcısını kullanın. New South Wales'te geçerli bir green slip, süresi dolmadıkça veya satıcı iptal edip iade talep etmedikçe yeni sahibe devredilir."
           ],
           "tips": [
             "Vergi, fiyat veya piyasa değeri üzerinden",
@@ -24676,7 +24676,7 @@
         {
           "heading": "Avustralya'dan ayrılırken",
           "body": [
-            "Gitmeden önce minibüsü satmanız veya tescilini iptal etmeniz gerekecek ve kurallar eyalete göre değişir. <a data-guide=\"camping-rules-queensland\">Queensland</a>, iptalde kullanılmayan tescil ve zorunlu üçüncü şahıs primini iade eder, $22.00 idari ücreti düşülür ve plakalar teslim edilmelidir. Western Australia, kalan ruhsat süresinin iadesi için değerlendirilmek üzere satmadan önce plakaların iade edilmesini söylüyor.",
+            "Gitmeden önce minibüsü satmanız veya tescilini iptal etmeniz gerekecek ve kurallar eyalete göre değişir. <a data-guide=\"camping-rules-queensland\">Queensland</a>, iptalde kullanılmayan tescil ve zorunlu üçüncü şahıs primini iade eder, $22,00 idari ücreti düşülür ve plakalar teslim edilmelidir. Western Australia, kalan ruhsat süresinin iadesi için değerlendirilmek üzere satmadan önce plakaların iade edilmesini söylüyor.",
             "Ayrılmadan önce minibüs satma rehberi satış bildirimlerini, plakaları ve zamanlamayı kapsıyor."
           ],
           "tips": [
@@ -24819,7 +24819,7 @@
               [
                 "Queensland",
                 "Devir formunu doldurun ve devir tamamlanana kadar Part B'yi saklayın; satıcı devir ücreti ödemez",
-                "Güncel bir güvenlik sertifikası, 1 Temmuz 2026'dan itibaren 4,500 kg'a kadar araç için $102.70 ve gaz tesisatı varsa 3 aydan eski olmayan bir gaz sertifikası"
+                "Güncel bir güvenlik sertifikası, 1 Temmuz 2026'dan itibaren 4,500 kg'a kadar araç için $102,70 ve gaz tesisatı varsa 3 aydan eski olmayan bir gaz sertifikası"
               ],
               [
                 "Western Australia",
@@ -24865,7 +24865,7 @@
           "heading": "Tescili iptal edin veya onunla satın",
           "body": [
             "Minibüsü tescilli olarak satarsanız, alıcı devir ücretini ve vergiyi öder ve siz otoriteye minibüsün adınızdan çıktığı tarihi bildirirsiniz. <a data-guide=\"camping-rules-queensland\">Queensland</a>'in sayfası, satıcının devir tamamlanana kadar alıcının ihlallerinden sorumlu kalabileceğini söylüyor; bu yüzden geç bildirim sizi açıkta bırakır.",
-            "Bunun yerine iptal ederseniz, Queensland kullanılmayan tescili ve zorunlu üçüncü şahıs primini iade eder, $22.00 ücret keser ve plakaların teslim edilmesini şart koşar. <a data-guide=\"camping-rules-new-south-wales\">New South Wales</a> iptali, bir Service NSW merkezinde form ve plakaları gerektirir ve bir iptal ücreti keser. Western Australia, araç başka bir eyalette yeniden ruhsatlandırıldıktan sonra iade mümkün olmadığını söylüyor."
+            "Bunun yerine iptal ederseniz, Queensland kullanılmayan tescili ve zorunlu üçüncü şahıs primini iade eder, $22,00 ücret keser ve plakaların teslim edilmesini şart koşar. <a data-guide=\"camping-rules-new-south-wales\">New South Wales</a> iptali, bir Service NSW merkezinde form ve plakaları gerektirir ve bir iptal ücreti keser. Western Australia, araç başka bir eyalette yeniden ruhsatlandırıldıktan sonra iade mümkün olmadığını söylüyor."
           ],
           "tips": [
             "İade için plakaların geri verilmesi gerekir",
@@ -27100,7 +27100,7 @@
               ],
               [
                 "Queensland ceza birimi",
-                "1 Temmuz 2026'dan beri $172.70",
+                "1 Temmuz 2026'dan beri $172,70",
                 "1 Temmuz 2027'de artıyor",
                 "Queensland Government"
               ]
@@ -29054,20 +29054,20 @@
     },
     "free-camping-queensland": {
       "title": "Queensland'de Ücretsiz Kamp 2027: Belediye Kampları, Dinlenme Noktaları ve Ucuz Park Alanları",
-      "description": "Queensland'de ücretsiz kamp yapabileceğiniz yerler: belediye kampları, outback, 20 saatlik dinlenme noktaları ve yol kenarı kuralı; ücretsiz seçenekler bittiğinde gecesi $7.75 olan park izinleri.",
+      "description": "Queensland'de ücretsiz kamp yapabileceğiniz yerler: belediye kampları, outback, 20 saatlik dinlenme noktaları ve yol kenarı kuralı; ücretsiz seçenekler bittiğinde gecesi $7,75 olan park izinleri.",
       "region": "Queensland",
       "imageAlt": "Outback Queensland'de Boulia'nın kuzeyindeki Peak Creek dinlenme noktasında kırmızı çakıl üzerinde bir piknik barınağı ve tuvalet bloğu; gece konaklamaya izin veriliyor",
-      "intro": "Queensland'de bol ücretsiz kamp var, ancak hiçbiri parklarda veya ormanlarda değil: oradaki her kamp için izin gerekir ve 2026'da kişi başı gecesi $7.75'tir. Ücretsiz kamplar belediyelerce işletilir; çoğu iç kesimde ve outback'te, birçok kasaba yolcuları çekmek için nehir kenarı bir kamp alanı tutar. Yol kenarı dinlenme noktaları, bir tabela aksini söylemedikçe 20 saate kadar durmanıza izin verir; bu da uzun bir sürüşte bir gecelik uykuyu kapsar. Kıyı farklıdır: Cairns gibi büyük turist kasabaları belediye arazisinde kampı yasaklar.",
+      "intro": "Queensland'de bol ücretsiz kamp var, ancak hiçbiri parklarda veya ormanlarda değil: oradaki her kamp için izin gerekir ve 2026'da kişi başı gecesi $7,75'tir. Ücretsiz kamplar belediyelerce işletilir; çoğu iç kesimde ve outback'te, birçok kasaba yolcuları çekmek için nehir kenarı bir kamp alanı tutar. Yol kenarı dinlenme noktaları, bir tabela aksini söylemedikçe 20 saate kadar durmanıza izin verir; bu da uzun bir sürüşte bir gecelik uykuyu kapsar. Kıyı farklıdır: Cairns gibi büyük turist kasabaları belediye arazisinde kampı yasaklar.",
       "sections": [
         {
           "heading": "Queensland'de parklar neden ücretsiz değil",
           "body": [
             "Çoğu eyalette en ucuz gece bir eyalet ormanındadır. <a data-guide=\"camping-rules-queensland\">Queensland</a>'de öyle değil: Queensland Parks and Wildlife, parklarında, ormanlarında ve rekreasyon alanlarında yaklaşık 525 kamp alanı işletir ve her biri varışınızdan önce rezerve edilip ödenmiş bir izin gerektirir. Bu, bir açıklıktan başka bir şeyi olmayan çalılık kamplarını da kapsar.",
-            "Ücret düşük: 1 Temmuz 2026'dan itibaren gecesi kişi başı $7.75 ya da aile için $31, beş yaş altı ücretsiz; bu yüzden yakında ücretsiz bir alan yokken park kampı hâlâ ucuz bir gecedir. Queensland National Parks Booking Service üzerinden 12 ay öncesine kadar çevrimiçi rezerve edin."
+            "Ücret düşük: 1 Temmuz 2026'dan itibaren gecesi kişi başı $7,75 ya da aile için $31, beş yaş altı ücretsiz; bu yüzden yakında ücretsiz bir alan yokken park kampı hâlâ ucuz bir gecedir. Queensland National Parks Booking Service üzerinden 12 ay öncesine kadar çevrimiçi rezerve edin."
           ],
           "tips": [
             "Her park kampı izin gerektirir",
-            "Kişi başı gecesi $7.75",
+            "Kişi başı gecesi $7,75",
             "Varmadan önce rezerve edin"
           ],
           "table": {
@@ -29099,7 +29099,7 @@
               ],
               [
                 "Milli parklar ve eyalet ormanları",
-                "Kişi başı gecesi $7.75",
+                "Kişi başı gecesi $7,75",
                 "Rezerve edilmiş izin",
                 "Hiç ücretsiz kamp yok"
               ]
@@ -29178,7 +29178,7 @@
         ],
         [
           "Queensland milli parkında kamp yapmak ne kadar tutar?",
-          "1 Temmuz 2026'dan itibaren bir kamp izni kişi başı gecesi $7.75, aile için $31'dir ve beş yaş altı çocuklar ücretsiz kamp yapar. Ücretsiz değil, ama düşük bir ücret ve izinler varışınızdan önce rezerve edilir."
+          "1 Temmuz 2026'dan itibaren bir kamp izni kişi başı gecesi $7,75, aile için $31'dir ve beş yaş altı çocuklar ücretsiz kamp yapar. Ücretsiz değil, ama düşük bir ücret ve izinler varışınızdan önce rezerve edilir."
         ],
         [
           "Queensland'de plajda ücretsiz kamp yapabilir miyim?",
@@ -30209,7 +30209,7 @@
               [
                 "WikiCamps Australia",
                 "Listelemeler ve yorumlar için bir topluluk veritabanı",
-                "Tek seferlik A$9.99, abonelik yok",
+                "Tek seferlik A$9,99, abonelik yok",
                 "En büyük site ve inceleme seçeneği"
               ],
               [
@@ -30534,13 +30534,13 @@
               ],
               [
                 "20'lik paket başına excise",
-                "1 Eylül'den itibaren yaklaşık $31.05, %10 GST hariç",
+                "1 Eylül'den itibaren yaklaşık $31,05, %10 GST hariç",
                 "Her endekslemede artıyor",
                 "Australian Taxation Office"
               ],
               [
                 "Sarmalık tütüne excise",
-                "Kg başına $2,587.90 (1 Eylül'den itibaren), 30 g'lık kese başına yaklaşık $77.64",
+                "Kg başına $2.587,90 (1 Eylül'den itibaren), 30 g'lık kese başına yaklaşık $77,64",
                 "Kademeli geçiş bitti, yalnızca ücretlere göre artıyor",
                 "Australian Taxation Office"
               ],
@@ -30655,7 +30655,7 @@
           "heading": "Sarmalık tütün keseleri",
           "body": [
             "Sarmalık tütün yalnızca 30 g'lık keselerde satılır ve bir kese yaklaşık 50 ince sigara çıkarır. Ekonomik keseler yaklaşık $90, premium olanlar yaklaşık $115 ya da biraz daha fazla; yani kâğıt ve <a data-guide=\"how-to-use-aussiecamps-filters\">filtreleri</a> de eklediğinizde sarmalık tütün, 20'lik pakete göre sigara başına pek ucuz sayılmaz.",
-            "Sarmalık tütünde excise ağırlığa göre alınır: 1 Eylül 2026'dan itibaren kilogram başına $2,587.90. Bu, her 30 g'lık kesede GST'den önce yaklaşık $78 vergi demek; raf fiyatının kutulu pakete bu kadar yakın olmasının nedeni bu."
+            "Sarmalık tütünde excise ağırlığa göre alınır: 1 Eylül 2026'dan itibaren kilogram başına $2.587,90. Bu, her 30 g'lık kesede GST'den önce yaklaşık $78 vergi demek; raf fiyatının kutulu pakete bu kadar yakın olmasının nedeni bu."
           ],
           "tips": [
             "Tek boyut 30 g",
@@ -30788,7 +30788,7 @@
         {
           "heading": "2026 ve 2027'de kurallara kısa bakış",
           "body": [
-            "Tablo, bir ziyaretçinin en sık karşılaştığı kuralları bugün geçerli olanlar ve 2027 hakkında bilinenlerle birlikte tek yerde topluyor. Her satırı 19 Aralık 2026'da içinde adı geçen resmi kaynakla karşılaştırdık. <a data-guide=\"camping-rules-queensland\">Queensland</a> cezalarını her 1 Temmuz'da artan ceza birimleriyle belirler; bir birim 1 Temmuz 2026'dan beri $172.70.",
+            "Tablo, bir ziyaretçinin en sık karşılaştığı kuralları bugün geçerli olanlar ve 2027 hakkında bilinenlerle birlikte tek yerde topluyor. Her satırı 19 Aralık 2026'da içinde adı geçen resmi kaynakla karşılaştırdık. <a data-guide=\"camping-rules-queensland\">Queensland</a> cezalarını her 1 Temmuz'da artan ceza birimleriyle belirler; bir birim 1 Temmuz 2026'dan beri $172,70.",
             "Resmi sayfalara göre bu kuralların hiçbiri 2027'de yolcular için değişmeyecek, ancak ceza birimine bağlı cezalar her Temmuz artıyor. Sigara içiyorsanız bunu yakıt ve <a data-guide=\"camping-fees-australia-2026\">kamp ücretleri</a> ile birlikte gezi bütçenize ekleyin: sigara fiyatları rehberinde 2026 ve 2027 vergi rakamları var."
           ],
           "tips": [
@@ -30837,7 +30837,7 @@
               ],
               [
                 "Dumansız bir yerde sigara içmek, Queensland",
-                "Yerinde 2 ceza birimi, $345.40; mahkemede 20 birime kadar",
+                "Yerinde 2 ceza birimi, $345,40; mahkemede 20 birime kadar",
                 "Ceza birimi 1 Temmuz 2027'de artıyor",
                 "Queensland Government"
               ],
@@ -30919,7 +30919,7 @@
               [
                 "Queensland",
                 "Gözetimli plajlarda bayraklar arası, milli park kamp alanları ve tesislerinin 10 m yakını, toplu taşıma duraklarının 5 m ve oyun parklarının 10 m yakını",
-                "İki ceza birimi, 1 Temmuz 2026'dan beri $345.40"
+                "İki ceza birimi, 1 Temmuz 2026'dan beri $345,40"
               ],
               [
                 "Güney Avustralya",
@@ -39749,7 +39749,7 @@
               ],
               [
                 "ExplorOz Traveller",
-                "Peşin A$59.99; topo harita erişimi uygulama içinde satılır",
+                "Peşin A$59,99; topo harita erişimi uygulama içinde satılır",
                 "Issız parkurlar ve outback haritaları",
                 "Sinyalsiz kullanılacak topo haritalar uygulama içinde satın alınır"
               ],
@@ -39795,12 +39795,12 @@
         {
           "heading": "2. ExplorOz Traveller: ıssız parkurlar ve topo haritalar",
           "body": [
-            "ExplorOz Traveller, popüler patikaların ötesine geçen yürüyüşçülere ve sürücülere uygundur. Avustralya genelinde 100,000'den fazla yeri listeler ve topografik haritalarda adlandırılmış yollar, parkurlar ve patikalar vardır. Peşin A$59.99'dur; sinyalsiz çalışan EOTopo haritaları uygulama içinde satın alınır, yıllık A$59.99'dan veya dört yıllık sürüm için A$79.99'dan başlar.",
+            "ExplorOz Traveller, popüler patikaların ötesine geçen yürüyüşçülere ve sürücülere uygundur. Avustralya genelinde 100,000'den fazla yeri listeler ve topografik haritalarda adlandırılmış yollar, parkurlar ve patikalar vardır. Peşin A$59,99'dur; sinyalsiz çalışan EOTopo haritaları uygulama içinde satın alınır, yıllık A$59,99'dan veya dört yıllık sürüm için A$79,99'dan başlar.",
             "Birkaç günübirlik yürüyüş için bu ciddi bir harcamadır, outback'i geçen biri için ise iyi değerdir. ExplorOz alternatifleri rehberimiz onu daha ucuz uygulamalarla karşılaştırır."
           ],
           "tips": [
             "Issız parkurların topografik haritaları",
-            "Peşin A$59.99, haritalar ayrı",
+            "Peşin A$59,99, haritalar ayrı",
             "Outback ve uzun geziler için en iyisi"
           ]
         },
@@ -40292,7 +40292,7 @@
           "heading": "Maliyet: para nereye gider",
           "body": [
             "Bir karavanın maliyeti çoğunlukla araçtır; sürseniz de sürmeseniz de her gün ödersiniz, ayrıca çevresindeki ek ürünler. Örneğin Apollo ve Maui'nin yayımlanmış High Road teminatı günlüğü $67'dır; bu 14 gün için $938 eder, günlük kira bedeli, tek yön ücreti, ek sürücüler veya bir set dahil değildir. Çadırda bunların hiçbiri yok.",
-            "Avustralya mesafelerinde baskın olan kalem yakıttır. Australian Institute of Petroleum, 6 Aralık 2026'da biten haftada en büyük beş şehir ortalamasını benzin için litre başına $1.89 ve dizel için $2.43 olarak açıkladı. Bu fiyatlarla 1,000 km, 100 km'de 12 litre benzin yakan bir karavanda yaklaşık $227; 8 litre yakan bir arabada yaklaşık $151 tutar; yani daha ağır bir karavan çalıştığı her gün daha pahalıya gelir."
+            "Avustralya mesafelerinde baskın olan kalem yakıttır. Australian Institute of Petroleum, 6 Aralık 2026'da biten haftada en büyük beş şehir ortalamasını benzin için litre başına $1,89 ve dizel için $2,43 olarak açıkladı. Bu fiyatlarla 1,000 km, 100 km'de 12 litre benzin yakan bir karavanda yaklaşık $227; 8 litre yakan bir arabada yaklaşık $151 tutar; yani daha ağır bir karavan çalıştığı her gün daha pahalıya gelir."
           ],
           "tips": [
             "Kiralama ek ürünleri yüzlerce dolar ekleyebilir",
@@ -41094,15 +41094,15 @@
     },
     "is-wikicamps-free": {
       "title": "WikiCamps Ücretsiz mi? 2027'de WikiCamps Ne Kadar",
-      "description": "WikiCamps ne kadar? 2027'de platform başına bir kez A$9.99; ücretsiz de abonelik de değil, hâlâ reklam gösteriyor ve giriş gerektiriyor. Bu fiyata ne aldığınız burada.",
+      "description": "WikiCamps ne kadar? 2027'de platform başına bir kez A$9,99; ücretsiz de abonelik de değil, hâlâ reklam gösteriyor ve giriş gerektiriyor. Bu fiyata ne aldığınız burada.",
       "region": "Avustralya",
       "imageAlt": "Avustralya kamp alanında çadır, uyku tulumu ve sırt çantası",
-      "intro": "WikiCamps ücretsiz mi? Hayır. WikiCamps A$9.99 tutar, iPhone için bir kez veya Android için bir kez ödenir ve abonelik değildir. Kampçıları fiyattan daha çok rahatsız eden, yanında gelenlerdir: ödedikleri uygulamadaki reklamlar ve sürekli yeniden giriş yapmaları gereken hesap. Biz AussieCamps uygulamasını yapıyoruz: indirmesi ücretsiz, reklam göstermeyen ve hiç giriş istemeyen bir kamp uygulaması.",
+      "intro": "WikiCamps ücretsiz mi? Hayır. WikiCamps A$9,99 tutar, iPhone için bir kez veya Android için bir kez ödenir ve abonelik değildir. Kampçıları fiyattan daha çok rahatsız eden, yanında gelenlerdir: ödedikleri uygulamadaki reklamlar ve sürekli yeniden giriş yapmaları gereken hesap. Biz AussieCamps uygulamasını yapıyoruz: indirmesi ücretsiz, reklam göstermeyen ve hiç giriş istemeyen bir kamp uygulaması.",
       "sections": [
         {
           "heading": "WikiCamps ücretsiz mi? Ne kadar?",
           "body": [
-            "Hayır. <a data-guide=\"wikicamps-alternatives\">WikiCamps</a> A$9.99 tutar. Bir kez ödersiniz ve sizde kalır, aylık veya yıllık ücret yoktur.",
+            "Hayır. <a data-guide=\"wikicamps-alternatives\">WikiCamps</a> A$9,99 tutar. Bir kez ödersiniz ve sizde kalır, aylık veya yıllık ücret yoktur.",
             "Püf noktası, bir satın almanın tek bir platformu kapsamasıdır. Android telefondan iPhone'a geçerseniz yeniden satın alırsınız. Yeni Zelanda ayrı bir uygulamadır ve kendi fiyatı vardır, bu yüzden Tasman'ı geçen bir gezi iki satın alma demektir."
           ],
           "tips": [
@@ -41120,7 +41120,7 @@
             "rows": [
               [
                 "Başlamak için",
-                "A$9.99",
+                "A$9,99",
                 "İndirmesi ücretsiz, uygulama içi satın almalarla"
               ],
               [
@@ -41204,15 +41204,15 @@
       "faq": [
         [
           "WikiCamps abonelik mi?",
-          "Hayır. WikiCamps her platform için A$9.99 tutarında tek seferlik bir satın almadır ve hiçbir şey yenilenmez."
+          "Hayır. WikiCamps her platform için A$9,99 tutarında tek seferlik bir satın almadır ve hiçbir şey yenilenmez."
         ],
         [
           "WikiCamps tek seferlik ödeme mi?",
-          "Evet. iPhone için bir kez veya Android için bir kez A$9.99 ödersiniz. Diğer platforma geçmek yeniden satın almak demektir."
+          "Evet. iPhone için bir kez veya Android için bir kez A$9,99 ödersiniz. Diğer platforma geçmek yeniden satın almak demektir."
         ],
         [
           "WikiCamps Avustralya'da ne kadar?",
-          "A$9.99, platform başına bir kez ödenir. Yeni Zelanda uygulaması ayrı bir satın almadır."
+          "A$9,99, platform başına bir kez ödenir. Yeni Zelanda uygulaması ayrı bir satın almadır."
         ],
         [
           "WikiCamps ödedikten sonra da reklam gösteriyor mu?",
@@ -41340,7 +41340,7 @@
             "rows": [
               [
                 "Başlamak için",
-                "A$9.99",
+                "A$9,99",
                 "İndirmesi ücretsiz, uygulama içi satın alımlarla"
               ],
               [
@@ -61207,10 +61207,10 @@
     },
     "camping-app-prices-australia-2027": {
       "title": "Avustralya Kamp Uygulaması Fiyatları 2027: WikiCamps, CAMPS, CamperMate ve Diğerleri Karşılaştırıldı",
-      "description": "Avustralya'daki kamp uygulamalarının 2027 fiyatları: WikiCamps tek seferlik A$9.99, CAMPS ücretsiz denemenin ardından yılda A$14.99, CamperMate ve Hipcamp ücretsiz, Full Range ve ExplorOz üyelikleri ve AussieCamps.",
+      "description": "Avustralya'daki kamp uygulamalarının 2027 fiyatları: WikiCamps tek seferlik A$9,99, CAMPS ücretsiz denemenin ardından yılda A$14,99, CamperMate ve Hipcamp ücretsiz, Full Range ve ExplorOz üyelikleri ve AussieCamps.",
       "region": "Avustralya",
       "imageAlt": "New South Wales Central Coast'ta, Wybung'daki Freemans kamp alanında çadırlar ve kamp sandalyeleri",
-      "intro": "Avustralya'da kamp uygulamalarının fiyatı sıfırdan yılda yaklaşık A$100'e kadar uzanıyor. WikiCamps tek seferlik A$9.99, CAMPS (Camps Australia Wide) yedi gün ücretsiz, sonra yılda A$14.99; CamperMate ile Hipcamp ücretsiz indiriliyor, Full Range Camping ve ExplorOz ise yıllık üyelik ya da yükseltme satıyor. Aşağıdaki tablo her uygulamanın ne kadar tuttuğunu, paranızın karşılığında ne aldığınızı ve reklam gösterip göstermediğini karşılaştırıyor; bilgiler App Store'dan ve her geliştiricinin sitesinden 20 Ekim ve 19 Aralık 2026'da okundu. AussieCamps'i biz yapıyoruz, o da tabloda yer alıyor.",
+      "intro": "Avustralya'da kamp uygulamalarının fiyatı sıfırdan yılda yaklaşık A$100'e kadar uzanıyor. WikiCamps tek seferlik A$9,99, CAMPS (Camps Australia Wide) yedi gün ücretsiz, sonra yılda A$14,99; CamperMate ile Hipcamp ücretsiz indiriliyor, Full Range Camping ve ExplorOz ise yıllık üyelik ya da yükseltme satıyor. Aşağıdaki tablo her uygulamanın ne kadar tuttuğunu, paranızın karşılığında ne aldığınızı ve reklam gösterip göstermediğini karşılaştırıyor; bilgiler App Store'dan ve her geliştiricinin sitesinden 20 Ekim ve 19 Aralık 2026'da okundu. AussieCamps'i biz yapıyoruz, o da tabloda yer alıyor.",
       "sections": [
         {
           "heading": "2027'de her uygulamanın fiyatı",
@@ -61233,12 +61233,12 @@
             "rows": [
               [
                 "WikiCamps Australia",
-                "Platform başına A$9.99",
+                "Platform başına A$9,99",
                 "Tek seferlik satın alma, abonelik yok"
               ],
               [
                 "CAMPS (Camps Australia Wide)",
-                "7 gün ücretsiz, sonra yılda A$14.99",
+                "7 gün ücretsiz, sonra yılda A$14,99",
                 "Yıllık abonelik"
               ],
               [
@@ -61253,17 +61253,17 @@
               ],
               [
                 "Full Range Camping",
-                "Ücretsiz; Premium yılda A$49.99 ya da ömür boyu A$99.99",
+                "Ücretsiz; Premium yılda A$49,99 ya da ömür boyu A$99,99",
                 "Ücretsiz katman artı üyelik"
               ],
               [
                 "ExplorOz Traveller",
-                "Peşin A$59.99; topo haritalar ve Pro erişimi ayrıca",
+                "Peşin A$59,99; topo haritalar ve Pro erişimi ayrıca",
                 "Peşin ödeme artı uygulama içi satın almalar"
               ],
               [
                 "AussieCamps",
-                "Ücretsiz indirme; AussieCamps Pass A$3.99 ile A$15.99 arası",
+                "Ücretsiz indirme; AussieCamps Pass A$3,99 ile A$15,99 arası",
                 "Haftalık Pass ya da tek seferlik ömür boyu Pass, reklam yok"
               ]
             ]
@@ -61272,11 +61272,11 @@
         {
           "heading": "WikiCamps: bir kez ödersiniz, reklamlar kalır",
           "body": [
-            "<a data-guide=\"wikicamps-alternatives\">WikiCamps</a> Australia bir kez ödenen A$9.99 tutuyor ve sitesi abonelik olmadığını söylüyor. Bir satın alma tek bir platformu kapsıyor; yani Android'den iPhone'a geçerseniz yeniden satın almanız gerekir. WikiCamps New Zealand da kendi fiyatı olan ayrı bir uygulama.",
+            "<a data-guide=\"wikicamps-alternatives\">WikiCamps</a> Australia bir kez ödenen A$9,99 tutuyor ve sitesi abonelik olmadığını söylüyor. Bir satın alma tek bir platformu kapsıyor; yani Android'den iPhone'a geçerseniz yeniden satın almanız gerekir. WikiCamps New Zealand da kendi fiyatı olan ayrı bir uygulama.",
             "Karşılığında Avustralya kamplarının kullanıcıların oluşturduğu en büyük listesini, diğer gezginlerin yorum ve fotoğraflarını ve sinyal olmadan kullanılabilen üç taneye kadar geziyi alıyorsunuz. Bedeli ise ücretli uygulamanın içindeki reklamlar ve sürekli oturum açık tutmanız gereken bir hesap. WikiCamps'in ücretsiz olup olmadığını anlatan rehber ayrıntılara giriyor."
           ],
           "tips": [
-            "Platform başına bir kez A$9.99",
+            "Platform başına bir kez A$9,99",
             "Ödedikten sonra da reklam var",
             "Hesap gerekli"
           ]
@@ -61284,11 +61284,11 @@
         {
           "heading": "CAMPS: ücretsiz deneme, sonra yıllık",
           "body": [
-            "Camps Australia Wide'ın uygulaması CAMPS yedi gün ücretsiz denenebiliyor, ardından yılda A$14.99 tutuyor ve istediğiniz zaman iptal edebiliyorsunuz. Ekibi 1992'den beri yolda; şirket, listelediği yerleri kendisinin ziyaret edip kontrol ettiğini ve ücretli listeleme olmadığını söylüyor.",
-            "İlk yıl <a data-guide=\"wikicamps-alternatives\">WikiCamps</a>'ten A$5 daha pahalı, üç yılda ise WikiCamps'in tek seferlik A$9.99'una karşı yaklaşık A$45 tutuyor. Çevrimdışı haritalar ve yerlerin tüm bilgileri ücretli erişimin parçası."
+            "Camps Australia Wide'ın uygulaması CAMPS yedi gün ücretsiz denenebiliyor, ardından yılda A$14,99 tutuyor ve istediğiniz zaman iptal edebiliyorsunuz. Ekibi 1992'den beri yolda; şirket, listelediği yerleri kendisinin ziyaret edip kontrol ettiğini ve ücretli listeleme olmadığını söylüyor.",
+            "İlk yıl <a data-guide=\"wikicamps-alternatives\">WikiCamps</a>'ten A$5 daha pahalı, üç yılda ise WikiCamps'in tek seferlik A$9,99'una karşı yaklaşık A$45 tutuyor. Çevrimdışı haritalar ve yerlerin tüm bilgileri ücretli erişimin parçası."
           ],
           "tips": [
-            "7 gün ücretsiz, sonra yılda A$14.99",
+            "7 gün ücretsiz, sonra yılda A$14,99",
             "Kontrol edilmiş yerler, ücretli listeleme yok",
             "Üç yılda yaklaşık A$45"
           ]
@@ -61308,23 +61308,23 @@
         {
           "heading": "Üyelikler: Full Range Camping ve ExplorOz",
           "body": [
-            "Eski adı FreeRange Camping olan Full Range Camping ücretsiz kullanılıyor; App Store'da Premium üyelik yılda A$49.99 ya da ömür boyu A$99.99. Premium, listelere çevrimdışı erişim ve üye indirimleri ekliyor; uygulamada ayrıca ev bakıcılığı (house sitting) ve Help Out ilanları da var.",
-            "ExplorOz Traveller peşin A$59.99 tutuyor ve 4x4 sürücülerine ve ıssız bölge yolculuklarına yönelik. Çevrimdışı kullanım için gereken EOTopo topografik haritaları ve Pro erişimi, yıllık seçenekleriyle birlikte uygulama içi satın alma olarak ayrıca satılıyor. Buradaki en pahalı uygulama, ama patikalar ve uzak bölgeler için en ayrıntılısı da o."
+            "Eski adı FreeRange Camping olan Full Range Camping ücretsiz kullanılıyor; App Store'da Premium üyelik yılda A$49,99 ya da ömür boyu A$99,99. Premium, listelere çevrimdışı erişim ve üye indirimleri ekliyor; uygulamada ayrıca ev bakıcılığı (house sitting) ve Help Out ilanları da var.",
+            "ExplorOz Traveller peşin A$59,99 tutuyor ve 4x4 sürücülerine ve ıssız bölge yolculuklarına yönelik. Çevrimdışı kullanım için gereken EOTopo topografik haritaları ve Pro erişimi, yıllık seçenekleriyle birlikte uygulama içi satın alma olarak ayrıca satılıyor. Buradaki en pahalı uygulama, ama patikalar ve uzak bölgeler için en ayrıntılısı da o."
           ],
           "tips": [
-            "Full Range Premium: yılda A$49.99",
-            "ExplorOz: A$59.99, haritalar ayrıca",
+            "Full Range Premium: yılda A$49,99",
+            "ExplorOz: A$59,99, haritalar ayrıca",
             "Uzak 4x4 gezileri için en iyisi"
           ]
         },
         {
           "heading": "AussieCamps: ücretsiz indirme, reklam yok, giriş yok",
           "body": [
-            "AussieCamps ücretsiz indiriliyor. Haritada arama yapmak ve iş ortağımız BookEasy üzerinden otel, motel, tatil parkı ve tur rezervasyonu ücretsiz. Kamp alanları, dinlenme alanları, <a data-guide=\"dump-points-australia-guide\">atık boşaltma noktaları</a>, su, milli parklar, rehberler, koleksiyonlar ve geziler için AussieCamps Pass gerekiyor: haftalık bir abonelik ya da tek seferlik ömür boyu bir satın alma. Avustralya App Store'unda uygulama içi satın almalar A$3.99 ile A$15.99 arasında listeleniyor.",
+            "AussieCamps ücretsiz indiriliyor. Haritada arama yapmak ve iş ortağımız BookEasy üzerinden otel, motel, tatil parkı ve tur rezervasyonu ücretsiz. Kamp alanları, dinlenme alanları, <a data-guide=\"dump-points-australia-guide\">atık boşaltma noktaları</a>, su, milli parklar, rehberler, koleksiyonlar ve geziler için AussieCamps Pass gerekiyor: haftalık bir abonelik ya da tek seferlik ömür boyu bir satın alma. Avustralya App Store'unda uygulama içi satın almalar A$3,99 ile A$15,99 arasında listeleniyor.",
             "Reklam ve hesap yok; bu yüzden uygulama sizi <a data-guide=\"camping-without-phone-signal\">sinyal olmayan</a> bir kampta oturumdan atamaz ve kaydettiğiniz yerler iCloud üzerinden eşitlenir. AussieCamps, park kurumları, yol idareleri ve açık veri setlerinden 1,838 kamp alanı, 5,552 dinlenme alanı ve 1,393 atık boşaltma noktası listeliyor; yer ayrıntıları telefonda saklanıyor. Yalnızca iPhone'da çalışıyor ve gezgin yorumları yok; bazı kampçıların WikiCamps'i de yanında tutmasının başlıca nedeni bu."
           ],
           "tips": [
-            "Ücretsiz indirme, Pass A$3.99'dan başlıyor",
+            "Ücretsiz indirme, Pass A$3,99'dan başlıyor",
             "Reklam yok, hesap yok",
             "Yalnızca iPhone, yorum yok"
           ]
@@ -61333,7 +61333,7 @@
           "heading": "Geziniz için en ucuzu hangisi",
           "body": [
             "Bir ya da iki haftalık bir tatil için ücretsiz bir uygulamayla ya da kısa bir AussieCamps Pass ile başlayın; daha büyük bir şeye ancak ihtiyacınız olan yerleri kaçırırsa para verin. Bir ara yıl ya da working holiday için <a data-guide=\"wikicamps-alternatives\">WikiCamps</a> gibi tek seferlik bir satın alma ya da AussieCamps ömür boyu Pass, üç ay da gezseniz üç yıl da gezseniz aynı tutar.",
-            "Her yıl yola çıkan emekli gezginler (grey nomads) için tek seferlik bir satın almayı, gezmeyi beklediğiniz yıllar boyunca CAMPS'in yıllık A$14.99'u ya da Full Range Premium'un A$49.99'u ile karşılaştırın. Birçok gezgin iki uygulamayı birlikte kullanıyor: biri yorumlar için, diğeri resmi veriler ve gezi planlaması için."
+            "Her yıl yola çıkan emekli gezginler (grey nomads) için tek seferlik bir satın almayı, gezmeyi beklediğiniz yıllar boyunca CAMPS'in yıllık A$14,99'u ya da Full Range Premium'un A$49,99'u ile karşılaştırın. Birçok gezgin iki uygulamayı birlikte kullanıyor: biri yorumlar için, diğeri resmi veriler ve gezi planlaması için."
           ],
           "tips": [
             "Kısa tatil: ücretsiz ya da kısa Pass",
@@ -61345,19 +61345,19 @@
       "faq": [
         [
           "Avustralya'da hangi kamp uygulamaları ücretsiz?",
-          "CamperMate ve Hipcamp ücretsiz indiriliyor; Hipcamp rezerve ettiğiniz konaklamalar için ücret alıyor. AussieCamps ve Full Range Camping ücretsiz indiriliyor ve ücretli yükseltmeler sunuyor, CAMPS ise yıllık ücretinden önce yedi günlük ücretsiz deneme veriyor. WikiCamps ücretli: tek seferlik A$9.99."
+          "CamperMate ve Hipcamp ücretsiz indiriliyor; Hipcamp rezerve ettiğiniz konaklamalar için ücret alıyor. AussieCamps ve Full Range Camping ücretsiz indiriliyor ve ücretli yükseltmeler sunuyor, CAMPS ise yıllık ücretinden önce yedi günlük ücretsiz deneme veriyor. WikiCamps ücretli: tek seferlik A$9,99."
         ],
         [
           "WikiCamps 2027'de ne kadar?",
-          "A$9.99; iPhone için bir kez ya da Android için bir kez ödeniyor, abonelik yok. Yeni Zelanda uygulaması ayrı bir satın alma."
+          "A$9,99; iPhone için bir kez ya da Android için bir kez ödeniyor, abonelik yok. Yeni Zelanda uygulaması ayrı bir satın alma."
         ],
         [
           "CAMPS uygulaması (Camps Australia Wide) ne kadar?",
-          "Yedi gün ücretsiz, sonra yılda A$14.99 ve istediğiniz zaman iptal edebilirsiniz. Fiyatı 19 Aralık 2026'da Camps Australia Wide sitesinde kontrol ettik."
+          "Yedi gün ücretsiz, sonra yılda A$14,99 ve istediğiniz zaman iptal edebilirsiniz. Fiyatı 19 Aralık 2026'da Camps Australia Wide sitesinde kontrol ettik."
         ],
         [
           "Hangi kamp uygulamasında ücretsiz deneme ve yıllık abonelik var?",
-          "CAMPS (Camps Australia Wide) yedi günlük ücretsiz deneme sunuyor, sonra yılda A$14.99. Full Range Camping'in Premium'u yıllık üyelik ya da ömür boyu satın alma; ExplorOz ise yıllık harita erişimini uygulama içi satın alma olarak satıyor."
+          "CAMPS (Camps Australia Wide) yedi günlük ücretsiz deneme sunuyor, sonra yılda A$14,99. Full Range Camping'in Premium'u yıllık üyelik ya da ömür boyu satın alma; ExplorOz ise yıllık harita erişimini uygulama içi satın alma olarak satıyor."
         ]
       ],
       "sources": [
@@ -61769,7 +61769,7 @@
             "rows": [
               [
                 "AussieCamps",
-                "Ücretsiz indirme; Pass A$3.99 ile A$15.99 arası",
+                "Ücretsiz indirme; Pass A$3,99 ile A$15,99 arası",
                 "Hayır; yer bilgileri telefonda saklanır",
                 "Hayır; Apple Maps veya Google Maps'i açar",
                 "Hayır",
@@ -61801,7 +61801,7 @@
               ],
               [
                 "Sygic GPS Truck & Caravan",
-                "Ücretsiz indirme; Camper Australia A$79.99",
+                "Ücretsiz indirme; Camper Australia A$79,99",
                 "Evet",
                 "Evet",
                 "Evet: tür, boyut ve ağırlık",
@@ -61809,7 +61809,7 @@
               ],
               [
                 "CoPilot GPS",
-                "14 gün ücretsiz; karavan planı yılda A$41.99'dan başlar",
+                "14 gün ücretsiz; karavan planı yılda A$41,99'dan başlar",
                 "Evet",
                 "Evet",
                 "Evet, RV sınırları içinde",
@@ -61817,7 +61817,7 @@
               ],
               [
                 "Hema 4WD Maps ve ExplorOz Traveller",
-                "Bir kez A$99.99; A$59.99 artı harita erişimi",
+                "Bir kez A$99,99; A$59,99 artı harita erişimi",
                 "4WD parkurlu topografik haritalar",
                 "ExplorOz: rota yönlendirmesi; Hema: konum ve rotalar",
                 "Hayır",
@@ -61831,7 +61831,7 @@
           "body": [
             "AussieCamps, navigasyondan farklı bir soruyu yanıtlar: nerede mola vereceğiniz, doldurma yapacağınız ve uyuyacağınız. Park kurumlarının, karayolu idarelerinin ve kamuya açık tesis veri setlerinin 5,552 dinlenme alanını, 1,838 kamp alanını, 1,393 <a data-guide=\"dump-points-australia-guide\">atık boşaltma noktasını</a> ve 3,004 içme suyu noktasını barındırır; bunları tarihlerle, her etap için sürüş süresiyle ve her varış günü için hava tahminiyle bir geziye dönüştürürsünüz.",
             "Uzak bir yola çıkmadan önce sınırlarını net bilin. Çevrimdışı haritası ve adım adım yönlendirmesi yoktur: yer bilgileri telefonda saklanır ve sinyal olmadan da okunabilir, ancak harita, yol tarifi, hava durumu ve fotoğraflar bağlantı ister; Yol tarifi düğmesi sizi Apple Maps'e ya da Google Maps'e yönlendirir. Yalnızca iPhone içindir ve gezgin yorumu yoktur.",
-            "İndirmek ücretsizdir; geziler ve kamp verileri için AussieCamps Pass, Avustralya App Store'da A$3.99 ile A$15.99 arasında listelenir. Reklam ve hesap yoktur. Onu biz yapıyoruz ve bu rehberdeki başka hiçbir firma listelenmek için ödeme yapmadı."
+            "İndirmek ücretsizdir; geziler ve kamp verileri için AussieCamps Pass, Avustralya App Store'da A$3,99 ile A$15,99 arasında listelenir. Reklam ve hesap yoktur. Onu biz yapıyoruz ve bu rehberdeki başka hiçbir firma listelenmek için ödeme yapmadı."
           ],
           "tips": [
             "Dönüşleri değil durakları planlar",
@@ -61879,43 +61879,43 @@
           "heading": "5. Sygic GPS Truck & Caravan: aracınızı bilen rotalama",
           "body": [
             "Sygic GPS Truck & Caravan, araç türünü, boyutunu, ağırlığını ve römork sayısını girmenizi sağlar, sonra alçak köprülerden ve dar sokaklardan kaçınan bir rota hesaplar. Haritalar çevrimdışı kullanım için telefonda saklanır, CarPlay ile çalışır ve Avustralya'dan 1,798 puanla 4.4 almıştır.",
-            "İndirmek ücretsizdir; Avustralya App Store'da Camper Australia satın alımı A$79.99 olarak listelenir, canlı trafik ve hız kamerası eklentileri ayrıca satılır. Nerede kamp yapabileceğinizi söylemez, yani gece duraklarını bulmak için yine bir rehbere ihtiyacınız olur."
+            "İndirmek ücretsizdir; Avustralya App Store'da Camper Australia satın alımı A$79,99 olarak listelenir, canlı trafik ve hız kamerası eklentileri ayrıca satılır. Nerede kamp yapabileceğinizi söylemez, yani gece duraklarını bulmak için yine bir rehbere ihtiyacınız olur."
           ],
           "tips": [
             "Yükseklik, uzunluk ve ağırlığı girin",
-            "Camper Australia A$79.99",
+            "Camper Australia A$79,99",
             "Trafik ve kameralar ek ücretli"
           ]
         },
         {
           "heading": "6. CoPilot GPS: önce deneyebileceğiniz bir karavan planı",
           "body": [
-            "Trimble Maps'in CoPilot GPS uygulaması 14 gün ücretsiz çevrimdışı sesli navigasyon sunar, sonra uygulama içinde planlar satar. Avustralya App Store'da 1 Year Caravan Navigation A$41.99 ve A$48.99 olarak, 1 Year Car Navigation ise A$21.99 ve A$24.49 olarak listelenir; CarPlay'i destekler. Avustralya'dan 152 puanla 3.4 almıştır.",
+            "Trimble Maps'in CoPilot GPS uygulaması 14 gün ücretsiz çevrimdışı sesli navigasyon sunar, sonra uygulama içinde planlar satar. Avustralya App Store'da 1 Year Caravan Navigation A$41,99 ve A$48,99 olarak, 1 Year Car Navigation ise A$21,99 ve A$24,49 olarak listelenir; CarPlay'i destekler. Avustralya'dan 152 puanla 3.4 almıştır.",
             "RV rotalaması, emperyal birimlerle belirtilen azami değerlere göre kurulmuştur: 14 ft yükseklik, 102 in genişlik, 45 ft uzunluk ve 26,000 lb; yaklaşık olarak 4.3 m, 2.6 m, 13.7 m ve 11.8 ton. Uygulama sayfası ayrıca RV navigasyonunun her bölgede bulunmadığını belirtir, bu yüzden ödeme yapmadan önce karavan rotalamasının kendi Avustralya rotanızda çalıştığını ücretsiz denemeyle doğrulayın."
           ],
           "tips": [
             "14 gün ücretsiz",
-            "Karavan planı yılda A$41.99'dan",
+            "Karavan planı yılda A$41,99'dan",
             "RV rotalamasını denemede test edin"
           ]
         },
         {
           "heading": "7. Hema 4WD Maps ve ExplorOz Traveller: yol parkura dönüştüğünde",
           "body": [
-            "Asfaltın dışında genel haritalar zayıflar ve iki Avustralya topo uygulaması devreye girer. Hema 4WD Maps bir kez A$99.99'dur ve Hema'nın tüm Avustralya için gezi ve 4WD haritalarını önceden yükler; ara noktalar, rota çizimi ve iz kaydı sunar, ancak App Store'daki son güncellemesi Eylül 2022'deydi. Hema'nın kendi web sitesi artık Memory-Map ile yapılmış, indirmesi ücretsiz ve haritalarını tek seferlik A$99 paket olarak satan daha yeni bir Hema 4WD Maps uygulamasını da anlatıyor. ExplorOz Traveller A$59.99'dur ve buna ek olarak çevrimdışı harita erişimi gerekir; erişim yılda A$59.99'dan ya da dört yıllık sürüm için A$79.99'dan başlar, ayrıca 100,000 yer ve parkur erişim notu ekler.",
+            "Asfaltın dışında genel haritalar zayıflar ve iki Avustralya topo uygulaması devreye girer. Hema 4WD Maps bir kez A$99,99'dur ve Hema'nın tüm Avustralya için gezi ve 4WD haritalarını önceden yükler; ara noktalar, rota çizimi ve iz kaydı sunar, ancak App Store'daki son güncellemesi Eylül 2022'deydi. Hema'nın kendi web sitesi artık Memory-Map ile yapılmış, indirmesi ücretsiz ve haritalarını tek seferlik A$99 paket olarak satan daha yeni bir Hema 4WD Maps uygulamasını da anlatıyor. ExplorOz Traveller A$59,99'dur ve buna ek olarak çevrimdışı harita erişimi gerekir; erişim yılda A$59,99'dan ya da dört yıllık sürüm için A$79,99'dan başlar, ayrıca 100,000 yer ve parkur erişim notu ekler.",
             "İkisi de karavan rotalamalı bir karayolu navigasyonu değildir. Hema ile ExplorOz karşılaştırmamız, aralarında seçim yapanlar için birkaç yıllık fiyatları, cihazları ve verileri, ayrıca hangi Hema uygulamasını aldığınızı ele alır."
           ],
           "tips": [
             "4WD parkurlu topo haritalar",
-            "Hema: bir kez A$99.99",
-            "ExplorOz: A$59.99 artı haritalar"
+            "Hema: bir kez A$99,99",
+            "ExplorOz: A$59,99 artı haritalar"
           ]
         },
         {
           "heading": "Bilmeye değer diğerleri",
           "body": [
             "Campervan and Motorhome Club of Australia'nın CMCA Traveller uygulaması, üyelerin daha uygun rotalar için aracın yüksekliğini, ağırlığını ve uzunluğunu girmesine izin verir, CarPlay ve Android Auto ile çalışır ve 200,000'den fazla ilgi noktası listeler. Geçerli bir CMCA üyeliği gerekir ve Avustralya'dan 25 puanla 3.2 almıştır.",
-            "Avenza Maps ücretsizdir ve çevrimdışı kullanabileceğiniz coğrafi referanslı haritalar satar; bunlar arasında A$1.49'dan başlayan NSW topo ve Geoscience Australia paftaları ile A$7.99 ve A$14.99'luk Hema harita ürünleri vardır. TomTom GO Expert de araç boyutlarını alır, ancak sayfası kamyonlar için yazılmıştır ve 12 aylık aboneliği A$39.99'dur."
+            "Avenza Maps ücretsizdir ve çevrimdışı kullanabileceğiniz coğrafi referanslı haritalar satar; bunlar arasında A$1,49'dan başlayan NSW topo ve Geoscience Australia paftaları ile A$7,99 ve A$14,99'luk Hema harita ürünleri vardır. TomTom GO Expert de araç boyutlarını alır, ancak sayfası kamyonlar için yazılmıştır ve 12 aylık aboneliği A$39,99'dur."
           ],
           "tips": [
             "Kulüp üyeleri için CMCA Traveller",
@@ -61951,7 +61951,7 @@
       "faq": [
         [
           "Avustralya için en iyi çevrimdışı navigasyon uygulaması hangisi?",
-          "Asfalt yollar için, sinyalden çıkmadan önce bölgeleri indirdiğiniz, ikisi de ücretsiz Google Maps veya Apple Maps. Organic Maps, arama dahil tamamen çevrimdışı çalışan ücretsiz seçenektir. Karavan çekiyorsanız Sygic GPS Truck & Caravan yüksekliğe, uzunluğa ve ağırlığa göre rota çizer; Camper Australia satın alımı Avustralya App Store'da A$79.99 olarak listelenir."
+          "Asfalt yollar için, sinyalden çıkmadan önce bölgeleri indirdiğiniz, ikisi de ücretsiz Google Maps veya Apple Maps. Organic Maps, arama dahil tamamen çevrimdışı çalışan ücretsiz seçenektir. Karavan çekiyorsanız Sygic GPS Truck & Caravan yüksekliğe, uzunluğa ve ağırlığa göre rota çizer; Camper Australia satın alımı Avustralya App Store'da A$79,99 olarak listelenir."
         ],
         [
           "Avustralya'da karavanlar için alçak köprülerden kaçınan navigasyon uygulaması hangisi?",
@@ -62030,7 +62030,7 @@
                 "AussieCamps",
                 "Kamp haritası ve gezi planlayıcı",
                 "Var (henüz yeterli puan yok)",
-                "Ücretsiz; Pass A$3.99 ile A$15.99 arası",
+                "Ücretsiz; Pass A$3,99 ile A$15,99 arası",
                 "Araç rezerve edildikten sonra her geceyi planlamak"
               ],
               [
@@ -62082,7 +62082,7 @@
           "heading": "1. AussieCamps: araç elinize geçince nerede uyuyacağınız",
           "body": [
             "Aracı kiralamak işin kolay kısmı; geziler gecelerin hesabında bozulur. AussieCamps, park kurumlarının, karayolu idarelerinin ve kamuya açık veri setlerinin 1,838 kamp alanını, 5,552 dinlenme alanını ve 1,393 <a data-guide=\"dump-points-australia-guide\">atık boşaltma noktasını</a> haritalar ve bunları su, tuvalet, duş, elektrik, ücret ve araç erişimine göre filtreler. Geziye durak ekledikçe her etabın sürüş süresini ve vardığınız gün için hava tahminini gösterir.",
-            "Neleri yapmadığını söylemek dürüstlüktür. Araç kiralamaz, yalnızca iPhone içindir, gezgin yorumu yoktur ve yer bilgileri telefonda saklansa da harita, yol tarifi, hava tahmini ve fotoğraflar sinyal ister; çevrimdışı harita yoktur. İndirmek ücretsizdir, AussieCamps Pass A$3.99 ile A$15.99 arasında listelenir; reklam ve hesap yoktur. Onu biz yapıyoruz ve aşağıdaki firmaların hiçbiri dahil edilmek için ödeme yapmadı."
+            "Neleri yapmadığını söylemek dürüstlüktür. Araç kiralamaz, yalnızca iPhone içindir, gezgin yorumu yoktur ve yer bilgileri telefonda saklansa da harita, yol tarifi, hava tahmini ve fotoğraflar sinyal ister; çevrimdışı harita yoktur. İndirmek ücretsizdir, AussieCamps Pass A$3,99 ile A$15,99 arasında listelenir; reklam ve hesap yoktur. Onu biz yapıyoruz ve aşağıdaki firmaların hiçbiri dahil edilmek için ödeme yapmadı."
           ],
           "tips": [
             "Geceleri teslim alma ve iade yerine göre planlayın",
@@ -62520,17 +62520,17 @@
             "rows": [
               [
                 "Uygulama fiyatı",
-                "Tek seferlik A$99.99",
-                "Tek seferlik A$59.99, platform başına"
+                "Tek seferlik A$99,99",
+                "Tek seferlik A$59,99, platform başına"
               ],
               [
                 "Çevrimdışı haritalar",
                 "Hema gezi ve 4WD haritaları yüklü gelir",
-                "EOTopo, ayrıca yıllık A$59.99'dan"
+                "EOTopo, ayrıca yıllık A$59,99'dan"
               ],
               [
                 "Ek haritalar",
-                "Eyalet topo haritaları tanesi A$99.99",
+                "Eyalet topo haritaları tanesi A$99,99",
                 "EOTopo erişimine dahil"
               ],
               [
@@ -62560,7 +62560,7 @@
           "heading": "Aslında hangi Hema uygulamasını satın alıyorsunuz",
           "body": [
             "Hema'nın uygulama yelpazesi birkaç kez değişti ve ödeme yapmadan önce bu önemli. Daha yeni 4x4 Explorer uygulaması 21 Aralık 2026'da Avustralya, Yeni Zelanda ve Birleşik Krallık App Store'larında sayfa bulunamadı hatası verdi; yani App Store'da hâlâ satılan uygulama, sürüm geçmişi 2011'e uzanan Hema 4WD Maps.",
-            "Hema 4WD Maps sayfası, iPad'de iOS 27 ile uyumlu olmadığı uyarısını yapıyor ve iPad sahiplerini, kendini Hema 4WD Maps için Hema'nın resmen desteklenen uygulaması olarak tanıtan ücretsiz Memory-Map for All'a yönlendiriyor. Hema'nın kendi sitesi de Memory-Map ile çalışan daha yeni bir Hema 4WD Maps uygulamasını anlatıyor: indirmesi ücretsiz, 4WD Map Pack ise abonelik olmadan tek seferlik A$99 ve eski uygulamanın sahipleri için A$60'lık bir seçenek var. Bunu Avustralya App Store aramasında ayrı bir sayfa olarak bulamadık; bu yüzden aşağıdaki tablolardaki her fiyat ve puan App Store uygulamasına ait. Hema haritaları ayrıca Avenza Maps içinde tek harita ürünleri olarak A$7.99 ve A$14.99'a satılıyor."
+            "Hema 4WD Maps sayfası, iPad'de iOS 27 ile uyumlu olmadığı uyarısını yapıyor ve iPad sahiplerini, kendini Hema 4WD Maps için Hema'nın resmen desteklenen uygulaması olarak tanıtan ücretsiz Memory-Map for All'a yönlendiriyor. Hema'nın kendi sitesi de Memory-Map ile çalışan daha yeni bir Hema 4WD Maps uygulamasını anlatıyor: indirmesi ücretsiz, 4WD Map Pack ise abonelik olmadan tek seferlik A$99 ve eski uygulamanın sahipleri için A$60'lık bir seçenek var. Bunu Avustralya App Store aramasında ayrı bir sayfa olarak bulamadık; bu yüzden aşağıdaki tablolardaki her fiyat ve puan App Store uygulamasına ait. Hema haritaları ayrıca Avenza Maps içinde tek harita ürünleri olarak A$7,99 ve A$14,99'a satılıyor."
           ],
           "tips": [
             "4x4 Explorer App Store'dan kalktı",
@@ -62571,7 +62571,7 @@
         {
           "heading": "Bir yıllık ve dört yıllık fiyat",
           "body": [
-            "Hema daha basit bir hesap: bir kez A$99.99 ve bu, uygulamadaki tüm Hema 4WD haritalarını yenileme olmadan kapsıyor. ExplorOz maliyeti uygulama ve çevrimdışı harita olarak ikiye böler; toplam, güncelleme isteyip istemediğinize bağlı.",
+            "Hema daha basit bir hesap: bir kez A$99,99 ve bu, uygulamadaki tüm Hema 4WD haritalarını yenileme olmadan kapsıyor. ExplorOz maliyeti uygulama ve çevrimdışı harita olarak ikiye böler; toplam, güncelleme isteyip istemediğinize bağlı.",
             "Dört yıl boyunca EOTopo 2026 baskısı ExplorOz'a girmenin en ucuz yolu, ama tek bir baskı ve harita güncellemesi yok. Yıllık erişim haritayı güncel tutar, Pro Access ise canlı takip, web planlayıcı ve GPX dışa aktarma ekler."
           ],
           "tips": [
@@ -62589,28 +62589,28 @@
             "rows": [
               [
                 "Hema 4WD Maps",
-                "A$99.99",
-                "A$99.99"
+                "A$99,99",
+                "A$99,99"
               ],
               [
                 "Hema 4WD Maps artı bir eyalet topo haritası",
-                "A$199.98",
-                "A$199.98"
+                "A$199,98",
+                "A$199,98"
               ],
               [
                 "ExplorOz artı EOTopo 2026 4 Yıllık Erişim",
-                "A$139.98",
-                "A$139.98, harita güncellemesi yok"
+                "A$139,98",
+                "A$139,98, harita güncellemesi yok"
               ],
               [
                 "ExplorOz artı EOTopo Yıllık Erişim",
-                "A$119.98",
-                "A$299.95"
+                "A$119,98",
+                "A$299,95"
               ],
               [
                 "ExplorOz artı Pro Access",
-                "A$159.98",
-                "A$459.95"
+                "A$159,98",
+                "A$459,95"
               ]
             ]
           }
@@ -62643,7 +62643,7 @@
           "heading": "Gezi planlama, navigasyon ve GPX",
           "body": [
             "Hema 4WD Maps ile yol noktaları bırakabilir, rota çizebilir, yer adı arayabilir, iz kaydı alabilir, parkur ve yol noktalarını paylaşabilirsiniz; Memory-Map masaüstü yazılımıyla da Windows PC veya Mac'te planlama yapılır. Desteklenen uygulama Memory-Map for All, işaretleri, rotaları ve parkurları GPX olarak içe ve dışa aktarır.",
-            "ExplorOz Traveller çevrimdışı rota yönlendirme ve gezi planlama, GPS takibi ve gezi kaydı, bir rota kitaplığı (eski adı Treks) ve 3D arazi sunar. GPX dışa aktarma, canlı takip ve bilgisayarda planlama için Traveller Web-App, yıllık A$99.99'luk Pro Access ile gelir."
+            "ExplorOz Traveller çevrimdışı rota yönlendirme ve gezi planlama, GPS takibi ve gezi kaydı, bir rota kitaplığı (eski adı Treks) ve 3D arazi sunar. GPX dışa aktarma, canlı takip ve bilgisayarda planlama için Traveller Web-App, yıllık A$99,99'luk Pro Access ile gelir."
           ],
           "tips": [
             "Hema: yol noktaları ve iz kayıtları",
@@ -62692,7 +62692,7 @@
               [
                 "Bu yıl tek bir büyük outback gezisi yapıyorsunuz",
                 "ExplorOz ile EOTopo Yıllık Erişim",
-                "A$119.98'e güncel harita, yerler ve parkur notları"
+                "A$119,98'e güncel harita, yerler ve parkur notları"
               ],
               [
                 "Uzun süredir Hema kâğıt harita kullanıyorsunuz",
@@ -62702,7 +62702,7 @@
               [
                 "Birkaç yıl boyunca bütçeniz kısıtlı",
                 "Hema 4WD Maps",
-                "Yenileme olmadan A$99.99"
+                "Yenileme olmadan A$99,99"
               ],
               [
                 "Bilgisayarda planlayıp parkur paylaşıyorsunuz",
@@ -62726,7 +62726,7 @@
           "heading": "İkisini de duraklar için AussieCamps ile birlikte kullanın",
           "body": [
             "Hema ve ExplorOz parkuru gösterir; AussieCamps ise her günün nerede biteceğine karar vermek içindir. Onu biz yapıyoruz ve park kurumlarından, karayolu idarelerinden ve kamu veri setlerinden 5.552 dinlenme alanını, 1.838 kamp alanını, 1.393 <a data-guide=\"dump-points-australia-guide\">boşaltım noktasını</a> ve 3.004 içme suyu noktasını ücretler, olanaklar ve erişim notlarıyla haritalıyor. Gecelerinizi bir gezide sıralayın; her etabın sürüş süresini ve varış gününüzün hava tahminini verir.",
-            "İki harita uygulamasının yerini tutmaz. Çevrimdışı haritası yok, harita, yol tarifi ve hava tahmini sinyal ister, yalnızca iPhone'da çalışır ve gezgin yorumu yoktur; yine de kapsama alanından çıktığınızda yer ayrıntıları telefonda okunabilir kalır. İndirmesi ücretsiz, AussieCamps Pass ise A$3.99 ile A$15.99 arasında listeleniyor."
+            "İki harita uygulamasının yerini tutmaz. Çevrimdışı haritası yok, harita, yol tarifi ve hava tahmini sinyal ister, yalnızca iPhone'da çalışır ve gezgin yorumu yoktur; yine de kapsama alanından çıktığınızda yer ayrıntıları telefonda okunabilir kalır. İndirmesi ücretsiz, AussieCamps Pass ise A$3,99 ile A$15,99 arasında listeleniyor."
           ],
           "tips": [
             "Geceleri, suyu ve boşaltım noktalarını planlayın",
@@ -62754,11 +62754,11 @@
         ],
         [
           "ExplorOz 2027'de ne kadar?",
-          "Uygulama Avustralya App Store'da tek seferlik A$59.99. Çevrimdışı haritalar ekstra: yıllık A$59.99'luk EOTopo Yıllık Erişim, dört yıla kadar çevrimdışı çalışan tek bir EOTopo 2026 baskısı için A$79.99 veya canlı takip, web uygulaması ve GPX dışa aktarma içeren yıllık A$99.99'luk ExplorOz Pro Access."
+          "Uygulama Avustralya App Store'da tek seferlik A$59,99. Çevrimdışı haritalar ekstra: yıllık A$59,99'luk EOTopo Yıllık Erişim, dört yıla kadar çevrimdışı çalışan tek bir EOTopo 2026 baskısı için A$79,99 veya canlı takip, web uygulaması ve GPX dışa aktarma içeren yıllık A$99,99'luk ExplorOz Pro Access."
         ],
         [
           "Hema 4x4 Explorer uygulaması hâlâ mevcut mu?",
-          "Avustralya App Store'da değil: sayfası (4x4 Explorer) 21 Aralık 2026'da sayfa bulunamadı hatası verdi. Hema 4WD Maps App Store'da hâlâ A$99.99'a satılıyor, Hema'nın sitesi A$99'luk harita paketiyle daha yeni bir Hema 4WD Maps uygulaması satıyor ve ücretsiz bir uygulama olan Memory-Map for All kendini Hema 4WD Maps için Hema'nın resmen desteklenen uygulaması olarak tanımlıyor."
+          "Avustralya App Store'da değil: sayfası (4x4 Explorer) 21 Aralık 2026'da sayfa bulunamadı hatası verdi. Hema 4WD Maps App Store'da hâlâ A$99,99'a satılıyor, Hema'nın sitesi A$99'luk harita paketiyle daha yeni bir Hema 4WD Maps uygulaması satıyor ve ücretsiz bir uygulama olan Memory-Map for All kendini Hema 4WD Maps için Hema'nın resmen desteklenen uygulaması olarak tanımlıyor."
         ],
         [
           "Hema ve ExplorOz telefon sinyali olmadan çalışır mı?",
