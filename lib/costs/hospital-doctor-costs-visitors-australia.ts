@@ -11,7 +11,7 @@ export const faq = [
 
 export default article({
   slug: "hospital-doctor-costs-visitors-australia",
-  publishAt: "2027-03-04",
+  publishAt: "2027-01-05",
   title: "Hospital and Doctor Costs for Visitors to Australia (2027)",
   description: "What public hospitals charge visitors without Medicare, from $524 for an emergency visit in Perth, who gets free care and where to go when sick on the road.",
   category: "Costs & budget",

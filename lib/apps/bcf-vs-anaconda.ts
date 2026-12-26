@@ -8,7 +8,7 @@ export const faq = [
 ] as const;
 
 export default article({
-  slug: "bcf-vs-anaconda", publishAt: "2027-01-02",
+  slug: "bcf-vs-anaconda", publishAt: "2027-03-03",
   title: "BCF vs Anaconda 2027: Which Is Better for Camping Gear?",
   description: "BCF or Anaconda for camping gear in 2027: store numbers, free Club BCF and Adventure Club memberships, price match, own brands, 4WD and fishing range, click and collect, and which to use for your kit.",
   category: "Camping guides", region: "Australia",

@@ -11,7 +11,7 @@ export const faq = [
 
 export default article({
   slug: "ambulance-cost-australia-visitors",
-  publishAt: "2027-03-05",
+  publishAt: "2027-01-06",
   title: "Ambulance Cost in Australia for Visitors: Every State (2027)",
   description: "An emergency ambulance costs visitors from $948 plus $8.56 a km in NSW to $2,179 in regional Victoria. Fees for each state, helicopters, and who pays after a crash.",
   category: "Costs & budget",

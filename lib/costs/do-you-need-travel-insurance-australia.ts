@@ -11,7 +11,7 @@ export const faq = [
 
 export default article({
   slug: "do-you-need-travel-insurance-australia",
-  publishAt: "2027-03-03",
+  publishAt: "2027-01-02",
   title: "Do You Need Travel Insurance for Australia in 2027?",
   description: "Travel insurance is not compulsory for most visitors to Australia, but Medicare helps people from only 11 countries. What a hospital and ambulance cost, and what to check.",
   category: "Trip planning",
