@@ -66,6 +66,19 @@ const targets: LinkTarget[] = [
   // Snakes and swag camping guides (Jan 2027).
   { pattern: /\bcamping without phone signal\b/i, slug: "camping-without-phone-signal" },
   { pattern: /\bsnakes and camping guide\b/i, slug: "snakes-camping-australia" },
+  // Insurance, accident and medical cost guides (Feb and Mar 2027): phrases only their own prose uses.
+  { pattern: /\bhospital and doctor costs guide\b/i, slug: "hospital-doctor-costs-visitors-australia" },
+  { pattern: /\bambulance costs guide\b/i, slug: "ambulance-cost-australia-visitors" },
+  { pattern: /\bcar accident guide\b/i, slug: "car-accident-australia-visitors" },
+  { pattern: /\bcaravan and motorhome insurance guide\b/i, slug: "caravan-motorhome-insurance-australia" },
+  { pattern: /\bmedicines and pharmacy guide\b/i, slug: "bringing-medicines-australia-pharmacy" },
+  { pattern: /\btravel insurance for Australia guide\b/i, slug: "do-you-need-travel-insurance-australia" },
+  { pattern: /\blost passport and theft guide\b/i, slug: "lost-stolen-passport-theft-camping-australia" },
+  { pattern: /\btowing rules guide\b/i, slug: "towing-caravan-australia-road-rules" },
+  { pattern: /\bworking holiday guide to buying a campervan\b/i, slug: "buying-a-campervan-australia-working-holiday" },
+  { pattern: /\btyre changing guide\b/i, slug: "how-to-change-a-tyre-campervan-australia" },
+  { pattern: /\bsolo travel guide\b/i, slug: "solo-campervan-travel-australia" },
+  { pattern: /\bhitting a kangaroo guide\b/i, slug: "hit-a-kangaroo-what-to-do-australia" },
   // Electric car road trip guide (Feb 2027).
   { pattern: /\bOur fuel cost guide\b/i, slug: "australia-road-trip-fuel-cost-2026" },
   // One trip and without a car guides (Feb 2027).

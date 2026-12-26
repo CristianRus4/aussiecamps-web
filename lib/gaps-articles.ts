@@ -33,11 +33,22 @@ import australiaAndNewZealandOneTrip, { faq as faqAustraliaAndNewZealandOneTrip 
 import travelAustraliaWithoutACar, { faq as faqTravelAustraliaWithoutACar } from "@/lib/costs/travel-australia-without-a-car";
 import electricCarRoadTripAustralia, { faq as faqElectricCarRoadTripAustralia } from "@/lib/costs/electric-car-road-trip-australia";
 import australiaInJulyCamping, { faq as faqAustraliaInJulyCamping } from "@/lib/costs/australia-in-july-camping";
+import doYouNeedTravelInsuranceAustralia, { faq as faqDoYouNeedTravelInsuranceAustralia } from "@/lib/costs/do-you-need-travel-insurance-australia";
+import hospitalDoctorCostsVisitorsAustralia, { faq as faqHospitalDoctorCostsVisitorsAustralia } from "@/lib/costs/hospital-doctor-costs-visitors-australia";
+import ambulanceCostAustraliaVisitors, { faq as faqAmbulanceCostAustraliaVisitors } from "@/lib/costs/ambulance-cost-australia-visitors";
+import carAccidentAustraliaVisitors, { faq as faqCarAccidentAustraliaVisitors } from "@/lib/costs/car-accident-australia-visitors";
+import healthInsuranceWorkingHolidayVisaAustralia, { faq as faqHealthInsuranceWorkingHolidayVisaAustralia } from "@/lib/costs/health-insurance-working-holiday-visa-australia";
+import caravanMotorhomeInsuranceAustralia, { faq as faqCaravanMotorhomeInsuranceAustralia } from "@/lib/costs/caravan-motorhome-insurance-australia";
+import campervanBreakdownRoadsideAssistanceAustralia, { faq as faqCampervanBreakdownRoadsideAssistanceAustralia } from "@/lib/costs/campervan-breakdown-roadside-assistance-australia";
+import travelInsuranceWithinAustralia, { faq as faqTravelInsuranceWithinAustralia } from "@/lib/costs/travel-insurance-within-australia";
+import bringingMedicinesAustraliaPharmacy, { faq as faqBringingMedicinesAustraliaPharmacy } from "@/lib/costs/bringing-medicines-australia-pharmacy";
+import lostStolenPassportTheftCampingAustralia, { faq as faqLostStolenPassportTheftCampingAustralia } from "@/lib/costs/lost-stolen-passport-theft-camping-australia";
+import emergencyNumbersAustralia, { faq as faqEmergencyNumbersAustralia } from "@/lib/costs/emergency-numbers-australia";
 
 /**
  * Gap guides added from the 22 December 2026 gaps job, in publish-date order.
  */
-export const gapsArticles: Article[] = [australiaInJanuaryFebruaryCamping, campingNoosaSunshineCoast, campingInYamba, bribieIslandCamping, campingSouthWestRocksCrescentHead, hotSpringsWithCampingAustralia, greatOceanRoadCaravanParksTorquayLorneApolloBay, campingForsterSealRocks, campingNaroomaMerimbulaEden, campingKiamaWollongong, eastGippslandCoastCamping, campingInverlochSouthGippsland, murrayRiverCampingNswVictoria, yorkePeninsulaCamping, sydneyToJervisBayDrive, melbourneToBrightDrive, albanyToEsperanceDrive, hobartToCradleMountainDrive, snakesCampingAustralia, swagCampingAustralia, caravanParkCabinsAustralia, farmStaysAustralia, petFriendlyAccommodationAustralia, carHireAustralia, esimSimCardPhoneCoverageAustraliaCamping, australiaInMarchAprilCamping, perthToKalgoorlieDrive, airlieBeachToCairnsDrive, rooftopTentsAustralia, fourWeeksAustraliaCampervanItinerary, australiaAndNewZealandOneTrip, travelAustraliaWithoutACar, electricCarRoadTripAustralia, australiaInJulyCamping];
+export const gapsArticles: Article[] = [australiaInJanuaryFebruaryCamping, campingNoosaSunshineCoast, campingInYamba, bribieIslandCamping, campingSouthWestRocksCrescentHead, hotSpringsWithCampingAustralia, greatOceanRoadCaravanParksTorquayLorneApolloBay, campingForsterSealRocks, campingNaroomaMerimbulaEden, campingKiamaWollongong, eastGippslandCoastCamping, campingInverlochSouthGippsland, murrayRiverCampingNswVictoria, yorkePeninsulaCamping, sydneyToJervisBayDrive, melbourneToBrightDrive, albanyToEsperanceDrive, hobartToCradleMountainDrive, snakesCampingAustralia, swagCampingAustralia, caravanParkCabinsAustralia, farmStaysAustralia, petFriendlyAccommodationAustralia, carHireAustralia, esimSimCardPhoneCoverageAustraliaCamping, australiaInMarchAprilCamping, perthToKalgoorlieDrive, airlieBeachToCairnsDrive, rooftopTentsAustralia, fourWeeksAustraliaCampervanItinerary, australiaAndNewZealandOneTrip, travelAustraliaWithoutACar, electricCarRoadTripAustralia, australiaInJulyCamping, doYouNeedTravelInsuranceAustralia, hospitalDoctorCostsVisitorsAustralia, ambulanceCostAustraliaVisitors, carAccidentAustraliaVisitors, healthInsuranceWorkingHolidayVisaAustralia, caravanMotorhomeInsuranceAustralia, campervanBreakdownRoadsideAssistanceAustralia, travelInsuranceWithinAustralia, bringingMedicinesAustraliaPharmacy, lostStolenPassportTheftCampingAustralia, emergencyNumbersAustralia];
 export const gapsFaqs: Record<string, readonly (readonly [string, string])[]> = {
   [australiaInJanuaryFebruaryCamping.slug]: faqAustraliaInJanuaryFebruaryCamping,
   [campingNoosaSunshineCoast.slug]: faqCampingNoosaSunshineCoast,
@@ -73,4 +84,15 @@ export const gapsFaqs: Record<string, readonly (readonly [string, string])[]> = 
   [travelAustraliaWithoutACar.slug]: faqTravelAustraliaWithoutACar,
   [electricCarRoadTripAustralia.slug]: faqElectricCarRoadTripAustralia,
   [australiaInJulyCamping.slug]: faqAustraliaInJulyCamping,
+  [doYouNeedTravelInsuranceAustralia.slug]: faqDoYouNeedTravelInsuranceAustralia,
+  [hospitalDoctorCostsVisitorsAustralia.slug]: faqHospitalDoctorCostsVisitorsAustralia,
+  [ambulanceCostAustraliaVisitors.slug]: faqAmbulanceCostAustraliaVisitors,
+  [carAccidentAustraliaVisitors.slug]: faqCarAccidentAustraliaVisitors,
+  [healthInsuranceWorkingHolidayVisaAustralia.slug]: faqHealthInsuranceWorkingHolidayVisaAustralia,
+  [caravanMotorhomeInsuranceAustralia.slug]: faqCaravanMotorhomeInsuranceAustralia,
+  [campervanBreakdownRoadsideAssistanceAustralia.slug]: faqCampervanBreakdownRoadsideAssistanceAustralia,
+  [travelInsuranceWithinAustralia.slug]: faqTravelInsuranceWithinAustralia,
+  [bringingMedicinesAustraliaPharmacy.slug]: faqBringingMedicinesAustraliaPharmacy,
+  [lostStolenPassportTheftCampingAustralia.slug]: faqLostStolenPassportTheftCampingAustralia,
+  [emergencyNumbersAustralia.slug]: faqEmergencyNumbersAustralia,
 };

@@ -676,6 +676,17 @@ export const introCtaStrings = {
   "travel-australia-without-a-car": "No licence, or no wish to drive? Keep the camps you can walk to from each coach stop in the <a>AussieCamps app</a>.",
   "electric-car-road-trip-australia": "Going electric? Set your overnight stops out in order in the <a>AussieCamps app</a> and check every leg against your car's range before you leave.",
   "australia-in-july-camping": "Chasing the warm side of July? Line up your northern stops in the <a>AussieCamps app</a> before the school holidays start.",
+  "do-you-need-travel-insurance-australia": "Once your cover is sorted, plan the nights in the <a>AussieCamps app</a>, where you can see how far each camp is from the next town.",
+  "hospital-doctor-costs-visitors-australia": "Add the last big town before each remote stretch to your trip in the <a>AussieCamps app</a>, so you know which way to drive if someone gets sick.",
+  "ambulance-cost-australia-visitors": "Fees by the kilometre are a good reason to know your distances, and the <a>AussieCamps app</a> shows the drive between each stop on your trip.",
+  "car-accident-australia-visitors": "Shorter days behind the wheel are the best insurance, so split long legs with an extra stop in the <a>AussieCamps app</a> before you leave.",
+  "health-insurance-working-holiday-visa-australia": "Map the farm jobs and the free weekends together in the <a>AussieCamps app</a>, and you can see how far each camp is from work.",
+  "caravan-motorhome-insurance-australia": "Insurers ask where the van sleeps, and the <a>AussieCamps app</a> helps you pick the next place that takes your size of rig.",
+  "campervan-breakdown-roadside-assistance-australia": "Long gaps between towns are where a breakdown hurts, so check each leg in the <a>AussieCamps app</a> before you fill the tank.",
+  "travel-insurance-within-australia": "Bookings you can cancel are the cheapest insurance, so compare camps and their fees in the <a>AussieCamps app</a> before you pay a deposit.",
+  "bringing-medicines-australia-pharmacy": "Medicines that need a fridge need power too, so check which camps have it in the <a>AussieCamps app</a> before you head inland.",
+  "lost-stolen-passport-theft-camping-australia": "A staffed park is a good place to sort out paperwork, and the <a>AussieCamps app</a> shows which ones are close to the city you need.",
+  "emergency-numbers-australia": "Knowing the name of your campground speeds up any emergency call, and the <a>AussieCamps app</a> keeps it saved in your trip.",
 } satisfies Record<string, string>;
 export type IntroCtaSlug = keyof typeof introCtaStrings;
 

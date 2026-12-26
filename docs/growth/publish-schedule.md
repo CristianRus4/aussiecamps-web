@@ -408,3 +408,14 @@ To preview a site as it will be on a given day: `BUILD_DATE=2026-11-05 npm run b
 | 2027-02-22 | camping-in-broome | scheduled |
 | 2027-02-23 | free-camping-near-broome-kimberley | scheduled |
 | 2027-02-24 | camping-in-cairns | scheduled |
+| 2027-03-03 | do-you-need-travel-insurance-australia | scheduled |
+| 2027-03-04 | hospital-doctor-costs-visitors-australia | scheduled |
+| 2027-03-05 | ambulance-cost-australia-visitors | scheduled |
+| 2027-03-06 | car-accident-australia-visitors | scheduled |
+| 2027-03-07 | health-insurance-working-holiday-visa-australia | scheduled |
+| 2027-03-08 | caravan-motorhome-insurance-australia | scheduled |
+| 2027-03-09 | campervan-breakdown-roadside-assistance-australia | scheduled |
+| 2027-03-10 | travel-insurance-within-australia | scheduled |
+| 2027-03-11 | bringing-medicines-australia-pharmacy | scheduled |
+| 2027-03-12 | lost-stolen-passport-theft-camping-australia | scheduled |
+| 2027-03-13 | emergency-numbers-australia | scheduled |
