@@ -112,7 +112,12 @@ function amounts(text) {
   for (const pattern of amountPatterns) for (const match of text.matchAll(pattern)) for (const part of match[1].split(new RegExp(JOIN))) if (/\d/.test(part)) found.push(readings(part));
   return found.filter((values) => values.size);
 }
-const numbers = (text) => new Set([...text.matchAll(new RegExp(NUM, "g"))].flatMap((match) => [...readings(match[0])]));
+/** Japanese, Chinese and Korean count millions in ten-thousands: "$20 million" is "2,000万". */
+const TEN_THOUSAND = /[万萬만]/;
+const numbers = (text) => new Set([
+  ...[...text.matchAll(new RegExp(String.raw`(${NUM})\s?([万萬만])?`, "g"))].flatMap((match) => [...readings(match[1])].flatMap((value) => (match[2] ? [value, value * 1e4] : [value]))),
+  ...[...text.matchAll(new RegExp(String.raw`(${NUM}) million\b`, "g"))].flatMap((match) => [...readings(match[1])].map((value) => value * 1e6)),
+]);
 const brandCount = (text) => (text.match(/AussieCamps/g) ?? []).length;
 const englishLeaves = new Map(leaves(JSON.parse(await readFile(resolve(root, "lib/translations/en.json"), "utf8"))).map((leaf) => [leaf.key, leaf.value]));
 /** Compared unit by unit only where the structure matches: an incomplete or stale guide or page is
@@ -125,9 +130,9 @@ function parityProblems(file, completeSlugs, completePages) {
     if (path[0] === "articles" && !completeSlugs.has(path[1])) continue;
     if (path[0] === "pages" && !completePages.has(path[1])) continue;
     const have = numbers(value);
-    for (const amount of amounts(english)) if (![...amount].some((reading) => have.has(reading))) problems.push(`${key}: amount ${[...amount][0]} from the English is missing or changed`);
+    for (const amount of amounts(english)) if (![...amount].some((reading) => have.has(reading) || (english.includes(`${reading} million`) && have.has(reading * 1e6)))) problems.push(`${key}: amount ${[...amount][0]} from the English is missing or changed`);
     const englishNumbers = numbers(english);
-    if (amounts(english).length) for (const amount of amounts(value)) if (![...amount].some((reading) => englishNumbers.has(reading))) problems.push(`${key}: amount ${[...amount][0]} is not in the English`);
+    if (amounts(english).length) for (const amount of amounts(value)) if (![...amount].some((reading) => englishNumbers.has(reading) || (TEN_THOUSAND.test(value) && englishNumbers.has(reading * 1e4)))) problems.push(`${key}: amount ${[...amount][0]} is not in the English`);
     if (brandCount(value) < brandCount(english) || (strict && brandCount(value) !== brandCount(english))) problems.push(`${key}: "AussieCamps" appears ${brandCount(value)} times, ${brandCount(english)} in the English`);
   }
   return problems;
