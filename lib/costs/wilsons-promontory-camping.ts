@@ -9,8 +9,8 @@ export const faq = [
 
 export default article({
   slug: "wilsons-promontory-camping", publishAt: "2026-11-16",
-  title: "Wilsons Promontory Camping 2026-27: Tidal River, Hike-In Camps, Bookings and the Drive from Melbourne",
-  description: "How to camp at Wilsons Promontory: Tidal River, the hike-in camps, summer bookings, park rules and the three-hour drive from Melbourne.",
+  title: "Wilsons Prom Camping 2026-27: How to Book Tidal River",
+  description: "All camping at Wilsons Prom is booked online with Parks Victoria, and summer and Easter fill fast. Tidal River, the hike-in camps, park rules and where to stay when it is full.",
   category: "Camping guides", region: "Victoria",
   places: ["Wilsons Promontory", "Tidal River", "Sealers Cove", "Little Waterloo Bay", "Yanakie", "Squeaky Beach"],
   imageAlt: "Lichen-covered granite boulders beside the tea-coloured water of Tidal River, Wilsons Promontory, Victoria",

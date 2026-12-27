@@ -9,7 +9,7 @@ export const faq = [
 
 export default article({
   slug: "sydney-to-port-macquarie-drive", publishAt: "2026-11-20",
-  title: "Sydney to Port Macquarie Drive 2027: Pacific Highway Route, Stops and Camping",
+  title: "Sydney to Port Macquarie Drive 2027: 390 km, Stops and Camping",
   description: "Sydney to Port Macquarie is about 390 km, or four and a half hours, on the M1 and Pacific Highway. Tolls, Newcastle, Port Stephens, Myall Lakes, Forster, Crowdy Bay, camping, fuel and dump points.",
   category: "Road trips", region: "New South Wales",
   places: ["Sydney", "Newcastle", "Port Stephens", "Myall Lakes National Park", "Forster", "Tuncurry", "Taree", "Crowdy Bay National Park", "Port Macquarie"],
