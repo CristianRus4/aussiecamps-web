@@ -645,6 +645,27 @@ test("guide links survive translation as data-guide markup", async () => {
   assert.equal(renderGuideLinks('<a href="https://evil.example">x</a><script>alert(1)</script>', "de"), "x&lt;script&gt;alert(1)&lt;/script&gt;", "nothing else is admitted");
 });
 
+test("hand-picked links show on their guide, and wait as text where the target is hidden", async () => {
+  const { linkProse, renderGuideLinks } = await import("../lib/internal-links.ts");
+  const { pickedLinks, pickedParts } = await import("../lib/picked-links.ts");
+  const { currentGuide } = await import("../lib/merged-guides.ts");
+  for (const [slug, picks] of Object.entries(pickedLinks)) {
+    const article = articles.find((item) => item.slug === slug);
+    if (!article) continue;
+    const html = article.sections.flatMap((section) => linkProse(section.body, slug)).join("\n");
+    for (const { at, to } of picks) {
+      const target = articles.find((item) => item.slug === currentGuide(to));
+      if (target && target.slug !== slug) assert.ok(html.includes(`<a href="/guides/${target.slug}/">${pickedParts(at).phrase.replace(/&/g, "&amp;")}</a>`), `${slug} must link "${at}" to ${to}`);
+    }
+  }
+  const [from, to, hidden] = Object.entries(pickedLinks).flatMap(([slug, picks]) => picks.map((pick) => [slug, pick.to, liveLocales.find((code) => isHiddenTranslation(code, pick.to))])).find(([, , code]) => code) ?? [];
+  if (hidden) {
+    const text = `<a data-guide="${to}">x</a>`;
+    assert.equal(renderGuideLinks(text, hidden, from), "x", "a hidden target gets no hand-picked link");
+    assert.match(renderGuideLinks(text, hidden, "no-such-guide"), /^<a href=/, "other links to it stay");
+  }
+});
+
 test("related guides are relevant, stable and not all from one category", async () => {
   const { relatedGuides } = await import("../lib/related.ts");
   for (const article of articles) {

@@ -1,5 +1,7 @@
 import { allArticles, isScheduled } from "@/lib/site";
 import { currentGuide } from "@/lib/merged-guides";
+import { isPickedLink, pickedSpan } from "@/lib/picked-links";
+import { isHiddenTranslation } from "@/lib/hidden-translations";
 import type { LocaleCode } from "@/lib/locales";
 import { localizedHref } from "@/lib/routes";
 
@@ -291,10 +293,13 @@ export type LinkSpan = { start: number; end: number; slug: string };
  * Positions are in the raw text, so the same choice can be rendered as HTML (`linkProse`) or written
  * into the translation source as markup (`markGuideLinks`).
  */
-export function selectLinks(paragraphs: readonly string[], currentSlug: string, budget = 4): (LinkSpan | null)[] {
-  const used = new Set<string>([currentSlug]);
-  let remaining = budget;
-  return paragraphs.map((paragraph) => {
+export function selectLinks(paragraphs: readonly string[], currentSlug: string, budget = 4, withPicked = true): (LinkSpan | null)[] {
+  // Hand-picked links first (lib/picked-links.json): they keep their paragraph, their target and their part of the budget.
+  const picked = paragraphs.map((paragraph) => (withPicked ? pickedSpan(currentSlug, paragraph) : null));
+  const used = new Set<string>([currentSlug, ...picked.flatMap((span) => span?.slug ?? [])]);
+  let remaining = budget - picked.filter(Boolean).length;
+  return paragraphs.map((paragraph, index) => {
+    if (picked[index]) return picked[index];
     if (remaining <= 0) return null;
     for (const target of live) {
       if (used.has(target.slug)) continue;
@@ -360,13 +365,15 @@ export const stripGuideLinks = (text: string) => text.replace(guideMarkup, "$2")
  */
 export function renderGuideLinks(text: string, locale: LocaleCode | "en", currentSlug = ""): string {
   const clean = (part: string) => escapeWithSister(part, (text) => text.replace(/<\/?a\b[^>]*>/g, ""));
+  // A hand-picked link waits as plain text while this edition keeps its target out of search (lib/hidden-translations.ts).
+  const keptOut = (slug: string) => locale !== "en" && isHiddenTranslation(locale, slug) && isPickedLink(currentSlug, slug);
   let html = "";
   let last = 0;
   for (const match of text.matchAll(guideMarkup)) {
     html += clean(text.slice(last, match.index));
     const inner = clean(match[2]);
     const slug = currentGuide(match[1]);
-    html += bySlug.has(slug) && slug !== currentSlug && !isScheduled(slug) ? `<a href="${localizedHref(locale, `/guides/${slug}`)}">${inner}</a>` : inner;
+    html += bySlug.has(slug) && slug !== currentSlug && !isScheduled(slug) && !keptOut(slug) ? `<a href="${localizedHref(locale, `/guides/${slug}`)}">${inner}</a>` : inner;
     last = match.index! + match[0].length;
   }
   return html + clean(text.slice(last));

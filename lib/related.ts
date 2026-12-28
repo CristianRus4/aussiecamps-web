@@ -19,7 +19,7 @@ import { selectLinks } from "@/lib/internal-links";
  */
 export const COUNTRY_REGION = "Australia";
 
-export function relatedScore(item: Article, candidate: Article, linked: ReadonlySet<string> = linkedSlugs(item)): number {
+export function relatedScore(item: Article, candidate: Article, linked: ReadonlySet<string> = phraseLinks(item)): number {
   const places = new Set(item.places);
   const shared = candidate.places.filter((place) => places.has(place)).length;
   const region = item.region === candidate.region && item.region !== COUNTRY_REGION ? 2 : 0;
@@ -32,11 +32,19 @@ export function linkedSlugs(item: Article): Set<string> {
   return new Set(item.sections.flatMap((section) => selectLinks(section.body, item.slug)).flatMap((span) => (span ? [currentGuide(span.slug)] : [])));
 }
 
+/**
+ * The same without the hand-picked links (lib/picked-links.json). The cards are chosen from these, so a
+ * round of picked links adds links in the prose and never reshuffles the cards under other guides.
+ */
+function phraseLinks(item: Article): Set<string> {
+  return new Set(item.sections.flatMap((section) => selectLinks(section.body, item.slug, undefined, false)).flatMap((span) => (span ? [currentGuide(span.slug)] : [])));
+}
+
 function rankedGuides(item: Article, count: number, pool: readonly Article[]): Article[] {
   const others = pool.filter((candidate) => candidate.slug !== item.slug);
   const bySlug = new Map(others.map((candidate) => [candidate.slug, candidate]));
   const curated = [...new Set((item.related ?? []).map(currentGuide))].filter((slug) => slug !== item.slug).flatMap((slug) => bySlug.get(slug) ?? []).slice(0, count);
-  const linked = linkedSlugs(item);
+  const linked = phraseLinks(item);
   const ranked = others
     .filter((candidate) => !curated.includes(candidate))
     .map((candidate, index) => ({ candidate, index, score: relatedScore(item, candidate, linked) }))
@@ -70,7 +78,7 @@ export const MIN_GUIDE_LINKS = 2;
  */
 function withCoverage(): Map<string, Article[]> {
   const ranked = new Map(articles.map((item) => [item.slug, rankedGuides(item, articles.length, articles)]));
-  const prose = new Map(articles.map((item) => [item.slug, linkedSlugs(item)]));
+  const prose = new Map(articles.map((item) => [item.slug, phraseLinks(item)]));
   const lists = new Map(articles.map((item) => [item.slug, ranked.get(item.slug)!.slice(0, 1)]));
   const inbound = new Map(articles.map((item) => [item.slug, new Set<string>()]));
   for (const item of articles) {
