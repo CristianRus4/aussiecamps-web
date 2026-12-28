@@ -158,7 +158,7 @@ export function LocalizedArticle({ locale, slug }: { locale: LocaleCode; slug: s
   // Translated prose carries its links as <a data-guide> markup; prose from before that markup
   // existed, and English fallbacks, get the English link choice rewritten to this locale's URLs.
   const marked = hasGuideLinks(item.sections.flatMap((section) => section.body));
-  const paragraphs = (body: string[]) => marked ? body.map((text) => renderGuideLinks(text, locale)) : linkProse(body, item.slug, locale);
+  const paragraphs = (body: string[]) => marked ? body.map((text) => renderGuideLinks(text, locale, item.slug)) : linkProse(body, item.slug, locale);
   // The place pages near what the guide covers (English, like every place page), five per language edition.
   const placeRow = guidePlaces(english, liveLocales.indexOf(locale) + 1);
   const stateHub = placeRow && builtHubs.find((hub) => hub.id === `camping/${placeRow.state.slug}`);

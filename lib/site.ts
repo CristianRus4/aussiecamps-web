@@ -57,6 +57,7 @@ import { wikiA1Articles, wikiA1Faqs } from "@/lib/wiki-a1-articles";
 import { b2Articles, b2Faqs } from "@/lib/b2-articles";
 import { articleFaqs } from "@/lib/article-faqs";
 import { assertPublishAt, isPublished, scheduleFixture } from "@/lib/publish";
+import { isMerged } from "@/lib/merged-guides";
 import { applyScreenFigures } from "@/lib/screen-figures";
 
 export type ArticleCategory = "Road trips" | "Camping guides" | "Rules & safety" | "Trip planning" | "Costs & budget" | "App guides";
@@ -444,9 +445,9 @@ export const allArticles: Article[] = applyScreenFigures(writtenArticles);
 for (const item of allArticles) assertPublishAt(item.slug, item.publishAt);
 
 /** The guides this build publishes: every guide whose publishAt, if it has one, has come (lib/publish.ts). */
-export const articles: Article[] = allArticles.filter((item) => isPublished(item));
-const scheduledSlugs = new Set(allArticles.filter((item) => !isPublished(item)).map((item) => item.slug));
-/** A guide that is written but not yet published, which nothing may link to or name. */
+export const articles: Article[] = allArticles.filter((item) => isPublished(item) && !isMerged(item.slug));
+const scheduledSlugs = new Set(allArticles.filter((item) => !isPublished(item) || isMerged(item.slug)).map((item) => item.slug));
+/** A guide that is written but not yet published, or merged into another (lib/merged-guides.ts), which nothing may link to or name. */
 export const isScheduled = (slug: string) => scheduledSlugs.has(slug);
 
 export const categories: ArticleCategory[] = ["Road trips", "Camping guides", "Rules & safety", "Trip planning", "Costs & budget", "App guides"];

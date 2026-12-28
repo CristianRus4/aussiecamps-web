@@ -1,4 +1,5 @@
 import { allArticles, isScheduled } from "@/lib/site";
+import { currentGuide } from "@/lib/merged-guides";
 import type { LocaleCode } from "@/lib/locales";
 import { localizedHref } from "@/lib/routes";
 
@@ -314,9 +315,11 @@ export function linkProse(paragraphs: readonly string[], currentSlug: string, lo
   const spans = selectLinks(paragraphs, currentSlug, budget);
   return paragraphs.map((paragraph, index) => {
     const span = spans[index];
-    if (!span || isScheduled(span.slug)) return escapeWithSister(paragraph);
+    // A link to a merged guide goes to its replacement, unless this is that guide.
+    const slug = span && currentGuide(span.slug);
+    if (!span || !slug || slug === currentSlug || isScheduled(slug)) return escapeWithSister(paragraph);
     return escapeWithSister(paragraph.slice(0, span.start))
-      + `<a href="${hrefFor(span.slug)}">${escapeHtml(paragraph.slice(span.start, span.end))}</a>`
+      + `<a href="${hrefFor(slug)}">${escapeHtml(paragraph.slice(span.start, span.end))}</a>`
       + escapeWithSister(paragraph.slice(span.end));
   });
 }
@@ -347,16 +350,18 @@ export const stripGuideLinks = (text: string) => text.replace(guideMarkup, "$2")
  * Translated prose as HTML. Everything is escaped; the only markup let back in is
  * `<a data-guide="slug">` naming a guide that exists, rewritten to that guide's URL in `locale`, or to
  * the English guide when the locale has not translated it. Any other tag, or a link to an unknown or
- * not yet published guide, is reduced to its text.
+ * not yet published guide, is reduced to its text. A link to a merged guide goes to its replacement
+ * (lib/merged-guides.ts), or is text when `currentSlug` is that guide.
  */
-export function renderGuideLinks(text: string, locale: LocaleCode | "en"): string {
+export function renderGuideLinks(text: string, locale: LocaleCode | "en", currentSlug = ""): string {
   const clean = (part: string) => escapeWithSister(part, (text) => text.replace(/<\/?a\b[^>]*>/g, ""));
   let html = "";
   let last = 0;
   for (const match of text.matchAll(guideMarkup)) {
     html += clean(text.slice(last, match.index));
     const inner = clean(match[2]);
-    html += bySlug.has(match[1]) && !isScheduled(match[1]) ? `<a href="${localizedHref(locale, `/guides/${match[1]}`)}">${inner}</a>` : inner;
+    const slug = currentGuide(match[1]);
+    html += bySlug.has(slug) && slug !== currentSlug && !isScheduled(slug) ? `<a href="${localizedHref(locale, `/guides/${slug}`)}">${inner}</a>` : inner;
     last = match.index! + match[0].length;
   }
   return html + clean(text.slice(last));

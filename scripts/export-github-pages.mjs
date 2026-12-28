@@ -8,6 +8,7 @@ import { APP_STORE_URL, SITE_URL } from "../lib/site.ts";
 import { appStoreUrl } from "../lib/app-store.ts";
 import { exportRoutes } from "../lib/routes.ts";
 import { retiredHubRedirects } from "../lib/hubs/retired.ts";
+import { mergedGuideRedirects } from "../lib/merged-redirects.ts";
 import { htmlLang, textDirection } from "../lib/locales.ts";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
@@ -125,8 +126,9 @@ await writeFile(resolve(output, "download/index.html"), `<!doctype html>
 `);
 
 // Retired hubs (lib/hubs/retired.ts): their URLs were live, so each still answers, sending the reader
-// on to the state's camping hub; noindex, with a canonical to the new page.
-if (!only) for (const { from, to, locale } of retiredHubRedirects()) {
+// on to the state's camping hub; noindex, with a canonical to the new page. Merged guides
+// (lib/merged-guides.ts) are sent to the guide that replaced them the same way.
+if (!only) for (const { from, to, locale } of [...retiredHubRedirects(), ...mergedGuideRedirects()]) {
   const target = `${SITE_URL}${to}`;
   await mkdir(resolve(output, from.slice(1)), { recursive: true });
   await writeFile(resolve(output, from.slice(1), "index.html"), `<!doctype html>

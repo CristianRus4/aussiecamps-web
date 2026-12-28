@@ -15,6 +15,9 @@ import { guideIntroCta, splitIntroCta } from "../lib/intro-cta.ts";
 import { guidePitch, pitchLinkSlugs } from "../lib/guide-pitch.ts";
 import { guidePitchStrings } from "../lib/source-strings.ts";
 import { retiredHubRedirects } from "../lib/hubs/retired.ts";
+import { isHiddenTranslation } from "../lib/hidden-translations.ts";
+import { isMerged } from "../lib/merged-guides.ts";
+import { mergedGuideRedirects } from "../lib/merged-redirects.ts";
 import { SITEMAP_OFF_LOCALES, sitemapLocales } from "../lib/routes/crawlers.ts";
 
 /** Live locales, from lib/locales.json: the only list of languages anywhere in the code. */
@@ -236,7 +239,7 @@ test("a published locale translates the whole interface", async () => {
     if (!hasArticleTranslation(locale, "australia-grocery-prices-2026")) continue;
     const guide = await (await fetchPage(`/${locale}/guides/australia-grocery-prices-2026`)).text();
     // A guide is indexable once its translation is complete and the locale is live (docs/TRANSLATIONS.md).
-    const translatedGuide = isArticleTranslated(locale, "australia-grocery-prices-2026") && published;
+    const translatedGuide = isArticleTranslated(locale, "australia-grocery-prices-2026") && !isHiddenTranslation(locale, "australia-grocery-prices-2026") && published;
     assert.match(guide, translatedGuide ? /name="robots" content="index, follow/ : /name="robots" content="noindex, follow"/, `${locale} guide robots must match its translation state`);
     assert.equal(sitemap.includes(`/${locale}/guides/australia-grocery-prices-2026/`), translatedGuide && !SITEMAP_OFF_LOCALES.includes(locale), `${locale} guide sitemap presence must match its translation state`);
   }
@@ -318,7 +321,7 @@ test("the top guides end their first paragraph with the app sentence and its int
   let english = 0;
   for (const { name, html, route, locale } of await exportedPages()) {
     const slug = route.match(/^\/(?:[a-z0-9-]+\/)?guides\/([^/]+)\/$/)?.[1];
-    if (!slug || !(slug in introCtaStrings)) continue;
+    if (!slug || !(slug in introCtaStrings) || isMerged(slug)) continue;
     const intro = html.match(/<p class="article-intro">([\s\S]*?)<\/p>/)?.[1] ?? "";
     const links = [...intro.matchAll(/<a\b[^>]*>([^<]*)<\/a>/g)];
     const expected = guideIntroCta(slug, locale, locale !== "en" && isArticleTranslated(locale, slug));
@@ -575,7 +578,7 @@ test("no locale list is hardcoded outside the registry", async () => {
 test("the route manifest and the export are the same set of pages", async () => {
   const { exportRoutes } = await import("../lib/routes.ts");
   const manifest = new Set(exportRoutes().map((route) => route.path));
-  const exported = new Set((await exportedPages()).map((page) => page.route).filter((route) => !["/404.html", "/download/", ...retiredHubRedirects().map((entry) => entry.from)].includes(route)));
+  const exported = new Set((await exportedPages()).map((page) => page.route).filter((route) => !["/404.html", "/download/", ...retiredHubRedirects().map((entry) => entry.from), ...mergedGuideRedirects().map((entry) => entry.from)].includes(route)));
   for (const path of manifest) if (!/\.(xml|txt)$/.test(path)) assert.ok(exported.has(path), `${path} is in the manifest but was not exported`);
   for (const path of exported) assert.ok(manifest.has(path), `${path} was exported but is not in the manifest`);
   for (const path of ["/robots.txt", "/sitemap.xml", "/llms.txt", "/sitemaps/en.xml"]) await readFile(new URL(`../pages-dist${path}`, import.meta.url));
@@ -608,7 +611,7 @@ test("a localised guide carries its language, its own date and localised breadcr
   const { translationDate } = await import("../lib/article-dates.ts");
   const { formatArticleDate } = await import("../lib/article-dates.ts");
   const slug = "australia-grocery-prices-2026";
-  const locale = sitemapLocales().find((code) => isArticleTranslated(code, slug));
+  const locale = sitemapLocales().find((code) => isArticleTranslated(code, slug) && !isHiddenTranslation(code, slug));
   assert.ok(locale, "some live locale translates the grocery guide");
   const url = `https://aussiecamps.app/${locale}/guides/${slug}/`;
   const page = (await exportedPages()).find((item) => item.route === `/${locale}/guides/${slug}/`);
@@ -635,7 +638,7 @@ test("guide links survive translation as data-guide markup", async () => {
   // English renders exactly as before: marking the links and rendering the markup at the site root
   // gives the same HTML as linking the plain prose.
   for (const article of articles) for (const section of article.sections) {
-    assert.deepEqual(markGuideLinks(section.body, article.slug).map((text) => renderGuideLinks(text, "en")), linkProse(section.body, article.slug), `${article.slug}: ${section.heading}`);
+    assert.deepEqual(markGuideLinks(section.body, article.slug).map((text) => renderGuideLinks(text, "en", article.slug)), linkProse(section.body, article.slug), `${article.slug}: ${section.heading}`);
   }
   assert.equal(renderGuideLinks('Mit <a data-guide="dump-points-australia-guide">Entsorgungsstationen</a> & mehr', "de"), 'Mit <a href="/de/guides/dump-points-australia-guide/">Entsorgungsstationen</a> &amp; mehr');
   assert.equal(renderGuideLinks('<a data-guide="no-such-guide">kein Ziel</a>', "de"), "kein Ziel", "an unknown slug keeps its words and loses the link");

@@ -1,4 +1,5 @@
 import { articles, isScheduled, type Article } from "@/lib/site";
+import { currentGuide } from "@/lib/merged-guides";
 import { articleDates } from "@/lib/article-dates";
 import { selectLinks } from "@/lib/internal-links";
 
@@ -28,13 +29,13 @@ export function relatedScore(item: Article, candidate: Article, linked: Readonly
 
 /** The guides an article's prose links to (the same choice `linkProse` renders). */
 export function linkedSlugs(item: Article): Set<string> {
-  return new Set(item.sections.flatMap((section) => selectLinks(section.body, item.slug)).flatMap((span) => (span ? [span.slug] : [])));
+  return new Set(item.sections.flatMap((section) => selectLinks(section.body, item.slug)).flatMap((span) => (span ? [currentGuide(span.slug)] : [])));
 }
 
 function rankedGuides(item: Article, count: number, pool: readonly Article[]): Article[] {
   const others = pool.filter((candidate) => candidate.slug !== item.slug);
   const bySlug = new Map(others.map((candidate) => [candidate.slug, candidate]));
-  const curated = (item.related ?? []).flatMap((slug) => bySlug.get(slug) ?? []).slice(0, count);
+  const curated = [...new Set((item.related ?? []).map(currentGuide))].filter((slug) => slug !== item.slug).flatMap((slug) => bySlug.get(slug) ?? []).slice(0, count);
   const linked = linkedSlugs(item);
   const ranked = others
     .filter((candidate) => !curated.includes(candidate))

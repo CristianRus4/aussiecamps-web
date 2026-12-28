@@ -17,7 +17,9 @@ import { startProdServer } from "vinext/server/prod-server";
  * word for word or with half its five-word pieces in common. The rendered checks below cover only the
  * guides in site.ts and expanded-articles.ts, which is how 230 app paragraphs ended up near-identical.
  */
-const sourceArticles = JSON.parse(await readFile(new URL("../lib/translations/en.json", import.meta.url), "utf8")).articles;
+/** Guides merged into another (lib/merged-guides.ts) are no longer published, and part of their text now lives in that guide. */
+const merged = new Set(Object.keys(JSON.parse(await readFile(new URL("../lib/merged-guides.json", import.meta.url), "utf8"))));
+const sourceArticles = Object.fromEntries(Object.entries(JSON.parse(await readFile(new URL("../lib/translations/en.json", import.meta.url), "utf8")).articles).filter(([slug]) => !merged.has(slug)));
 /** Our own disclosure line may read the same wherever we rank AussieCamps ourselves. */
 const sharedDisclosure = /^We make AussieCamps and put it first;/;
 const words = (text) => text.replace(/<[^>]+>/g, "").toLowerCase().match(/[a-z0-9']+/g) ?? [];
@@ -40,7 +42,7 @@ console.log(`Repeated text: ${sourceParagraphs.length} paragraphs in ${Object.ke
 
 const libDirectory = new URL("../lib/", import.meta.url);
 const sources = await Promise.all((await readdir(libDirectory)).filter((name) => name === "site.ts" || name === "expanded-articles.ts").map((name) => readFile(new URL(name, libDirectory), "utf8")));
-const slugs = sources.flatMap((source) => [...source.matchAll(/slug:\s*"([^"]+)"/g)].map((match) => match[1]));
+const slugs = sources.flatMap((source) => [...source.matchAll(/slug:\s*"([^"]+)"/g)].map((match) => match[1])).filter((slug) => !merged.has(slug));
 const routes = slugs.map((slug) => `/guides/${slug}`);
 
 // Every guide written, scheduled ones included (lib/publish.ts): a far-future publish day renders them
