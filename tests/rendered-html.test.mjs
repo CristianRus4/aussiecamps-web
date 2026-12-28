@@ -72,7 +72,7 @@ test("renders an article with unique travel content and app CTA", async () => {
   const response = await fetchPage("/guides/perth-to-broome-road-trip");
   assert.equal(response.status, 200);
   const html = await response.text();
-  assert.match(html, /White dunes, coral reefs, red gorges/);
+  assert.match(html, /Perth to Broome is about 2,215 km/);
   assert.match(html, /Ningaloo and Karijini/);
   assert.match(html, /property="og:url" content="https:\/\/aussiecamps\.app\/guides\/perth-to-broome-road-trip\/"/);
   const body = html.match(/<div class="article-body">([\s\S]*?)<\/div>\s*<aside/)?.[1] ?? "";

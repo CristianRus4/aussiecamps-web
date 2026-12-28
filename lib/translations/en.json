@@ -717,7 +717,12 @@
     "bcf-vs-anaconda": "Once the kit is packed, the <a>AussieCamps app</a> shows which campgrounds have water, toilets or power, so you know what to bring.",
     "does-aussiecamps-work-offline": "If you have not tried it out of range yet, <a>get AussieCamps for iPhone</a>, free to download, and see search, filters and saved places keep working with no signal.",
     "aussiecamps-weather-street-view": "To run these checks on your own shortlist, <a>get AussieCamps for iPhone</a> and open any place to see its weather, Street View, photos, fees and alerts.",
-    "aussiecamps-costs-in-your-currency": "To see the fees in your own money, <a>get AussieCamps for iPhone</a>, then choose your currency in settings and set the conversion rate once."
+    "aussiecamps-costs-in-your-currency": "To see the fees in your own money, <a>get AussieCamps for iPhone</a>, then choose your currency in settings and set the conversion rate once.",
+    "perth-to-broome-road-trip": "Put the overnight stops into the <a>AussieCamps app</a> to see the distance of each leg and a backup for every park camp.",
+    "east-coast-road-trip-sydney-cairns": "Build the route in the <a>AussieCamps app</a> to see each leg and the campsites close to it.",
+    "great-ocean-road-camping-guide": "The <a>AussieCamps app</a> shows the coast's caravan parks and the Otway camps on one map.",
+    "south-west-wa-camping-loop": "Find the park camps and a powered backup near each one in the <a>AussieCamps app</a>.",
+    "camping-packing-list-australia": "Look up which campsites have drinking water and power in the <a>AussieCamps app</a>, and you can pack less."
   },
   "pitchUi": {
     "eyebrow": "AussieCamps for iPhone",
@@ -1034,321 +1039,739 @@
   },
   "articles": {
     "great-ocean-road-camping-guide": {
-      "title": "Great Ocean Road camping guide: a 3-day route",
-      "description": "Surf beaches, rainforest bends and a final sunset over the Twelve Apostles. Three days from Torquay, where the camping really is and when to see the Apostles.",
+      "title": "Great Ocean Road Camping: 3-Day Itinerary for 2027",
+      "description": "Three days on the Great Ocean Road with a campsite each night, the new Twelve Apostles booking rule, Otway camps, caravan park prices and road closures for 2027.",
       "region": "Victoria Coast",
       "imageAlt": "Great Ocean Road coast in Victoria",
-      "intro": "Three days gives the Great Ocean Road enough breathing room for lighthouse walks, forest detours and an evening beside the Southern Ocean. Drive west from Torquay and keep the final night near Port Campbell or Warrnambool.",
+      "intro": "Three days is enough to drive the Great Ocean Road from Melbourne to Warrnambool and see the Otways properly. The big change is at the Twelve Apostles: since 16 October 2026 you need to book a time slot before you arrive. Sort that first, then the campsites.",
       "sections": [
         {
-          "heading": "Day 1: Torquay to Apollo Bay",
+          "heading": "The three days",
           "body": [
-            "Leave Melbourne early and make Torquay the first proper stop. Bells Beach, Point Addis and the clifftop road around Aireys Inlet are better enjoyed before the afternoon traffic builds.",
-            "Apollo Bay works well for the first night. A holiday park gives you showers, power and an easy resupply, while nearby national park camps offer a quieter base. Book summer weekends well ahead."
+            "Drive from east to west. You are on the ocean side, so every lookout is an easy left turn. The coast road is about 390 km from Melbourne to Warrnambool with the detour to Cape Otway, and it is slow: expect 50 to 60 km an hour for much of it.",
+            "Go home on the inland highway, which takes about three and a half hours from Warrnambool. If you only have two days, turn back at Port Campbell."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Driving by car without stops, from OSRM routing on OpenStreetMap data computed on 28 December 2026, rounded.",
+            "head": [
+              "Day",
+              "Route",
+              "Distance",
+              "Driving",
+              "Night"
+            ],
+            "rows": [
+              [
+                "1",
+                "Melbourne, Torquay, Lorne, Apollo Bay",
+                "196 km",
+                "3 h 10 min",
+                "Apollo Bay"
+              ],
+              [
+                "2",
+                "Apollo Bay, Cape Otway, Johanna Beach",
+                "69 km",
+                "1 h 20 min",
+                "Johanna Beach or Aire River East"
+              ],
+              [
+                "3",
+                "Twelve Apostles, Port Campbell, Warrnambool",
+                "125 km",
+                "2 h",
+                "Warrnambool"
+              ],
+              [
+                "4",
+                "Warrnambool, Melbourne, inland",
+                "256 km",
+                "3 h 25 min",
+                "Home"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Day 2: Cape Otway and the forest",
+          "heading": "The Twelve Apostles now need a booking",
           "body": [
-            "Turn into Great Otway National Park for tall forest, waterfalls and the Cape Otway coast. Aire River East and Aire River West are useful bases when access conditions suit your vehicle. Johanna Beach is exposed but memorable in settled weather.",
-            "Expect weak reception away from towns. Carry water, check fire restrictions and do not rely on arriving late at a small campground. Coastal wind can make a mild forecast feel much colder after sunset."
+            "The new visitor centre, Keerray Woorroong, opened in October 2026, and visits are booked by time on twelveapostles.org.au. Entry is free until 12 April 2027. The price after that had not been announced when we checked. You may get in without a booking if there is space, but do not count on it in January.",
+            "The visitor centre opens from 8 am to 8 pm, with the last arrival at 7 pm. The car park opens from 6 am to 9 pm. In midsummer the sun sets a few minutes before 9 pm, so you can see the light change but you must leave straight after. Loch Ard Gorge and Gibson Steps are close by and are separate stops."
           ],
           "tips": [
-            "Aire River East Campground",
-            "Johanna Beach Campground",
-            "Apollo Bay Holiday Park"
+            "Book the slot before the campsite",
+            "Free until 12 April 2027",
+            "Out of the car park by 9 pm"
           ]
         },
         {
-          "heading": "Day 3: Port Campbell and the western cliffs",
+          "heading": "Camping in Great Otway National Park",
           "body": [
-            "Reach the Twelve Apostles early, then continue to Loch Ard Gorge and the quieter lookouts beyond Port Campbell. The scenery improves when you leave time to walk instead of collecting viewpoints through a windscreen.",
-            "Finish in Port Campbell or continue to Warrnambool for a wider choice of <a data-guide=\"caravan-park-vs-holiday-park\">caravan parks</a>, groceries and fuel. If you are returning to Melbourne, the inland highway is faster than retracing the coast."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Drive it westbound",
-          "body": [
-            "Travelling Melbourne to Warrnambool puts you on the ocean side of the road, which matters on a route where the lookouts are almost all on the coast. Eastbound you spend the trip crossing traffic to reach every stop.",
-            "The road is narrow, winding and busy with tour coaches, and it carries a poor crash record involving visiting drivers. Overtaking opportunities are rare and the pull-offs are small, so plan on a slow average and let faster traffic past.",
-            "Allow three days minimum. Done in one it becomes four hours of concentration past things you did not stop for, which is the single most common regret on this route."
+            "The seven drive-in camps are Allenvale, Jamieson Creek, Blanket Bay, Parker Hill, Aire River East, Aire River West and Johanna Beach. All must be booked through the Great Ocean Road authority, and none has power. You choose a numbered site, so have your vehicle's length and number plate ready.",
+            "Johanna Beach and Blanket Bay have special summer rules: from 19 December to 23 January you must take a full week, and over the Australia Day weekend three nights. The other five take one night at any time. In that season, make Aire River East your second night. It has 20 sites."
           ],
           "tips": [
-            "Drive westbound for the lookouts",
-            "Three days minimum",
-            "Coach traffic and few passing spots"
+            "Seven nights minimum at Johanna in summer",
+            "Aire River for a single night",
+            "No power, bring water"
           ]
         },
         {
-          "heading": "Where the camping actually is",
+          "heading": "Caravan parks: June against January",
           "body": [
-            "Aire River and Johanna Beach are the standout low-cost options inside Great Otway National Park, both requiring booking through Parks <a data-guide=\"camping-rules-victoria\">Victoria</a> and both filling over summer and school holidays. Neither has powered sites.",
-            "Apollo Bay and Port Campbell carry the commercial parks with showers, laundry and power, and they are the practical reset points on a three-day run. Book these well ahead between December and January.",
-            "<a data-guide=\"is-free-camping-legal-australia\">Free camping</a> along the road itself is essentially non-existent and heavily policed. Treat the corridor as a booked-accommodation route rather than one you can improvise through."
+            "For showers and power, the parks are in the towns. The gap between seasons is huge, and by late December the January weekends were already selling out. A midweek night outside the school holidays costs far less than a Saturday in January.",
+            "You cannot <a data-guide=\"sleeping-in-car-australia\">sleep in your car</a> on this coast. The councils and the coast authority ban it outside marked campsites and fine people in season."
           ],
           "tips": [
-            "Book Parks Victoria sites ahead",
-            "No realistic free camping on the road",
-            "Apollo Bay and Port Campbell for services"
-          ]
+            "Midweek beats weekends",
+            "Book January by October",
+            "No sleeping in the car"
+          ],
+          "table": {
+            "caption": "Cheapest powered site for two for one night, from the parks' booking pages, read on 22 December 2026: a midweek night in June 2027 and Saturday 16 January 2027.",
+            "head": [
+              "Park",
+              "June",
+              "January"
+            ],
+            "rows": [
+              [
+                "Torquay",
+                "$62",
+                "$150"
+              ],
+              [
+                "Anglesea",
+                "$62",
+                "$139"
+              ],
+              [
+                "Lorne",
+                "$47",
+                "$126"
+              ],
+              [
+                "Apollo Bay",
+                "$48",
+                "Sold out"
+              ],
+              [
+                "Marengo",
+                "$54",
+                "$148"
+              ],
+              [
+                "Port Campbell",
+                "$37",
+                "$60"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Timing the Twelve Apostles",
+          "heading": "Day 2 is the best one: the Otways",
           "body": [
-            "Sunset is the classic time and also when the car park is fullest, with coaches arriving in a block. Sunrise gives you comparable light with a fraction of the people, and the walk down to Gibson Steps is far more pleasant early.",
-            "The helicopter flights operate from beside the visitor area and give the only view that shows the full stack formation. They are weather dependent and worth booking for the morning so a cancellation can be moved.",
-            "Loch Ard Gorge, a few minutes further west, is quieter than the Apostles and arguably the better stop. The shipwreck story and the beach access make it worth more than the ten minutes most people give it."
+            "Most people rush from Apollo Bay to the Apostles and miss the forest. Give it a day. Walk among the tree ferns at Maits Rest, go down to the lighthouse at Cape Otway, and look for koalas in the gums along that road without leaving the car on a bend.",
+            "If it rains, the waterfalls are better. Hopetoun and Triplet Falls are inland on narrow roads. After dark, glow worms shine at Melba Gully: use a red light and stay on the boardwalk."
           ],
           "tips": [
-            "Sunrise beats sunset for crowds",
-            "Loch Ard Gorge is quieter",
-            "Book flights for the morning"
-          ]
-        },
-        {
-          "heading": "The Otways and the wildlife",
-          "body": [
-            "Turning inland into the Otways gives you tall wet forest, Hopetoun Falls, Triplet Falls and the Otway Fly treetop walk, all within a short drive of the coast road. It is a completely different landscape and a good wet-weather option.",
-            "Cape Otway is the reliable place to see wild koalas along the road through the manna gums, though numbers have fluctuated with the health of the trees. Watch for them from the vehicle rather than approaching, and never feed them.",
-            "Glow worms appear in the Melba Gully area after dark, and the walk is short and easy. Take a red light and let your eyes adjust rather than sweeping a torch around."
-          ],
-          "tips": [
-            "Otways are the wet-weather option",
-            "Koalas along the Cape Otway road",
+            "Waterfalls after rain",
             "Red light for the glow worms"
           ]
         },
         {
-          "heading": "Beyond the Twelve Apostles",
+          "heading": "Closures, wind and winter",
           "body": [
-            "Most traffic turns around at the Apostles, which means the coast west to Warrnambool through the Bay of Islands and the Bay of Martyrs is quieter and arguably as good. It is worth the extra hour.",
-            "Warrnambool itself has the Logans Beach whale nursery between May and October and works as a final night before turning inland or continuing to <a data-guide=\"camping-rules-south-australia\">South Australia</a>.",
-            "Port Fairy at the western end is a preserved fishing town with good camping and far fewer visitors than the eastern half of the route, which makes it a calm final night.",
-            "Check the Parks <a data-guide=\"camping-rules-victoria\">Victoria</a> site for current campground status before you leave Melbourne, since storm damage and fire recovery work close individual sites at short notice along this coast."
+            "The road between Lorne and Skenes Creek closes on 16 May 2027 for the running festival. Slips and fires close other sections at short notice, so check VicTraffic before you leave Melbourne.",
+            "Winter is quiet and cheap, and southern right whales come close to Logans Beach in Warrnambool from June to September. It is also windy. Johanna is fully exposed, so take the Aire River valley when a front is due."
           ],
           "tips": [
-            "Traffic thins west of the Apostles",
-            "Bay of Islands is quieter",
-            "Whales at Warrnambool May to October"
+            "Avoid 16 May 2027",
+            "Whales from June to September",
+            "Aire River when it blows"
+          ]
+        },
+        {
+          "heading": "Plan the Great Ocean Road in AussieCamps",
+          "body": [
+            "Open the coast in AussieCamps to see the <a data-guide=\"caravan-park-vs-holiday-park\">caravan parks</a> and the Otway camps on one map, with facilities and the forecast. It makes the choice between Johanna and Aire River simple on the day.",
+            "Save both, because signal is poor in the forest and the details open without it. The app is for iPhone."
+          ],
+          "tips": [
+            "Save Johanna and Aire River",
+            "Check the wind first"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Do you have to book to see the Twelve Apostles?",
+          "Yes, since 16 October 2026 visits are booked by time slot on twelveapostles.org.au. Entry is free until 12 April 2027. You may get in without a booking if there is space."
+        ],
+        [
+          "Where can you camp on the Great Ocean Road?",
+          "At caravan parks in Torquay, Anglesea, Lorne, Apollo Bay and Port Campbell, or at seven drive-in camps in Great Otway National Park, including Aire River and Johanna Beach. All need a booking."
+        ],
+        [
+          "How many days do you need for the Great Ocean Road?",
+          "Three days from Melbourne to Warrnambool, with nights at Apollo Bay and in the Otways. Two days is possible if you turn back at Port Campbell."
+        ],
+        [
+          "Can you sleep in your car on the Great Ocean Road?",
+          "No. Councils and the coast authority ban sleeping in vehicles outside marked campsites, and they fine people in season."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OSRM routing on OpenStreetMap data (computed 28 December 2026)"
+        },
+        {
+          "label": "Twelve Apostles: plan your visit"
+        },
+        {
+          "label": "Great Ocean Road Coast and Parks Authority: drive-in campgrounds"
+        },
+        {
+          "label": "Premier of Victoria: new Twelve Apostles visitor centre"
+        }
+      ],
       "priceTable": null
     },
     "east-coast-road-trip-sydney-cairns": {
-      "title": "Sydney to Cairns: a 14-day camping road trip",
-      "description": "Two weeks of beach camps, green hinterland and warm northern mornings. The route in three stages, where to stop twice, stingers, crocodiles and fuel.",
+      "title": "Sydney to Cairns Road Trip: 14-Day Camping Itinerary 2027",
+      "description": "Sydney to Cairns in 14 days: a stop for every night, driving times, campsite prices from $15.50 for two, stinger and crocodile rules and the wet season.",
       "region": "East Coast",
       "imageAlt": "Tropical east coast road in Queensland",
-      "intro": "Sydney to Cairns is about 2,500 kilometres before detours. Fourteen days is quick, so choose a few long stops instead of sleeping in a different town every night.",
+      "intro": "Fourteen days from Sydney to Cairns works if you accept one thing: you will drive about three hours almost every day. The coast route with the stops below is about 3,050 km, against 2,410 km direct. The plan has one full day off the road, at Airlie Beach for the Whitsundays. For more beach time, take three or four weeks.",
       "sections": [
         {
-          "heading": "Sydney to the Mid North Coast",
+          "heading": "Fourteen days, one stop a night",
           "body": [
-            "Break the first drive around Myall Lakes or Port Macquarie. Myall Lakes brings quiet water and national park camping, while Port Macquarie makes food, laundry and a powered site easy.",
-            "Turn inland for Dorrigo if rainforest walks matter more than another beach night. The plateau is cooler, the road climbs sharply and cloud can settle quickly around the ranges."
+            "Days 4, 5 and 9 are the long ones. If you fall behind, drop Dorrigo or Agnes Water before you drop the day at Airlie Beach, because that is the day people remember.",
+            "Most hire companies charge a one-way fee for this trip. Compare the price from Cairns to Sydney too: the plan works in reverse."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Driving by car without stops, from OSRM routing on OpenStreetMap data computed on 28 December 2026, rounded. Allow longer in a campervan.",
+            "head": [
+              "Day",
+              "Route",
+              "Distance",
+              "Driving"
+            ],
+            "rows": [
+              [
+                "1",
+                "Sydney, Mungo Brush",
+                "240 km",
+                "3 h 10 min"
+              ],
+              [
+                "2",
+                "Mungo Brush, Port Macquarie",
+                "170 km",
+                "2 h 25 min"
+              ],
+              [
+                "3",
+                "Port Macquarie, Dorrigo",
+                "172 km",
+                "2 h 15 min"
+              ],
+              [
+                "4",
+                "Dorrigo, Yamba, Byron Bay",
+                "302 km",
+                "4 h 10 min"
+              ],
+              [
+                "5",
+                "Byron Bay, Noosa",
+                "302 km",
+                "3 h 50 min"
+              ],
+              [
+                "6",
+                "Noosa, Hervey Bay",
+                "181 km",
+                "2 h 35 min"
+              ],
+              [
+                "7",
+                "Hervey Bay, Agnes Water",
+                "235 km",
+                "3 h 5 min"
+              ],
+              [
+                "8",
+                "Agnes Water, Yeppoon",
+                "269 km",
+                "3 h 45 min"
+              ],
+              [
+                "9",
+                "Yeppoon, Cape Hillsborough",
+                "401 km",
+                "5 h 20 min"
+              ],
+              [
+                "10",
+                "Cape Hillsborough, Airlie Beach",
+                "130 km",
+                "1 h 55 min"
+              ],
+              [
+                "11",
+                "Whitsundays",
+                "0 km",
+                "0 min"
+              ],
+              [
+                "12",
+                "Airlie Beach, Townsville",
+                "276 km",
+                "3 h 40 min"
+              ],
+              [
+                "13",
+                "Townsville, Mission Beach",
+                "234 km",
+                "3 h 10 min"
+              ],
+              [
+                "14",
+                "Mission Beach, Cairns",
+                "139 km",
+                "2 h"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Northern NSW and south-east Queensland",
+          "heading": "Where to sleep and what it costs",
           "body": [
-            "Byron Bay is popular for a reason, but nearby <a data-guide=\"caravan-park-vs-holiday-park\">caravan parks</a> fill early and traffic is slow in holidays. Brunswick Heads, Lennox Head and the Tweed can provide a calmer base.",
-            "Crossing into <a data-guide=\"camping-rules-queensland\">Queensland</a>, choose between the Gold Coast hinterland and the coast. Springbrook National Park adds waterfalls and cooler nights. K'gari needs separate planning for tides, vehicle permits and sand driving."
+            "Two nights are in national parks. Mungo Brush has 77 unpowered sites between the lake and the sea, with toilets but no <a data-guide=\"camping-water-planning\">drinking water</a>, and you pay park entry on top of the site. Smalleys Beach at Cape Hillsborough has shaded sites behind the sand, where a fire is allowed in the rings and generators are not.",
+            "The other nights are in holiday parks. The table shows the lowest prices they list, so expect more in school holidays, above all in Byron Bay and Noosa. For Dorrigo, ask the park."
           ],
           "tips": [
-            "Check school holiday dates",
-            "Confirm K'gari vehicle rules",
-            "Do not drive tired after a beach day"
+            "Fill water before Mungo Brush",
+            "No generators at Smalleys Beach",
+            "Book Byron Bay first"
+          ],
+          "table": {
+            "caption": "Lowest listed price for two people for one night, read in December 2026.",
+            "head": [
+              "Stop",
+              "Camp",
+              "From"
+            ],
+            "rows": [
+              [
+                "Port Macquarie",
+                "Ingenia Holidays Bonny Hills",
+                "$50"
+              ],
+              [
+                "Byron Bay",
+                "Ingenia Holidays Byron Bay",
+                "$34"
+              ],
+              [
+                "Noosa",
+                "Ingenia Holidays Noosa",
+                "$43"
+              ],
+              [
+                "Hervey Bay",
+                "Ingenia Holidays Hervey Bay",
+                "$35"
+              ],
+              [
+                "Agnes Water",
+                "1770 Southern Cross",
+                "$39"
+              ],
+              [
+                "Yeppoon",
+                "NRMA Capricorn Yeppoon",
+                "$47"
+              ],
+              [
+                "Cape Hillsborough",
+                "Smalleys Beach, national park",
+                "$15.50"
+              ],
+              [
+                "Airlie Beach",
+                "NRMA Airlie Beach",
+                "$54"
+              ],
+              [
+                "Townsville",
+                "BIG4 Townsville Gateway",
+                "$29"
+              ],
+              [
+                "Mission Beach",
+                "Mission Beach Hideaway",
+                "$55"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Days 1 to 4: lakes, rainforest and Byron Bay",
+          "body": [
+            "Leave Sydney after the morning peak and be at Mungo Brush for a swim. On day three, climb to Dorrigo for the Wonga Walk, a 5.8 km loop past two waterfalls that takes two to three hours. Go in the morning, because summer storms build after lunch.",
+            "Day four drops back to the coast. Have lunch at Yamba and reach Byron Bay in time for the lighthouse at sunset. You cannot sleep in a van on the street in Byron, and rangers do fine people."
+          ],
+          "tips": [
+            "Wonga Walk before lunch",
+            "Lunch in Yamba",
+            "No street camping in Byron Bay"
           ]
         },
         {
-          "heading": "The long run to Cairns",
+          "heading": "Days 5 to 9: Noosa to the Capricorn Coast",
           "body": [
-            "The distance between the Sunshine Coast and Airlie Beach is larger than it looks. Split it around Agnes Water, Rockhampton or Cape Hillsborough, then give Airlie Beach a rest day.",
-            "Mission Beach is a gentler final stop before Cairns. By this point the climate is tropical, cassowary warnings matter and swimming advice changes by season. Check local signs before entering any water."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Fourteen days is tight for this distance",
-          "body": [
-            "Sydney to Cairns is roughly 2,400 kilometres by the direct inland route and considerably more if you follow the coast properly. Two weeks means averaging around 200 kilometres a day with stops, which is comfortable only if you resist adding detours.",
-            "The common mistake is trying to include the Whitsundays, Fraser Island, the Daintree and a Great Barrier Reef trip in the same fortnight. Each of those wants two days minimum, and together they consume the entire trip.",
-            "Pick three highlights and treat the rest as driving days with a swim. Trying to do everything produces a trip where you were constantly in the vehicle."
+            "Cross into <a data-guide=\"camping-rules-queensland\">Queensland</a> and stop in Noosa for the headland walk. From Hervey Bay you can join a day tour to K'gari, which needs a four-wheel drive, a barge and a vehicle permit. The tour takes a full day, so leave out the night at Agnes Water to make room for it.",
+            "Humpback whales rest off Hervey Bay from about July to October. Agnes Water has the last surf beach before the reef cuts off the swell. Day nine is the longest drive on the plan: fill up before you leave Yeppoon and again in Mackay."
           ],
           "tips": [
-            "Around 2,400 km direct",
-            "Pick three highlights, not six",
-            "200 km a day is the realistic pace"
+            "K'gari by tour, not by campervan",
+            "Whales July to October",
+            "Long day: Yeppoon to Cape Hillsborough"
           ]
         },
         {
-          "heading": "The stops that justify a second night",
+          "heading": "Days 10 to 14: the tropics",
           "body": [
-            "Byron Bay, Noosa, Airlie Beach and Port Douglas are the places where a single night leaves you packing up before you have done anything. Each has walks, beaches and boat trips that need a full day.",
-            "Between them, Coffs Harbour, Hervey Bay, Rockhampton and Townsville work as single-night transit stops with services, fuel and a <a data-guide=\"caravan-park-vs-holiday-park\">caravan park</a>. There is no need to make these interesting.",
-            "If you are heading for the reef, Cairns and Port Douglas are the two departure points and both need a spare day for weather. Reef trips are cancelled often enough that a same-day-arrival booking is a gamble."
+            "At Cape Hillsborough, be on the beach at first light for the wallabies. Then take the short drive to Airlie Beach and book the boat for the next day. If wind cancels it, you still have the lagoon, which is free.",
+            "Break the drive north at Townsville. Mission Beach is cassowary country, so slow down for the yellow signs and never feed one. Cairns is two hours further. If you want the reef or the Daintree, add two nights there and do not squeeze them in."
           ],
           "tips": [
-            "Two nights: Byron, Noosa, Airlie, Port Douglas",
-            "Spare day for reef weather",
-            "Transit towns need nothing special"
+            "Sunrise at Cape Hillsborough",
+            "Boat on your first full day",
+            "Slow down for cassowaries"
           ]
         },
         {
-          "heading": "Stingers, crocodiles and swimming",
+          "heading": "Stingers, crocodiles and the wet season",
           "body": [
-            "North of about Gladstone, marine stingers make unprotected ocean swimming unsafe roughly from November to May. Stinger nets and full-body suits are the standard precaution and the signage is reliable, so follow it rather than judging by how calm the water looks.",
-            "Estuarine crocodiles are present in waterways from about Rockhampton north, and that includes rivers, creeks and beaches that look completely benign. Never swim, clean fish or camp at the water's edge in croc country, and obey every warning sign.",
-            "The safe swimming options up north are patrolled beaches inside stinger nets, freshwater pools where signage confirms it, and the many town lagoons. Cairns and Airlie Beach both have excellent free public lagoons for exactly this reason."
+            "Dangerous jellyfish are worst in tropical <a data-guide=\"camping-rules-queensland\">Queensland</a> from November to May. The safest swim is a town lagoon. In the sea, stay inside the stinger net and wear a full suit, because the smallest jellyfish slip through the mesh. Crocodiles live in rivers, creeks and on beaches in the north all year. No sign does not mean no crocodile, so camp well back from the water.",
+            "Cyclone season runs from 1 November to 30 April. Heavy rain can close the Bruce Highway for days, most often between Ingham and Innisfail. May to October is the easy time for this trip. Check QLDTraffic before each leg."
           ],
           "tips": [
-            "Stinger season roughly November to May",
-            "Crocs from Rockhampton north",
-            "Town lagoons are the safe swim"
+            "Swim in nets or lagoons",
+            "Camp away from the bank",
+            "May to October is best"
           ]
         },
         {
-          "heading": "Fuel, distances and the inland alternative",
+          "heading": "Plan Sydney to Cairns in AussieCamps",
           "body": [
-            "The Bruce Highway is the coastal spine and carries heavy truck traffic, roadworks and flood closures in the <a data-guide=\"best-time-camping-australia\">wet season</a>. It is not a scenic road for much of its length, which surprises people expecting ocean views.",
-            "Fuel is available regularly along this route, unlike most of Australia, so the planning issue is time rather than range. Roadhouse prices north of Townsville rise noticeably.",
-            "In the wet season, from roughly November to April, sections of the Bruce close with flooding and the tropical north gets serious rain. The dry season from May to October is the straightforward time to do this drive."
+            "Build the thirteen nights as a trip in AussieCamps and you see the distance of every leg and the weather at every stop. Move one night and you can tell whether the next day turns into a six hour drive.",
+            "Save a second campsite near Byron Bay and Noosa, where the first choice is often full. The app is for iPhone."
           ],
           "tips": [
-            "Dry season is May to October",
-            "Bruce Highway floods in the wet",
-            "Fuel is not the constraint here"
-          ]
-        },
-        {
-          "heading": "Island detours worth the time",
-          "body": [
-            "K'gari, the Whitsundays and Magnetic Island are the three island detours on this route, and each needs at least two days including transfers. Adding all three to a fortnight is what breaks the itinerary.",
-            "K'gari requires four-wheel drive and a vehicle permit or a tour, and it has strict dingo safety rules that must be followed. Choose one island and do it properly rather than rushing all three.",
-            "Whichever islands you choose, book the boat trip early in your stay in that town so a weather cancellation can be rescheduled rather than lost entirely.",
-            "Cyclone season in the tropical north runs from November to April, and a system can close the Bruce Highway and ground reef trips for several days at a time."
-          ],
-          "tips": [
-            "Each island needs two days minimum",
-            "K'gari needs 4WD and a permit",
-            "Choose one, not three"
+            "Check each leg's distance",
+            "Second choice for Byron Bay and Noosa"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Can you drive from Sydney to Cairns in two weeks?",
+          "Yes. It is about 3,050 km along the coast, or around three hours of driving a day, with one full day off at Airlie Beach. Three or four weeks is more relaxed."
+        ],
+        [
+          "How far is Sydney to Cairns by road?",
+          "About 2,410 km and 31 hours of driving by the direct route, or about 3,050 km with the coastal stops in this plan."
+        ],
+        [
+          "When is the best time to drive from Sydney to Cairns?",
+          "May to October. The north is dry, and the risk from stinging jellyfish is lower. It is also outside the cyclone season, which is 1 November to 30 April."
+        ],
+        [
+          "Can you swim in the sea in north Queensland?",
+          "From November to May, only inside a stinger net and in a full suit. Crocodiles are a risk all year in the north, so follow the signs or use the free lagoons in Airlie Beach and Cairns."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OSRM routing on OpenStreetMap data (computed 28 December 2026)"
+        },
+        {
+          "label": "NSW National Parks: Mungo Brush campground"
+        },
+        {
+          "label": "NSW National Parks: Wonga walk"
+        },
+        {
+          "label": "Queensland Parks: Smalleys Beach"
+        },
+        {
+          "label": "Queensland Parks: vehicle permits"
+        },
+        {
+          "label": "Queensland Government: dangerous marine life"
+        }
+      ],
       "priceTable": null
     },
     "perth-to-broome-road-trip": {
-      "title": "Perth to Broome camping road trip",
-      "description": "White dunes, coral reefs, red gorges and the long bright road north. Shark Bay, Ningaloo and Karijini on the way, with distances, the season and the wet.",
+      "title": "Perth to Broome Road Trip: 15-Day Camping Plan 2027",
+      "description": "Perth to Broome in 15 days with Kalbarri, Shark Bay, Ningaloo and Karijini: driving times for each leg, park camp fees, fuel gaps and what is still closed.",
       "region": "Western Australia",
       "imageAlt": "Red cliffs and coast in Western Australia",
-      "intro": "The west coast changes colour as you drive north from Perth. Limestone gives way to red river gorges, Ningaloo water and the long Pilbara stretches before Broome.",
+      "intro": "Straight up the highway, Perth to Broome is about 2,215 km. With Kalbarri, Shark Bay, Ningaloo and Karijini it becomes about 3,300 km and 41 hours of driving, so give it 15 days and go between May and September. A cyclone closed the Ningaloo camps in 2026, and several are still shut.",
       "sections": [
         {
-          "heading": "Perth to Shark Bay",
+          "heading": "The 15 days, leg by leg",
           "body": [
-            "Use Cervantes or Jurien Bay for the first night and visit the Pinnacles outside the hottest part of the day. Continue through Geraldton to Kalbarri, leaving time for both the coastal cliffs and inland gorge lookouts.",
-            "Shark Bay is a detour, not a quick roadside stop. Base around Denham or a nearby <a data-guide=\"caravan-park-vs-holiday-park\">caravan park</a> for at least two nights if you want Monkey Mia, Shell Beach and Francois Peron country."
+            "Three days stay off the road: one each at Kalbarri, Shark Bay and Ningaloo. A fourth, in Karijini, has only short drives. The hardest day is from Exmouth to Tom Price, nearly eight hours at the wheel, so start at first light.",
+            "Short of time? Leave out Karijini and drive from Exmouth to Port Hedland along the coast in two days. That saves two days, but you miss the best gorges in the state."
+          ],
+          "tips": [],
+          "table": {
+            "caption": "Driving by car without stops, from OSRM routing on OpenStreetMap data computed on 28 December 2026, rounded. Allow longer in a campervan or towing.",
+            "head": [
+              "Day",
+              "Route",
+              "Distance",
+              "Driving"
+            ],
+            "rows": [
+              [
+                "1",
+                "Perth, Cervantes",
+                "198 km",
+                "2 h 30 min"
+              ],
+              [
+                "2",
+                "Cervantes, Geraldton, Kalbarri",
+                "375 km",
+                "4 h 40 min"
+              ],
+              [
+                "3",
+                "Kalbarri",
+                "0 km",
+                "0 min"
+              ],
+              [
+                "4",
+                "Kalbarri, Denham",
+                "375 km",
+                "4 h 20 min"
+              ],
+              [
+                "5",
+                "Shark Bay",
+                "0 km",
+                "0 min"
+              ],
+              [
+                "6",
+                "Denham, Carnarvon",
+                "326 km",
+                "3 h 45 min"
+              ],
+              [
+                "7",
+                "Carnarvon, Coral Bay",
+                "237 km",
+                "2 h 50 min"
+              ],
+              [
+                "8",
+                "Coral Bay, Exmouth",
+                "152 km",
+                "1 h 50 min"
+              ],
+              [
+                "9",
+                "Cape Range",
+                "0 km",
+                "0 min"
+              ],
+              [
+                "10",
+                "Exmouth, Tom Price",
+                "570 km",
+                "7 h 55 min"
+              ],
+              [
+                "11",
+                "Tom Price, Karijini",
+                "109 km",
+                "1 h 30 min"
+              ],
+              [
+                "12",
+                "Karijini",
+                "0 km",
+                "0 min"
+              ],
+              [
+                "13",
+                "Karijini, Port Hedland",
+                "333 km",
+                "4 h"
+              ],
+              [
+                "14",
+                "Port Hedland, Eighty Mile Beach",
+                "246 km",
+                "3 h 15 min"
+              ],
+              [
+                "15",
+                "Eighty Mile Beach, Broome",
+                "375 km",
+                "4 h 40 min"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "What park camps cost",
+          "body": [
+            "National park camps on this coast charge per person, and you book them on the state's ParkStay site up to 180 days ahead, paying by Visa or Mastercard. For a July trip, that means January. Entry is $18 a vehicle and covers several parks on the same day. Monkey Mia charges separately.",
+            "The towns have <a data-guide=\"caravan-park-vs-holiday-park\">caravan parks</a> with power, and you will want one every third night for laundry and air conditioning. Broome, Exmouth and Coral Bay fill first."
           ],
           "tips": [
-            "Cervantes",
-            "Kalbarri National Park",
-            "Denham"
+            "Book 180 days ahead",
+            "Pay by Visa or Mastercard",
+            "Powered site every third night"
+          ],
+          "table": {
+            "caption": "Western Australian park camping fees per person per night, read on 28 December 2026. Children under 6 stay free.",
+            "head": [
+              "Facilities",
+              "Adult",
+              "Concession",
+              "Child 6 to 15"
+            ],
+            "rows": [
+              [
+                "None",
+                "$10.50",
+                "$7",
+                "$5"
+              ],
+              [
+                "Toilets, tables or barbecues",
+                "$16",
+                "$10",
+                "$5"
+              ],
+              [
+                "Showers or shelters",
+                "$21",
+                "$15",
+                "$5"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Ningaloo after the 2026 cyclone",
+          "body": [
+            "Cyclone Narelle tore up this coast in 2026. The roads and most Cape Range camps have reopened. All five camps in Nyinggulara National Park were still closed when we checked on 28 December 2026: Janes Bay, North Lefroy, South Lefroy Bay, Point Billie and Winderabandi. The 14 Mile camp at Warroora shuts completely from 1 January 2027 for repairs.",
+            "Osprey Bay has 46 sites at $16 an adult and Kurrajong has 35. Neither has <a data-guide=\"camping-water-planning\">drinking water</a>. At Turquoise Bay the current runs from south to north: walk south along the beach, float back over the coral and get out before the sandy point at the northern end."
+          ],
+          "tips": [
+            "Check ParkStay before you leave",
+            "Bring all your water",
+            "Leave the water before the northern point"
           ]
         },
         {
-          "heading": "Ningaloo and Karijini",
+          "heading": "Kalbarri and Shark Bay",
           "body": [
-            "Cape Range National Park and Exmouth deserve several nights. Book national park camps early in the dry season and confirm water, shade and generator conditions. Coral Bay is smaller and often busy.",
-            "The inland turn to Karijini adds serious distance. Roads, heat and gorge access change with conditions. Stay at an authorised campground and carry more water than a coastal day would suggest."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Pilbara to Broome",
-          "body": [
-            "Break the final run around Port Hedland or Eighty Mile Beach rather than forcing a very long day. Roadhouses can have limited hours, so fuel before you need it.",
-            "Broome is an easy place to stop moving for a while. <a data-guide=\"caravan-park-vs-holiday-park\">Caravan parks</a> book out in the dry season, particularly around school holidays and major events. Reserve before leaving the Pilbara."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Distances change how you plan",
-          "body": [
-            "Perth to Broome is roughly 2,200 kilometres and the towns are far apart, with long stretches where the next fuel is several hundred kilometres away. This is the trip where range planning stops being theoretical.",
-            "Ten days is the minimum that allows stops at Kalbarri, Shark Bay, Coral Bay and Exmouth. Two weeks lets you add Karijini, which is the single best detour on the route and adds around 600 kilometres.",
-            "Book accommodation at Exmouth, Coral Bay and Broome in the dry season, because they fill with southern travellers escaping winter and there is no overflow capacity."
+            "In Kalbarri, see Nature's Window and the river gorge early. From November to March the Loop Trail is closed after 7 am because of the heat. Between Geraldton and Carnarvon the only settlements after Northampton are roadhouses, so fill up in Geraldton.",
+            "Shark Bay is a long way off the highway, which is why it gets two nights. See the stromatolites at Hamelin Pool and Shell Beach on the way in, and Monkey Mia the next morning."
           ],
           "tips": [
-            "Roughly 2,200 km",
-            "Ten days minimum, two weeks better",
-            "Dry season books out up north"
+            "Loop Trail before 7 am in summer",
+            "Fuel in Geraldton",
+            "Two nights at Denham"
           ]
         },
         {
-          "heading": "Ningaloo is the reason to go",
+          "heading": "Karijini: water, cold and flash floods",
           "body": [
-            "Ningaloo Reef comes within a few metres of the beach at Coral Bay and Turquoise Bay, which makes it the most accessible major reef in the country. You can snorkel straight off the sand without a boat.",
-            "Whale shark tours run from roughly March to July and humpback swims later in the season. Both book out and both are weather dependent, so allow a spare day and book early in your stay rather than at the end.",
-            "Turquoise Bay has a drift snorkel where the current carries you along the reef. Get out before the sandbar at the southern end, because the current continues past it and swimming back against it is genuinely hard."
+            "Dales Campground has 153 unpowered sites, no <a data-guide=\"campfires-camping-australia\">campfires</a> and no drinking water. The nearest showers are at the visitor centre, 12 km away, which closes from December to February. Karijini Eco Retreat, on the other side of the park, has powered sites. Fuel up in Tom Price, because there is none in the park.",
+            "People have died in these gorges. Never go in if there is rain anywhere nearby. After heavy rain at Christmas 2026, Weano, Hancock and Dales gorges were closed. The pools stay very cold from April to September, so take a wetsuit top."
           ],
           "tips": [
-            "Snorkel straight off the beach",
-            "Whale sharks roughly March to July",
-            "Exit the Turquoise Bay drift early"
+            "Fuel and food in Tom Price",
+            "No rain, or no gorge",
+            "Pack something warm to swim in"
           ]
         },
         {
-          "heading": "Karijini and the gorges",
+          "heading": "Heat, wet season and the last run north",
           "body": [
-            "Karijini National Park sits inland from the coast and holds the best gorge country in <a data-guide=\"camping-rules-western-australia\">Western Australia</a>, with Dales Gorge, Hancock Gorge and Weano all offering swimming in deep pools. The park is remote and the roads in include unsealed sections.",
-            "The gorge walks are graded and some are genuinely serious, involving scrambling, cold water and confined spaces. People have died in these gorges, and flash flooding after rain is the specific hazard. Do not enter a gorge if rain is forecast anywhere upstream.",
-            "There is no fuel inside the park and the nearest services are at Tom Price or Auski. Arrive with a full tank, plenty of water and enough food, because the campgrounds are basic and there is no shop."
+            "The dry season runs from May to October. From November to April, cyclones and floods close roads across the Pilbara and the heat makes camping miserable. Carry ten litres of water a person for each day you are away from towns, plus a reserve.",
+            "From Port Hedland to Broome the road is long, flat and empty. Pardoo and Sandfire roadhouses are the main fuel stops. Break it at Eighty Mile Beach, then add a night or two in Broome at the end."
           ],
           "tips": [
-            "No fuel inside Karijini",
-            "Gorges flash flood after rain",
-            "Some walks are genuinely serious"
+            "May to September is best",
+            "Ten litres a person a day",
+            "Do not drive at dusk"
           ]
         },
         {
-          "heading": "Season, heat and the wet",
+          "heading": "Plan Perth to Broome in AussieCamps",
           "body": [
-            "This route works in the dry season, roughly May to October, when the north is warm and dry and the roads are open. The <a data-guide=\"best-time-camping-australia\">wet season</a> brings extreme heat, humidity, cyclones and road closures across the Pilbara and Kimberley.",
-            "Even in the dry, daytime temperatures north of Carnarvon are high and the sun is severe. Carry far more water than feels necessary, start walks early, and treat the middle of the day as time to be somewhere shaded.",
-            "Cyclone season runs roughly November to April in the north west. If you are travelling in that window, monitor warnings daily and understand that a cyclone will close roads and towns with little notice."
+            "Add the fourteen overnight stops to a trip in AussieCamps and it shows the distance of each leg. That is how you see a 570 km day coming.",
+            "Save a <a data-guide=\"caravan-park-vs-holiday-park\">caravan park</a> beside each park camp, in case ParkStay shows a closure. Place details open without signal, which is most of this road. The app is for iPhone."
           ],
           "tips": [
-            "Dry season is May to October",
-            "Cyclones November to April",
-            "Walk early, rest through midday"
-          ]
-        },
-        {
-          "heading": "Shark Bay and the stops between",
-          "body": [
-            "Shark Bay is a World Heritage area with the Monkey Mia dolphins, the stromatolites at Hamelin Pool and Shell Beach, made entirely of shells metres deep. It is a substantial detour off the highway and worth a full day.",
-            "Kalbarri sits between Perth and Shark Bay with coastal cliffs and the inland gorges including Nature's Window. The park closes tracks in extreme heat, so summer visits need an early start.",
-            "Broome itself deserves two nights for Cable Beach, the Staircase to the Moon on the right dates and the pearling history at the museum.",
-            "Karijini and Ningaloo both sit a long way off the highway, so decide which you are including before leaving Perth rather than trying to fit both into a tight schedule."
-          ],
-          "tips": [
-            "Shark Bay is a full-day detour",
-            "Kalbarri closes tracks in heat",
-            "Stromatolites are worth seeing"
+            "Pair each park camp with a town",
+            "Save it all before Geraldton"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "How long does it take to drive from Perth to Broome?",
+          "The direct drive is about 2,215 km and 26 hours at the wheel, so three to four days. With Kalbarri, Shark Bay, Ningaloo and Karijini, allow 15 days for about 3,300 km."
+        ],
+        [
+          "What is the best time to drive from Perth to Broome?",
+          "May to September. It is dry and the days are warm. From November to April, cyclones and floods can close roads, and the heat is extreme."
+        ],
+        [
+          "Are the Ningaloo campsites open after Cyclone Narelle?",
+          "Most camps in Cape Range National Park are open again. All five Nyinggulara National Park camps were still closed on 28 December 2026, and 14 Mile closes from 1 January 2027. Check ParkStay before you go."
+        ],
+        [
+          "Do you need a 4WD to drive from Perth to Broome?",
+          "No. The main road is sealed and a campervan can reach Kalbarri, Exmouth and Cape Range. Karijini has some gravel roads, so ask about them after rain and check your hire agreement."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OSRM routing on OpenStreetMap data (computed 28 December 2026)"
+        },
+        {
+          "label": "Explore Parks WA: camping fees"
+        },
+        {
+          "label": "Explore Parks WA: Cape Range National Park"
+        },
+        {
+          "label": "Explore Parks WA: Karijini National Park"
+        },
+        {
+          "label": "Explore Parks WA: Kalbarri National Park"
+        }
+      ],
       "priceTable": null
     },
     "brisbane-to-cape-tribulation": {
@@ -2227,109 +2650,274 @@
       "priceTable": null
     },
     "south-west-wa-camping-loop": {
-      "title": "South West WA camping loop from Perth",
-      "description": "Vineyards, giant karri forest and granite bays on the green edge of Western Australia. Margaret River, karri forests, Albany, Esperance and wildflower season.",
+      "title": "South West WA Road Trip: 12-Day Camping Loop From Perth 2027",
+      "description": "A 12-day loop from Perth through Margaret River, the karri forest, Albany and Esperance, back by Wave Rock: daily drives, park camps, prices and tree climbs.",
       "region": "Western Australia Coast",
       "imageAlt": "Turquoise bay in south-west Western Australia",
-      "intro": "A Perth to Esperance loop can take ten days, but two weeks lets Margaret River, the karri forests and the south coast feel like places rather than fuel stops.",
+      "intro": "This loop takes in Margaret River, the karri forest, Albany and the white sand near Esperance, then cuts home past Wave Rock. It is about 2,150 km in 12 days, and an ordinary car or campervan can do all of it. Come in September or October for wildflowers and whales, or in March for warm water without the crowds.",
       "sections": [
         {
-          "heading": "Perth to the capes",
+          "heading": "The loop in 12 days",
           "body": [
-            "Head south through Bunbury toward Busselton and Margaret River. <a data-guide=\"caravan-park-vs-holiday-park\">Caravan parks</a> are plentiful, while national park camps need closer attention to booking, water and fire conditions.",
-            "Hamelin Bay and the capes are exposed to changing wind. Choose the side of the coast that fits the forecast rather than locking every night months ahead."
+            "Three places get two nights: Margaret River, Albany and Lucky Bay. The return is the only slog, more than five hours to Hyden, and Wave Rock at the end of the day makes up for it.",
+            "With ten days, turn for home at Albany and take the Albany Highway to Perth, 426 km. You lose Esperance, so do that only if you must."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Driving by car without stops, from OSRM routing on OpenStreetMap data computed on 28 December 2026, rounded.",
+            "head": [
+              "Day",
+              "Route",
+              "Distance",
+              "Driving"
+            ],
+            "rows": [
+              [
+                "1",
+                "Perth, Busselton, Margaret River",
+                "274 km",
+                "3 h 25 min"
+              ],
+              [
+                "2",
+                "Margaret River",
+                "0 km",
+                "0 min"
+              ],
+              [
+                "3",
+                "Margaret River, Augusta, Pemberton",
+                "168 km",
+                "2 h 5 min"
+              ],
+              [
+                "4",
+                "Pemberton, Walpole",
+                "120 km",
+                "1 h 35 min"
+              ],
+              [
+                "5",
+                "Walpole, Denmark, Albany",
+                "120 km",
+                "1 h 40 min"
+              ],
+              [
+                "6",
+                "Albany",
+                "0 km",
+                "0 min"
+              ],
+              [
+                "7",
+                "Albany, Bremer Bay",
+                "181 km",
+                "2 h 15 min"
+              ],
+              [
+                "8",
+                "Bremer Bay, Hopetoun",
+                "261 km",
+                "3 h 5 min"
+              ],
+              [
+                "9",
+                "Hopetoun, Esperance, Lucky Bay",
+                "251 km",
+                "3 h 15 min"
+              ],
+              [
+                "10",
+                "Lucky Bay",
+                "0 km",
+                "0 min"
+              ],
+              [
+                "11",
+                "Lucky Bay, Esperance, Hyden",
+                "446 km",
+                "5 h 25 min"
+              ],
+              [
+                "12",
+                "Hyden, Perth",
+                "331 km",
+                "4 h 5 min"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Karri country to Albany",
+          "heading": "Camps and prices along the way",
           "body": [
-            "Pemberton and Walpole trade surf for tall forest, cooler nights and winding roads. Give wet gear time to dry and watch for wildlife through shaded sections.",
-            "Albany makes an excellent two-night reset with history, coastal walks, food and repairs. Summer remains fire season even when the forest feels green."
+            "The national park camps are the reason to do this loop, and the good ones must be booked online, up to 180 days ahead. Each person can book only one site, so friends need their own booking. None has power.",
+            "Entry is $18 a vehicle in most parks, paid once for your stay, and it covers several parks on the same day. Leeuwin-Naturaliste, where Conto is, has no entry fee."
           ],
           "tips": [
-            "Pemberton",
-            "Walpole",
-            "Albany"
+            "Book Lucky Bay first",
+            "One site per person",
+            "Fill your water tank in towns"
+          ],
+          "table": {
+            "caption": "Price for two adults for one night. Park camps: state fees by type of facilities, read on 28 December 2026. Caravan parks: Wednesday 17 February 2027.",
+            "head": [
+              "Camp",
+              "Near",
+              "For two",
+              "Power"
+            ],
+            "rows": [
+              [
+                "Conto",
+                "Margaret River",
+                "From $32",
+                "No"
+              ],
+              [
+                "Warren",
+                "Pemberton",
+                "From $32 plus entry",
+                "No"
+              ],
+              [
+                "Shannon",
+                "Pemberton to Walpole",
+                "From $32 plus entry",
+                "No"
+              ],
+              [
+                "Bettys Beach",
+                "Albany",
+                "Free",
+                "No"
+              ],
+              [
+                "Bremer Bay Caravan Park",
+                "Bremer Bay",
+                "$45",
+                "Yes"
+              ],
+              [
+                "Hopetoun Beachside",
+                "Hopetoun",
+                "$45",
+                "Yes"
+              ],
+              [
+                "Lucky Bay",
+                "Esperance",
+                "$42 plus entry",
+                "No"
+              ],
+              [
+                "Pink Lake Holiday Park",
+                "Esperance",
+                "$54",
+                "Yes"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Margaret River without a tour bus",
+          "body": [
+            "Conto is a large camp in the trees, 4 km from the beach. There is no <a data-guide=\"camping-water-planning\">drinking water</a>. From there you can walk a piece of the Cape to Cape Track, see Lake Cave and drive through Boranup's karri trees in one day.",
+            "Pick one cave, not three, and one stretch of coast for the wind you have. If you want to taste wine, book a driver. The cellar doors are too far apart to walk."
+          ],
+          "tips": [
+            "Water in before Conto",
+            "One cave is enough"
           ]
         },
         {
-          "heading": "Esperance and Cape Le Grand",
+          "heading": "Karri forest and the climbing trees",
           "body": [
-            "The drive from Albany to Esperance is long enough to deserve a break. Reach Cape Le Grand with food, water and a confirmed campground if staying inside the park.",
-            "Beach access is not a promise that every vehicle belongs on the sand. Check local conditions, tyre advice and rental exclusions before leaving sealed roads."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Wildflowers and the season",
-          "body": [
-            "<a data-guide=\"camping-rules-western-australia\">Western Australia</a>'s wildflower season runs roughly August to November, moving south as the year progresses, and the south west is at its best in September and October. It is one of the largest wildflower displays on the planet.",
-            "Spring is also when the whales pass and the weather is mild, which makes it the single best window for this loop. Summer is hot and dry inland, though the coast stays pleasant.",
-            "Winter brings rain and cold to the south west, and while the forests are beautiful in it, camping is considerably less comfortable and some unsealed tracks become difficult."
+            "The Gloucester Tree near Pemberton reopened in June 2026. You climb metal pegs with no harness to a lookout 37 m up. The Bicentennial Tree is being upgraded, and for now you can climb only to the first platform at 20 m. Neither suits children, and both are miserable in wind or rain.",
+            "Warren has just six sites beside the river. If it is full, Shannon is bigger. Near Walpole, the Tree Top Walk takes you through the tingle trees on a ramp, with no climbing at all."
           ],
           "tips": [
-            "Wildflowers August to November",
-            "September and October are peak",
-            "Spring combines flowers and whales"
+            "Gloucester Tree: 37 m, no harness",
+            "Bicentennial Tree: 20 m for now",
+            "Tree Top Walk for everyone else"
           ]
         },
         {
-          "heading": "Karri forests and the climbing trees",
+          "heading": "Albany to Lucky Bay",
           "body": [
-            "The karri forests around Pemberton and Walpole hold some of the tallest hardwood trees in the world. The Valley of the Giants Tree Top Walk near Walpole is a suspended walkway forty metres up through the canopy.",
-            "The Gloucester Tree and Dave Evans Bicentennial Tree are climbable fire lookouts with metal spikes driven into the trunk and no safety harness. They are genuinely exposed and not for anyone uncertain about heights.",
-            "Beedelup Falls and the Karri Forest Explorer drive link the best of the forest country, and there are several campgrounds within it. Book through the WA parks system in peak season."
+            "In Albany, see the National Anzac Centre, the Gap and Natural Bridge. Then the coast empties. Bremer Bay and Hopetoun sit at each end of Fitzgerald River National Park, which has the best wildflowers in spring.",
+            "Lucky Bay has 56 gravel sites, showers that may be cold and kangaroos on the beach. You cannot reserve a particular site, so arrive by lunch. No fires, no dogs and no <a data-guide=\"camping-water-planning\">drinking water</a>. Fill up with water, fuel and food in Esperance."
           ],
           "tips": [
-            "Tree Top Walk at Walpole",
-            "Climbing trees have no harness",
-            "Book WA parks sites in spring"
+            "Arrive at Lucky Bay by lunch",
+            "Shop in Esperance",
+            "Do not feed the kangaroos"
           ]
         },
         {
-          "heading": "Margaret River and the coast",
+          "heading": "Seasons, surf and fire",
           "body": [
-            "Margaret River is the wine region but the coastline is the reason to camp here, with a string of surf breaks, limestone caves and the Cape to Cape track running 123 kilometres between the two lighthouses.",
-            "The caves at Jewel, Lake and Mammoth are separately ticketed and worth choosing between rather than doing all of them. Ngilgi Cave near Yallingup is the most accessible.",
-            "Cellar door tastings frequently charge a fee credited against purchase, and cycling between them is not practical here because the distances are larger than they look. Use a tour if you want to taste properly."
+            "Wildflowers move south from August to November. September and October are the best months here, and whales are still close to shore. Winter is wet and cool. From December to March it is dry, busy at Christmas, and <a data-guide=\"campfires-camping-australia\">fire bans</a> are common even where the forest looks green.",
+            "Many of these beaches have no lifeguards, strong rips and the odd shark. Swim at Greens Pool near Denmark, where granite boulders keep the sea out. Keep off wet rocks on this coast: waves have washed people off them."
           ],
           "tips": [
-            "Cape to Cape track is 123 km",
-            "Pick one or two caves",
-            "Wineries are too spread out to cycle"
+            "September and October for flowers",
+            "Swim at Greens Pool",
+            "Stay off wet rocks"
           ]
         },
         {
-          "heading": "Sharks, rips and swimming safely",
+          "heading": "Plan the loop in AussieCamps",
           "body": [
-            "The south west coast has genuine surf and strong rips, and many beaches are unpatrolled. Swim between the flags where they exist and, where they do not, be conservative about entering the water at all.",
-            "White sharks are present along this coast and there have been incidents. The practical response is to avoid dawn, dusk and murky water, avoid swimming alone, and follow any beach closure without argument.",
-            "Rip currents cause far more trouble than sharks. If caught in one, do not swim against it: swim parallel to the beach until you are out of the pull, or float and signal for help."
+            "Put the eleven nights in an AussieCamps trip and you see how far each leg is and what the weather is doing in Esperance while you are still in Margaret River.",
+            "Save a <a data-guide=\"caravan-park-vs-holiday-park\">caravan park</a> next to each park camp. Details open without signal, which you will lose in the forest and again east of Albany. The app is for iPhone."
           ],
           "tips": [
-            "Many beaches are unpatrolled",
-            "Avoid dawn, dusk and murky water",
-            "Swim parallel out of a rip"
-          ]
-        },
-        {
-          "heading": "Albany and the south coast",
-          "body": [
-            "Albany has the National Anzac Centre, one of the better museums in the country, and the Gap and Natural Bridge on the granite coast nearby. The Torndirrup peninsula is exposed and spectacular.",
-            "Denmark and Walpole between Albany and Pemberton have the Valley of the Giants and Greens Pool, where granite boulders shelter a calm swimming area. This coast is cooler and wetter than the Margaret River side.",
-            "Fremantle and Rottnest Island bookend the loop at the Perth end, and Rottnest is a car-free day trip reached by ferry.",
-            "Wildflower timing shifts each year with rainfall, so check current reports rather than assuming a fixed date range when planning a spring trip."
-          ],
-          "tips": [
-            "National Anzac Centre in Albany",
-            "Greens Pool is sheltered swimming",
-            "South coast is cooler and wetter"
+            "Park camp plus a town backup",
+            "Save before Pemberton"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "How long do you need for a South West WA road trip?",
+          "Twelve days for the full loop through Margaret River, Albany and Esperance, about 2,150 km. Ten days is enough if you turn back at Albany."
+        ],
+        [
+          "Can you still climb the trees near Pemberton?",
+          "Yes. The Gloucester Tree reopened in June 2026 and goes up to 37 m. The Bicentennial Tree is open only to the first platform at 20 m while it is upgraded."
+        ],
+        [
+          "How much does it cost to camp at Lucky Bay?",
+          "$21 an adult and $5 for children aged 6 to 15 a night, plus $18 park entry for each vehicle. You must book online, up to 180 days ahead."
+        ],
+        [
+          "When is wildflower season in South West WA?",
+          "August to November, moving south as the months pass. September and October are best between Margaret River and Esperance."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OSRM routing on OpenStreetMap data (computed 28 December 2026)"
+        },
+        {
+          "label": "Explore Parks WA: camping fees"
+        },
+        {
+          "label": "Explore Parks WA: Conto Campground"
+        },
+        {
+          "label": "Explore Parks WA: Warren Campground"
+        },
+        {
+          "label": "Explore Parks WA: Lucky Bay Campground"
+        },
+        {
+          "label": "Explore Parks WA: Gloucester Tree"
+        },
+        {
+          "label": "Explore Parks WA: Dave Evans Bicentennial Tree"
+        }
+      ],
       "priceTable": null
     },
     "victoria-high-country-camping": {
@@ -6182,120 +6770,228 @@
       "priceTable": null
     },
     "camping-packing-list-australia": {
-      "title": "Australia camping packing list",
-      "description": "Pack for heat, cold, insects, long drives, simple meals and nights beyond reception. Shelter, cooking, first aid, recovery gear and what to leave at home.",
+      "title": "Australia Camping Packing List 2027: A Checklist by Trip",
+      "description": "A camping checklist for Australia: what to pack for two people, how much water to carry, what changes for the coast, outback and north, and what to buy there.",
       "region": "Australia",
       "imageAlt": "Camping equipment packed beside a vehicle",
-      "intro": "The best packing list matches the route and the vehicle. Start with safety and sleep, then add comfort only while space and payload allow.",
+      "intro": "Everything two people need to camp in Australia fits in one small car, and the items people forget are water containers, shade and two wide bandages. The first table is the basic list for a car and a tent. The second shows what to add for the coast, the outback, the tropics and the mountains. If you hire a campervan, skip the bedding and kitchen rows.",
       "sections": [
         {
-          "heading": "Sleep and shelter",
+          "heading": "The basic checklist for two",
           "body": [
-            "Pack a shelter suited to wind and rain, a ground layer, insulation and a sleeping bag for the coldest expected night. Test every pole, valve and zipper before leaving.",
-            "Carry a headlamp per person and keep one accessible before camp is set up."
+            "Everything here fits in a small car with the back seat folded. Load the car from the last line of the table up, so shelter and light come out first when you arrive after dark.",
+            "Put up the tent at home once. It is the easiest way to find a missing pole or a mattress that leaks."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "What two people need for a trip of any length with a car and a tent.",
+            "head": [
+              "Group",
+              "Pack",
+              "How many"
+            ],
+            "rows": [
+              [
+                "Shelter",
+                "Tent, spare pegs, groundsheet",
+                "1"
+              ],
+              [
+                "Shade",
+                "Tarp or awning with poles and ropes",
+                "1"
+              ],
+              [
+                "Sleep",
+                "Mattress, sleeping bag, pillow",
+                "2 each"
+              ],
+              [
+                "Light",
+                "Head torch and spare batteries",
+                "2"
+              ],
+              [
+                "Water",
+                "10 litre container with a tap",
+                "2 or more"
+              ],
+              [
+                "Kitchen",
+                "Stove, gas, pot, pan, knife, lighter",
+                "1 set"
+              ],
+              [
+                "Food",
+                "Cool box or fridge, sealed food box",
+                "1 each"
+              ],
+              [
+                "Washing",
+                "Bowl, soap, rubbish bags, toilet paper",
+                "1 set"
+              ],
+              [
+                "Sun",
+                "Wide hat, SPF 50 sunscreen, sunglasses",
+                "2 each"
+              ],
+              [
+                "Insects",
+                "Repellent, head net",
+                "2 each"
+              ],
+              [
+                "First aid",
+                "Kit plus wide elastic bandages",
+                "2 or more bandages"
+              ],
+              [
+                "Clothes",
+                "Fleece, rain jacket, closed shoes",
+                "2 each"
+              ],
+              [
+                "Power",
+                "12 volt charger and power bank",
+                "1 each"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Water, food and cooking",
+          "heading": "What changes with the trip",
           "body": [
-            "Use food-safe water containers, a simple stove where permitted and meals that remain useful if weather delays the trip. Store food away from wildlife.",
-            "Check fire and gas restrictions. Never cook or run a fuel appliance in an enclosed sleeping space."
+            "Australia is many climates. A desert night in July can drop below zero after a 20 degree day, and a night in Darwin never cools down at all. Check the lows, not only the highs, for the places where you will sleep."
+          ],
+          "tips": [],
+          "table": {
+            "caption": "Add these to the basic list.",
+            "head": [
+              "Trip",
+              "Add",
+              "Leave out"
+            ],
+            "rows": [
+              [
+                "East and south coast",
+                "Sand pegs, beach shade, swimmers",
+                "Recovery gear"
+              ],
+              [
+                "Outback and desert",
+                "Satellite beacon, second spare tyre, compressor, warm sleeping bag",
+                "Heavy cotton"
+              ],
+              [
+                "Tropical north",
+                "Mesh tent, fan, stinger suit from November to May",
+                "Thick sleeping bag"
+              ],
+              [
+                "Mountains and Tasmania",
+                "Sleeping bag for below zero, gloves, waterproof trousers",
+                "Beach shade"
+              ],
+              [
+                "Campervan hire",
+                "Own pillow, chairs if not included, power adaptor",
+                "Bedding and kitchen"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "How much water to carry",
+          "body": [
+            "<a data-guide=\"camping-rules-south-australia\">South Australia</a>'s parks service advises 6 litres a person a day in mild weather and 10 litres in the heat, plus a reserve for three to four days in remote country. For two people crossing the outback in the warm season, two days plus three in reserve is 100 litres.",
+            "On the coast you need far less, because there is a tap in every town. Carry 20 litres anyway, since many national park camps have none. Split it between containers, so one leak does not empty you."
           ],
           "tips": [
-            "Water reserve",
-            "First-aid kit",
-            "Headlamps",
-            "Weather layers",
-            "Waste bags"
+            "6 litres each on mild days",
+            "10 litres each in the heat",
+            "Several containers, not one"
           ]
         },
         {
-          "heading": "Vehicle and communication",
+          "heading": "First aid for snakes, sun and heat",
           "body": [
-            "Bring the correct spare tyre, jack, wheel tool, tyre gauge and basic fluids. Remote routes may require recovery gear and satellite communication.",
-            "Download bookings, emergency contacts and route notes. Tell someone when to expect the next check-in."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Sun and heat gear is not optional",
-          "body": [
-            "Australia has among the highest UV levels anywhere and burning takes minutes rather than hours, including on overcast days. A broad-brimmed hat, high-factor sunscreen, sunglasses and long lightweight sleeves belong in the day bag rather than the boot.",
-            "Carry more water capacity than the trip appears to need, plus a separate reserve container. Water is the item whose absence turns a breakdown into an emergency, and it weighs nothing until you need it.",
-            "Shade is equipment. A tarp or awning transforms a campsite in the north and inland, where the difference between sun and shade is the difference between usable and unbearable."
+            "Snake bites are rare, but the treatment needs gear you must already have. Call 000, keep the person still, put a firm wide elastic bandage over the bite, then bandage the whole limb and splint it. Do not wash, cut or suck the bite. Leave the bandage on until hospital.",
+            "Sunburn and heat are far more common. Wear a shirt with sleeves, find shade from eleven to three, and add rehydration salts to the kit. Bring enough of any medicine you take, with the prescription, because outback pharmacies are far apart."
           ],
           "tips": [
-            "UV burns in minutes here",
-            "Separate reserve water container",
-            "A tarp is genuinely essential"
+            "Two wide elastic bandages",
+            "Do not wash the bite",
+            "Rehydration salts"
           ]
         },
         {
-          "heading": "Insects, snakes and first aid",
+          "heading": "Flying in: what to bring and what to buy",
           "body": [
-            "Repellent with DEET or picaridin, insect screens and a head net cover mosquitoes, flies and midges. Bush flies inland in summer are relentless enough that a head net stops being funny within a day.",
-            "Carry compression bandages for snake bite, at least two, and know the pressure immobilisation technique. Antivenom exists for all Australian snakes but getting to it is the problem, so the bandage is what buys the time.",
-            "A proper first aid kit, any personal medication in sufficient quantity, and a card noting allergies and conditions all matter more when the nearest hospital is hours away."
+            "Clean your boots, tent and pegs before you fly. Australia checks camping gear for soil and seeds, and you must declare it on arrival. <a data-guide=\"camping-rules-tasmania\">Tasmania</a> has its own rules, even from the mainland: tents and boots must be declared and free of soil and plant material.",
+            "Gas canisters cannot go on a plane, so buy them after you land. Tents, chairs and cool boxes are cheap at BCF, Anaconda, Kmart and Bunnings. Bring your own sleeping bag and head torch, where quality makes a difference."
           ],
           "tips": [
-            "Head net for inland bush flies",
-            "Two compression bandages minimum",
-            "Learn pressure immobilisation"
-          ]
-        },
-        {
-          "heading": "Vehicle and recovery equipment",
-          "body": [
-            "Confirm the spare, jack and wheel brace are present and that you know the jacking points before leaving, because rental vehicles frequently arrive missing one. On gravel routes, two spares is the standard rather than the cautious option.",
-            "A tyre repair kit, a compressor and a tyre gauge cover the most common problem on unsealed roads. Lowering pressures for corrugations and reinflating afterwards is basic outback practice.",
-            "For remote travel add recovery boards, a snatch strap with rated recovery points, jumper leads and basic tools. None of it helps without knowing how to use it, so practise before you need to."
-          ],
-          "tips": [
-            "Two spares on gravel routes",
-            "Compressor and gauge for pressures",
-            "Practise recovery before you need it"
-          ]
-        },
-        {
-          "heading": "Communication and navigation",
-          "body": [
-            "Mobile coverage disappears across most of inland Australia and much of the coast between towns. A personal locator beacon or <a data-guide=\"camping-without-phone-signal\">satellite messenger</a> is standard equipment for remote travel and cheap to hire.",
-            "Carry offline maps and, for genuinely remote routes, paper maps as a backup. Phone navigation with no downloaded data and no signal is worse than useless because it invites false confidence.",
-            "Tell someone your route and expected arrival, and update them when it changes. That single habit is what triggers a search at the right time rather than days later."
-          ],
-          "tips": [
-            "Hire a PLB for remote legs",
-            "Download offline maps in advance",
-            "Tell someone your route"
+            "Clean and declare your gear",
+            "Buy gas after landing",
+            "Bring the good sleeping bag"
           ]
         },
         {
           "heading": "What to leave at home",
           "body": [
-            "Excessive clothing, duplicated cookware and speculative gear are the three things that fill a vehicle without earning their space. Most trips use a fraction of what is packed.",
-            "Weight matters for fuel and for handling, particularly in a campervan. Packing lighter improves consumption, stability and the amount of time spent moving things to reach something else.",
-            "Do a shakedown night close to home before a long trip if you can, because it exposes the missing items while they are still easy to buy.",
-            "Compression bandages for snake bite are the single most important item most travellers leave out, and two of them weigh almost nothing."
+            "Leave the axe, the second pot set, the hair dryer and half your clothes. In summer you may not be allowed a fire at all. On a <a data-guide=\"campfires-camping-australia\">total fire ban</a> day even a gas stove can be restricted, so pack some food that needs no cooking.",
+            "Weight matters in a car too. Every extra bag costs fuel and has to be moved before you can sleep. After three nights, whatever you have not touched can go home."
           ],
           "tips": [
-            "Most trips use a fraction of the gear",
-            "Weight costs fuel and handling",
-            "Duplicated cookware is the usual culprit"
+            "One pot, one pan",
+            "Two days of no-cook food"
+          ]
+        },
+        {
+          "heading": "Pack for the campsite with AussieCamps",
+          "body": [
+            "What you need depends on what the camp has. AussieCamps lists drinking water, showers, power, barbecues and <a data-guide=\"dump-points-australia-guide\">dump points</a> for each place, so you know before you leave town whether to fill the containers.",
+            "Save your stops and check the overnight low at each. The details open without signal. The app is for iPhone."
+          ],
+          "tips": [
+            "Filter by drinking water",
+            "Check the low, not the high"
           ]
         }
       ],
       "faq": [
         [
           "What do you need to pack for camping in Australia?",
-          "Far more water than feels necessary, real sun protection, insect repellent, a first aid kit and warm layers, because inland nights are cold even after a hot day. The guide splits the list by the kind of trip you are doing."
+          "A tent, a tarp for shade, warm bedding, head torches, a stove, at least 20 litres of water capacity, sun protection, insect repellent and a first aid kit with two wide elastic bandages. The guide has a full table for two people."
+        ],
+        [
+          "How much water should you carry when camping in Australia?",
+          "South Australia's parks service advises 6 litres a person a day in mild weather and 10 litres in the heat, plus a reserve for three to four days in remote areas."
+        ],
+        [
+          "Can you bring camping gear into Australia?",
+          "Yes, if it is clean. Remove all soil and seeds from boots, tents and pegs, and declare the gear on arrival. Gas canisters are not allowed on planes, so buy them there."
         ],
         [
           "What do people most often forget on an Australian camping trip?",
-          "Warm clothing, a way to charge things away from power, and enough water. After that it is a paper map or offline data, because reception disappears well before the interesting country starts."
+          "Warm clothing for cold inland nights, a tarp for shade, and enough water containers. A 12 volt charger comes next, because many park camps have no power."
         ]
       ],
-      "sources": [],
+      "sources": [
+        {
+          "label": "South Australian Arid Lands: outback safety"
+        },
+        {
+          "label": "NSW Poisons Information Centre: pressure immobilisation"
+        },
+        {
+          "label": "Biosecurity Tasmania: recreational equipment"
+        },
+        {
+          "label": "Queensland Government: dangerous marine life"
+        }
+      ],
       "priceTable": null
     },
     "campervan-road-trip-budget-australia": {

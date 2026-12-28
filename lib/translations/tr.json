@@ -684,7 +684,12 @@
     "bcf-vs-anaconda": "Ekipman hazırlandıktan sonra <a>AussieCamps uygulaması</a> hangi kamp alanlarında su, tuvalet ya da elektrik olduğunu gösterir; böylece neler getireceğinizi bilirsiniz.",
     "does-aussiecamps-work-offline": "Henüz kapsama alanı dışında denemediyseniz <a>iPhone için AussieCamps’i edinin</a>, indirmesi ücretsiz, ve aramanın, filtrelerin ve kayıtlı yerlerin sinyal olmadan çalışmaya devam ettiğini görün.",
     "aussiecamps-weather-street-view": "Bu kontrolleri kendi kısa listenizde yapmak için <a>iPhone için AussieCamps’i edinin</a> ve herhangi bir yeri açıp hava durumunu, Street View’u, fotoğrafları, ücretleri ve uyarıları görün.",
-    "aussiecamps-costs-in-your-currency": "Ücretleri kendi paranızla görmek için <a>iPhone için AussieCamps’i edinin</a>, sonra ayarlardan para biriminizi seçin ve dönüşüm oranını bir kez girin."
+    "aussiecamps-costs-in-your-currency": "Ücretleri kendi paranızla görmek için <a>iPhone için AussieCamps’i edinin</a>, sonra ayarlardan para biriminizi seçin ve dönüşüm oranını bir kez girin.",
+    "perth-to-broome-road-trip": "Konaklama duraklarını <a>AussieCamps uygulamasına</a> girin; her etabın mesafesini ve her park kampının yedeğini görün.",
+    "east-coast-road-trip-sydney-cairns": "Rotayı <a>AussieCamps uygulamasında</a> oluşturun; her etabı ve yakınındaki kamp alanlarını görün.",
+    "great-ocean-road-camping-guide": "<a>AussieCamps uygulaması</a> sahildeki karavan parklarını ve Otway kamplarını tek haritada gösterir.",
+    "south-west-wa-camping-loop": "Park kamplarını ve her birinin yakınındaki elektrikli yedeği <a>AussieCamps uygulamasında</a> bulun.",
+    "camping-packing-list-australia": "Hangi kamp alanlarında içme suyu ve elektrik olduğuna <a>AussieCamps uygulamasında</a> bakın, yükünüzü hafifletin."
   },
   "pitchUi": {
     "eyebrow": "iPhone için AussieCamps",
@@ -1001,321 +1006,739 @@
   },
   "articles": {
     "great-ocean-road-camping-guide": {
-      "title": "Great Ocean Road kamp rehberi: 3 günlük rota",
-      "description": "Sörf plajları, yağmur ormanları kıvrımları ve Twelve Apostles üzerindeki son gün batımı. Torquay'den üç gün, gerçekten kamp yapılabilecek yerler ve On İki Havari'yi görme zamanı.",
-      "region": "Victoria Coast",
-      "imageAlt": "Victoria'daki Great Ocean Road sahil yolu",
-      "intro": "Üç gün, Great Ocean Road'un deniz feneri yürüyüşleri, orman sapmaları ve Güney Okyanusu'nun kenarında bir akşam için yeterli nefes alma alanı sağlar. Torquay'den batıya doğru sürün ve son geceyi Port Campbell veya Warrnambool yakınlarında geçirin.",
+      "title": "Great Ocean Road Kamp Rehberi 2027: 3 Günlük Rota",
+      "description": "Great Ocean Road'da her geceye bir kampla üç gün: Twelve Apostles'ın yeni rezervasyon kuralı, Otway kampları, karavan parkı fiyatları ve 2027 yol kapanmaları.",
+      "region": "Victoria Kıyısı",
+      "imageAlt": "Victoria'da Great Ocean Road sahili",
+      "intro": "Melbourne'den Warrnambool'a Great Ocean Road'u kat edip Otways'i hakkıyla görmek için üç gün yeter. Büyük değişiklik Twelve Apostles'ta: 16 Ekim 2026'dan beri gitmeden önce bir saat dilimi ayırtmanız gerekiyor. Önce bunu, sonra kamp alanlarını halledin.",
       "sections": [
         {
-          "heading": "1. Gün: Torquay'den Apollo Bay'e",
+          "heading": "Üç gün",
           "body": [
-            "Melbourne'den erken ayrılın ve Torquay'yi ilk uygun durak yapın. Bells Beach, Point Addis ve Aireys Inlet çevresindeki uçurum yolu öğleden sonra trafik yoğunlaşmadan daha iyi değerlendirilir.",
-            "Apollo Bay ilk gece için iyi çalışıyor. Bir tatil parkı duş, elektrik ve kolay ikmal imkanı sunarken, yakındaki milli park kampları daha sakin bir üs sunar. Yaz hafta sonlarını iyi önceden ayırtın."
+            "Doğudan batıya sürün. Okyanus tarafındaki şeritte olursunuz ve her seyir noktasına kolayca sola dönersiniz. Cape Otway sapağıyla birlikte Melbourne'den Warrnambool'a sahil yolu yaklaşık 390 km ve yavaş: büyük bölümünde saatte 50-60 km gidebilirsiniz.",
+            "Eve iç kesimdeki ana yoldan dönün; Warrnambool'dan yaklaşık üç buçuk saat sürer. Yalnızca iki gününüz varsa Port Campbell'dan geri dönün."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Otomobille, molasız sürüş. 28 Aralık 2026'da OpenStreetMap verileri üzerinde OSRM rotasıyla hesaplanıp yuvarlandı.",
+            "head": [
+              "Gün",
+              "Güzergâh",
+              "Mesafe",
+              "Sürüş",
+              "Konaklama"
+            ],
+            "rows": [
+              [
+                "1",
+                "Melbourne, Torquay, Lorne, Apollo Bay",
+                "196 km",
+                "3 sa 10 dk",
+                "Apollo Bay"
+              ],
+              [
+                "2",
+                "Apollo Bay, Cape Otway, Johanna Beach",
+                "69 km",
+                "1 sa 20 dk",
+                "Johanna Beach veya Aire River East"
+              ],
+              [
+                "3",
+                "Twelve Apostles, Port Campbell, Warrnambool",
+                "125 km",
+                "2 sa",
+                "Warrnambool"
+              ],
+              [
+                "4",
+                "Warrnambool, Melbourne, iç yoldan",
+                "256 km",
+                "3 sa 25 dk",
+                "Ev"
+              ]
+            ]
+          }
         },
         {
-          "heading": "2. Gün: Cape Otway ve orman",
+          "heading": "Twelve Apostles artık rezervasyonlu",
           "body": [
-            "Uzun ormanları, şelaleleri ve Cape Otway kıyısı için Great Otway Milli Parkı'na dönün. Erişim koşulları aracınıza uygun olduğunda Aire River East ve Aire River West kullanışlı üslerdir. Johanna Beach açık olsa da sakin havalarda unutulmazdır.",
-            "Kasabaların dışındaki yerlerde zayıf sinyal bekleyin. Su taşıyın, yangın kısıtlamalarını kontrol edin ve küçük bir kamp alanına geç kalmaya güvenmeyin. Kıyı rüzgarı, ılıman bir tahmini gün batımından sonra çok daha soğuk hissettirebilir."
+            "Yeni ziyaretçi merkezi Keerray Woorroong Ekim 2026'da açıldı; ziyaretler twelveapostles.org.au üzerinden saat seçilerek ayırtılıyor. Giriş 12 Nisan 2027'ye kadar ücretsiz. Sonraki fiyat, biz baktığımızda henüz açıklanmamıştı. Yer varsa rezervasyonsuz da girebilirsiniz, ama ocakta buna güvenmeyin.",
+            "Ziyaretçi merkezi 08.00-20.00 arası açık, son giriş 19.00'da. Otopark 06.00-21.00 arası açık. Yaz ortasında güneş 21.00'den birkaç dakika önce batar; ışığın değişimini görebilirsiniz ama hemen ardından çıkmanız gerekir. Loch Ard Gorge ve Gibson Steps yakında, ayrı duraklar."
           ],
           "tips": [
-            "Aire River East Kamp Alanı",
-            "Johanna Beach Kamp Alanı",
-            "Apollo Bay Holiday Park"
+            "Kamptan önce saat dilimini ayırtın",
+            "12 Nisan 2027'ye kadar ücretsiz",
+            "21.00'de otoparktan çıkmış olun"
           ]
         },
         {
-          "heading": "3. Gün: Port Campbell ve batı uçurumları",
+          "heading": "Great Otway Milli Parkı'nda kamp",
           "body": [
-            "On İki Havari'ye erken ulaşın, ardından Loch Ard Gorge'a ve Port Campbell'ın ötesindeki daha sakin seyir noktalarına devam edin. Manzara, seyir noktalarını bir ön camdan toplamak yerine yürüyerek zaman ayırdığınızda güzelleşir.",
-            "Port Campbell'da kalın veya daha geniş bir <a data-guide=\"caravan-park-vs-holiday-park\">karavan parkları</a>, market ve yakıt seçeneği için Warrnambool'a devam edin. Melbourne'a dönecekseniz, sahil boyunca geri dönmekten iç otoyol daha hızlıdır."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Batıya doğru sürün",
-          "body": [
-            "Melbourne'dan Warrnambool'a seyahat etmek sizi yolun okyanus tarafına yerleştirir, bu da seyir noktalarının neredeyse tamamının sahil üzerinde olduğu bir güzergahta önemlidir. Doğu yönünde her durakta olmak için trafiği geçerek yolculuğunuzu tamamlarsınız.",
-            "Yol dar, virajlı ve tur otobüsleriyle kalabalık; ziyaretçi sürücüleri içeren kötü bir kaza kaydına sahip. Geçiş fırsatları nadir ve kenar şeritler küçük olduğu için yavaş bir ortalama hız planlayın ve daha hızlı trafiğin geçmesine izin verin.",
-            "En az üç gün izin verin. Bir günde yapıldığında, bu rotada en yaygın pişmanlık olan, durmadığınız şeylere dört saatlik odaklanma dönüşür."
+            "Araçla girilen yedi kamp şunlar: Allenvale, Jamieson Creek, Blanket Bay, Parker Hill, Aire River East, Aire River West ve Johanna Beach. Hepsi Great Ocean Road idaresi üzerinden rezervasyonla ve hiçbirinde elektrik yok. Numaralı bir yer seçtiğiniz için aracınızın uzunluğunu ve plakasını hazır bulundurun.",
+            "Johanna Beach ve Blanket Bay'de özel yaz kuralları var: 19 Aralık - 23 Ocak arasında tam bir hafta, Australia Day hafta sonunda ise üç gece ayırtmak zorundasınız. Diğer beşinde her zaman tek gece kalınabilir. O dönemde ikinci geceniz için Aire River East'i seçin. 20 yeri var."
           ],
           "tips": [
-            "Gözlem noktaları için batıya doğru sürün",
-            "Minimum üç gün",
-            "Trafik koçu ve birkaç geçiş noktası"
+            "Yazın Johanna'da en az yedi gece",
+            "Tek gece için Aire River",
+            "Elektrik yok, su götürün"
           ]
         },
         {
-          "heading": "Kampın asıl yeri neresi",
+          "heading": "Karavan parkları: ocağa karşı haziran",
           "body": [
-            "Aire River ve Johanna Beach, Great Otway Milli Parkı içindeki öne çıkan düşük maliyetli seçeneklerdir; her ikisi de Parks <a data-guide=\"camping-rules-victoria\">Victoria</a> üzerinden rezervasyon gerektirir ve her ikisi de yaz ve okul tatillerinde dolmaktadır. Hiçbirinin elektrikli alanları yoktur.",
-            "Apollo Bay ve Port Campbell, duş, çamaşır ve elektrik olan ticari parkları barındırır ve üç günlük bir koşu sırasında pratik dinlenme noktalarıdır. Aralık ve Ocak ayları arasında bunları çok önceden ayırtın.",
-            "Yol boyunca <a data-guide=\"is-free-camping-legal-australia\">ücretsiz kamp</a> neredeyse hiç yok ve sıkı bir şekilde denetleniyor. Koridoru doğaçlama yapabileceğiniz bir yer olarak değil, rezervasyonlu bir konaklama rotası olarak ele alın."
+            "Duş ve elektrik isterseniz parklar kasabalarda. Mevsimler arası fark çok büyük; aralık sonuna gelindiğinde ocak hafta sonları tükenmeye başlamıştı. Okul tatili dışında hafta içi bir gece, ocakta bir cumartesiden çok daha ucuz.",
+            "Bu sahilde <a data-guide=\"sleeping-in-car-australia\">arabanızda uyuyamazsınız</a>. Belediyeler ve sahil idaresi, işaretli kamp alanları dışında bunu yasaklıyor ve sezonda ceza kesiyor."
           ],
           "tips": [
-            "Parks Victoria sitelerini önceden ayırtın",
-            "Yolda gerçekçi ücretsiz kamp yok",
-            "Apollo Bay ve Port Campbell hizmetler için"
+            "Hafta içi, hafta sonundan ucuz",
+            "Ocak için ekime kadar ayırtın",
+            "Arabada uyumak yok"
+          ],
+          "table": {
+            "caption": "İki kişi için en ucuz elektrikli alanın tek gecelik fiyatı, parkların rezervasyon sayfalarından, 22 Aralık 2026'da bakıldı: Haziran 2027'de hafta içi bir gece ve 16 Ocak 2027 Cumartesi.",
+            "head": [
+              "Park",
+              "Haziran",
+              "Ocak"
+            ],
+            "rows": [
+              [
+                "Torquay",
+                "62$",
+                "150$"
+              ],
+              [
+                "Anglesea",
+                "62$",
+                "139$"
+              ],
+              [
+                "Lorne",
+                "47$",
+                "126$"
+              ],
+              [
+                "Apollo Bay",
+                "48$",
+                "Tükendi"
+              ],
+              [
+                "Marengo",
+                "54$",
+                "148$"
+              ],
+              [
+                "Port Campbell",
+                "37$",
+                "60$"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "En güzeli 2. gün: Otways",
+          "body": [
+            "Çoğu kişi Apollo Bay'den Apostles'a koşturur ve ormanı kaçırır. Ormana bir gün verin. Maits Rest'te ağaç eğreltilerinin arasında yürüyün, Cape Otway'deki deniz fenerine inin ve o yol boyunca okaliptüslerde koala arayın; ama virajda arabadan inmeyin.",
+            "Yağmur yağarsa şelaleler daha da güzelleşir. Hopetoun ve Triplet Falls iç kesimde, dar yolların ucunda. Hava karardıktan sonra Melba Gully'de ışıldayan kurtçuklar parlar: kırmızı ışık kullanın ve ahşap yürüyüş yolundan ayrılmayın."
+          ],
+          "tips": [
+            "Yağmurdan sonra şelaleler",
+            "Işıldayan kurtçuklara kırmızı ışık"
           ]
         },
         {
-          "heading": "On İki Havarinin Zamanlaması",
+          "heading": "Kapanmalar, rüzgâr ve kış",
           "body": [
-            "Gün batımı klasik zamandır ve aynı zamanda otobüslerin bir blok halinde geldiği otoparkın en dolu olduğu zamandır. Gün doğumu size benzer bir ışık verir ancak çok daha az insanla ve Gibson Steps'e yürüyüş erken saatlerde çok daha keyifli olur.",
-            "Helikopter uçuşları ziyaretçi alanının yanında çalışmakta ve tam yığın formasyonunu gösteren tek manzarayı sunmaktadır. Hava durumuna bağlıdır ve bir iptalin ertelenebilmesi için sabah rezervasyonu yaptırmaya değer.",
-            "Apostles'tan birkaç dakika daha batıda bulunan Loch Ard Gorge, daha sakin ve tartışmasız daha iyi bir durak. Geminin batışı hikayesi ve plaja erişim, çoğu insanın ona ayırdığı on dakikadan daha fazlasını haklı kılıyor."
+            "Lorne ile Skenes Creek arasındaki yol 16 Mayıs 2027'de koşu festivali nedeniyle kapanıyor. Heyelan ve yangınlar başka kesimleri de ani biçimde kapatabilir; Melbourne'den çıkmadan VicTraffic'e bakın.",
+            "Kış sakin ve ucuzdur; güney gerçek balinaları haziran-eylül arasında Warrnambool'daki Logans Beach'e iyice yaklaşır. Ama rüzgârlıdır da. Johanna tamamen açıktadır; cephe bekleniyorsa Aire River vadisini seçin."
           ],
           "tips": [
-            "Gün doğumu kalabalıklar için gün batımını yener",
-            "Loch Ard Gorge daha sessizdir",
-            "Sabah uçuşları için bilet ayırtın"
+            "16 Mayıs 2027'den kaçının",
+            "Balinalar haziran-eylül",
+            "Rüzgârda Aire River"
           ]
         },
         {
-          "heading": "Otways ve yaban hayatı",
+          "heading": "Great Ocean Road'u AussieCamps'te planlayın",
           "body": [
-            "İçeri doğru Otways'e dönmek size kıyı yolundan kısa bir sürüş mesafesinde, uzun, nemli ormanlar, Hopetoun Şelaleleri, Triplet Şelaleleri ve Otway Fly ağaç tepesi yürüyüşü sunar. Bu tamamen farklı bir peyzaj ve iyi bir yağmurlu hava seçeneğidir.",
-            "Cape Otway, manna çamlarının arasındaki yolda vahşi kedileri görmek için güvenilir bir yerdir, ancak ağaçların sağlığına bağlı olarak sayıları dalgalanmıştır. Onları yakından takip etmek yerine araçtan izleyin ve asla onlara yem vermeyin.",
-            "Glow worms, Melba Gully bölgesinde karanlık çöktükten sonra belirir ve yürüyüş kısa ve kolaydır. El fenerini etraftaki alanları taramak yerine kırmızı ışık kullanın ve gözlerinizin alışmasına izin verin."
+            "AussieCamps'te sahili açın; <a data-guide=\"caravan-park-vs-holiday-park\">karavan parklarını</a> ve Otway kamplarını olanakları ve hava tahminiyle birlikte tek haritada görün. O gün Johanna mı Aire River mı sorusu kolayca çözülür.",
+            "İkisini de kaydedin, çünkü ormanda çekim zayıftır ve bilgiler çekimsiz de açılır. Uygulama iPhone içindir."
           ],
           "tips": [
-            "Otways ıslak hava seçeneğidir",
-            "Cape Otway yolunda koalalar",
-            "Işık solucanları için kırmızı ışık"
-          ]
-        },
-        {
-          "heading": "On İki Havarinin Ötesinde",
-          "body": [
-            "Trafik çoğunlukla Apostles'ta döner, bu da Batı kıyısının Bay of Islands ve Bay of Martyrs üzerinden Warrnambool'a kadar daha sakin ve tartışmasız aynı derecede iyi olduğu anlamına gelir. Ekstra bir saate değer.",
-            "Warrnambool'un kendisi, Mayıs ve Ekim ayları arasında Logans Beach balina yuvasına sahiptir ve iç bölgelere dönmeden veya <a data-guide=\"camping-rules-south-australia\">South Australia</a> devam etmeden önceki son gece olarak işlev görür.",
-            "Batı ucundaki Port Fairy, iyi kamp imkanlarına sahip ve güzergahın doğu yarısından çok daha az ziyaretçi alan korunmuş bir balıkçı kasabasıdır, bu da sakin bir son gece anlamına gelir.",
-            "Melbourne'dan ayrılmadan önce, bu sahil boyunca fırtına hasarı ve yangın kurtarma çalışmaları nedeniyle bireysel alanlar kısa sürede kapatılabileceğinden Parks <a data-guide=\"camping-rules-victoria\">Victoria</a> sitesini güncel kamp alanı durumu için kontrol edin."
-          ],
-          "tips": [
-            "Apostoller'in batısında trafik inceliyor",
-            "Bay of Islands daha sakin",
-            "Warrnambool'daki Balinalar Mayıs'tan Ekim'e"
+            "Johanna ve Aire River'ı kaydedin",
+            "Önce rüzgâra bakın"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Twelve Apostles'ı görmek için rezervasyon gerekiyor mu?",
+          "Evet, 16 Ekim 2026'dan beri ziyaretler twelveapostles.org.au üzerinden saat dilimiyle ayırtılıyor. Giriş 12 Nisan 2027'ye kadar ücretsiz. Yer varsa rezervasyonsuz da girebilirsiniz."
+        ],
+        [
+          "Great Ocean Road'da nerede kamp yapılır?",
+          "Torquay, Anglesea, Lorne, Apollo Bay ve Port Campbell'daki karavan parklarında ya da Great Otway Milli Parkı'nda Aire River ve Johanna Beach dahil araçla girilen yedi kampta. Hepsi için rezervasyon gerekir."
+        ],
+        [
+          "Great Ocean Road için kaç gün gerekir?",
+          "Melbourne'den Warrnambool'a üç gün; geceler Apollo Bay'de ve Otways'te. Port Campbell'dan dönerseniz iki gün de olur."
+        ],
+        [
+          "Great Ocean Road'da arabada uyunabilir mi?",
+          "Hayır. Belediyeler ve sahil idaresi işaretli kamp alanları dışında araçta uyumayı yasaklıyor ve sezonda ceza kesiyor."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OpenStreetMap verileri üzerinde OSRM rota hesabı (28 Aralık 2026)"
+        },
+        {
+          "label": "Twelve Apostles: ziyaretinizi planlayın"
+        },
+        {
+          "label": "Great Ocean Road Coast and Parks Authority: araçla girilen kamp alanları"
+        },
+        {
+          "label": "Premier of Victoria: yeni Twelve Apostles ziyaretçi merkezi"
+        }
+      ],
       "priceTable": null
     },
     "east-coast-road-trip-sydney-cairns": {
-      "title": "Sydney'den Cairns'e: 14 günlük kamp yolculuğu",
-      "description": "İki haftalık plaj kampları, yeşil iç bölgeler ve ılık kuzey sabahları. Üç etapta rota, iki gece kalınacak yerler, denizanaları, timsahlar ve yakıt.",
-      "region": "Doğu Yakası",
-      "imageAlt": "Queensland'da tropikal doğulu sahil yolu",
-      "intro": "Sydney'den Cairns'e düz yolda yaklaşık 2.500 kilometre var. On dört gün kısa bir süre, bu yüzden her gece farklı bir kasada kalmak yerine birkaç uzun mola verin.",
+      "title": "Sydney - Cairns Yol Gezisi 2027: 14 Günlük Kamp Rotası",
+      "description": "14 günde Sydney'den Cairns'e: her geceye bir durak, sürüş süreleri, iki kişilik 15,50$'dan başlayan kamp fiyatları, denizanası ve timsah kuralları, yağışlı mevsim.",
+      "region": "Doğu Kıyısı",
+      "imageAlt": "Queensland'da tropikal doğu kıyısı yolu",
+      "intro": "Sydney'den Cairns'e on dört gün yeter, yeter ki bir şeyi kabul edin: neredeyse her gün yaklaşık üç saat araç kullanacaksınız. Aşağıdaki duraklarla sahil rotası yaklaşık 3.050 km, doğrudan yol ise 2.410 km. Planda yola çıkılmayan tek bir tam gün var: Whitsundays için Airlie Beach'te. Daha fazla plaj keyfi için üç dört hafta ayırın.",
       "sections": [
         {
-          "heading": "Sydney'den Mid North Coast'a",
+          "heading": "On dört gün, her gece ayrı durak",
           "body": [
-            "Myall Lakes veya Port Macquarie çevresinde ilk sürüşünüzü yapın. Myall Lakes sakin sular ve milli park kampı sunarken, Port Macquarie yemek, çamaşır ve elektrikli alan kolaylığı sağlar.",
-            "Yağmur ormanı yürüyüşleri başka bir plaj gecesinden daha önemliyse Dorrigo'ya iç kesislere dönün. Platoya daha serin, yol dik tırmanır ve bulut hızla sıradağların etrafına çöker."
+            "Uzun günler 4, 5 ve 9. Geride kalırsanız Airlie Beach'teki günden vazgeçmeden önce Dorrigo'yu veya Agnes Water'ı çıkarın, çünkü akılda kalan o gün olur.",
+            "Kiralama şirketlerinin çoğu bu yolculuk için aracı başka şehirde bırakma ücreti alır. Cairns'ten Sydney'ye fiyata da bakın: plan ters yönde de işler."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Otomobille, molasız sürüş. 28 Aralık 2026'da OpenStreetMap verileri üzerinde OSRM rotasıyla hesaplanıp yuvarlandı. Karavanla daha uzun süre ayırın.",
+            "head": [
+              "Gün",
+              "Güzergâh",
+              "Mesafe",
+              "Sürüş"
+            ],
+            "rows": [
+              [
+                "1",
+                "Sydney, Mungo Brush",
+                "240 km",
+                "3 sa 10 dk"
+              ],
+              [
+                "2",
+                "Mungo Brush, Port Macquarie",
+                "170 km",
+                "2 sa 25 dk"
+              ],
+              [
+                "3",
+                "Port Macquarie, Dorrigo",
+                "172 km",
+                "2 sa 15 dk"
+              ],
+              [
+                "4",
+                "Dorrigo, Yamba, Byron Bay",
+                "302 km",
+                "4 sa 10 dk"
+              ],
+              [
+                "5",
+                "Byron Bay, Noosa",
+                "302 km",
+                "3 sa 50 dk"
+              ],
+              [
+                "6",
+                "Noosa, Hervey Bay",
+                "181 km",
+                "2 sa 35 dk"
+              ],
+              [
+                "7",
+                "Hervey Bay, Agnes Water",
+                "235 km",
+                "3 sa 5 dk"
+              ],
+              [
+                "8",
+                "Agnes Water, Yeppoon",
+                "269 km",
+                "3 sa 45 dk"
+              ],
+              [
+                "9",
+                "Yeppoon, Cape Hillsborough",
+                "401 km",
+                "5 sa 20 dk"
+              ],
+              [
+                "10",
+                "Cape Hillsborough, Airlie Beach",
+                "130 km",
+                "1 sa 55 dk"
+              ],
+              [
+                "11",
+                "Whitsundays",
+                "0 km",
+                "0 dk"
+              ],
+              [
+                "12",
+                "Airlie Beach, Townsville",
+                "276 km",
+                "3 sa 40 dk"
+              ],
+              [
+                "13",
+                "Townsville, Mission Beach",
+                "234 km",
+                "3 sa 10 dk"
+              ],
+              [
+                "14",
+                "Mission Beach, Cairns",
+                "139 km",
+                "2 sa"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Northern NSW ve güneydoğu Queensland",
+          "heading": "Nerede uyunur, kaça mal olur",
           "body": [
-            "Byron Bay bir sebeple popüler, ancak yakındaki <a data-guide=\"caravan-park-vs-holiday-park\">karavan parkları</a> erken doluyor ve tatillerde trafik yavaş ilerliyor. Brunswick Heads, Lennox Head ve Tweed daha sakin bir üs sağlayabilir.",
-            "<a data-guide=\"camping-rules-queensland\">Queensland</a>'a geçişte Gold Coast iç bölgeleri ile kıyı arasında bir seçim yapın. Springbrook Milli Parkı şelaleler ve daha serin geceler ekler. K'gari, gelgitler, araç izinleri ve kumda sürüş için ayrı planlama gerektirir."
+            "İki gece milli parklarda. Mungo Brush'ta gölle deniz arasında 77 elektriksiz yer var; tuvalet var ama <a data-guide=\"camping-water-planning\">içme suyu</a> yok ve kamp yeri ücretine ek olarak park girişi de ödenir. Cape Hillsborough'daki Smalleys Beach'te kumun arkasında gölgeli yerler var; ateş halkalarında ateş yakılabilir, jeneratör yasak.",
+            "Diğer geceler tatil parklarında. Tabloda parkların listelediği en düşük fiyatlar var; okul tatillerinde, özellikle Byron Bay ve Noosa'da, daha fazlasını bekleyin. Dorrigo için parka sorun."
           ],
           "tips": [
-            "Okul tatili tarihlerini kontrol edin",
-            "K'gari araç kurallarını onaylayın",
-            "Plaj gününden sonra yorgun araba kullanmayın"
+            "Mungo Brush'tan önce su alın",
+            "Smalleys Beach'te jeneratör yasak",
+            "Önce Byron Bay'i ayırtın"
+          ],
+          "table": {
+            "caption": "İki kişi için tek gecelik en düşük liste fiyatı, Aralık 2026'da bakıldı.",
+            "head": [
+              "Durak",
+              "Kamp",
+              "Başlangıç"
+            ],
+            "rows": [
+              [
+                "Port Macquarie",
+                "Ingenia Holidays Bonny Hills",
+                "50$"
+              ],
+              [
+                "Byron Bay",
+                "Ingenia Holidays Byron Bay",
+                "34$"
+              ],
+              [
+                "Noosa",
+                "Ingenia Holidays Noosa",
+                "43$"
+              ],
+              [
+                "Hervey Bay",
+                "Ingenia Holidays Hervey Bay",
+                "35$"
+              ],
+              [
+                "Agnes Water",
+                "1770 Southern Cross",
+                "39$"
+              ],
+              [
+                "Yeppoon",
+                "NRMA Capricorn Yeppoon",
+                "47$"
+              ],
+              [
+                "Cape Hillsborough",
+                "Smalleys Beach, milli park",
+                "15,50$"
+              ],
+              [
+                "Airlie Beach",
+                "NRMA Airlie Beach",
+                "54$"
+              ],
+              [
+                "Townsville",
+                "BIG4 Townsville Gateway",
+                "29$"
+              ],
+              [
+                "Mission Beach",
+                "Mission Beach Hideaway",
+                "55$"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "1-4. günler: göller, yağmur ormanı ve Byron Bay",
+          "body": [
+            "Sydney'den sabah trafiği dağıldıktan sonra çıkın ve yüzmeye yetişecek saatte Mungo Brush'ta olun. Üçüncü gün Wonga Walk için Dorrigo'ya tırmanın: iki şelalenin yanından geçen 5,8 km'lik halka rota iki üç saat sürer. Sabah yürüyün, çünkü yaz fırtınaları öğleden sonra patlar.",
+            "Dördüncü gün yeniden sahile inersiniz. Öğle yemeğini Yamba'da yiyin ve gün batımında deniz fenerinde olacak şekilde Byron Bay'e varın. Byron'da sokakta karavanda uyuyamazsınız; görevliler ceza keser."
+          ],
+          "tips": [
+            "Wonga Walk öğleden önce",
+            "Öğle yemeği Yamba'da",
+            "Byron Bay'de sokakta kamp yasak"
           ]
         },
         {
-          "heading": "Cairns'a uzun yolculuk",
+          "heading": "5-9. günler: Noosa'dan Capricorn Coast'a",
           "body": [
-            "Sunshine Coast ile Airlie Beach arasındaki mesafe göründüğünden daha uzun. Agnes Water, Rockhampton veya Cape Hillsborough civarında bölün, sonra Airlie Beach'e dinlenme günü ver.",
-            "Mission Beach, Cairns'ten önceki daha sakin bir son duraktır. Bu noktada iklim tropikal, kasvari uyarıları önemlidir ve yüzme tavsiyeleri mevsime göre değişir. Herhangi bir suya girmeden önce yerel tabelaları kontrol edin."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Bu mesafe için on dört gün sıkı.",
-          "body": [
-            "Sydney'den Cairns'e doğrudan iç güzergahla yaklaşık 2.400 kilometre, kıyıyı düzgün takip edersen bu mesafe önemli ölçüde daha fazla olur. İki hafta, duraklamalarla günde ortalama 200 kilometre demek, sapmalar eklememeye direnç gösterirsen rahat olur.",
-            "Yaygın hata, Whitsundays, Fraser Island, Daintree ve Great Barrier Reef gezisini aynı iki haftalık süreye dahil etmeye çalışmaktır. Bunların her biri minimum iki gün istiyor ve birlikte tüm geziyi tüketiyorlar.",
-            "Üç öne çıkan nokta seçin ve geri kalanını yüzme ile sürüş günleri olarak değerlendirin. Her şeyi yapmaya çalışmak, sürekli araç içinde olduğunuz bir geziye neden olur."
+            "<a data-guide=\"camping-rules-queensland\">Queensland</a>'e geçin ve burun yürüyüşü için Noosa'da durun. Hervey Bay'den K'gari'ye günübirlik tura katılabilirsiniz; oraya gitmek için dört çeker araç, mavna ve araç izni gerekir. Tur tam gün sürer, ona yer açmak için Agnes Water gecesini çıkarın.",
+            "Kambur balinalar yaklaşık temmuzdan ekime Hervey Bay açıklarında dinlenir. Resif dalgayı kesmeden önceki son sörf plajı Agnes Water'da. Dokuzuncu gün planın en uzun sürüşü: Yeppoon'dan çıkmadan ve Mackay'de yeniden depoyu doldurun."
           ],
           "tips": [
-            "Yaklaşık 2.400 km dümdüz",
-            "Altı değil, üç öne çıkan seçin",
-            "Günde 200 km gerçekçi bir tempodur"
+            "K'gari'ye karavanla değil turla",
+            "Balinalar temmuz-ekim",
+            "Uzun gün: Yeppoon - Cape Hillsborough"
           ]
         },
         {
-          "heading": "İkinci bir geceyi haklı çıkaran duraklar",
+          "heading": "10-14. günler: tropikler",
           "body": [
-            "Byron Bay, Noosa, Airlie Beach ve Port Douglas, tek bir gece geçirip hiçbir şey yapamadan toparlanmanız gereken yerlerdir. Her birinde tam bir gün gerektiren yürüyüşler, plajlar ve tekne gezileri vardır.",
-            "Arada Coffs Harbour, Hervey Bay, Rockhampton ve Townsville, hizmet, yakıt ve <a data-guide=\"caravan-park-vs-holiday-park\">karavan parkı</a> ile tek gecelik geçiş durakları olarak işlev görür. Bunları ilginç hale getirmeye gerek yoktur.",
-            "Resife doğru yola çıkıyorsanız, Cairns ve Port Douglas iki kalkış noktasıdır ve her ikisi de hava durumu için yedek bir güne ihtiyaç duyar. Resif gezileri o kadar sık iptal edilir ki, aynı gün varış rezervasyonu bir kumar gibidir."
+            "Cape Hillsborough'da valabileri görmek için gün ağarırken plajda olun. Sonra kısa bir sürüşle Airlie Beach'e geçip ertesi gün için tekne ayırtın. Rüzgâr turu iptal ederse ücretsiz lagün hâlâ orada.",
+            "Kuzeye giden yolu Townsville'de bölün. Mission Beach kazuar bölgesidir; sarı levhalarda yavaşlayın ve onları asla beslemeyin. Cairns iki saat ileride. Resifi ya da Daintree'yi görmek istiyorsanız araya sıkıştırmayın, orada iki gece ekleyin."
           ],
           "tips": [
-            "İki gece: Byron, Noosa, Airlie, Port Douglas",
-            "Resif havası için yedek gün",
-            "Transit kentlerin özel bir şeye ihtiyacı yoktur"
+            "Cape Hillsborough'da gün doğumu",
+            "Tekne ilk tam gününüzde",
+            "Kazuarlar için yavaşlayın"
           ]
         },
         {
-          "heading": "Sinekler, timsahlar ve yüzme",
+          "heading": "Denizanaları, timsahlar ve yağışlı mevsim",
           "body": [
-            "Gladstone'un kuzeyinde, deniz sokmaları yaklaşık Kasım'dan Mayıs'a kadar korumasız deniz yüzme güvenliğini tehlikeye atar. Sokma ağları ve tam vücut kıyafetleri standart önlemdir ve tabelalar güvenilirdir, bu yüzden suyun ne kadar sakin göründüğüne bakmak yerine onları takip edin.",
-            "Estuar timsahları Rockhampton'ın yaklaşık kuzeyindeki su yollarında bulunur ve bu durum tamamen masum görünen nehirleri, dere ve plajları da kapsar. Asla yüzmeyin, balık tutmayın veya timsah bölgelerinde su kenarında kamp yapmayın ve her uyarı işaretine uyun.",
-            "Kuzeydeki güvenli yüzme seçenekleri, stinger ağları içindeki devriye gezen plajlar, tabelalarla onaylanan tatlı su havuzları ve birçok kasaba lagünüdür. Cairns ve Airlie Beach, tam olarak bu sebeple mükemmel ücretsiz halk lagünlerine sahiptir."
+            "Tehlikeli denizanaları tropikal <a data-guide=\"camping-rules-queensland\">Queensland</a>'de en çok kasımdan mayısa görülür. Yüzmek için en güvenli yer kasaba lagünüdür. Denizde koruma ağının içinde kalın ve tüm vücudu örten bir koruyucu giysi giyin, çünkü en küçük denizanaları ağın gözlerinden geçer. Timsahlar kuzeyde yıl boyu nehirlerde, derelerde ve plajlarda yaşar. Levha olmaması timsah olmadığı anlamına gelmez; sudan epey uzakta kamp kurun.",
+            "Kasırga mevsimi 1 Kasım'dan 30 Nisan'a sürer. Şiddetli yağmur Bruce Highway'i, en sık da Ingham ile Innisfail arasında, günlerce kapatabilir. Bu yolculuk için rahat dönem mayıs-ekim arasıdır. Her etaptan önce QLDTraffic'e bakın."
           ],
           "tips": [
-            "Stinger sezonu kabaca Kasım'dan Mayıs'a kadardır",
-            "Rockhampton'dan kuzeye Crocs",
-            "Kasaba gölleri güvenli yüzme yeridir"
+            "Ağ içinde veya lagünde yüzün",
+            "Kıyıdan uzakta kamp kurun",
+            "En iyisi mayıs-ekim"
           ]
         },
         {
-          "heading": "Yakıt, mesafeler ve iç alternatif",
+          "heading": "Sydney - Cairns rotasını AussieCamps'te planlayın",
           "body": [
-            "Bruce Highway kıyı omurgasıdır ve <a data-guide=\"best-time-camping-australia\">yağışlı mevsimde</a> ağır kamyon trafiği, yol çalışmaları ve sel kapanmalarını taşır. Okyanus manzarası bekleyenleri şaşırtan, uzunluğunun büyük bir kısmında manzaralı bir yol değildir.",
-            "Bu güzergahta, Avustralya'nın çoğu gibi yakıt düzenli olarak bulunuyor, bu yüzden planlama sorunu menzil değil zamandır. Townsville'ın kuzeyindeki roadhouse fiyatları belirgin şekilde artıyor.",
-            "Yağışlı mevsimde, kabaca Kasım'dan Nisan'a kadar, Bruce'un bazı kısımları sel nedeniyle kapanır ve tropikal kuzey şiddetli yağmur alır. Mayıs'tan Ekim'e kadar olan kuru mevsim, bu sürüşü yapmak için en uygun zamandır."
+            "On üç geceyi AussieCamps'te bir gezi olarak kurun; her etabın mesafesini ve her duraktaki hava durumunu görürsünüz. Bir geceyi kaydırdığınızda ertesi günün altı saatlik bir sürüşe dönüp dönmediğini anlarsınız.",
+            "İlk tercihin çoğu zaman dolu olduğu Byron Bay ve Noosa yakınlarında ikinci bir kamp alanı kaydedin. Uygulama iPhone içindir."
           ],
           "tips": [
-            "Kuru mevsim Mayıs'tan Ekim'e kadardır.",
-            "Bruce Highway'de yağışta seller",
-            "Burada kısıtlama yakıt değil"
-          ]
-        },
-        {
-          "heading": "Zamanına değecek ada gezileri",
-          "body": [
-            "K'gari, Whitsundays ve Magnetic Island bu rotadaki üç ada gezisi olup, her biri transferler dahil en az iki gün gerektiriyor. Üçünü de iki haftaya eklemek programı bozan şey.",
-            "K'gari dört çeker ve bir araç izni veya tur gerektirir ve uyulması gereken katı dingo güvenlik kuralları vardır. Üçünü aceleyle yapmak yerine bir adayı seçin ve onu düzgün yapın.",
-            "Hangi adaları seçerseniz seçin, hava koşulları nedeniyle iptal olması durumunda tamamen kaybolmak yerine yeniden planlanabilmesi için o kasabadaki konaklamanızın başında tekne gezisini ayırtın.",
-            "Tropikal kuzeyde siklon mevsimi Kasım'dan Nisan'a kadar sürer ve bir sistem Bruce Highway'i ve mercan resif gezilerini birkaç gün boyunca kapatabilir."
-          ],
-          "tips": [
-            "Her ada en az iki güne ihtiyaç duyuyor",
-            "K'gari 4WD ve bir izin gerektiriyor",
-            "Üç değil, birini seçin"
+            "Her etabın mesafesine bakın",
+            "Byron Bay ve Noosa'ya ikinci seçenek"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Sydney'den Cairns'e iki haftada gidilir mi?",
+          "Evet. Sahil boyunca yaklaşık 3.050 km, yani günde ortalama üç saat sürüş; Airlie Beach'te de yolsuz bir tam gün. Üç dört hafta daha rahat olur."
+        ],
+        [
+          "Sydney ile Cairns arası karayoluyla kaç km?",
+          "Doğrudan rotayla yaklaşık 2.410 km ve 31 saat sürüş; bu plandaki sahil duraklarıyla yaklaşık 3.050 km."
+        ],
+        [
+          "Sydney'den Cairns'e gitmek için en iyi zaman ne?",
+          "Mayıs-ekim arası. Kuzey kurudur ve zehirli denizanası riski daha düşüktür. Kasırga mevsimi 1 Kasım'dan 30 Nisan'a sürer."
+        ],
+        [
+          "Kuzey Queensland'de denize girilir mi?",
+          "Kasımdan mayısa yalnızca denizanası ağının içinde ve tüm vücudu örten giysiyle. Kuzeyde timsah riski yıl boyu vardır; levhalara uyun ya da Airlie Beach ve Cairns'teki ücretsiz lagünlere girin."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OpenStreetMap verileri üzerinde OSRM rota hesabı (28 Aralık 2026)"
+        },
+        {
+          "label": "NSW National Parks: Mungo Brush kamp alanı"
+        },
+        {
+          "label": "NSW National Parks: Wonga yürüyüş rotası"
+        },
+        {
+          "label": "Queensland Parks: Smalleys Beach"
+        },
+        {
+          "label": "Queensland Parks: araç izinleri"
+        },
+        {
+          "label": "Queensland Government: tehlikeli deniz canlıları"
+        }
+      ],
       "priceTable": null
     },
     "perth-to-broome-road-trip": {
-      "title": "Perth'ten Broome'a kamp yolculuğu",
-      "description": "Beyaz kumullar, mercan resifleri, kırmızı kanyonlar ve kuzeye uzanan uzun parlak yol. Yol üstünde Shark Bay, Ningaloo ve Karijini; mesafeler, sezon ve yağmur mevsimi.",
+      "title": "Perth - Broome Yol Gezisi 2027: 15 Günlük Kamp Planı",
+      "description": "Kalbarri, Shark Bay, Ningaloo ve Karijini üzerinden 15 günde Perth'ten Broome'a: etap etap sürüş süreleri, park kampı ücretleri, yakıtsız bölgeler ve hâlâ kapalı yerler.",
       "region": "Western Australia",
-      "imageAlt": "Kızıl kayalıklar ve sahil Western Australia",
-      "intro": "Batı kıyısı, Perth'tan kuzeye doğru ilerlerken renk değiştiriyor. Kireçtaşı, Ningaloo suyu ve Broome'dan önceki uzun Pilbara uzantıları yerini kırmızı nehir kanyonlarına bırakıyor.",
+      "imageAlt": "Western Australia'da kızıl kayalıklar ve sahil",
+      "intro": "Ana yoldan dümdüz giderseniz Perth'ten Broome'a yaklaşık 2.215 km. Kalbarri, Shark Bay, Ningaloo ve Karijini de eklenince yol yaklaşık 3.300 km'ye ve 41 saat sürüşe çıkıyor. Bu yüzden 15 gün ayırın ve mayıs ile eylül arasında gidin. 2026'da bir kasırga Ningaloo kamplarını kapattı; birkaçı hâlâ kapalı.",
       "sections": [
         {
-          "heading": "Perth'ten Shark Bay'e",
+          "heading": "Etap etap 15 gün",
           "body": [
-            "İlk gece için Cervantes veya Jurien Bay'i kullanın ve en sıcak saatlerin dışında Pinnacles'ı ziyaret edin. Geraldton'dan Kalbarri'ye doğru devam edin, hem kıyı uçurumları hem de iç vadi seyir noktaları için zaman bırakın.",
-            "Shark Bay bir sapma, hızlı bir yol kenarı duraklaması değil. Monkey Mia, Shell Beach ve Francois Peron bölgesini görmek istiyorsanız en az iki gece Denham veya yakındaki bir <a data-guide=\"caravan-park-vs-holiday-park\">karavan parkı</a> etrafında kamp yapın."
+            "Üç gün yola hiç çıkmıyorsunuz: Kalbarri, Shark Bay ve Ningaloo'da birer gün. Dördüncü gün olan Karijini'de yalnızca kısa sürüşler var. En zor gün Exmouth'tan Tom Price'a, direksiyonda sekiz saate yakın; gün ağarırken yola çıkın.",
+            "Vaktiniz mi dar? Karijini'yi atlayıp Exmouth'tan Port Hedland'e sahil boyunca iki günde gidin. İki gün kazanırsınız ama eyaletin en güzel boğazlarını kaçırırsınız."
+          ],
+          "tips": [],
+          "table": {
+            "caption": "Otomobille, molasız sürüş. 28 Aralık 2026'da OpenStreetMap verileri üzerinde OSRM rotasıyla hesaplanıp yuvarlandı. Karavanla veya çekme karavanla daha uzun süre ayırın.",
+            "head": [
+              "Gün",
+              "Güzergâh",
+              "Mesafe",
+              "Sürüş"
+            ],
+            "rows": [
+              [
+                "1",
+                "Perth, Cervantes",
+                "198 km",
+                "2 sa 30 dk"
+              ],
+              [
+                "2",
+                "Cervantes, Geraldton, Kalbarri",
+                "375 km",
+                "4 sa 40 dk"
+              ],
+              [
+                "3",
+                "Kalbarri",
+                "0 km",
+                "0 dk"
+              ],
+              [
+                "4",
+                "Kalbarri, Denham",
+                "375 km",
+                "4 sa 20 dk"
+              ],
+              [
+                "5",
+                "Shark Bay",
+                "0 km",
+                "0 dk"
+              ],
+              [
+                "6",
+                "Denham, Carnarvon",
+                "326 km",
+                "3 sa 45 dk"
+              ],
+              [
+                "7",
+                "Carnarvon, Coral Bay",
+                "237 km",
+                "2 sa 50 dk"
+              ],
+              [
+                "8",
+                "Coral Bay, Exmouth",
+                "152 km",
+                "1 sa 50 dk"
+              ],
+              [
+                "9",
+                "Cape Range",
+                "0 km",
+                "0 dk"
+              ],
+              [
+                "10",
+                "Exmouth, Tom Price",
+                "570 km",
+                "7 sa 55 dk"
+              ],
+              [
+                "11",
+                "Tom Price, Karijini",
+                "109 km",
+                "1 sa 30 dk"
+              ],
+              [
+                "12",
+                "Karijini",
+                "0 km",
+                "0 dk"
+              ],
+              [
+                "13",
+                "Karijini, Port Hedland",
+                "333 km",
+                "4 sa"
+              ],
+              [
+                "14",
+                "Port Hedland, Eighty Mile Beach",
+                "246 km",
+                "3 sa 15 dk"
+              ],
+              [
+                "15",
+                "Eighty Mile Beach, Broome",
+                "375 km",
+                "4 sa 40 dk"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Park kampları kaça",
+          "body": [
+            "Bu sahildeki milli park kamplarında ücret kişi başıdır. Eyaletin ParkStay sitesinden 180 gün öncesine kadar rezervasyon yapılır ve ödeme Visa veya Mastercard ile alınır. Temmuzda gidecekseniz bu, ocak ayı demek. Park girişi araç başı 18$ ve aynı gün birkaç parkta geçerli. Monkey Mia ayrıca ücretlidir.",
+            "Kasabalarda elektrikli <a data-guide=\"caravan-park-vs-holiday-park\">karavan parkları</a> var; çamaşır ve klima için üç gecede bir bunlardan birine ihtiyaç duyacaksınız. Önce Broome, Exmouth ve Coral Bay dolar."
           ],
           "tips": [
-            "Cervantes",
-            "Kalbarri Milli Parkı",
-            "Denham"
+            "180 gün önceden ayırtın",
+            "Visa veya Mastercard ile ödeme",
+            "Üç gecede bir elektrikli alan"
+          ],
+          "table": {
+            "caption": "Western Australia park kamplarında kişi başı gecelik ücretler, 28 Aralık 2026'da bakıldı. 6 yaşından küçük çocuklar ücretsiz.",
+            "head": [
+              "Olanaklar",
+              "Yetişkin",
+              "İndirimli",
+              "6-15 yaş çocuk"
+            ],
+            "rows": [
+              [
+                "Yok",
+                "10,50$",
+                "7$",
+                "5$"
+              ],
+              [
+                "Tuvalet, masa veya mangal",
+                "16$",
+                "10$",
+                "5$"
+              ],
+              [
+                "Duş veya barınak",
+                "21$",
+                "15$",
+                "5$"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "2026 kasırgasından sonra Ningaloo",
+          "body": [
+            "Narelle Kasırgası 2026'da bu sahili yerle bir etti. Yollar ve Cape Range kamplarının çoğu yeniden açıldı. 28 Aralık 2026'da baktığımızda Nyinggulara Milli Parkı'ndaki beş kampın tamamı hâlâ kapalıydı: Janes Bay, North Lefroy, South Lefroy Bay, Point Billie ve Winderabandi. Warroora'daki 14 Mile kampı onarım için 1 Ocak 2027'den itibaren tamamen kapanıyor.",
+            "Osprey Bay'de yetişkin başı 16$'lık 46 yer, Kurrajong'da ise 35 yer var. İkisinde de <a data-guide=\"camping-water-planning\">içme suyu</a> yok. Turquoise Bay'de akıntı güneyden kuzeye akar: plaj boyunca güneye yürüyün, mercanların üzerinden akıntıyla geri süzülün ve kuzey uçtaki kum burnundan önce sudan çıkın."
+          ],
+          "tips": [
+            "Yola çıkmadan ParkStay'e bakın",
+            "Suyunuzun tamamını götürün",
+            "Kuzey burnundan önce sudan çıkın"
           ]
         },
         {
-          "heading": "Ningaloo ve Karijini",
+          "heading": "Kalbarri ve Shark Bay",
           "body": [
-            "Cape Range Milli Parkı ve Exmouth birkaç gece hak ediyor. Kuru mevsimde milli park kamplarını erken ayırtın ve su, gölge ve jeneratör koşullarını teyit edin. Coral Bay daha küçüktür ve genellikle kalabalıktır.",
-            "Karijini'ye iç dönüş ciddi mesafe ekliyor. Yollar, sıcaklık ve kanyon erişimi koşullara göre değişiyor. Yetkili bir kamp alanında kalın ve kıyı gününün önerdiğinden daha fazla su taşıyın."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Pilbara'dan Broome'a",
-          "body": [
-            "Çok uzun bir gün zorlamak yerine Port Hedland veya Eighty Mile Beach civarında son sürüşünüzü yapın. Yol evlerinin çalışma saatleri sınırlı olabilir, bu yüzden yakıtınızı ihtiyacınız olmadan doldurun.",
-            "Broome, bir süreliğine durup dinlenmek için kolay bir yerdir. <a data-guide=\"caravan-park-vs-holiday-park\">Karavan parkları</a> kuru mevsimde, özellikle okul tatilleri ve büyük etkinlikler civarında dolmaktadır. Pilbara'dan ayrılmadan rezervasyon yapın."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Mesafe planlamanızı değiştirir",
-          "body": [
-            "Perth'ten Broome'a olan mesafe yaklaşık 2.200 kilometre ve kasabalar birbirinden çok uzakta, bir sonraki yakıt istasyonunun birkaç yüz kilometre uzakta olduğu uzun kısımlar var. Bu, menzil planlamasının teorik olmaktan çıktığı yolculuktur.",
-            "On gün, Kalbarri, Shark Bay, Coral Bay ve Exmouth'ta durulmasına izin veren minimum süredir. İki hafta, rotadaki tek en iyi sap olan ve yaklaşık 600 kilometre ekleyen Karijini'yi eklemenize olanak tanır.",
-            "Kuru mevsimde Exmouth, Coral Bay ve Broome'da konaklama ayırtın, çünkü kıştan kaçan güney gezginleriyle dolar ve fazla kapasite yoktur."
+            "Kalbarri'de Nature's Window'u ve nehir boğazını erken saatte görün. Kasımdan marta, sıcak nedeniyle Loop Trail sabah 07.00'den sonra kapalıdır. Geraldton ile Carnarvon arasında, Northampton'dan sonra yerleşim olarak yalnızca yol üstü tesisleri (roadhouse) var; depoyu Geraldton'da doldurun.",
+            "Shark Bay ana yoldan epey içeride, iki gece ayrılması bu yüzden. Giderken Hamelin Pool'daki stromatolitleri ve Shell Beach'i, ertesi sabah Monkey Mia'yı görün."
           ],
           "tips": [
-            "Yaklaşık 2.200 km",
-            "Minimum on gün, iki hafta daha iyi",
-            "Kuru mevsim kitapları kuzeyde çıktı"
+            "Yazın Loop Trail 07.00'den önce",
+            "Yakıt Geraldton'dan",
+            "Denham'da iki gece"
           ]
         },
         {
-          "heading": "Ningaloo gitme sebebi",
+          "heading": "Karijini: su, soğuk ve ani seller",
           "body": [
-            "Ningaloo Resifi, Coral Bay ve Turquoise Bay'deki plajlara birkaç metre mesafede yer almasıyla ülkedeki en erişilebilir büyük resif haline gelmiştir. Tekneye ihtiyaç duymadan doğrudan kumsaldan şnorkelle dalış yapabilirsiniz.",
-            "Balina köpekbalığı turları kabaca Mart'tan Temmuz'a kadar yapılır ve sıradan balinalar sezonun ilerleyen zamanlarında yüzüşler. Her ikisi de doluyor ve her ikisi de hava koşullarına bağlı olduğu için fazladan bir gün bırakın ve kalışınızın sonunda değil, başında rezervasyon yapın.",
-            "Turquoise Bay'de akıntının sizi resif boyunca taşıdığı bir sürüklenme şnorkeli var. Güney ucundaki kumbaradan önce çıkın, çünkü akıntı oradan sonra da devam ediyor ve ona karşı yüzmek gerçekten zor."
+            "Dales Campground'da 153 elektriksiz yer var; <a data-guide=\"campfires-camping-australia\">kamp ateşi</a> yasak, içme suyu yok. En yakın duşlar 12 km ötedeki ziyaretçi merkezinde, o da aralıktan şubata kapalı. Parkın diğer tarafındaki Karijini Eco Retreat'te elektrikli alanlar var. Parkta benzin yok, depoyu Tom Price'ta doldurun.",
+            "Bu boğazlarda insanlar öldü. Yakın çevrede herhangi bir yerde yağmur varsa asla boğaza girmeyin. 2026 Noel'indeki şiddetli yağmurdan sonra Weano, Hancock ve Dales boğazları kapatıldı. Havuzlar nisandan eylüle çok soğuk olur, neopren üst götürün."
           ],
           "tips": [
-            "Plajdan doğrudan şnorkel",
-            "Balina köpekbalıkları yaklaşık Mart'tan Temmuz'a kadar",
-            "Turquoise Bay sürüşünden erken çıkın"
+            "Yakıt ve yiyecek Tom Price'tan",
+            "Yağmur varsa boğaza girmek yok",
+            "Yüzerken sıcak tutacak bir şey alın"
           ]
         },
         {
-          "heading": "Karijini ve kanyon",
+          "heading": "Sıcak, yağışlı mevsim ve kuzeye son etap",
           "body": [
-            "Karijini National Park kıyıdan içeride yer alır ve <a data-guide=\"camping-rules-western-australia\">Western Australia</a>'nın en iyi kanyon bölgelerine sahiptir; Dales Gorge, Hancock Gorge ve Weano'nun tamamı derin havuzlarda yüzme imkanı sunar. Park ücra bir bölgede olup yolları çakıl kısımlar içermektedir.",
-            "Kanyon yürüyüşleri derecelendirilmiştir ve bazıları gerçekten ciddidir; tırmanma, soğuk su ve kapalı alanlar içerir. Bu kanyonlarda insanlar hayatını kaybetmiştir ve yağmur sonrası ani sel, özel tehlikedir. Yukarı akışta herhangi bir yerde yağmur bekleniyorsa kanyona girmeyin.",
-            "Parkın içinde yakıt yok ve en yakın hizmetler Tom Price veya Auski'de. Tam depo, bol su ve yeterli yiyecekle gelin, çünkü kamp alanları temel düzeyde ve dükkan yok."
+            "Kurak mevsim mayıstan ekime sürer. Kasımdan nisana kasırgalar ve seller Pilbara genelinde yolları kapatır, sıcak da kampı eziyete çevirir. Kasabalardan uzaktayken kişi başı günde on litre su, ayrıca yedek su bulundurun.",
+            "Port Hedland'den Broome'a yol uzun, düz ve bomboş. Başlıca yakıt durakları Pardoo ve Sandfire roadhouse'ları. Yolu Eighty Mile Beach'te bölün, sonunda Broome'da bir iki gece daha kalın."
           ],
           "tips": [
-            "Karijini'nin içinde yakıt yok",
-            "Yağmur sonrası kanyon sel baskını",
-            "Bazı yürüyüşler gerçekten ciddidir"
+            "En iyisi mayıs-eylül",
+            "Kişi başı günde on litre",
+            "Alacakaranlıkta yola çıkmayın"
           ]
         },
         {
-          "heading": "Mevsim, sıcaklık ve nem",
+          "heading": "Perth - Broome rotasını AussieCamps'te planlayın",
           "body": [
-            "Bu rota kuru mevsimde, yaklaşık Mayıs'tan Ekim'e kadar, kuzey sıcak ve kuru olduğunda ve yollar açık olduğunda işe yarar. <a data-guide=\"best-time-camping-australia\">Yağışlı mevsim</a> Pilbara ve Kimberley genelinde aşırı sıcaklık, nem, siklonlar ve yol kapanmaları getirir.",
-            "Carnarvon'un kuzeyindeki kuru, gündüz sıcaklıkları yüksek ve güneş şiddetli. Gerekli göründüğünden çok daha fazla su taşıyın, yürüyüşlere erken başlayın ve öğle vaktini gölgeli bir yerde geçirme zamanı olarak görün.",
-            "Kasırga mevsimi kuzeybatıda kabaca Kasım'dan Nisan'a kadar sürer. Bu dönemde seyahat ediyorsanız, uyarıları her gün takip edin ve bir kasırganın yolları ve kasabaları çok az önceden haber vererek kapatacağını anlayın."
+            "On dört konaklamayı AussieCamps'te bir geziye ekleyin; uygulama her etabın mesafesini gösterir. 570 km'lik bir günün geldiğini böyle görürsünüz.",
+            "ParkStay kapanma gösterirse diye her park kampının yanına bir <a data-guide=\"caravan-park-vs-holiday-park\">karavan parkı</a> kaydedin. Yer bilgileri çekim olmadan da açılır, bu yolun çoğunda da çekim yok. Uygulama iPhone içindir."
           ],
           "tips": [
-            "Kuru mevsim Mayıs'tan Ekim'e kadardır.",
-            "Kasırgalar Kasım’dan Nisan’a",
-            "Erken yürü, öğlene kadar dinlen"
-          ]
-        },
-        {
-          "heading": "Shark Bay ve arasındaki duraklar",
-          "body": [
-            "Shark Bay, Monkey Mia yunusları, Hamelin Havuzu ve Shell Beach'teki stromatolitlerle bir Dünya Mirası alanıdır; bu stromatolitler metrelerce derinlikte tamamen kabuklardan oluşur. Otoyoldan önemli bir sapma gerektirir ve tam bir gün değer.",
-            "Kalbarri, Perth ile Shark Bay arasında yer alır; kıyı kayalıkları ve Nature's Window dahil iç vadileri bulunur. Park aşırı sıcaklarda patikaları kapatır, bu nedenle yaz ziyaretleri erken başlamalıdır.",
-            "Broome'un kendisi, Cable Beach için iki gece, doğru tarihlerde Ay Merdiveni ve müzedeki incilik tarihi hak ediyor.",
-            "Karijini ve Ningaloo her ikisi de otoyoldan oldukça uzakta olduğu için, Perth'tan ayrılmadan hangisini dahil edeceğinize karar verin, her ikisini de sık bir programa sığırmaya çalışmak yerine."
-          ],
-          "tips": [
-            "Shark Bay tam günlük bir sapma noktasıdır",
-            "Kalbarri sıcakta rayları kapatıyor",
-            "Stromatolitler görülmeye değerdir"
+            "Her park kampına bir kasaba yedeği",
+            "Geraldton'dan önce hepsini kaydedin"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Perth'ten Broome'a arabayla ne kadar sürer?",
+          "Doğrudan yol yaklaşık 2.215 km ve direksiyonda 26 saat, yani üç dört gün. Kalbarri, Shark Bay, Ningaloo ve Karijini ile yaklaşık 3.300 km için 15 gün ayırın."
+        ],
+        [
+          "Perth'ten Broome'a gitmek için en iyi zaman ne?",
+          "Mayıs-eylül arası. Hava kuru, günler sıcak. Kasımdan nisana kasırgalar ve seller yolları kapatabilir, sıcaklık da aşırı yükselir."
+        ],
+        [
+          "Narelle Kasırgası'ndan sonra Ningaloo kamp alanları açık mı?",
+          "Cape Range Milli Parkı'ndaki kampların çoğu yeniden açık. Nyinggulara Milli Parkı'ndaki beş kampın tamamı 28 Aralık 2026'da hâlâ kapalıydı; 14 Mile da 1 Ocak 2027'den itibaren kapanıyor. Gitmeden önce ParkStay'e bakın."
+        ],
+        [
+          "Perth'ten Broome'a gitmek için 4WD gerekir mi?",
+          "Hayır. Ana yol asfalt; karavanla Kalbarri, Exmouth ve Cape Range'e gidilebilir. Karijini'de bazı çakıl yollar var; yağmurdan sonra durumlarını sorun ve kiralama sözleşmenizi kontrol edin."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OpenStreetMap verileri üzerinde OSRM rota hesabı (28 Aralık 2026)"
+        },
+        {
+          "label": "Explore Parks WA: kamp ücretleri"
+        },
+        {
+          "label": "Explore Parks WA: Cape Range National Park"
+        },
+        {
+          "label": "Explore Parks WA: Karijini National Park"
+        },
+        {
+          "label": "Explore Parks WA: Kalbarri National Park"
+        }
+      ],
       "priceTable": null
     },
     "brisbane-to-cape-tribulation": {
@@ -2194,109 +2617,274 @@
       "priceTable": null
     },
     "south-west-wa-camping-loop": {
-      "title": "Perth'ten Güney Batı WA kamp döngüsü",
-      "description": "Bağlar, dev karri ormanı ve Western Australia'ın yeşil kenarındaki granit koylar. Margaret River, karri ormanları, Albany, Esperance ve kır çiçeği mevsimi.",
-      "region": "Western Australia Sahil",
-      "imageAlt": "Güneybatı'daki turkuaz koy Western Australia",
-      "intro": "Perth'ten Esperance'a bir döngü on gün sürebilir, ancak iki hafta Margaret River'ı, karri ormanlarını ve güney kıyısını yakıt duraklarından çok yerler gibi hissetmenizi sağlar.",
+      "title": "Güneybatı WA Yol Gezisi 2027: Perth'ten 12 Günlük Tur",
+      "description": "Perth'ten Margaret River, karri ormanı, Albany ve Esperance'a 12 günlük tur, dönüş Wave Rock'tan: günlük sürüşler, park kampları, fiyatlar ve ağaç tırmanışları.",
+      "region": "Western Australia Kıyısı",
+      "imageAlt": "Güneybatı Western Australia'da turkuaz bir koy",
+      "intro": "Bu tur Margaret River'ı, karri ormanını, Albany'yi ve Esperance yakınındaki beyaz kumları dolaşıp Wave Rock üzerinden eve döner. 12 günde yaklaşık 2.150 km; sıradan bir otomobil veya karavan tamamını yapabilir. Kır çiçekleri ve balinalar için eylül veya ekimde, kalabalıksız ılık deniz için martta gelin.",
       "sections": [
         {
-          "heading": "Perth'ten Cape'lere",
+          "heading": "12 günde tur",
           "body": [
-            "Bunbury'den güneye Busselton ve Margaret River'a doğru ilerleyin. <a data-guide=\"caravan-park-vs-holiday-park\">Karavan parkları</a> bol bulunurken, milli park kampları için rezervasyon, su ve yangın koşullarına daha dikkat etmek gerekir.",
-            "Hamelin Körfezi ve falezler değişen rüzgara maruz kalır. Her gece aylarca önceden kilitlemek yerine hava durumuna uyan sahil tarafını seçin."
+            "Üç yerde ikişer gece kalınıyor: Margaret River, Albany ve Lucky Bay. Tek yorucu kısım dönüş: Hyden'a beş saatten uzun yol. Günün sonundaki Wave Rock bunu telafi ediyor.",
+            "On gününüz varsa Albany'den eve dönün ve 426 km'lik Albany Highway ile Perth'e gidin. Esperance'ı kaçırırsınız, bunu ancak mecbursanız yapın."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Otomobille, molasız sürüş. 28 Aralık 2026'da OpenStreetMap verileri üzerinde OSRM rotasıyla hesaplanıp yuvarlandı.",
+            "head": [
+              "Gün",
+              "Güzergâh",
+              "Mesafe",
+              "Sürüş"
+            ],
+            "rows": [
+              [
+                "1",
+                "Perth, Busselton, Margaret River",
+                "274 km",
+                "3 sa 25 dk"
+              ],
+              [
+                "2",
+                "Margaret River",
+                "0 km",
+                "0 dk"
+              ],
+              [
+                "3",
+                "Margaret River, Augusta, Pemberton",
+                "168 km",
+                "2 sa 5 dk"
+              ],
+              [
+                "4",
+                "Pemberton, Walpole",
+                "120 km",
+                "1 sa 35 dk"
+              ],
+              [
+                "5",
+                "Walpole, Denmark, Albany",
+                "120 km",
+                "1 sa 40 dk"
+              ],
+              [
+                "6",
+                "Albany",
+                "0 km",
+                "0 dk"
+              ],
+              [
+                "7",
+                "Albany, Bremer Bay",
+                "181 km",
+                "2 sa 15 dk"
+              ],
+              [
+                "8",
+                "Bremer Bay, Hopetoun",
+                "261 km",
+                "3 sa 5 dk"
+              ],
+              [
+                "9",
+                "Hopetoun, Esperance, Lucky Bay",
+                "251 km",
+                "3 sa 15 dk"
+              ],
+              [
+                "10",
+                "Lucky Bay",
+                "0 km",
+                "0 dk"
+              ],
+              [
+                "11",
+                "Lucky Bay, Esperance, Hyden",
+                "446 km",
+                "5 sa 25 dk"
+              ],
+              [
+                "12",
+                "Hyden, Perth",
+                "331 km",
+                "4 sa 5 dk"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Karri ülkesinden Albany'ye",
+          "heading": "Yol boyunca kamplar ve fiyatlar",
           "body": [
-            "Pemberton ve Walpole, sörf yerine uzun ormanları, daha serin geceleri ve kıvrımlı yolları tercih ediyor. Islak kıyafetlerin kurumasını bekleyin ve gölgeli kısımlardan yaban hayatını izleyin.",
-            "Albany, tarih, sahil yürüyüşleri, yemek ve onarımlarla mükemmel bir iki gecelik dinlenme sunuyor. Orman yeşil hissettirse bile yaz yangın mevsimidir."
+            "Bu turu yapma sebebi milli park kampları; iyilerini 180 gün öncesine kadar internetten ayırtmak gerekiyor. Herkes yalnızca bir yer ayırtabilir, arkadaşlarınız kendi rezervasyonunu yapmalı. Hiçbirinde elektrik yok.",
+            "Parkların çoğunda giriş araç başı 18$; kalışınız boyunca bir kez ödenir ve aynı gün birkaç parkta geçer. Conto'nun bulunduğu Leeuwin-Naturaliste'de giriş ücreti yok."
           ],
           "tips": [
-            "Pemberton",
-            "Walpole",
-            "Albany"
+            "Önce Lucky Bay'i ayırtın",
+            "Kişi başına bir yer",
+            "Su deposunu kasabada doldurun"
+          ],
+          "table": {
+            "caption": "İki yetişkin için tek gecelik fiyat. Park kampları: olanak türüne göre eyalet ücretleri, 28 Aralık 2026'da bakıldı. Karavan parkları: 17 Şubat 2027 Çarşamba.",
+            "head": [
+              "Kamp",
+              "Yakını",
+              "İki kişi",
+              "Elektrik"
+            ],
+            "rows": [
+              [
+                "Conto",
+                "Margaret River",
+                "32$'dan",
+                "Yok"
+              ],
+              [
+                "Warren",
+                "Pemberton",
+                "32$'dan + giriş",
+                "Yok"
+              ],
+              [
+                "Shannon",
+                "Pemberton - Walpole arası",
+                "32$'dan + giriş",
+                "Yok"
+              ],
+              [
+                "Bettys Beach",
+                "Albany",
+                "Ücretsiz",
+                "Yok"
+              ],
+              [
+                "Bremer Bay Caravan Park",
+                "Bremer Bay",
+                "45$",
+                "Var"
+              ],
+              [
+                "Hopetoun Beachside",
+                "Hopetoun",
+                "45$",
+                "Var"
+              ],
+              [
+                "Lucky Bay",
+                "Esperance",
+                "42$ + giriş",
+                "Yok"
+              ],
+              [
+                "Pink Lake Holiday Park",
+                "Esperance",
+                "54$",
+                "Var"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Tur otobüssüz Margaret River",
+          "body": [
+            "Conto, plaja 4 km uzaklıkta, ağaçların içinde büyük bir kamp. <a data-guide=\"camping-water-planning\">İçme suyu</a> yok. Buradan bir günde Cape to Cape Track'in bir bölümünü yürüyebilir, Lake Cave'i görebilir ve Boranup'un karri ağaçları arasından geçebilirsiniz.",
+            "Üç değil bir mağara seçin, sahilin de o günkü rüzgâra uyan tek bir kesimini. Şarap tatmak istiyorsanız şoför tutun. Tadım salonları yürünemeyecek kadar uzak aralıklı."
+          ],
+          "tips": [
+            "Conto'ya suyla gidin",
+            "Bir mağara yeter"
           ]
         },
         {
-          "heading": "Esperance ve Cape Le Grand",
+          "heading": "Karri ormanı ve tırmanılan ağaçlar",
           "body": [
-            "Albany'den Esperance'a olan yol, bir mola hak edecek kadar uzun. Park içinde kalacaksanız, yiyecek, su ve onaylanmış bir kamp alanı ile Cape Le Grand'a ulaşın.",
-            "Plaj erişimi, her aracın kuma üzerinde olacağı anlamına gelen bir söz değildir. Kapalı yollardan ayrılmadan önce yerel koşulları, lastik tavsiyelerini ve kiralama hariç tutulanları kontrol edin."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Yabani çiçekler ve mevsim",
-          "body": [
-            "<a data-guide=\"camping-rules-western-australia\">Western Australia</a>'in yaban çiçekleri mevsimi kabaca Ağustos'tan Kasım'a kadar sürer, yıl ilerledikçe güneye doğru kayar ve güneybatı Eylül ve Ekim aylarında en iyi halindedir. Dünyadaki en büyük yaban çiçeği gösterilerinden biridir.",
-            "Bahar aynı zamanda balinaların geçtiği ve havanın ılı olduğu zamandır, bu da bu döngü için tek en iyi pencereyi oluşturur. Yaz içeride sıcak ve kurak geçer, ancak kıyılar hoş kalır.",
-            "Kış güneybatıya yağmur ve soğuk getiriyor ve ormanlar bu haliyle güzel olsa da, kamp yapmak oldukça daha az rahat ve bazı çakıl olmayan patikalar zor hale geliyor."
+            "Pemberton yakınındaki Gloucester Tree Haziran 2026'da yeniden açıldı. Metal çubuklara basarak, emniyet kemeri olmadan 37 m yukarıdaki seyir platformuna tırmanılıyor. Bicentennial Tree yenileniyor; şimdilik yalnızca 20 m'deki ilk platforma çıkılabiliyor. İkisi de çocuklara uygun değil, rüzgâr ve yağmurda ise ikisi de çok tatsız.",
+            "Warren'da nehir kenarında yalnızca altı yer var. Doluysa Shannon daha büyük. Walpole yakınındaki Tree Top Walk, hiç tırmanmadan, bir rampa üzerinde tingle ağaçlarının tepeleri arasından geçirir."
           ],
           "tips": [
-            "Yabani Çiçekler Ağustos'tan Kasım'a",
-            "Eylül ve Ekim zirve dönemidir",
-            "Bahar çiçekleri ve balinaları birleştirir"
+            "Gloucester Tree: 37 m, emniyetsiz",
+            "Bicentennial Tree: şimdilik 20 m",
+            "Diğer herkese Tree Top Walk"
           ]
         },
         {
-          "heading": "Karri ormanları ve tırmanma ağaçları",
+          "heading": "Albany'den Lucky Bay'e",
           "body": [
-            "Pemberton ve Walpole çevresindeki karri ormanları dünyadaki en uzun sert ağaçlardan bazılarına ev sahipliği yapıyor. Walpole yakınlarındaki Valley of the Giants Tree Top Walk, ağaçların tepesinde 40 metre yüksekliğinde asılı bir yürüyüş yoludur.",
-            "Gloucester Tree ve Dave Evans Bicentennial Tree, gövdesine çakılmış metal sivri uçları ve güvenlik kemeri olmayan tırmanılabilir yangın gözlem kuleleridir. Gerçekten açık ve yükseklik konusunda emin olmayanlar için uygun değildir.",
-            "Beedelup Falls ve Karri Forest Explorer, orman ülkesinin en iyilerini bir araya getiriyor ve içinde birkaç kamp alanı bulunuyor. Yoğun sezonda WA parklar sistemi üzerinden rezervasyon yapın."
+            "Albany'de National Anzac Centre'ı, Gap'i ve Natural Bridge'i görün. Ardından sahil ıssızlaşır. Bremer Bay ve Hopetoun, baharda en güzel kır çiçeklerinin açtığı Fitzgerald River Milli Parkı'nın iki ucunda.",
+            "Lucky Bay'de 56 çakıl zeminli yer, soğuk akabilen duşlar ve plajda kangurular var. Belirli bir yeri ayırtamazsınız, öğle saatine kadar varın. Ateş, köpek ve <a data-guide=\"camping-water-planning\">içme suyu</a> yok. Suyu, yakıtı ve yiyeceği Esperance'tan alın."
           ],
           "tips": [
-            "Walpole'da Ağaç Tepesi Yürüyüşü",
-            "Ağaçlara tırmananların kaskı yoktur",
-            "Baharın WA park sitelerini ayırtın"
+            "Lucky Bay'e öğleye kadar varın",
+            "Alışveriş Esperance'ta",
+            "Kanguruları beslemeyin"
           ]
         },
         {
-          "heading": "Margaret River ve sahil",
+          "heading": "Mevsimler, deniz ve yangın",
           "body": [
-            "Margaret River şarap bölgesidir ama buraya kamp yapma nedeni kıyı şerididir; bir dizi sörf noktası, kireçtaşı mağarası ve iki deniz feneri arasında 123 kilometre boyunca uzanan Cape to Cape parkuru vardır.",
-            "Jewel, Lake ve Mammoth mağaraları ayrı biletlidir ve hepsini yapmak yerine bunlardan birini seçmek daha iyidir. Yallingup yakınındaki Ngilgi Mağarası en erişilebilir olanıdır.",
-            "Mahzen kapısı tadımları genellikle satın alma üzerinden mahsup edilen bir ücret talep eder ve buradaki mesafeler göründüğünden daha büyük olduğu için aralarında dolaşmak pratik değildir. Doğru tadım yapmak isterseniz bir tur kullanın."
+            "Kır çiçekleri ağustostan kasıma güneye doğru ilerler. Burada en iyi aylar eylül ve ekim; balinalar da hâlâ kıyıya yakın. Kış yağışlı ve serin. Aralıktan marta hava kurak, Noel'de kalabalık ve orman yeşil görünse de <a data-guide=\"campfires-camping-australia\">ateş yasakları</a> yaygın.",
+            "Bu plajların çoğunda cankurtaran yok; güçlü çeken akıntılar ve ara sıra köpekbalığı var. Denmark yakınında, granit kayaların açık denizi kestiği Greens Pool'da yüzün. Bu sahilde ıslak kayalardan uzak durun: dalgalar insanları üzerlerinden alıp götürdü."
           ],
           "tips": [
-            "Cape to Cape pisti 123 km'dir",
-            "Bir veya iki mağara seçin",
-            "Şaraphaneler bisikletle gezmek için çok dağınık."
+            "Çiçek için eylül ve ekim",
+            "Greens Pool'da yüzün",
+            "Islak kayalardan uzak durun"
           ]
         },
         {
-          "heading": "Köpekbalıkları, akıntılar ve güvenli yüzme",
+          "heading": "Turu AussieCamps'te planlayın",
           "body": [
-            "Güneybatı kıyısında gerçek sörf dalgaları ve güçlü akıntılar var ve birçok plaj denetimsiz. Bayrakların olduğu yerlerde bayraklar arasında yüzün ve olmadığı yerlerde suya girmek konusunda temkinli ol.",
-            "Bu kıyı boyunca beyaz köpekbalıkları bulunmaktadır ve olaylar yaşanmıştır. Pratik yanıt, şafağı, alacakaranlığı ve bulanık suyu kaçınmak, yalnız yüzmekten kaçınmak ve herhangi bir plaj kapatma kararına tartışmasız uymaktır.",
-            "Rip akıntıları köpekbalıklarından çok daha fazla sorun yaratır. Birine yakalanırsanız, akıntıya karşı yüzmeyin: akıntıdan çıkana kadar sahile paralel yüzün veya yüzerken yardım için işaret verin."
+            "On bir geceyi AussieCamps'te bir geziye ekleyin; daha Margaret River'dayken her etabın uzunluğunu ve Esperance'ta havanın nasıl olduğunu görün.",
+            "Her park kampının yanına bir <a data-guide=\"caravan-park-vs-holiday-park\">karavan parkı</a> kaydedin. Bilgiler çekim olmadan da açılır; ormanda ve Albany'nin doğusunda yine çekimsiz kalacaksınız. Uygulama iPhone içindir."
           ],
           "tips": [
-            "Birçok plaj denetimsizdir",
-            "Şafak, alacakaranlık ve bulanık sudan kaçının",
-            "Akıntıdan paralel olarak yüzerek çıkın"
-          ]
-        },
-        {
-          "heading": "Albany ve güney kıyısı",
-          "body": [
-            "Albany'de ülkenin en iyi müzelerinden biri olan National Anzac Centre ve yakındaki Gap ile Natural Bridge granit sahilinde yer alıyor. Torndirrup yarımadası açık ve muhteşem.",
-            "Albany ve Pemberton arasındaki Denmark ve Walpole, granit kayalıkların sakin bir yüzme alanını koruduğu Valley of the Giants ve Greens Pool'a sahiptir. Bu sahil, Margaret River tarafına göre daha serin ve daha nemlidir.",
-            "Fremantle ve Rottnest Adası, Perth ucundaki döngüyü çerçeveliyor ve Rottnest feribotla ulaşılan araba olmayan bir günübirlik gezi.",
-            "Yabani çiçeklerin zamanlaması yağışa bağlı olarak her yıl değiştiği için bahar gezisi planlarken sabit bir tarih aralığı varsaymak yerine güncel raporları kontrol edin."
-          ],
-          "tips": [
-            "Albany Ulusal Anzac Merkezi",
-            "Greens Pool korunaklı yüzme",
-            "Güney kıyısı daha serin ve daha yağmurlu."
+            "Park kampı ve kasabada yedek",
+            "Pemberton'dan önce kaydedin"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Güneybatı WA yol gezisi için ne kadar süre gerekir?",
+          "Margaret River, Albany ve Esperance'tan geçen yaklaşık 2.150 km'lik tam tur için on iki gün. Albany'den dönerseniz on gün yeter."
+        ],
+        [
+          "Pemberton yakınındaki ağaçlara hâlâ tırmanılabiliyor mu?",
+          "Evet. Gloucester Tree Haziran 2026'da yeniden açıldı ve 37 m'ye çıkılıyor. Bicentennial Tree yenilenirken yalnızca 20 m'deki ilk platforma kadar açık."
+        ],
+        [
+          "Lucky Bay'de kamp kaç para?",
+          "Gecelik yetişkin 21$, 6-15 yaş çocuk 5$; ayrıca araç başı 18$ park girişi. İnternetten 180 gün öncesine kadar rezervasyon zorunlu."
+        ],
+        [
+          "Güneybatı WA'da kır çiçeği mevsimi ne zaman?",
+          "Ağustostan kasıma; aylar ilerledikçe güneye kayar. Margaret River ile Esperance arasında en iyisi eylül ve ekim."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OpenStreetMap verileri üzerinde OSRM rota hesabı (28 Aralık 2026)"
+        },
+        {
+          "label": "Explore Parks WA: kamp ücretleri"
+        },
+        {
+          "label": "Explore Parks WA: Conto Campground"
+        },
+        {
+          "label": "Explore Parks WA: Warren Campground"
+        },
+        {
+          "label": "Explore Parks WA: Lucky Bay Campground"
+        },
+        {
+          "label": "Explore Parks WA: Gloucester Tree"
+        },
+        {
+          "label": "Explore Parks WA: Dave Evans Bicentennial Tree"
+        }
+      ],
       "priceTable": null
     },
     "victoria-high-country-camping": {
@@ -6148,120 +6736,228 @@
       "priceTable": null
     },
     "camping-packing-list-australia": {
-      "title": "Avustralya kampı paketleme listesi",
-      "description": "Sıcağa, soğuğa, böceklere, uzun yolculuklara, basit öğünlere ve sinyal dışındaki gecelere hazırlanın. Barınak, yemek, ilk yardım, kurtarma ekipmanı ve evde bırakılacaklar.",
+      "title": "Avustralya Kamp Malzemeleri Listesi 2027: Geziye Göre",
+      "description": "Avustralya için kamp kontrol listesi: iki kişiye neler gerekir, ne kadar su taşınır, sahil, outback ve kuzeyde neler değişir, oradan neler satın alınır.",
       "region": "Avustralya",
-      "imageAlt": "Araç yanında paketlenmiş kamp malzemeleri",
-      "intro": "En iyi paketleme listesi güzergaha ve araca uyar. Güvenlik ve uyku ile başlayın, ardından alan ve yük kapasitesi izin verdiği sürece konfor ekleyin.",
+      "imageAlt": "Bir aracın yanında toplanmış kamp malzemeleri",
+      "intro": "Avustralya'da iki kişinin kamp için ihtiyaç duyduğu her şey küçük bir arabaya sığar. En çok unutulanlar ise su bidonları, gölgelik ve iki geniş bandaj. İlk tablo otomobil ve çadır için temel liste. İkincisi sahil, outback, tropikler ve dağlar için neler ekleneceğini gösteriyor. Karavan kiralıyorsanız yatak ve mutfak satırlarını atlayın.",
       "sections": [
         {
-          "heading": "Uyku ve barınak",
+          "heading": "İki kişilik temel liste",
           "body": [
-            "Rüzgara ve yağmura uygun bir barınak, zemin katmanı, yalıtım ve en soğuk beklenen gece için bir uyku tulumu paketleyin. Ayrılmadan önce her direği, valfi ve fermuarı test edin.",
-            "Kişi başına bir kafa lambası taşıyın ve kamp kurulmadan önce bir tanesini erişilebilir tutun."
+            "Buradaki her şey, arka koltuk yatırılınca küçük bir arabaya sığar. Arabayı tablonun son satırından başlayarak yükleyin; karanlıkta vardığınızda çadır ve ışık önce elinize gelsin.",
+            "Çadırı bir kez evde kurun. Eksik bir direği ya da hava kaçıran bir yatağı bulmanın en kolay yolu bu."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Otomobil ve çadırla, süresi ne olursa olsun bir gezide iki kişiye gerekenler.",
+            "head": [
+              "Grup",
+              "Malzeme",
+              "Adet"
+            ],
+            "rows": [
+              [
+                "Barınak",
+                "Çadır, yedek kazık, taban örtüsü",
+                "1"
+              ],
+              [
+                "Gölge",
+                "Direkli ve ipli branda ya da tente",
+                "1"
+              ],
+              [
+                "Uyku",
+                "Mat veya şişme yatak, uyku tulumu, yastık",
+                "2'şer"
+              ],
+              [
+                "Işık",
+                "Kafa lambası ve yedek pil",
+                "2"
+              ],
+              [
+                "Su",
+                "Musluklu 10 litrelik bidon",
+                "2 veya daha çok"
+              ],
+              [
+                "Mutfak",
+                "Ocak, gaz, tencere, tava, bıçak, çakmak",
+                "1 takım"
+              ],
+              [
+                "Yiyecek",
+                "Soğutucu kutu veya buzdolabı, kapaklı erzak kutusu",
+                "1'er"
+              ],
+              [
+                "Temizlik",
+                "Leğen, sabun, çöp torbası, tuvalet kâğıdı",
+                "1 takım"
+              ],
+              [
+                "Güneş",
+                "Geniş kenarlı şapka, SPF 50 güneş kremi, güneş gözlüğü",
+                "2'şer"
+              ],
+              [
+                "Böcek",
+                "Sinek kovucu, sineklikli başlık",
+                "2'şer"
+              ],
+              [
+                "İlk yardım",
+                "İlk yardım çantası ve geniş elastik bandaj",
+                "2 veya daha çok bandaj"
+              ],
+              [
+                "Giysi",
+                "Polar, yağmurluk, kapalı ayakkabı",
+                "2'şer"
+              ],
+              [
+                "Elektrik",
+                "12 volt şarj aleti ve powerbank",
+                "1'er"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Su, yiyecek ve yemek pişirme",
+          "heading": "Geziye göre neler değişir",
           "body": [
-            "Gıda güvenli su kapları, izin verilen yerlerde basit bir ocak ve hava nedeniyle yolculuk gecikirse kullanışlı kalacak yemekler kullanın. Yiyecekleri yaban hayatından uzakta saklayın.",
-            "Yangın ve gaz kısıtlamalarını kontrol edin. Kapalı bir uyku alanında asla yemek pişirmeyin veya yakıt cihazı çalıştırmayın."
+            "Avustralya'da pek çok iklim var. Temmuzda çölde 20 derecelik bir günün gecesi sıfırın altına düşebilir; Darwin'de ise gece hiç serinlemez. Uyuyacağınız yerlerin yalnızca en yüksek değil, en düşük sıcaklıklarına da bakın."
+          ],
+          "tips": [],
+          "table": {
+            "caption": "Bunları temel listeye ekleyin.",
+            "head": [
+              "Gezi",
+              "Ekleyin",
+              "Evde kalsın"
+            ],
+            "rows": [
+              [
+                "Doğu ve güney sahili",
+                "Kum kazığı, plaj gölgeliği, mayo",
+                "Araç kurtarma ekipmanı"
+              ],
+              [
+                "Outback ve çöl",
+                "Uydu acil durum vericisi, ikinci stepne, kompresör, sıcak tutan uyku tulumu",
+                "Kalın pamuklular"
+              ],
+              [
+                "Tropikal kuzey",
+                "Sineklikli çadır, vantilatör, kasımdan mayısa denizanası giysisi",
+                "Kalın uyku tulumu"
+              ],
+              [
+                "Dağlar ve Tasmania",
+                "Sıfır altına uygun uyku tulumu, eldiven, su geçirmez pantolon",
+                "Plaj gölgeliği"
+              ],
+              [
+                "Karavan kiralama",
+                "Kendi yastığınız, dahil değilse sandalye, priz adaptörü",
+                "Yatak takımı ve mutfak"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Ne kadar su taşınmalı",
+          "body": [
+            "<a data-guide=\"camping-rules-south-australia\">South Australia</a> park idaresi ılıman havada kişi başı günde 6 litre, sıcakta 10 litre su, ücra bölgelerde de ayrıca üç dört günlük yedek öneriyor. Sıcak mevsimde outback'i geçen iki kişi için iki günlük su ve üç günlük yedek 100 litre eder.",
+            "Her kasabada musluk olduğu için sahilde çok daha azı yeter. Yine de 20 litre taşıyın, çünkü birçok milli park kampında su yok. Suyu birkaç kaba bölün ki tek bir sızıntı sizi susuz bırakmasın."
           ],
           "tips": [
-            "Su rezervi",
-            "İlk yardım çantası",
-            "Farlar",
-            "Hava katmanları",
-            "Çöp torbaları"
+            "Ilıman günde kişi başı 6 litre",
+            "Sıcakta kişi başı 10 litre",
+            "Tek değil birkaç bidon"
           ]
         },
         {
-          "heading": "Araç ve iletişim",
+          "heading": "Yılan, güneş ve sıcak için ilk yardım",
           "body": [
-            "Doğru yedek lastik, kriko, tekerlek aleti, lastik manometresi ve temel sıvıları getirin. Uzak güzergahlar kurtarma ekipmanı ve uydu iletişimi gerektirebilir.",
-            "Rezervasyonları, acil durum iletişim bilgilerini ve rota notlarını indir. Bir sonraki kontrolün ne zaman bekleneceğini birine söyle."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Güneş ve ısı koruması isteğe bağlı değildir",
-          "body": [
-            "Avustralya, dünyanın herhangi bir yerindeki en yüksek UV seviyelerinden birine sahiptir ve yanma saatler yerine dakikalar sürer, hatta bulutlu günlerde bile. Geniş kenarlı bir şapka, yüksek faktörlü güneş kremi, güneş gözlüğü ve uzun hafif kollu giysiler ayakkabının değil, günlük çantanızda olmalıdır.",
-            "Gezinin gerektirdiğinden daha fazla su kapasitesi taşıyın, ayrıca ayrı bir yedek kap bulundurun. Su, yokluğu bir arızayı acil duruma dönüştüren ve ihtiyacınız olana kadar hiçbir şey olmayan bir eşyadır.",
-            "Gölge ekipmandır. Bir branda veya tente, güneş ile gölge arasındaki farkın kullanılabilir ile dayanılmaz arasındaki fark olduğu kuzeydeki ve iç bölgelerdeki bir kamp alanını dönüştürür."
+            "Yılan sokması nadirdir, ama tedavisi için gereken malzemenin önceden yanınızda olması gerekir. 000'ı arayın, kişiyi hareketsiz tutun, ısırığın üzerine geniş elastik bandajı sıkıca sarın, sonra uzvun tamamını bandajlayıp atele alın. Isırığı yıkamayın, kesmeyin, emmeyin. Bandajı hastaneye kadar çıkarmayın.",
+            "Güneş yanığı ve sıcak çarpması çok daha yaygın. Kollu tişört veya gömlek giyin, on birle üç arasında gölgede durun ve çantaya ağızdan alınan tuz-şeker karışımı (rehidrasyon tuzu) ekleyin. Kullandığınız ilaçlardan reçetesiyle birlikte yeterince alın, çünkü outback'te eczaneler birbirine çok uzak."
           ],
           "tips": [
-            "Burada dakikalar içinde UV yanıkları",
-            "Rezerv su kabını ayırın",
-            "Bir brand gerçekten çok gerekli"
+            "İki geniş elastik bandaj",
+            "Isırığı yıkamayın",
+            "Rehidrasyon tuzu"
           ]
         },
         {
-          "heading": "Böcekler, yılanlar ve ilk yardım",
+          "heading": "Uçakla geliyorsanız: ne getirilir, ne alınır",
           "body": [
-            "DEET veya picaridin içeren kovucu, sinek teli ve baş ağı, sivrisinekleri, sinekleri ve küçük sinekleri engeller. Yazın iç bölgelerdeki çalılık sinekleri o kadar amansızdır ki, bir gün içinde baş ağı komik gelmeyi bırakır.",
-            "Yılan ısırığı için en az iki adet baskı bandı taşıyın ve basınç immobilizasyonu tekniğini bilin. Tüm Avustralya yılanları için antivenom mevcut ancak ona ulaşmak sorun olduğu için bandaj zaman kazandırır.",
-            "Uygun bir ilk yardım çantası, yeterli miktarda kişisel ilaç ve alerjileri ve sağlık durumlarını belirten bir kart, en yakın hastane saatlerce uzaktayken çok daha önemli hale gelir."
+            "Uçmadan önce botlarınızı, çadırınızı ve kazıkları temizleyin. Avustralya kamp malzemelerini toprak ve tohum açısından denetler; girişte beyan etmek zorundasınız. <a data-guide=\"camping-rules-tasmania\">Tasmania</a>'nın anakaradan gelenler için bile ayrı kuralları var: çadır ve botlar beyan edilmeli, üzerlerinde toprak ve bitki kalıntısı olmamalı.",
+            "Gaz kartuşları uçağa alınmaz, indikten sonra satın alın. Çadır, sandalye ve soğutucu kutu BCF, Anaconda, Kmart ve Bunnings'te ucuz. Kalitenin fark ettiği uyku tulumunu ve kafa lambasını kendiniz getirin."
           ],
           "tips": [
-            "İç çöl sinekleri için baş ağı",
-            "En az iki kompres bandajı",
-            "Basınç immobilizasyonunu öğrenin"
+            "Malzemeyi temizleyip beyan edin",
+            "Gazı indikten sonra alın",
+            "İyi uyku tulumunu getirin"
           ]
         },
         {
-          "heading": "Araç ve kurtarma ekipmanları",
+          "heading": "Evde neler kalmalı",
           "body": [
-            "Yedek lastiğin, kriko ve tekerlek sabitleyicinin mevcut olduğundan ve ayrılmadan önce kriko noktalarını bildiğinizden emin olun, çünkü kiralık araçlar sıklıkla bir tanesi eksik geliyor. Çakıllı yollarda, tedbirli bir seçenek yerine iki yedek standarttır.",
-            "Bir lastik tamir kiti, bir kompresör ve bir lastik manometresi, çakıl yollardaki en yaygın sorunu kapsar. Dalgalanmalar için basıncı düşürüp sonradan tekrar şişirmek temel bir outback uygulamasıdır.",
-            "Uzaktan seyahat için kurtarma tahtaları, derecelendirilmiş kurtarma noktalarına sahip bir snatch strap, takviye kabloları ve temel aletler ekleyin. Bunların hiçbiri nasıl kullanılacağını bilmeden yardımcı olmaz, bu yüzden ihtiyacınız olmadan pratik yapın."
+            "Baltayı, ikinci tencere takımını, saç kurutma makinesini ve giysilerinizin yarısını evde bırakın. Yazın ateş yakmanız hiç serbest olmayabilir. <a data-guide=\"campfires-camping-australia\">Tam ateş yasağı</a> olan günlerde gazlı ocak bile kısıtlanabilir, pişirmeden yenecek bir şeyler de alın.",
+            "Ağırlık arabada da önemli. Her fazladan çanta yakıt harcatır ve uyumadan önce bir yerden bir yere taşınır. Üç gece sonunda elinizi sürmediğiniz ne varsa eve dönebilir."
           ],
           "tips": [
-            "Çakıllı yollarda iki yedek",
-            "Basınçlar için kompresör ve manometre",
-            "İhtiyacın olmadan toparlanmayı pratik et."
+            "Bir tencere, bir tava",
+            "İki günlük pişmeden yenen yiyecek"
           ]
         },
         {
-          "heading": "İletişim ve navigasyon",
+          "heading": "Kamp alanına göre AussieCamps'le hazırlanın",
           "body": [
-            "İç Avustralya'nın çoğu ve kasabalar arasındaki kıyı şeridinin büyük bir bölümünde mobil kapsama alanı kayboluyor. Uzak geziler için kişisel konum belirleyici veya <a data-guide=\"camping-without-phone-signal\">uydu mesajcısı</a> standart ekipman ve kiralaması ucuz.",
-            "Çevrimdışı haritaları yanınıza alın ve gerçekten uzak rotalar için yedek olarak kağıt haritaları bulundurun. İndirilmiş veri ve sinyal olmadan telefon navigasyonu, yanlış güven uyandırdığı için işe yaramaz olmaktan daha kötüdür.",
-            "Rotanı ve beklenen varış saatinizi söyleyin ve değiştiğinde güncelleyin. Bu tek alışkanlık, aramanın günler sonra değil, doğru zamanda tetiklenmesini sağlar."
+            "Neye ihtiyacınız olduğu kampta ne olduğuna bağlı. AussieCamps her yer için içme suyu, duş, elektrik, mangal ve <a data-guide=\"dump-points-australia-guide\">atık boşaltma noktası</a> bilgisini listeler; bidonları doldurup doldurmayacağınızı kasabadan çıkmadan bilirsiniz.",
+            "Duraklarınızı kaydedin ve her birinin gece en düşük sıcaklığına bakın. Bilgiler çekim olmadan da açılır. Uygulama iPhone içindir."
           ],
           "tips": [
-            "Uzaktan bacaklar için bir PLB kiralayın",
-            "Çevrimdışı haritaları önceden indirin",
-            "Rotanı anlat"
-          ]
-        },
-        {
-          "heading": "Evde ne bırakmalı",
-          "body": [
-            "Aşırı kıyafet, yinelenmiş mutfak gereçleri ve spekülatif ekipman, yerlerini doldurmadan bir aracı dolduran üç şeydir. Çoğu yolculuk, paketlenen şeyin çok küçük bir kısmını kullanır.",
-            "Ağırlık, yakıt ve manevra kabiliyeti için önemlidir, özellikle bir campervan'da. Daha hafif paketlemek tüketimi, stabiliteyi ve bir şeye ulaşmak için eşyaları taşıma süresini artırır.",
-            "Uzun bir yolculuktan önce, mümkünse evde bir kontrol gecesi yapın, çünkü eksik eşyaları hala kolayca satın alabileceğiniz bir zamanda ortaya çıkarır.",
-            "Yılan ısırığı için kompres bandajları, çoğu gezginin unuttuğu en önemli eşyalardan biridir ve ikisi neredeyse hiç ağırlık yapmaz."
-          ],
-          "tips": [
-            "Çoğu gezi ekipmanın bir kısmını kullanır",
-            "Ağırlık yakıt ve taşıma maliyetidir",
-            "Çift tencere, alışılagelmiş suçludur."
+            "İçme suyuna göre filtreleyin",
+            "En yükseğe değil en düşüğe bakın"
           ]
         }
       ],
       "faq": [
         [
-          "Avustralya'da kamp için ne paketlemeniz gerekir?",
-          "Gereğinden çok daha fazla su, gerçek güneş koruyucu, böcek kovucu, ilk yardım çantası ve sıcak katmanlar, çünkü iç bölgelerdeki geceler sıcak bir günün ardından bile soğuktur. Rehber, listeyi yaptığınız gezinin türüne göre ayırır."
+          "Avustralya'da kamp için yanıma ne almalıyım?",
+          "Çadır, gölge için branda, sıcak tutan yatak takımı, kafa lambaları, ocak, en az 20 litrelik su kapasitesi, güneş koruması, sinek kovucu ve iki geniş elastik bandajlı bir ilk yardım çantası. Rehberde iki kişilik tam tablo var."
         ],
         [
-          "İnsanlar Avustralya kamp gezisinde en sık neyi unutur?",
-          "Sıcak giysiler, güçten uzakta şarj etme yolu ve yeterli su. Bundan sonra ise kağıt harita veya çevrimdışı veri, çünkü ilgi çekici ülke başlamadan sinyal kaybolur."
+          "Avustralya'da kamp yaparken ne kadar su taşımalı?",
+          "South Australia park idaresi ılıman havada kişi başı günde 6 litre, sıcakta 10 litre ve ücra bölgelerde ayrıca üç dört günlük yedek öneriyor."
+        ],
+        [
+          "Avustralya'ya kamp malzemesi sokulabilir mi?",
+          "Evet, temizse. Botlardaki, çadırdaki ve kazıklardaki tüm toprağı ve tohumu temizleyin, girişte malzemeyi beyan edin. Gaz kartuşu uçağa alınmaz, orada satın alın."
+        ],
+        [
+          "Avustralya'da kampta en çok ne unutulur?",
+          "Soğuk iç kesim geceleri için sıcak giysi, gölge için branda ve yeterli sayıda su bidonu. Ardından 12 volt şarj aleti gelir, çünkü birçok park kampında elektrik yok."
         ]
       ],
-      "sources": [],
+      "sources": [
+        {
+          "label": "South Australian Arid Lands: outback güvenliği"
+        },
+        {
+          "label": "NSW Poisons Information Centre: basınçlı sargı ve hareketsizleştirme"
+        },
+        {
+          "label": "Biosecurity Tasmania: açık hava ekipmanı"
+        },
+        {
+          "label": "Queensland Government: tehlikeli deniz canlıları"
+        }
+      ],
       "priceTable": null
     },
     "campervan-road-trip-budget-australia": {

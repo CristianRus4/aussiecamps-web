@@ -684,7 +684,12 @@
     "bcf-vs-anaconda": "Ko je oprema spakirana, <a>aplikacija AussieCamps</a> pokaže, kateri kampi imajo vodo, stranišča ali elektriko, da veš, kaj vzeti s seboj.",
     "does-aussiecamps-work-offline": "Če je še nisi preizkusil zunaj dosega signala, <a>prenesi AussieCamps za iPhone</a>, prenos je brezplačen, in preveri, da iskanje, filtri in shranjeni kraji delujejo tudi brez signala.",
     "aussiecamps-weather-street-view": "Za te preglede na lastnem ožjem izboru <a>prenesi AussieCamps za iPhone</a> in odpri kateri koli kraj, da vidiš njegovo vreme, Street View, fotografije, pristojbine in opozorila.",
-    "aussiecamps-costs-in-your-currency": "Za ogled pristojbin v lastnem denarju <a>prenesi AussieCamps za iPhone</a>, nato v nastavitvah izberi svojo valuto in enkrat nastavi menjalni tečaj."
+    "aussiecamps-costs-in-your-currency": "Za ogled pristojbin v lastnem denarju <a>prenesi AussieCamps za iPhone</a>, nato v nastavitvah izberi svojo valuto in enkrat nastavi menjalni tečaj.",
+    "perth-to-broome-road-trip": "Prenočišča vnesite v <a>aplikacijo AussieCamps</a> in videli boste razdaljo vsakega odseka ter rezervo za vsak kamp v parku.",
+    "east-coast-road-trip-sydney-cairns": "Pot sestavite v <a>aplikaciji AussieCamps</a> in videli boste vsak odsek in kampe v njegovi bližini.",
+    "great-ocean-road-camping-guide": "<a>Aplikacija AussieCamps</a> na enem zemljevidu prikaže avtokampe na obali in kampe v Otwaysu.",
+    "south-west-wa-camping-loop": "V <a>aplikaciji AussieCamps</a> poiščite kampe v parkih in ob vsakem še rezervo z elektriko.",
+    "camping-packing-list-australia": "V <a>aplikaciji AussieCamps</a> preverite, kateri kampi imajo pitno vodo in elektriko, pa boste lahko vzeli manj stvari."
   },
   "pitchUi": {
     "eyebrow": "AussieCamps za iPhone",
@@ -1001,321 +1006,739 @@
   },
   "articles": {
     "great-ocean-road-camping-guide": {
-      "title": "Vodnik po kampiranju ob Great Ocean Road: tridnevna pot",
-      "description": "Plaže za deskanje, ovinki skozi deževni gozd in zaključni sončni zahod nad Twelve Apostles. Trije dnevi iz Torquaya, kje se res da kampirati in kdaj videti Apostole.",
+      "title": "Kampiranje ob Great Ocean Road: načrt za 3 dni 2027",
+      "description": "Trije dnevi na Great Ocean Road s kampom za vsako noč: novo pravilo rezervacije za Twelve Apostles, kampi v Otwaysu, cene avtokampov in zapore cest za 2027.",
       "region": "Obala Victorie",
       "imageAlt": "Obala ob Great Ocean Road v Victorii",
-      "intro": "Trije dnevi dajo Great Ocean Road dovolj prostora za sprehode do svetilnikov, ovinke skozi gozd in večer ob Južnem oceanu. Vozite proti zahodu od Torquaya in zadnjo noč preživite blizu Port Campbella ali Warrnamboola.",
+      "intro": "Trije dnevi zadoščajo, da prevozite Great Ocean Road od Melbourna do Warrnambool in si pošteno ogledate Otways. Velika novost je pri Twelve Apostles: od 16. oktobra 2026 morate pred prihodom rezervirati termin. Najprej uredite to, nato kampe.",
       "sections": [
         {
-          "heading": "1. dan: od Torquaya do Apollo Baya",
+          "heading": "Trije dnevi",
           "body": [
-            "Iz Melbourna odpeljite zgodaj in naredite Torquay prvi pravi postanek. Bells Beach, Point Addis in cesta po robu klifa okoli Aireys Inleta so lepši, preden se popoldne nabere promet.",
-            "Apollo Bay je dober za prvo noč. Počitniški park ponuja tuše, elektriko in lahko oskrbo, kampi v bližnjem nacionalnem parku pa mirnejšo bazo. Poletne vikende rezervirajte dolgo vnaprej."
+            "Vozite od vzhoda proti zahodu. Tako ste na oceanski strani ceste in do vsakega razgledišča preprosto zavijete levo. Obalna cesta od Melbourna do Warrnambool z ovinkom do rta Cape Otway meri približno 390 km in je počasna: na velikem delu računajte 50 do 60 km na uro.",
+            "Domov se vrnite po notranji glavni cesti, kar iz Warrnambool traja približno tri ure in pol. Če imate le dva dneva, se obrnite v Port Campbellu."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Vožnja z avtom brez postankov, po usmerjanju OSRM na podatkih OpenStreetMap, izračunano 28. decembra 2026, zaokroženo.",
+            "head": [
+              "Dan",
+              "Pot",
+              "Razdalja",
+              "Vožnja",
+              "Prenočišče"
+            ],
+            "rows": [
+              [
+                "1",
+                "Melbourne, Torquay, Lorne, Apollo Bay",
+                "196 km",
+                "3 h 10 min",
+                "Apollo Bay"
+              ],
+              [
+                "2",
+                "Apollo Bay, Cape Otway, Johanna Beach",
+                "69 km",
+                "1 h 20 min",
+                "Johanna Beach ali Aire River East"
+              ],
+              [
+                "3",
+                "Twelve Apostles, Port Campbell, Warrnambool",
+                "125 km",
+                "2 h",
+                "Warrnambool"
+              ],
+              [
+                "4",
+                "Warrnambool, Melbourne, po notranjosti",
+                "256 km",
+                "3 h 25 min",
+                "Doma"
+              ]
+            ]
+          }
         },
         {
-          "heading": "2. dan: Cape Otway in gozd",
+          "heading": "Za Twelve Apostles je zdaj potrebna rezervacija",
           "body": [
-            "Zavijte v nacionalni park Great Otway National Park za visok gozd, slapove in obalo Cape Otway. Aire River East in Aire River West sta uporabni bazi, kadar razmere dostopa ustrezajo vašemu vozilu. Johanna Beach je izpostavljena, a nepozabna v mirnem vremenu.",
-            "Pričakujte slab sprejem stran od mest. Imejte s seboj vodo, preverite omejitve zaradi požarov in se ne zanašajte na pozen prihod v majhno kampirišče. Obalni veter lahko blago napoved po sončnem zahodu naredi veliko hladnejšo."
+            "Novi center za obiskovalce Keerray Woorroong so odprli oktobra 2026, obisk pa s terminom rezervirate na twelveapostles.org.au. Vstop je brezplačen do 12. aprila 2027. Cena po tem datumu ob našem preverjanju še ni bila objavljena. Če je prostor, vas morda spustijo tudi brez rezervacije, januarja pa na to ne računajte.",
+            "Center za obiskovalce je odprt od 8. do 20. ure, zadnji vstop je ob 19. uri. Parkirišče je odprto od 6. do 21. ure. Sredi poletja sonce zaide nekaj minut pred 21. uro, zato lahko vidite, kako se spreminja svetloba, a morate takoj zatem oditi. Loch Ard Gorge in Gibson Steps sta v bližini in sta ločena postanka."
           ],
           "tips": [
-            "Kampirišče Aire River East",
-            "Kampirišče Johanna Beach",
-            "Apollo Bay Holiday Park"
+            "Najprej termin, nato kamp",
+            "Brezplačno do 12. aprila 2027",
+            "S parkirišča do 21. ure"
           ]
         },
         {
-          "heading": "3. dan: Port Campbell in zahodni klifi",
+          "heading": "Kampiranje v narodnem parku Great Otway",
           "body": [
-            "Do Twelve Apostles pridite zgodaj, nato nadaljujte do Loch Ard Gorge in mirnejših razglednih točk za Port Campbellom. Pokrajina je lepša, če pustite čas za hojo, namesto da razglede zbirate skozi vetrobransko steklo.",
-            "Zaključite v Port Campbellu ali nadaljujte do Warrnamboola za večjo izbiro <a data-guide=\"caravan-park-vs-holiday-park\">avtokampov</a>, trgovin in goriva. Če se vračate v Melbourne, je avtocesta v notranjosti hitrejša kot ponovna vožnja ob obali."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Vozite proti zahodu",
-          "body": [
-            "Vožnja od Melbourna proti Warrnamboolu vas postavi na stran ceste ob oceanu, kar je pomembno na poti, kjer so skoraj vsi razgledi na obali. V nasprotni smeri celo pot prečkate promet, da pridete do vsakega postanka.",
-            "Cesta je ozka, vijugasta in polna turističnih avtobusov, z lošo evidenco nesreč, v katerih so udeleženi obiskovalci kot vozniki. Priložnosti za prehitevanje je malo, ustavišča so majhna, zato računajte na počasno povprečje in spustite hitrejši promet mimo.",
-            "Dovolite najmanj tri dni. Če jo opravite v enem, postane štiri ure zbranosti mimo stvari, pri katerih se niste ustavili, kar je najpogostejše obžalovanje na tej poti."
+            "Sedem kampov z dostopom z vozilom je: Allenvale, Jamieson Creek, Blanket Bay, Parker Hill, Aire River East, Aire River West in Johanna Beach. Vse je treba rezervirati pri upravi Great Ocean Road in nobeden nima elektrike. Izberete oštevilčeno mesto, zato imejte pri roki dolžino vozila in registrsko številko.",
+            "V Johanna Beachu in Blanket Bayu poleti veljajo posebna pravila: od 19. decembra do 23. januarja morate vzeti cel teden, čez praznični konec tedna ob dnevu Avstralije pa tri noči. V drugih petih lahko kadar koli rezervirate tudi samo eno noč. V tem času naj bo vaša druga noč v Aire River Eastu. Ima 20 mest."
           ],
           "tips": [
-            "Vozite proti zahodu zaradi razgledov",
-            "Najmanj tri dni",
-            "Promet avtobusov in malo mest za prehitevanje"
+            "Poleti v Johanni najmanj 7 noči",
+            "Za eno noč Aire River",
+            "Brez elektrike, prinesite vodo"
           ]
         },
         {
-          "heading": "Kje je kampiranje v resnici",
+          "heading": "Avtokampi: junij proti januarju",
           "body": [
-            "Aire River in Johanna Beach sta izstopajoči poceni možnosti v nacionalnem parku Great Otway, obe zahtevata rezervacijo prek Parks <a data-guide=\"camping-rules-victoria\">Victoria</a> in se polnita poleti in v šolskih počitnicah. Nobena nima mest z elektriko.",
-            "Apollo Bay in Port Campbell imata komercialne parke s tuši, pralnico in elektriko in sta praktični točki za ponastavitev na tridnevni poti. Te rezervirajte dolgo vnaprej med decembrom in januarjem.",
-            "<a data-guide=\"is-free-camping-legal-australia\">Brezplačnega kampiranja</a> ob sami cesti v bistvu ni in je močno nadzorovano. Koridor obravnavajte kot pot z rezerviranimi prenočišči, ne kot pot, po kateri lahko improvizirate."
+            "Za tuše in elektriko so avtokampi v krajih. Razlika med sezonama je ogromna in konec decembra so bili januarski konci tedna že razprodani. Noč sredi tedna zunaj šolskih počitnic stane precej manj kot januarska sobota.",
+            "Na tej obali <a data-guide=\"sleeping-in-car-australia\">spanje v avtu</a> ni dovoljeno. Občine in uprava obale ga zunaj označenih kampov prepovedujejo in v sezoni kaznujejo."
           ],
           "tips": [
-            "Mesta Parks Victoria rezervirajte vnaprej",
-            "Realnega brezplačnega kampiranja ob cesti ni",
-            "Apollo Bay in Port Campbell za storitve"
+            "Sredi tedna je ceneje",
+            "Januar rezervirajte do oktobra",
+            "V avtu se ne spi"
+          ],
+          "table": {
+            "caption": "Najcenejše mesto z elektriko za dva za eno noč, s strani parkov za rezervacije, preverjeno 22. decembra 2026: noč sredi tedna junija 2027 in sobota, 16. januarja 2027.",
+            "head": [
+              "Park",
+              "Junij",
+              "Januar"
+            ],
+            "rows": [
+              [
+                "Torquay",
+                "62 AUD",
+                "150 AUD"
+              ],
+              [
+                "Anglesea",
+                "62 AUD",
+                "139 AUD"
+              ],
+              [
+                "Lorne",
+                "47 AUD",
+                "126 AUD"
+              ],
+              [
+                "Apollo Bay",
+                "48 AUD",
+                "Razprodano"
+              ],
+              [
+                "Marengo",
+                "54 AUD",
+                "148 AUD"
+              ],
+              [
+                "Port Campbell",
+                "37 AUD",
+                "60 AUD"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "2. dan je najlepši: Otways",
+          "body": [
+            "Večina ljudi hiti iz Apollo Baya k Twelve Apostles in zamudi gozd. Namenite mu en dan. Sprehodite se med drevesastimi praprotmi v Maits Restu, spustite se k svetilniku na Cape Otwayu in ob tej cesti poiščite koale v evkaliptusih, vendar avta ne zapuščajte na ovinku.",
+            "Če dežuje, so slapovi še lepši. Hopetoun Falls in Triplet Falls sta v notranjosti ob ozkih cestah. Po temi v Melba Gullyju svetijo svetleče ličinke: uporabite rdečo svetilko in ostanite na leseni poti."
+          ],
+          "tips": [
+            "Po dežju k slapovom",
+            "Za svetleče ličinke rdeča luč"
           ]
         },
         {
-          "heading": "Časovna izbira za Twelve Apostles",
+          "heading": "Zapore, veter in zima",
           "body": [
-            "Sončni zahod je klasični čas in tudi takrat je parkirišče najbolj polno, avtobusi pa prihajajo naenkrat. Sončni vzhod daje primerljivo svetlobo z delčkom ljudi, sprehod navzdol do Gibson Steps pa je zgodaj veliko prijetnejši.",
-            "Helikopterski poleti odhajajo ob območju za obiskovalce in nudijo edini pogled, ki pokaže celotno formacijo stebrov. Odvisni so od vremena in jih je smiselno rezervirati za jutro, da je mogoče odpoved prestaviti.",
-            "Loch Ard Gorge, nekaj minut dlje proti zahodu, je mirnejši od Apostles in morda boljši postanek. Zgodba o brodolomu in dostop do plaže zaslužita več kot deset minut, kolikor jih namenijo večina ljudi."
+            "Cesta med Lornom in Skenes Creekom bo 16. maja 2027 zaprta zaradi tekaškega festivala. Zemeljski plazovi in požari na hitro zaprejo tudi druge odseke, zato pred odhodom iz Melbourna preverite VicTraffic.",
+            "Pozimi je mirno in poceni, od junija do septembra pa južni gladki kiti priplavajo blizu plaže Logans Beach v Warrnamboolu. Je pa tudi vetrovno. Johanna je povsem izpostavljena, zato se ob prihodu fronte umaknite v dolino reke Aire."
           ],
           "tips": [
-            "Sončni vzhod premaga zahod glede gneče",
-            "Loch Ard Gorge je mirnejši",
-            "Polete rezervirajte za jutro"
+            "Izognite se 16. maju 2027",
+            "Kiti od junija do septembra",
+            "Ob vetru Aire River"
           ]
         },
         {
-          "heading": "Otways in divje živali",
+          "heading": "Načrtujte Great Ocean Road v aplikaciji AussieCamps",
           "body": [
-            "Zavijanje v notranjost v Otways vam da visok vlažen gozd, Hopetoun Falls, Triplet Falls in sprehod po krošnjah Otway Fly, vse v kratki vožnji od obalne ceste. Je povsem drugačna pokrajina in dobra možnost za deževno vreme.",
-            "Cape Otway je zanesljivo mesto za opazovanje divjih koal ob cesti skozi gozd manna gum, čeprav se je število spreminjalo z zdravjem dreves. Opazujte jih iz vozila, namesto da bi se jim približevali, in jih nikoli ne krmite.",
-            "Svetleči črvi se po temi pojavijo na območju Melba Gully, sprehod pa je kratek in lahek. Vzemite rdečo luč in pustite očem, da se privadijo, namesto da bi s svetilko mahali naokoli."
+            "Odprite obalo v aplikaciji AussieCamps in na enem zemljevidu vidite <a data-guide=\"caravan-park-vs-holiday-park\">avtokampe</a> in kampe v Otwaysu, z opremljenostjo in napovedjo. Tako se na dan poti zlahka odločite med Johanno in Aire Riverjem.",
+            "Shranite oba, ker je signal v gozdu slab, podatki pa se odprejo tudi brez njega. Aplikacija je za iPhone."
           ],
           "tips": [
-            "Otways so možnost za deževno vreme",
-            "Koale ob cesti do Cape Otway",
-            "Rdeča luč za svetleče črve"
-          ]
-        },
-        {
-          "heading": "Onkraj Twelve Apostles",
-          "body": [
-            "Večina prometa se pri Apostles obrne, zato je obala proti zahodu do Warrnamboola skozi Bay of Islands in Bay of Martyrs mirnejša in morda enako dobra. Dodatna ura se splača.",
-            "Warrnambool sam ima Logans Beach, vzrejališče kitov, med majem in oktobrom ter deluje kot zadnja noč pred zavijanjem v notranjost ali nadaljevanjem v <a data-guide=\"camping-rules-south-australia\">South Australia</a>.",
-            "Port Fairy na zahodnem koncu je ohranjeno ribiško mesto z dobrim kampiranjem in veliko manj obiskovalci kot vzhodna polovica poti, zato je mirna zadnja noč.",
-            "Pred odhodom iz Melbourna preverite stran Parks <a data-guide=\"camping-rules-victoria\">Victoria</a> glede trenutnega stanja kampirišč, saj škoda zaradi neviht in dela po požarih ob tej obali na kratko zaprejo posamezne kraje."
-          ],
-          "tips": [
-            "Promet se za Apostles razredči",
-            "Bay of Islands je mirnejši",
-            "Kiti v Warrnamboolu od maja do oktobra"
+            "Shranite Johanno in Aire River",
+            "Najprej preverite veter"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Ali je za ogled Twelve Apostles potrebna rezervacija?",
+          "Da, od 16. oktobra 2026 se obisk rezervira po terminih na twelveapostles.org.au. Vstop je brezplačen do 12. aprila 2027. Če je prostor, vas morda spustijo tudi brez rezervacije."
+        ],
+        [
+          "Kje lahko kampirate ob Great Ocean Road?",
+          "V avtokampih v Torquayju, Anglesei, Lornu, Apollo Bayu in Port Campbellu ali v sedmih kampih z dostopom z vozilom v narodnem parku Great Otway, med njimi Aire River in Johanna Beach. Povsod je potrebna rezervacija."
+        ],
+        [
+          "Koliko dni potrebujete za Great Ocean Road?",
+          "Tri dni od Melbourna do Warrnambool, z nočema v Apollo Bayu in v Otwaysu. Mogoče je tudi v dveh dneh, če se obrnete v Port Campbellu."
+        ],
+        [
+          "Ali ob Great Ocean Road lahko spite v avtu?",
+          "Ne. Občine in uprava obale zunaj označenih kampov prepovedujejo spanje v vozilih in v sezoni kaznujejo."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Usmerjanje OSRM na podatkih OpenStreetMap (izračunano 28. decembra 2026)"
+        },
+        {
+          "label": "Twelve Apostles: načrtujte obisk"
+        },
+        {
+          "label": "Great Ocean Road Coast and Parks Authority: kampi z dostopom z vozilom"
+        },
+        {
+          "label": "Premier of Victoria: novi center za obiskovalce Twelve Apostles"
+        }
+      ],
       "priceTable": null
     },
     "east-coast-road-trip-sydney-cairns": {
-      "title": "Od Sydneyja do Cairnsa: 14-dnevno kamperško potovanje",
-      "description": "Dva tedna plažnih kampov, zelenega zaledja in toplih severnih jutr. Pot v treh etapah, kje ostati dve noči, meduze, krokodili in gorivo.",
+      "title": "Iz Sydneyja v Cairns: 14 dni kampiranja na poti 2027",
+      "description": "Iz Sydneyja v Cairns v 14 dneh: postanek za vsako noč, čas vožnje, cene kampov od 15,50 AUD za dva, pravila glede meduz in krokodilov ter deževna doba.",
       "region": "Vzhodna obala",
-      "imageAlt": "Tropska cesta ob vzhodni obali v Queenslandu",
-      "intro": "Od Sydneyja do Cairnsa je približno 2.500 kilometrov, še preden dodate obvoze. Štirinajst dni je hitro, zato izberite nekaj daljših postankov, namesto da bi vsako noč spali v drugem mestu.",
+      "imageAlt": "Cesta ob tropski vzhodni obali v Queenslandu",
+      "intro": "Štirinajst dni od Sydneyja do Cairnsa zadošča, če se sprijaznite z enim: skoraj vsak dan boste vozili približno tri ure. Pot ob obali s spodnjimi postanki meri okoli 3.050 km, neposredna pa 2.410 km. V načrtu je en cel dan brez vožnje, v Airlie Beachu za otočje Whitsundays. Če želite več časa na plaži, si vzemite tri ali štiri tedne.",
       "sections": [
         {
-          "heading": "Od Sydneyja do srednje severne obale",
+          "heading": "Štirinajst dni, vsako noč en postanek",
           "body": [
-            "Prvo vožnjo prekinite okoli Myall Lakes ali Port Macquarie. Myall Lakes ponuja mirno vodo in kampiranje v narodnem parku, Port Macquarie pa olajša hrano, pranje perila in mesto z elektriko.",
-            "Za Dorrigo zavijte v notranjost, če so sprehodi po deževnem gozdu pomembnejši od še ene plažne noči. Planota je hladnejša, cesta se strmo vzpenja, oblaki pa se okoli gorovja lahko hitro spustijo."
+            "Dolgi so 4., 5. in 9. dan. Če zaostajate, raje izpustite Dorrigo ali Agnes Water kot dan v Airlie Beachu, saj si ljudje zapomnijo prav tega.",
+            "Večina najemodajalcev za takšno pot zaračuna doplačilo za oddajo vozila v drugem kraju. Primerjajte tudi ceno v smeri od Cairnsa do Sydneyja: načrt deluje tudi obratno."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Vožnja z avtom brez postankov, po usmerjanju OSRM na podatkih OpenStreetMap, izračunano 28. decembra 2026, zaokroženo. Z avtodomom računajte več časa.",
+            "head": [
+              "Dan",
+              "Pot",
+              "Razdalja",
+              "Vožnja"
+            ],
+            "rows": [
+              [
+                "1",
+                "Sydney, Mungo Brush",
+                "240 km",
+                "3 h 10 min"
+              ],
+              [
+                "2",
+                "Mungo Brush, Port Macquarie",
+                "170 km",
+                "2 h 25 min"
+              ],
+              [
+                "3",
+                "Port Macquarie, Dorrigo",
+                "172 km",
+                "2 h 15 min"
+              ],
+              [
+                "4",
+                "Dorrigo, Yamba, Byron Bay",
+                "302 km",
+                "4 h 10 min"
+              ],
+              [
+                "5",
+                "Byron Bay, Noosa",
+                "302 km",
+                "3 h 50 min"
+              ],
+              [
+                "6",
+                "Noosa, Hervey Bay",
+                "181 km",
+                "2 h 35 min"
+              ],
+              [
+                "7",
+                "Hervey Bay, Agnes Water",
+                "235 km",
+                "3 h 5 min"
+              ],
+              [
+                "8",
+                "Agnes Water, Yeppoon",
+                "269 km",
+                "3 h 45 min"
+              ],
+              [
+                "9",
+                "Yeppoon, Cape Hillsborough",
+                "401 km",
+                "5 h 20 min"
+              ],
+              [
+                "10",
+                "Cape Hillsborough, Airlie Beach",
+                "130 km",
+                "1 h 55 min"
+              ],
+              [
+                "11",
+                "Whitsundays",
+                "0 km",
+                "0 min"
+              ],
+              [
+                "12",
+                "Airlie Beach, Townsville",
+                "276 km",
+                "3 h 40 min"
+              ],
+              [
+                "13",
+                "Townsville, Mission Beach",
+                "234 km",
+                "3 h 10 min"
+              ],
+              [
+                "14",
+                "Mission Beach, Cairns",
+                "139 km",
+                "2 h"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Severni NSW in jugovzhodni Queensland",
+          "heading": "Kje spati in koliko stane",
           "body": [
-            "Byron Bay je priljubljen z razlogom, a bližnji <a data-guide=\"caravan-park-vs-holiday-park\">kampi za karavane</a> se hitro napolnijo, promet pa je med počitnicami počasen. Brunswick Heads, Lennox Head in Tweed so lahko mirnejše izhodišče.",
-            "Ob prehodu v <a data-guide=\"camping-rules-queensland\">Queensland</a> izberite med zaledjem Gold Coasta in obalo. Narodni park Springbrook doda slapove in hladnejše noči. K'gari zahteva ločeno načrtovanje glede plimovanja, dovoljenj za vozila in vožnje po pesku."
+            "Dve noči sta v narodnih parkih. Mungo Brush ima 77 mest brez elektrike med jezerom in morjem, s stranišči, a brez <a data-guide=\"camping-water-planning\">pitne vode</a>, poleg mesta pa plačate še vstopnino v park. Smalleys Beach pri Cape Hillsboroughu ima senčna mesta za peščino, kjer je ogenj dovoljen v kuriščih z obročem, agregati pa niso dovoljeni.",
+            "Druge noči so v počitniških parkih. V tabeli so najnižje objavljene cene, zato med šolskimi počitnicami pričakujte višje, predvsem v Byron Bayu in Noosi. Za Dorrigo vprašajte v parku."
           ],
           "tips": [
-            "Preverite datume šolskih počitnic",
-            "Potrdite pravila za vozila na K'gari",
-            "Ne vozite utrujeni po dnevu na plaži"
+            "Vodo natočite pred Mungo Brush",
+            "Smalleys Beach: brez agregatov",
+            "Najprej rezervirajte Byron Bay"
+          ],
+          "table": {
+            "caption": "Najnižja objavljena cena za dve osebi za eno noč, preverjena decembra 2026.",
+            "head": [
+              "Postanek",
+              "Kamp",
+              "Od"
+            ],
+            "rows": [
+              [
+                "Port Macquarie",
+                "Ingenia Holidays Bonny Hills",
+                "50 AUD"
+              ],
+              [
+                "Byron Bay",
+                "Ingenia Holidays Byron Bay",
+                "34 AUD"
+              ],
+              [
+                "Noosa",
+                "Ingenia Holidays Noosa",
+                "43 AUD"
+              ],
+              [
+                "Hervey Bay",
+                "Ingenia Holidays Hervey Bay",
+                "35 AUD"
+              ],
+              [
+                "Agnes Water",
+                "1770 Southern Cross",
+                "39 AUD"
+              ],
+              [
+                "Yeppoon",
+                "NRMA Capricorn Yeppoon",
+                "47 AUD"
+              ],
+              [
+                "Cape Hillsborough",
+                "Smalleys Beach, narodni park",
+                "15,50 AUD"
+              ],
+              [
+                "Airlie Beach",
+                "NRMA Airlie Beach",
+                "54 AUD"
+              ],
+              [
+                "Townsville",
+                "BIG4 Townsville Gateway",
+                "29 AUD"
+              ],
+              [
+                "Mission Beach",
+                "Mission Beach Hideaway",
+                "55 AUD"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Od 1. do 4. dne: jezera, deževni gozd in Byron Bay",
+          "body": [
+            "Iz Sydneyja se odpravite po jutranji prometni konici in do kopanja boste v Mungo Brushu. Tretji dan se povzpnite v Dorrigo na pot Wonga Walk, 5,8 km dolg krog mimo dveh slapov, za katerega potrebujete dve do tri ure. Pojdite dopoldne, ker se poletne nevihte naredijo po kosilu.",
+            "Četrti dan se vrnete na obalo. Kosite v Yambi in pridite v Byron Bay pravočasno za sončni zahod pri svetilniku. Spanje v kombiju na ulici v Byronu ni dovoljeno in nadzorniki res kaznujejo."
+          ],
+          "tips": [
+            "Wonga Walk pred kosilom",
+            "Kosilo v Yambi",
+            "V Byron Bayu brez spanja na ulici"
           ]
         },
         {
-          "heading": "Dolgi odsek do Cairnsa",
+          "heading": "Od 5. do 9. dne: od Noose do Capricorn Coasta",
           "body": [
-            "Razdalja med Sunshine Coastom in Airlie Beachom je večja, kot je videti. Razdelite jo okoli Agnes Water, Rockhamptona ali Cape Hillsborough, nato Airlie Beachu namenite dan počitka.",
-            "Mission Beach je blažji zadnji postanek pred Cairnsom. Do tu je podnebje tropsko, opozorila o kazuarjih štejejo, nasveti za plavanje pa se spreminjajo po sezonah. Pred vstopom v katero koli vodo preverite lokalne znake."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Štirinajst dni je za to razdaljo malo",
-          "body": [
-            "Od Sydneyja do Cairnsa je približno 2.400 kilometrov po neposredni poti prek notranjosti in bistveno več, če pošteno sledite obali. Dva tedna pomenita povprečno okoli 200 kilometrov na dan s postanki, kar je udobno le, če se uprete dodajanju obvozov.",
-            "Pogosta napaka je poskus, da bi v isti štirinajstdnevnik vključili Whitsundays, Fraser Island, Daintree in izlet na Veliki koralni greben. Vsak od teh zahteva najmanj dva dneva in skupaj použijejo celotno potovanje.",
-            "Izberite tri vrhunce in preostalo imejte za dneve vožnje s kopanjem. Poskus, da bi naredili vse, ustvari potovanje, na katerem ste bili ves čas v vozilu."
+            "Prečkajte mejo v <a data-guide=\"camping-rules-queensland\">Queensland</a> in se ustavite v Noosi za sprehod po rtu. Iz Hervey Baya se lahko pridružite enodnevnemu izletu na otok K'gari, za katerega so potrebni štirikolesni pogon, trajekt in dovolilnica za vozilo. Izlet traja ves dan, zato izpustite noč v Agnes Waterju, da zanj naredite prostor.",
+            "Kiti grbavci pred Hervey Bayem počivajo približno od julija do oktobra. V Agnes Waterju je zadnja plaža z valovi za surfanje, preden greben zapre pot morskim valovom. Deveti dan je vožnja najdaljša v vsem načrtu: rezervoar napolnite pred odhodom iz Yeppoona in še enkrat v Mackayu."
           ],
           "tips": [
-            "Okoli 2.400 km neposredno",
-            "Izberite tri vrhunce, ne šest",
-            "200 km na dan je realno tempo"
+            "K'gari z izletom, ne z avtodomom",
+            "Kiti od julija do oktobra",
+            "Dolg dan: Yeppoon–Cape Hillsborough"
           ]
         },
         {
-          "heading": "Postanki, ki upravičijo drugo noč",
+          "heading": "Od 10. do 14. dne: tropi",
           "body": [
-            "Byron Bay, Noosa, Airlie Beach in Port Douglas so kraji, kjer vas ena noč pusti, da pospravljate, še preden ste karkoli naredili. Vsak ima sprehode, plaže in izlete z ladjo, ki zahtevajo cel dan.",
-            "Med njimi Coffs Harbour, Hervey Bay, Rockhampton in Townsville delujejo kot enonočni tranzitni postanki z oskrbo, gorivom in <a data-guide=\"caravan-park-vs-holiday-park\">kampom za karavane</a>. Teh ni treba narediti zanimivih.",
-            "Če greste na greben, sta Cairns in Port Douglas dve odhodni točki, obe pa potrebujeta rezervni dan za vreme. Izleti na greben se dovolj pogosto odpovedo, da je rezervacija za isti dan prihoda stava."
+            "V Cape Hillsboroughu bodite na plaži ob prvem svitu, da vidite valabije. Nato se na kratko zapeljite v Airlie Beach in rezervirajte ladjo za naslednji dan. Če jo zaradi vetra odpovejo, vam še vedno ostane brezplačna laguna za kopanje.",
+            "Vožnjo proti severu prekinite v Townsvillu. Okoli Mission Beacha živijo kazuarji, zato pri rumenih znakih upočasnite in nobenega nikoli ne hranite. Do Cairnsa sta še dve uri. Če želite na koralni greben ali v Daintree, tam dodajte dve noči in ju ne stiskajte v ta načrt."
           ],
           "tips": [
-            "Dve noči: Byron, Noosa, Airlie, Port Douglas",
-            "Rezervni dan za vreme na grebenu",
-            "Tranzitna mesta ne potrebujejo nič posebnega"
+            "Sončni vzhod v Cape Hillsboroughu",
+            "Ladja prvi celi dan",
+            "Upočasnite zaradi kazuarjev"
           ]
         },
         {
-          "heading": "Meduze, krokodili in plavanje",
+          "heading": "Meduze, krokodili in deževna doba",
           "body": [
-            "Severno od približno Gladstona morske meduze naredijo nezaščiteno plavanje v morju nevarno približno od novembra do maja. Mreže proti meduzam in kopalne obleke za celo telo so standardni previdnostni ukrep, oznake pa so zanesljive, zato jim sledite in ne presojajte po tem, kako mirna je voda.",
-            "Estuarijski krokodili so prisotni v vodotokih od približno Rockhamptona proti severu, to pa vključuje reke, potoke in plaže, ki so videti povsem nedolžne. V krokodilji pokrajini nikoli ne plavajte, ne čistite rib in ne kampirajte ob vodnem robu ter upoštevajte vsa opozorila.",
-            "Varne možnosti za plavanje na severu so patruljirane plaže znotraj mrež proti meduzam, sladkovodni bazeni, kjer to potrjujejo oznake, in številne mestne lagune. Cairns in Airlie Beach imata prav zato odlični brezplačni javni laguni."
+            "Nevarne meduze so v tropskem <a data-guide=\"camping-rules-queensland\">Queenslandu</a> najhujše od novembra do maja. Najvarneje se je kopati v mestni laguni. V morju ostanite znotraj zaščitne mreže proti meduzam in nosite obleko, ki pokrije vse telo, ker najmanjše meduze zdrsnejo skozi mrežo. Krokodili na severu vse leto živijo v rekah, potokih in na plažah. Če ni znaka, to še ne pomeni, da krokodilov ni, zato kampirajte daleč od vode.",
+            "Sezona ciklonov traja od 1. novembra do 30. aprila. Močan dež lahko za več dni zapre cesto Bruce Highway, najpogosteje med Inghamom in Innisfailom. Za to pot je najprimernejši čas od maja do oktobra. Pred vsakim odsekom preverite QLDTraffic."
           ],
           "tips": [
-            "Sezona meduz približno od novembra do maja",
-            "Krokodili od Rockhamptona proti severu",
-            "Mestne lagune so varno kopanje"
+            "Kopanje v mreži ali laguni",
+            "Kampirajte stran od brega",
+            "Najboljše od maja do oktobra"
           ]
         },
         {
-          "heading": "Gorivo, razdalje in alternativa prek notranjosti",
+          "heading": "Načrtujte pot od Sydneyja do Cairnsa v aplikaciji AussieCamps",
           "body": [
-            "Bruce Highway je obalna hrbtenica in nosi gost tovorni promet, dela na cesti ter poplavne zapore v <a data-guide=\"best-time-camping-australia\">deževni dobi</a>. Na večjem delu ni slikovita cesta, kar preseneča tiste, ki pričakujejo razglede na ocean.",
-            "Gorivo je na tej poti redno na voljo, za razliko od večine Avstralije, zato je težava pri načrtovanju čas, ne doseg. Cene na cestnih postajah severno od Townsvilla opazno narastejo.",
-            "V deževni dobi, približno od novembra do aprila, se odseki Brucea zaprejo zaradi poplav, tropski sever pa dobi močan dež. Sušna doba od maja do oktobra je preprost čas za to vožnjo."
+            "Trinajst noči sestavite v potovanje v aplikaciji AussieCamps in videli boste razdaljo vsakega odseka in vreme na vsakem postanku. Prestavite eno noč in takoj veste, ali se naslednji dan spremeni v šesturno vožnjo.",
+            "Blizu Byron Baya in Noose shranite še drugi kamp, ker je prva izbira tam pogosto polna. Aplikacija je za iPhone."
           ],
           "tips": [
-            "Sušna doba je od maja do oktobra",
-            "Bruce Highway poplavlja v deževni dobi",
-            "Gorivo tu ni omejitev"
-          ]
-        },
-        {
-          "heading": "Otoški obvozi, vredni časa",
-          "body": [
-            "K'gari, Whitsundays in Magnetic Island so trije otoški obvozi na tej poti, vsak pa potrebuje vsaj dva dneva, vključno s prevozi. Dodajanje vseh treh štirinajstdnevniku je tisto, kar pokvari načrt.",
-            "K'gari zahteva štirikolesni pogon ter dovoljenje za vozilo ali turo, veljajo pa tudi stroga varnostna pravila glede dingov, ki jih je treba upoštevati. Izberite en otok in ga naredite pošteno, namesto da hitite čez vse tri.",
-            "Kateri koli otok izberete, izlet z ladjo rezervirajte zgodaj med bivanjem v tem kraju, da je mogoče odpoved zaradi vremena prestaviti, namesto da jo v celoti izgubite.",
-            "Sezona ciklonov na tropskem severu traja od novembra do aprila, sistem pa lahko za več dni zapre Bruce Highway in prizemlji izlete na greben."
-          ],
-          "tips": [
-            "Vsak otok potrebuje najmanj dva dni",
-            "K'gari zahteva 4WD in dovoljenje",
-            "Izberite enega, ne treh"
+            "Preverite dolžino odsekov",
+            "Byron Bay in Noosa: še druga izbira"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Ali se da od Sydneyja do Cairnsa priti v dveh tednih?",
+          "Da. Ob obali je približno 3.050 km oziroma okoli tri ure vožnje na dan, z enim celim prostim dnem v Airlie Beachu. Tri ali štirje tedni so bolj sproščeni."
+        ],
+        [
+          "Kako daleč je po cesti od Sydneyja do Cairnsa?",
+          "Po neposredni poti približno 2.410 km in 31 ur vožnje, s postanki ob obali iz tega načrta pa približno 3.050 km."
+        ],
+        [
+          "Kdaj je najboljši čas za pot od Sydneyja do Cairnsa?",
+          "Od maja do oktobra. Na severu je takrat suho, nevarnost pekočih meduz pa manjša. Sezona ciklonov traja od 1. novembra do 30. aprila."
+        ],
+        [
+          "Ali se v severnem Queenslandu lahko kopate v morju?",
+          "Od novembra do maja samo znotraj zaščitne mreže proti meduzam in v obleki, ki pokrije vse telo. Krokodili so na severu nevarnost vse leto, zato upoštevajte znake ali se kopajte v brezplačnih lagunah v Airlie Beachu in Cairnsu."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Usmerjanje OSRM na podatkih OpenStreetMap (izračunano 28. decembra 2026)"
+        },
+        {
+          "label": "NSW National Parks: kamp Mungo Brush"
+        },
+        {
+          "label": "NSW National Parks: pot Wonga walk"
+        },
+        {
+          "label": "Queensland Parks: Smalleys Beach"
+        },
+        {
+          "label": "Queensland Parks: dovolilnice za vozila"
+        },
+        {
+          "label": "Queensland Government: nevarne morske živali"
+        }
+      ],
       "priceTable": null
     },
     "perth-to-broome-road-trip": {
-      "title": "Kamperska pot od Pertha do Broomea",
-      "description": "Bele sipine, koralni grebeni, rdeče soteske in dolga svetla cesta proti severu. Shark Bay, Ningaloo in Karijini na poti, z razdaljami, sezono in deževnim obdobjem.",
+      "title": "Iz Pertha v Broome: 15 dni kampiranja na poti 2027",
+      "description": "Od Pertha do Broomea v 15 dneh čez Kalbarri, Shark Bay, Ningaloo in Karijini: čas vožnje po odsekih, cene kampov v parkih, kje zmanjka goriva in kaj je še zaprto.",
       "region": "Zahodna Avstralija",
       "imageAlt": "Rdeči klifi in obala v Zahodni Avstraliji",
-      "intro": "Zahodna obala spreminja barvo, ko vozite proti severu od Pertha. Apnenec se umika rdečim rečnim sotesksam, vodi Ningaloo in dolgim odsekom Pilbare pred Broomeom.",
+      "intro": "Naravnost po glavni cesti je od Pertha do Broomea približno 2.215 km. S Kalbarrijem, Shark Bayem, Ningaloojem in Karijinijem pa nanese okoli 3.300 km in 41 ur vožnje, zato si vzemite 15 dni in pojdite med majem in septembrom. Ciklon je leta 2026 zaprl kampe na Ningalooju in nekateri so še vedno zaprti.",
       "sections": [
         {
-          "heading": "Od Pertha do Shark Bay",
+          "heading": "15 dni, odsek za odsekom",
           "body": [
-            "Za prvo noč izberite Cervantes ali Jurien Bay in obiščite Pinnacles zunaj najbolj vročega dela dneva. Nadaljujte skozi Geraldton do Kalbarrija ter pustite čas za obalne klife in notranja razgledišča na soteske.",
-            "Shark Bay je ovinek, ne hiter postanek ob cesti. Za izhodišče vzemite Denham ali bližnji <a data-guide=\"caravan-park-vs-holiday-park\">avtokamp</a> za vsaj dve noči, če želite videti Monkey Mia, Shell Beach in območje Francois Peron."
+            "Trije dnevi so brez vožnje: po eden v Kalbarriju, Shark Bayu in na Ningalooju. Četrti, v Karijiniju, ima le kratke vožnje. Najtežji dan je od Exmoutha do Tom Pricea, skoraj osem ur za volanom, zato se odpravite ob prvem svitu.",
+            "Vam primanjkuje časa? Izpustite Karijini in se od Exmoutha do Port Hedlanda v dveh dneh peljite ob obali. Tako prihranite dva dneva, zamudite pa najlepše soteske v zvezni državi."
+          ],
+          "tips": [],
+          "table": {
+            "caption": "Vožnja z avtom brez postankov, po usmerjanju OSRM na podatkih OpenStreetMap, izračunano 28. decembra 2026, zaokroženo. Z avtodomom ali prikolico računajte več časa.",
+            "head": [
+              "Dan",
+              "Pot",
+              "Razdalja",
+              "Vožnja"
+            ],
+            "rows": [
+              [
+                "1",
+                "Perth, Cervantes",
+                "198 km",
+                "2 h 30 min"
+              ],
+              [
+                "2",
+                "Cervantes, Geraldton, Kalbarri",
+                "375 km",
+                "4 h 40 min"
+              ],
+              [
+                "3",
+                "Kalbarri",
+                "0 km",
+                "0 min"
+              ],
+              [
+                "4",
+                "Kalbarri, Denham",
+                "375 km",
+                "4 h 20 min"
+              ],
+              [
+                "5",
+                "Shark Bay",
+                "0 km",
+                "0 min"
+              ],
+              [
+                "6",
+                "Denham, Carnarvon",
+                "326 km",
+                "3 h 45 min"
+              ],
+              [
+                "7",
+                "Carnarvon, Coral Bay",
+                "237 km",
+                "2 h 50 min"
+              ],
+              [
+                "8",
+                "Coral Bay, Exmouth",
+                "152 km",
+                "1 h 50 min"
+              ],
+              [
+                "9",
+                "Cape Range",
+                "0 km",
+                "0 min"
+              ],
+              [
+                "10",
+                "Exmouth, Tom Price",
+                "570 km",
+                "7 h 55 min"
+              ],
+              [
+                "11",
+                "Tom Price, Karijini",
+                "109 km",
+                "1 h 30 min"
+              ],
+              [
+                "12",
+                "Karijini",
+                "0 km",
+                "0 min"
+              ],
+              [
+                "13",
+                "Karijini, Port Hedland",
+                "333 km",
+                "4 h"
+              ],
+              [
+                "14",
+                "Port Hedland, Eighty Mile Beach",
+                "246 km",
+                "3 h 15 min"
+              ],
+              [
+                "15",
+                "Eighty Mile Beach, Broome",
+                "375 km",
+                "4 h 40 min"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Koliko stanejo kampi v parkih",
+          "body": [
+            "V kampih narodnih parkov na tej obali se plača na osebo, rezervirate pa jih na državni strani ParkStay do 180 dni vnaprej in plačate s kartico Visa ali Mastercard. Za julijsko potovanje to pomeni januar. Vstopnina je 18 AUD na vozilo in isti dan velja za več parkov. Monkey Mia zaračunava posebej.",
+            "V mestih so <a data-guide=\"caravan-park-vs-holiday-park\">avtokampi</a> z elektriko, in vsako tretjo noč boste enega potrebovali zaradi pranja in klimatske naprave. V Broomeu, Exmouthu in Coral Bayu se najprej napolnijo."
           ],
           "tips": [
-            "Cervantes",
-            "Narodni park Kalbarri",
-            "Denham"
+            "Rezervirajte 180 dni prej",
+            "Plačilo z Visa ali Mastercard",
+            "Elektrika vsako tretjo noč"
+          ],
+          "table": {
+            "caption": "Pristojbine za kampiranje v parkih Zahodne Avstralije na osebo na noč, preverjene 28. decembra 2026. Otroci, mlajši od 6 let, kampirajo brezplačno.",
+            "head": [
+              "Opremljenost",
+              "Odrasli",
+              "Znižana",
+              "Otrok 6–15 let"
+            ],
+            "rows": [
+              [
+                "Brez opreme",
+                "10,50 AUD",
+                "7 AUD",
+                "5 AUD"
+              ],
+              [
+                "Stranišča, mize ali žari",
+                "16 AUD",
+                "10 AUD",
+                "5 AUD"
+              ],
+              [
+                "Tuši ali nadstreški",
+                "21 AUD",
+                "15 AUD",
+                "5 AUD"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Ningaloo po ciklonu leta 2026",
+          "body": [
+            "Ciklon Narelle je leta 2026 opustošil to obalo. Ceste in večina kampov v Cape Rangeu so spet odprti. Vseh pet kampov v narodnem parku Nyinggulara je bilo ob našem preverjanju 28. decembra 2026 še zaprtih: Janes Bay, North Lefroy, South Lefroy Bay, Point Billie in Winderabandi. Kamp 14 Mile na posestvu Warroora se 1. januarja 2027 zaradi popravil popolnoma zapre.",
+            "Osprey Bay ima 46 mest po 16 AUD za odraslega, Kurrajong pa 35 mest. Nobeden nima <a data-guide=\"camping-water-planning\">pitne vode</a>. V Turquoise Bayu tok teče od juga proti severu: po plaži se sprehodite proti jugu, se čez koralni greben pustite nesti nazaj in pojdite iz vode pred peščeno konico na severnem koncu."
+          ],
+          "tips": [
+            "Pred odhodom preverite ParkStay",
+            "Vso vodo vzemite s seboj",
+            "Iz vode pred severno konico"
           ]
         },
         {
-          "heading": "Ningaloo in Karijini",
+          "heading": "Kalbarri in Shark Bay",
           "body": [
-            "Narodni park Cape Range in Exmouth si zaslužita več noči. Tabore v narodnih parkih rezervirajte zgodaj v sušni dobi ter potrdite razmere glede vode, sence in agregatov. Coral Bay je manjši in pogosto poln.",
-            "Notranji zavoj proti Karijiniju doda resno razdaljo. Ceste, vročina in dostop do sotesk se spreminjajo glede na razmere. Ostanite v odobrenem taborišču in vzemite več vode, kot bi je potrebovali na obalnem dnevu."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Od Pilbare do Broomea",
-          "body": [
-            "Zadnji del razdelite okoli Port Hedlanda ali Eighty Mile Beach, namesto da bi vsilili zelo dolg dan. Roadhouse imajo lahko omejen delovni čas, zato točite, preden je nujno.",
-            "V Broomeu se je lahko za nekaj časa enostavno ustaviti. <a data-guide=\"caravan-park-vs-holiday-park\">Avtokampi</a> so v sušni dobi razprodani, zlasti okoli šolskih počitnic in večjih dogodkov. Rezervirajte, preden zapustite Pilbaro."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Razdalje spremenijo načrtovanje",
-          "body": [
-            "Perth–Broome je približno 2.200 kilometrov, mesta so daleč narazen, z dolgimi odseki, kjer je naslednje gorivo oddaljeno več sto kilometrov. To je potovanje, na katerem načrtovanje dosega ni več teoretično.",
-            "Deset dni je najmanj, kar omogoča postanke v Kalbarriju, Shark Bay, Coral Bay in Exmouthu. Dva tedna omogočita dodati Karijini, ki je najboljši ovinek na poti in doda približno 600 kilometrov.",
-            "Namestitev v Exmouthu, Coral Bay in Broomeu rezervirajte v sušni dobi, ker se napolnijo z južnimi popotniki, ki bežijo pred zimo, prostora za presežek pa ni."
+            "V Kalbarriju si Nature's Window in rečno sotesko oglejte zgodaj. Od novembra do marca je pot Loop Trail zaradi vročine po 7. uri zjutraj zaprta. Med Geraldtonom in Carnarvonom so po Northamptonu le še obcestne postaje, zato gorivo natočite v Geraldtonu.",
+            "Shark Bay je precej stran od glavne ceste, zato mu pripadata dve noči. Na poti tja si oglejte stromatolite v Hamelin Poolu in plažo Shell Beach, naslednje jutro pa Monkey Mio."
           ],
           "tips": [
-            "Približno 2.200 km",
-            "Najmanj deset dni, dva tedna je bolje",
-            "Na severu se v sušni dobi vse razproda"
+            "Poleti Loop Trail pred 7. uro",
+            "Gorivo v Geraldtonu",
+            "Dve noči v Denhamu"
           ]
         },
         {
-          "heading": "Ningaloo je razlog za pot",
+          "heading": "Karijini: voda, mraz in hudourniške poplave",
           "body": [
-            "Greben Ningaloo se v Coral Bay in Turquoise Bay približa plaži na nekaj metrov, zato je najbolj dostopen večji greben v državi. Z masko lahko plavate naravnost s peska, brez čolna.",
-            "Ture s kitovimi psi potekajo približno od marca do julija, plavanje z grbavimi kiti pa pozneje v sezoni. Obojega se hitro razproda in je odvisno od vremena, zato računajte rezervni dan in rezervirajte zgodaj med bivanjem, ne ob koncu.",
-            "Turquoise Bay ima drift snorkel, kjer vas tok nosi vzdolž grebena. Izstopite pred peščino na južnem koncu, ker tok teče naprej in plavanje nazaj proti njemu je resnično težko."
+            "Dales Campground ima 153 mest brez elektrike, <a data-guide=\"campfires-camping-australia\">taborni ogenj</a> ni dovoljen in pitne vode ni. Najbližji tuši so 12 km stran v centru za obiskovalce, ki je od decembra do februarja zaprt. Karijini Eco Retreat na drugi strani parka ima mesta z elektriko. Gorivo natočite v Tom Priceu, ker ga v parku ni.",
+            "V teh soteskah so že umirali ljudje. Nikoli ne pojdite vanje, če kjer koli v bližini dežuje. Po močnem dežju okoli božiča 2026 so bile soteske Weano, Hancock in Dales zaprte. Tolmuni so od aprila do septembra zelo mrzli, zato vzemite zgornji del neoprenske obleke."
           ],
           "tips": [
-            "Plavajte z masko naravnost s plaže",
-            "Kitovi psi približno od marca do julija",
-            "Iz drifta v Turquoise Bay izstopite zgodaj"
+            "Gorivo in hrana v Tom Priceu",
+            "Če dežuje, brez soteske",
+            "Za kopanje nekaj toplega"
           ]
         },
         {
-          "heading": "Karijini in soteske",
+          "heading": "Vročina, deževna doba in zadnji del proti severu",
           "body": [
-            "Narodni park Karijini leži v notranjosti od obale in ima najboljšo sotesko pokrajino v <a data-guide=\"camping-rules-western-australia\">Zahodni Avstraliji</a>, kjer Dales Gorge, Hancock Gorge in Weano ponujajo kopanje v globokih tolmunih. Park je odročen, ceste do njega pa vključujejo makadamske odseke.",
-            "Pohodi po soteskah so ocenjeni po težavnosti in nekateri so resnično resni, z vzpenjanjem, mrzlo vodo in ozkimi prostori. V teh soteskah so ljudje umrli, posebna nevarnost pa so hudourniki po dežju. Ne vstopajte v sotesko, če je kjerkoli više napovedan dež.",
-            "Znotraj parka ni goriva, najbližje storitve so v Tom Priceu ali Auskiju. Pridite s polnim rezervoarjem, dovolj vode in hrane, ker so taborišča osnovna in trgovine ni."
+            "Sušna doba traja od maja do oktobra. Od novembra do aprila cikloni in poplave zapirajo ceste po Pilbari, zaradi vročine pa je kampiranje prava muka. Za vsak dan stran od mest imejte s seboj deset litrov vode na osebo in še nekaj za rezervo.",
+            "Od Port Hedlanda do Broomea je cesta dolga, ravna in prazna. Glavni postaji za gorivo sta obcestni postaji Pardoo in Sandfire. Pot prekinite na Eighty Mile Beach, na koncu pa dodajte noč ali dve v Broomeu."
           ],
           "tips": [
-            "V Karijiniju ni goriva",
-            "Hudourniki v soteskah po dežju",
-            "Nekateri pohodi so resnično resni"
+            "Najboljše od maja do septembra",
+            "Deset litrov na osebo na dan",
+            "V mraku ne vozite"
           ]
         },
         {
-          "heading": "Sezona, vročina in deževna doba",
+          "heading": "Načrtujte pot od Pertha do Broomea v aplikaciji AussieCamps",
           "body": [
-            "Ta pot deluje v sušni dobi, približno od maja do oktobra, ko je sever topel in suh, ceste pa odprte. <a data-guide=\"best-time-camping-australia\">Deževna doba</a> prinese skrajno vročino, vlago, ciklone in zapore cest po Pilbari in Kimberleyju.",
-            "Tudi v sušni dobi so dnevne temperature severno od Carnarvona visoke, sonce pa močno. Vzemite veliko več vode, kot se zdi potrebno, pohode začnite zgodaj in sredino dneva preživite v senci.",
-            "Ciklonska sezona na severozahodu traja približno od novembra do aprila. Če potujete v tem obdobju, vsak dan spremljajte opozorila in vedite, da ciklon zapre ceste in mesta z malo predhodnega obvestila."
+            "Štirinajst prenočišč dodajte na potovanje v aplikaciji AussieCamps in prikazala bo razdaljo vsakega odseka. Tako dan s 570 km opazite vnaprej.",
+            "Poleg vsakega kampa v parku shranite še <a data-guide=\"caravan-park-vs-holiday-park\">avtokamp</a>, če bi ParkStay pokazal zaporo. Podatki o krajih se odprejo brez signala, tega pa na večini te ceste ni. Aplikacija je za iPhone."
           ],
           "tips": [
-            "Sušna doba je od maja do oktobra",
-            "Cikloni od novembra do aprila",
-            "Pohodi zgodaj, počitek čez poldan"
-          ]
-        },
-        {
-          "heading": "Shark Bay in postanki vmes",
-          "body": [
-            "Shark Bay je območje svetovne dediščine z delfini v Monkey Mia, stromatoliti v Hamelin Pool in Shell Beach, ki je v celoti sestavljena iz školjk v globino več metrov. Je precejšen ovinek z avtoceste in vreden cel dan.",
-            "Kalbarri leži med Perthom in Shark Bay z obalnimi klifi in notranjimi soteskami, vključno z Nature's Window. Park v skrajni vročini zapre steze, zato poleti obisk zahteva zgoden začetek.",
-            "Broome sam si zasluži dve noči za Cable Beach, Staircase to the Moon ob pravih datumih in zgodovino lovljenja biserov v muzeju.",
-            "Karijini in Ningaloo sta oba daleč od avtoceste, zato se odločite, kaj vključujete, preden zapustite Perth, namesto da bi oboje poskušali stlačiti v tesen urnik."
-          ],
-          "tips": [
-            "Shark Bay je ovinek za cel dan",
-            "Kalbarri v vročini zapre steze",
-            "Stromatolite je vredno videti"
+            "Ob vsakem kampu rezerva v mestu",
+            "Vse shranite pred Geraldtonom"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Koliko časa traja vožnja od Pertha do Broomea?",
+          "Po neposredni poti je približno 2.215 km in 26 ur za volanom, torej tri do štiri dni. S Kalbarrijem, Shark Bayem, Ningaloojem in Karijinijem računajte 15 dni za približno 3.300 km."
+        ],
+        [
+          "Kdaj je najboljši čas za pot od Pertha do Broomea?",
+          "Od maja do septembra. Takrat je suho in dnevi so topli. Od novembra do aprila lahko cikloni in poplave zaprejo ceste, vročina pa je huda."
+        ],
+        [
+          "Ali so kampi na Ningalooju po ciklonu Narelle odprti?",
+          "Večina kampov v narodnem parku Cape Range je spet odprta. Vseh pet kampov v narodnem parku Nyinggulara je bilo 28. decembra 2026 še zaprtih, 14 Mile pa se zapre 1. januarja 2027. Pred odhodom preverite ParkStay."
+        ],
+        [
+          "Ali za pot od Pertha do Broomea potrebujete 4WD?",
+          "Ne. Glavna cesta je asfaltirana in z avtodomom lahko pridete v Kalbarri, Exmouth in Cape Range. V Karijiniju je nekaj makadamskih cest, zato po dežju vprašajte o njihovem stanju in preverite najemno pogodbo."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Usmerjanje OSRM na podatkih OpenStreetMap (izračunano 28. decembra 2026)"
+        },
+        {
+          "label": "Explore Parks WA: pristojbine za kampiranje"
+        },
+        {
+          "label": "Explore Parks WA: narodni park Cape Range"
+        },
+        {
+          "label": "Explore Parks WA: narodni park Karijini"
+        },
+        {
+          "label": "Explore Parks WA: narodni park Kalbarri"
+        }
+      ],
       "priceTable": null
     },
     "brisbane-to-cape-tribulation": {
@@ -2194,109 +2617,274 @@
       "priceTable": null
     },
     "south-west-wa-camping-loop": {
-      "title": "Krožna pot s kampiranjem po jugozahodu WA iz Pertha",
-      "description": "Vinogradi, velikanski gozd karri in granitni zalivi na zelenem robu Western Australie. Margaret River, gozdovi karri, Albany, Esperance in sezona divjih rož.",
-      "region": "Obala Western Australie",
-      "imageAlt": "Turkizni zaliv na jugozahodu Western Australie",
-      "intro": "Krožna pot iz Pertha v Esperance lahko traja deset dni, a z dvema tednoma Margaret River, gozdovi karri in južna obala postanejo kraji, ne le postanki za gorivo.",
+      "title": "Jugozahod Zahodne Avstralije: 12 dni iz Pertha 2027",
+      "description": "12-dnevni krog iz Pertha čez Margaret River, gozdove karri, Albany in Esperance ter nazaj mimo Wave Rocka: vožnje, kampi v parkih, cene in plezanje na drevesa.",
+      "region": "Obala Zahodne Avstralije",
+      "imageAlt": "Turkizni zaliv na jugozahodu Zahodne Avstralije",
+      "intro": "Ta krog zajame Margaret River, gozdove karri, Albany in beli pesek pri Esperanceu, nato pa vas mimo Wave Rocka pripelje domov. Meri približno 2.150 km v 12 dneh in v celoti je prevozen z navadnim avtom ali avtodomom. Pridite septembra ali oktobra zaradi divjega cvetja in kitov ali marca zaradi tople vode brez gneče.",
       "sections": [
         {
-          "heading": "Od Pertha do rtov",
+          "heading": "Krog v 12 dneh",
           "body": [
-            "Vozite proti jugu skozi Bunbury proti Busseltonu in Margaret Riverju. <a data-guide=\"caravan-park-vs-holiday-park\">Avtokampov</a> je dovolj, pri kampih v narodnih parkih pa je treba bolj paziti na rezervacije, vodo in požarne razmere.",
-            "Hamelin Bay in rti so izpostavljeni spreminjajočemu se vetru. Izberite stran obale, ki ustreza napovedi, namesto da vsako noč rezervirate mesece vnaprej."
+            "Trije kraji dobijo po dve noči: Margaret River, Albany in Lucky Bay. Naporna je le pot nazaj, več kot pet ur do Hydna, a Wave Rock ob koncu dneva to odtehta.",
+            "Če imate deset dni, v Albanyju obrnite proti domu in se v Perth vrnite po cesti Albany Highway, 426 km. Tako izgubite Esperance, zato to storite le, če res morate."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Vožnja z avtom brez postankov, po usmerjanju OSRM na podatkih OpenStreetMap, izračunano 28. decembra 2026, zaokroženo.",
+            "head": [
+              "Dan",
+              "Pot",
+              "Razdalja",
+              "Vožnja"
+            ],
+            "rows": [
+              [
+                "1",
+                "Perth, Busselton, Margaret River",
+                "274 km",
+                "3 h 25 min"
+              ],
+              [
+                "2",
+                "Margaret River",
+                "0 km",
+                "0 min"
+              ],
+              [
+                "3",
+                "Margaret River, Augusta, Pemberton",
+                "168 km",
+                "2 h 5 min"
+              ],
+              [
+                "4",
+                "Pemberton, Walpole",
+                "120 km",
+                "1 h 35 min"
+              ],
+              [
+                "5",
+                "Walpole, Denmark, Albany",
+                "120 km",
+                "1 h 40 min"
+              ],
+              [
+                "6",
+                "Albany",
+                "0 km",
+                "0 min"
+              ],
+              [
+                "7",
+                "Albany, Bremer Bay",
+                "181 km",
+                "2 h 15 min"
+              ],
+              [
+                "8",
+                "Bremer Bay, Hopetoun",
+                "261 km",
+                "3 h 5 min"
+              ],
+              [
+                "9",
+                "Hopetoun, Esperance, Lucky Bay",
+                "251 km",
+                "3 h 15 min"
+              ],
+              [
+                "10",
+                "Lucky Bay",
+                "0 km",
+                "0 min"
+              ],
+              [
+                "11",
+                "Lucky Bay, Esperance, Hyden",
+                "446 km",
+                "5 h 25 min"
+              ],
+              [
+                "12",
+                "Hyden, Perth",
+                "331 km",
+                "4 h 5 min"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Dežela karri do Albanyja",
+          "heading": "Kampi in cene ob poti",
           "body": [
-            "Pemberton in Walpole zamenjata surf z visokim gozdom, hladnejšimi nočmi in vijugastimi cestami. Mokri opremi dajte čas, da se posuši, in pazite na divje živali v osenčenih odsekih.",
-            "Albany je odličen postanek za dve noči, z zgodovino, obalnimi sprehodi, hrano in popravili. Poletje ostaja požarna sezona, tudi ko se gozd zdi zelen."
+            "Zaradi kampov v narodnih parkih se ta krog najbolj splača, dobre pa je treba rezervirati po spletu, do 180 dni vnaprej. Vsaka oseba lahko rezervira le eno mesto, zato prijatelji potrebujejo svojo rezervacijo. Nobeden nima elektrike.",
+            "V večini parkov je vstopnina 18 AUD na vozilo, plačate jo enkrat za ves čas bivanja, isti dan pa velja za več parkov. Park Leeuwin-Naturaliste, kjer je Conto, nima vstopnine."
           ],
           "tips": [
-            "Pemberton",
-            "Walpole",
-            "Albany"
+            "Najprej rezervirajte Lucky Bay",
+            "Eno mesto na osebo",
+            "Rezervoar za vodo polnite v mestih"
+          ],
+          "table": {
+            "caption": "Cena za dva odrasla za eno noč. Kampi v parkih: državne pristojbine glede na opremljenost, preverjene 28. decembra 2026. Avtokampi: sreda, 17. februarja 2027.",
+            "head": [
+              "Kamp",
+              "V bližini",
+              "Za dva",
+              "Elektrika"
+            ],
+            "rows": [
+              [
+                "Conto",
+                "Margaret River",
+                "Od 32 AUD",
+                "Ne"
+              ],
+              [
+                "Warren",
+                "Pemberton",
+                "Od 32 AUD in vstopnina",
+                "Ne"
+              ],
+              [
+                "Shannon",
+                "Od Pembertona do Walpola",
+                "Od 32 AUD in vstopnina",
+                "Ne"
+              ],
+              [
+                "Bettys Beach",
+                "Albany",
+                "Brezplačno",
+                "Ne"
+              ],
+              [
+                "Bremer Bay Caravan Park",
+                "Bremer Bay",
+                "45 AUD",
+                "Da"
+              ],
+              [
+                "Hopetoun Beachside",
+                "Hopetoun",
+                "45 AUD",
+                "Da"
+              ],
+              [
+                "Lucky Bay",
+                "Esperance",
+                "42 AUD in vstopnina",
+                "Ne"
+              ],
+              [
+                "Pink Lake Holiday Park",
+                "Esperance",
+                "54 AUD",
+                "Da"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Margaret River brez turističnega avtobusa",
+          "body": [
+            "Conto je velik kamp med drevesi, 4 km od plaže. <a data-guide=\"camping-water-planning\">Pitne vode</a> ni. Od tam lahko v enem dnevu prehodite del poti Cape to Cape Track, si ogledate jamo Lake Cave in se peljete med drevesi karri v Boranupu.",
+            "Izberite eno jamo, ne treh, in en del obale glede na veter tistega dne. Če želite pokušati vino, najemite voznika. Vinske kleti so preveč narazen, da bi hodili peš."
+          ],
+          "tips": [
+            "Vodo natočite pred Contom",
+            "Ena jama je dovolj"
           ]
         },
         {
-          "heading": "Esperance in Cape Le Grand",
+          "heading": "Gozd karri in drevesa za plezanje",
           "body": [
-            "Vožnja iz Albanyja v Esperance je dovolj dolga, da si zasluži odmor. V Cape Le Grand pridite s hrano, vodo in potrjenim kampom, če boste bivali v parku.",
-            "Dostop do plaže ne pomeni, da je vsako vozilo za pesek. Preverite lokalne razmere, nasvete glede pnevmatik in izključitve najemodajalca, preden zapustite asfaltirane ceste."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Divje cvetje in sezona",
-          "body": [
-            "Sezona divjega cvetja v <a data-guide=\"camping-rules-western-australia\">Western Australii</a> poteka približno od avgusta do novembra in se med letom pomika proti jugu, jugozahod pa je najlepši septembra in oktobra. To je ena največjih razstav divjega cvetja na planetu.",
-            "Spomladi mimo plavajo tudi kiti, vreme je blago, zato je to najboljše obdobje za to pot. Poletje je vroče in suho v notranjosti, obala pa ostaja prijetna.",
-            "Zima prinese dež in mraz na jugozahod; gozdovi so v njem lepi, vendar je kampiranje precej manj udobno in nekatere neasfaltirane poti postanejo težavne."
+            "Drevo Gloucester Tree blizu Pembertona je spet odprto od junija 2026. Po kovinskih klinih brez varovalnega pasu splezate na razgledišče 37 m visoko. Drevo Bicentennial Tree prenavljajo in za zdaj lahko splezate le do prve ploščadi na višini 20 m. Nobeno ni primerno za otroke, v vetru ali dežju pa je plezanje na obe zelo neprijetno.",
+            "Warren ima le šest mest ob reki. Če je poln, je Shannon večji. Blizu Walpola vas Tree Top Walk po rampi popelje med drevesa tingle, brez kakršnega koli plezanja."
           ],
           "tips": [
-            "Divje cvetje od avgusta do novembra",
-            "September in oktober sta vrhunec",
-            "Spomladi se združita cvetje in kiti"
+            "Gloucester Tree: 37 m, brez pasu",
+            "Bicentennial Tree: za zdaj 20 m",
+            "Tree Top Walk za vse druge"
           ]
         },
         {
-          "heading": "Gozdovi karri in drevesa za plezanje",
+          "heading": "Od Albanyja do Lucky Baya",
           "body": [
-            "Gozdovi karri okoli Pemberton in Walpole skrivajo nekatera najvišja drevesa trdega lesa na svetu. Valley of the Giants Tree Top Walk blizu Walpole je viseča pot štirideset metrov visoko skozi krošnje.",
-            "Gloucester Tree in Dave Evans Bicentennial Tree sta požarni opazovalnici, na katera se je mogoče povzpeti po kovinskih klinih, zabitih v deblo, brez varovalnega pasu. Zares sta izpostavljeni in nista za nikogar, ki ni prepričan glede višine.",
-            "Beedelup Falls in vožnja Karri Forest Explorer povezujeta najboljše iz gozdnega območja, v njem pa je več kampov. V visoki sezoni rezervirajte prek sistema parkov WA."
+            "V Albanyju si oglejte National Anzac Centre, prepad The Gap in naravni most Natural Bridge. Nato se obala izprazni. Bremer Bay in Hopetoun ležita na nasprotnih koncih narodnega parka Fitzgerald River, ki ima spomladi najlepše divje cvetje.",
+            "Lucky Bay ima 56 mest na produ, tuše, ki so lahko mrzli, in kenguruje na plaži. Določenega mesta ne morete rezervirati, zato pridite do kosila. Ogenj in psi niso dovoljeni in <a data-guide=\"camping-water-planning\">pitne vode</a> ni. Vodo, gorivo in hrano preskrbite v Esperanceu."
           ],
           "tips": [
-            "Tree Top Walk pri Walpole",
-            "Drevesa za plezanje nimajo pasu",
-            "Spomladi rezervirajte mesta v parkih WA"
+            "V Lucky Bay do kosila",
+            "Nakupite v Esperanceu",
+            "Ne hranite kengurujev"
           ]
         },
         {
-          "heading": "Margaret River in obala",
+          "heading": "Letni časi, valovi in ogenj",
           "body": [
-            "Margaret River je vinska regija, a razlog za kampiranje tu je obala, z nizom surf točk, apnenčastimi jamami in potjo Cape to Cape, dolgo 123 kilometrov med dvema svetilnikoma.",
-            "Jame Jewel, Lake in Mammoth imajo ločene vstopnice in se jih splača izbirati, ne obiskati vseh. Ngilgi Cave blizu Yallingupa je najbolj dostopna.",
-            "Degustacije v vinskih kleteh pogosto zaračunajo pristojbino, ki se všteje v nakup, kolesarjenje med njimi pa tu ni praktično, ker so razdalje večje, kot se zdi. Če želite pravilno poskusiti vina, uporabite turo."
+            "Divje cvetje se od avgusta do novembra pomika proti jugu. September in oktober sta tu najlepša meseca in kiti so še blizu obale. Zima je mokra in hladna. Od decembra do marca je suho, okoli božiča gneča, <a data-guide=\"campfires-camping-australia\">prepovedi kurjenja</a> pa so pogoste, tudi kjer je gozd videti zelen.",
+            "Na mnogih od teh plaž ni reševalcev iz vode, so pa močni povratni tokovi in občasno kakšen morski pes. Kopajte se v Greens Poolu blizu Denmarka, kjer granitne skale zadržujejo odprto morje. Na tej obali ne hodite po mokrih skalah: valovi so z njih že odplaknili ljudi."
           ],
           "tips": [
-            "Pot Cape to Cape je dolga 123 km",
-            "Izberite eno ali dve jami",
-            "Vinarne so preveč razpršene za kolo"
+            "Cvetje septembra in oktobra",
+            "Kopanje v Greens Poolu",
+            "Ne na mokre skale"
           ]
         },
         {
-          "heading": "Morski psi, tokovi in varno kopanje",
+          "heading": "Načrtujte krog v aplikaciji AussieCamps",
           "body": [
-            "Jugozahodna obala ima pravi surf in močne tokove, mnoge plaže pa nimajo reševalcev. Kopajte se med zastavicami, kjer obstajajo, kjer jih ni, pa bodite zelo previdni pri vstopu v vodo.",
-            "Beli morski psi so prisotni ob tej obali in prišlo je do incidentov. Praktičen odziv je, da se izogibate zori, somraku in kalni vodi, da se ne kopate sami in brez ugovarjanja upoštevate vsako zaporo plaže.",
-            "Povratni tokovi povzročajo veliko več težav kot morski psi. Če vas ujame, ne plavajte proti njemu: plavajte vzporedno z obalo, dokler ne izstopite iz vleka, ali se pustite plavati in prosite za pomoč."
+            "Enajst noči vnesite v potovanje v aplikaciji AussieCamps in že v Margaret Riverju boste videli, kako dolg je vsak odsek in kakšno je vreme v Esperanceu.",
+            "Poleg vsakega kampa v parku shranite še <a data-guide=\"caravan-park-vs-holiday-park\">avtokamp</a>. Podatki se odprejo brez signala, ki ga boste izgubili v gozdu in spet vzhodno od Albanyja. Aplikacija je za iPhone."
           ],
           "tips": [
-            "Mnoge plaže nimajo reševalcev",
-            "Izogibajte se zori, somraku in kalni vodi",
-            "Iz toka plavajte vzporedno z obalo"
-          ]
-        },
-        {
-          "heading": "Albany in južna obala",
-          "body": [
-            "Albany ima National Anzac Centre, enega boljših muzejev v državi, in v bližini Gap ter Natural Bridge na granitni obali. Polotok Torndirrup je izpostavljen in veličasten.",
-            "Denmark in Walpole med Albanyjem in Pembertonom imata Valley of the Giants in Greens Pool, kjer granitni balvani zaščitijo mirno območje za kopanje. Ta obala je hladnejša in bolj deževna kot stran Margaret Rivera.",
-            "Fremantle in otok Rottnest zaključita krožno pot na strani Pertha, Rottnest pa je izlet brez avtomobilov, do katerega pridete s trajektom.",
-            "Čas cvetenja se vsako leto spreminja glede na padavine, zato pri načrtovanju spomladanskega potovanja preverite aktualna poročila, namesto da predpostavljate fiksno obdobje."
-          ],
-          "tips": [
-            "National Anzac Centre v Albanyju",
-            "Greens Pool je zaščiteno za kopanje",
-            "Južna obala je hladnejša in bolj deževna"
+            "Kamp v parku in rezerva v mestu",
+            "Shranite pred Pembertonom"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Koliko časa potrebujete za pot po jugozahodu Zahodne Avstralije?",
+          "Dvanajst dni za celoten krog čez Margaret River, Albany in Esperance, približno 2.150 km. Deset dni zadošča, če se obrnete v Albanyju."
+        ],
+        [
+          "Ali je na drevesa pri Pembertonu še mogoče splezati?",
+          "Da. Gloucester Tree je spet odprt od junija 2026 in sega 37 m visoko. Bicentennial Tree je med prenovo odprt le do prve ploščadi na višini 20 m."
+        ],
+        [
+          "Koliko stane kampiranje v Lucky Bayu?",
+          "21 AUD na noč za odraslega in 5 AUD za otroke od 6 do 15 let, poleg tega pa 18 AUD vstopnine v park za vsako vozilo. Rezervirati morate po spletu, do 180 dni vnaprej."
+        ],
+        [
+          "Kdaj cveti divje cvetje na jugozahodu Zahodne Avstralije?",
+          "Od avgusta do novembra, iz meseca v mesec bolj proti jugu. Med Margaret Riverjem in Esperanceom sta najlepša september in oktober."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Usmerjanje OSRM na podatkih OpenStreetMap (izračunano 28. decembra 2026)"
+        },
+        {
+          "label": "Explore Parks WA: pristojbine za kampiranje"
+        },
+        {
+          "label": "Explore Parks WA: kamp Conto"
+        },
+        {
+          "label": "Explore Parks WA: kamp Warren"
+        },
+        {
+          "label": "Explore Parks WA: kamp Lucky Bay"
+        },
+        {
+          "label": "Explore Parks WA: Gloucester Tree"
+        },
+        {
+          "label": "Explore Parks WA: Dave Evans Bicentennial Tree"
+        }
+      ],
       "priceTable": null
     },
     "victoria-high-country-camping": {
@@ -6148,120 +6736,228 @@
       "priceTable": null
     },
     "camping-packing-list-australia": {
-      "title": "Seznam opreme za kampiranje v Avstraliji",
-      "description": "Pripravite se na vročino, mraz, mrčes, dolge vožnje, preproste obroke in noči brez signala. Zavetje, kuhanje, prva pomoč, oprema za reševanje vozila in kaj pustiti doma.",
+      "title": "Seznam za kampiranje v Avstraliji 2027: kaj vzeti s seboj",
+      "description": "Seznam za kampiranje v Avstraliji: kaj spakirati za dva, koliko vode vzeti, kaj se spremeni na obali, v notranjosti in na severu ter kaj kupiti tam.",
       "region": "Avstralija",
-      "imageAlt": "Kampirna oprema, zložena ob vozilu",
-      "intro": "Najboljši seznam opreme ustreza poti in vozilu. Začnite z varnostjo in spanjem, udobje pa dodajajte le, dokler je prostora in nosilnosti dovolj.",
+      "imageAlt": "Oprema za kampiranje, zložena ob vozilu",
+      "intro": "Vse, kar dva potrebujeta za kampiranje v Avstraliji, gre v en majhen avto, pozabljajo pa predvsem na posode za vodo, senco in dva široka povoja. Prva tabela je osnovni seznam za avto in šotor. Druga pokaže, kaj dodati za obalo, odročno notranjost, trope in gore. Če najamete avtodom, preskočite vrstici s posteljnino in kuhinjo.",
       "sections": [
         {
-          "heading": "Spanje in zavetje",
+          "heading": "Osnovni seznam za dva",
           "body": [
-            "Vzemite šotor, primeren za veter in dež, podlogo, izolacijo in spalno vrečo za najhladnejšo pričakovano noč. Pred odhodom preizkusite vsak drog, ventil in zadrgo.",
-            "Vzemite čelno svetilko za vsako osebo in eno imejte pri roki, še preden postavite tabor."
+            "Vse s tega seznama gre v majhen avto s podrto zadnjo klopjo. Zlagajte od zadnje vrstice tabele proti prvi, da sta šotor in luč prva pri roki, če pridete po temi.",
+            "Šotor enkrat postavite že doma. Tako najlažje ugotovite, da manjka palica ali da blazina pušča."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Kaj dva potrebujeta za kakršno koli dolgo potovanje z avtom in šotorom.",
+            "head": [
+              "Sklop",
+              "Kaj vzeti",
+              "Koliko"
+            ],
+            "rows": [
+              [
+                "Zavetje",
+                "Šotor, rezervni klini, podloga",
+                "1"
+              ],
+              [
+                "Senca",
+                "Ponjava ali tenda s palicami in vrvmi",
+                "1"
+              ],
+              [
+                "Spanje",
+                "Ležalna blazina, spalna vreča, vzglavnik",
+                "Po 2"
+              ],
+              [
+                "Luč",
+                "Naglavna svetilka in rezervne baterije",
+                "2"
+              ],
+              [
+                "Voda",
+                "10-litrska posoda s pipo",
+                "2 ali več"
+              ],
+              [
+                "Kuhinja",
+                "Kuhalnik, plin, lonec, ponev, nož, vžigalnik",
+                "1 komplet"
+              ],
+              [
+                "Hrana",
+                "Hladilna torba ali hladilnik, zaprta škatla za hrano",
+                "Po 1"
+              ],
+              [
+                "Umivanje",
+                "Skleda, milo, vreče za smeti, toaletni papir",
+                "1 komplet"
+              ],
+              [
+                "Sonce",
+                "Klobuk s širokimi krajci, krema SPF 50, sončna očala",
+                "Po 2"
+              ],
+              [
+                "Žuželke",
+                "Repelent, mrežica za glavo",
+                "Po 2"
+              ],
+              [
+                "Prva pomoč",
+                "Komplet in široki elastični povoji",
+                "2 povoja ali več"
+              ],
+              [
+                "Obleka",
+                "Flis, dežna jakna, zaprti čevlji",
+                "Po 2"
+              ],
+              [
+                "Elektrika",
+                "12-voltni polnilnik in prenosna baterija",
+                "Po 1"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Voda, hrana in kuhanje",
+          "heading": "Kaj se spremeni glede na pot",
           "body": [
-            "Uporabljajte posode za vodo, primerne za živila, preprost kuhalnik, kjer je dovoljen, in obroke, ki so uporabni tudi, če vreme zavleče potovanje. Hrano hranite stran od divjih živali.",
-            "Preverite omejitve glede ognja in plina. Nikoli ne kuhajte in ne uporabljajte naprav na gorivo v zaprtem prostoru za spanje."
+            "Avstralija ima veliko različnih podnebij. Julijska noč v puščavi lahko po dnevu z 20 stopinjami pade pod ničlo, v Darwinu pa se ponoči sploh ne ohladi. Za kraje, kjer boste spali, preverite najnižje temperature, ne le najvišjih."
+          ],
+          "tips": [],
+          "table": {
+            "caption": "To dodajte osnovnemu seznamu.",
+            "head": [
+              "Pot",
+              "Dodajte",
+              "Pustite doma"
+            ],
+            "rows": [
+              [
+                "Vzhodna in južna obala",
+                "Klini za pesek, senčnik za plažo, kopalke",
+                "Oprema za reševanje vozila"
+              ],
+              [
+                "Notranjost in puščava",
+                "Satelitski oddajnik za klic v sili, druga rezervna pnevmatika, kompresor, topla spalna vreča",
+                "Težka bombažna oblačila"
+              ],
+              [
+                "Tropski sever",
+                "Mrežast šotor, ventilator, od novembra do maja obleka proti meduzam",
+                "Debela spalna vreča"
+              ],
+              [
+                "Gore in Tasmanija",
+                "Spalna vreča za temperature pod ničlo, rokavice, nepremočljive hlače",
+                "Senčnik za plažo"
+              ],
+              [
+                "Najem avtodoma",
+                "Svoj vzglavnik, stoli, če niso vključeni, električni adapter",
+                "Posteljnina in kuhinja"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Koliko vode vzeti s seboj",
+          "body": [
+            "Služba za parke <a data-guide=\"camping-rules-south-australia\">Južne Avstralije</a> priporoča 6 litrov na osebo na dan v milem vremenu in 10 litrov v vročini, v odročnih krajih pa še rezervo za tri do štiri dni. Za dva, ki v toplem delu leta prečkata notranjost, to pomeni dva dni in tri v rezervi, skupaj 100 litrov.",
+            "Na obali je potrebujete precej manj, ker je v vsakem kraju pipa. Vseeno imejte s seboj 20 litrov, saj je v mnogih kampih narodnih parkov ni. Razdelite jo v več posod, da zaradi ene, ki pušča, ne ostanete brez vsega."
           ],
           "tips": [
-            "Rezerva vode",
-            "Komplet prve pomoči",
-            "Čelne svetilke",
-            "Plasti oblačil za vreme",
-            "Vrečke za odpadke"
+            "Ob milih dneh po 6 litrov",
+            "V vročini po 10 litrov",
+            "Več posod, ne ena"
           ]
         },
         {
-          "heading": "Vozilo in komunikacija",
+          "heading": "Prva pomoč: kače, sonce in vročina",
           "body": [
-            "Vzemite ustrezno rezervno gumo, dvigalko, ključ za kolesa, merilnik tlaka in osnovne tekočine. Odročne poti lahko zahtevajo opremo za reševanje vozila in satelitsko komunikacijo.",
-            "Prenesite rezervacije, nujne stike in zapiske o poti. Povejte nekomu, kdaj naj pričaka vašo naslednjo prijavo."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Oprema za sonce in vročino ni neobvezna",
-          "body": [
-            "Avstralija ima med najvišjimi ravnmi UV sevanja na svetu, opekline pa nastanejo v nekaj minutah in ne v urah, tudi v oblačnih dneh. Klobuk s širokim krajem, sončna krema z visokim faktorjem, sončna očala in lahki dolgi rokavi sodijo v dnevni nahrbtnik, ne v prtljažnik.",
-            "Imejte več prostornine za vodo, kot se zdi potrebno za pot, in poleg tega ločeno rezervno posodo. Pomanjkanje vode spremeni okvaro v nujni primer, voda pa ne tehta ničesar, dokler je ne potrebujete.",
-            "Senca je oprema. Cerada ali strešni zaslon preobrazi kamp na severu in v notranjosti, kjer je razlika med soncem in senco razlika med uporabnim in neznosnim."
+            "Kačji ugrizi so redki, a za pomoč potrebujete opremo, ki jo morate že imeti s seboj. Pokličite 000, poškodovanec naj miruje, čez ugriz čvrsto ovijte širok elastični povoj, nato povijte še ves ud in ga imobilizirajte z opornico. Rane ne umivajte, ne zarezujte in ne izsesavajte. Povoj naj ostane nameščen do bolnišnice.",
+            "Sončne opekline in težave zaradi vročine so veliko pogostejše. Nosite majico z rokavi, od enajstih do treh poiščite senco in v komplet prve pomoči dodajte soli za rehidracijo. Zdravil, ki jih jemljete, imejte s seboj dovolj, skupaj z receptom, ker so lekarne v notranjosti daleč narazen."
           ],
           "tips": [
-            "UV tu opeče v nekaj minutah",
-            "Ločena posoda z rezervno vodo",
-            "Cerada je resnično nujna"
+            "Dva široka elastična povoja",
+            "Ugriza ne umivajte",
+            "Soli za rehidracijo"
           ]
         },
         {
-          "heading": "Žuželke, kače in prva pomoč",
+          "heading": "Prihod z letalom: kaj prinesti in kaj kupiti",
           "body": [
-            "Repelent z DEET ali pikaridinom, mreže proti žuželkam in mreža za glavo pokrijejo komarje, muhe in mušice. Grmovne muhe v notranjosti poleti so tako vsiljive, da mreža za glavo že po enem dnevu ni več smešna.",
-            "Vzemite kompresijske povoje za kačji ugriz, vsaj dva, in obvladajte tehniko imobilizacije s pritiskom. Protistrup obstaja za vse avstralske kače, težava je priti do njega, zato povoj kupi čas.",
-            "Pravi komplet prve pomoči, osebna zdravila v zadostni količini in kartica z alergijami in boleznimi so še pomembnejši, ko je najbližja bolnišnica oddaljena več ur."
+            "Pred letom očistite čevlje, šotor in kline. Avstralija pri opremi za kampiranje preverja ostanke zemlje in semena, ob prihodu pa jo morate prijaviti. <a data-guide=\"camping-rules-tasmania\">Tasmanija</a> ima svoja pravila, tudi če pridete s celine: šotore in čevlje morate prijaviti, na njih pa ne sme biti zemlje in rastlinskih ostankov.",
+            "Plinske kartuše ne smejo na letalo, zato jih kupite po pristanku. Šotori, stoli in hladilne torbe so poceni v trgovinah BCF, Anaconda, Kmart in Bunnings. Spalno vrečo in naglavno svetilko prinesite svojo, saj se pri njiju kakovost pozna."
           ],
           "tips": [
-            "Mreža za glavo za grmovne muhe v notranjosti",
-            "Najmanj dva kompresijska povoja",
-            "Naučite se imobilizacije s pritiskom"
-          ]
-        },
-        {
-          "heading": "Oprema za vozilo in reševanje",
-          "body": [
-            "Preverite, ali so rezervna guma, dvigalka in ključ za kolesa v vozilu in ali poznate točke za dviganje, preden odidete, saj najetim vozilom pogosto kaj manjka. Na makadamskih poteh sta dve rezervni gumi običajna, ne pretirano previdna izbira.",
-            "Komplet za popravilo gum, kompresor in merilnik tlaka rešijo najpogostejšo težavo na neasfaltiranih cestah. Znižanje tlaka za valovito podlago in naknadno napihovanje je osnovna praksa v notranjosti.",
-            "Za odročna potovanja dodajte deske za reševanje, vlečni pas z označenimi točkami za vleko, kable za zagon in osnovno orodje. Nič od tega ne pomaga, če ne veste, kako ga uporabiti, zato vadite, preden ga potrebujete."
-          ],
-          "tips": [
-            "Dve rezervni gumi na makadamskih poteh",
-            "Kompresor in merilnik za tlak",
-            "Vadite reševanje, preden ga potrebujete"
-          ]
-        },
-        {
-          "heading": "Komunikacija in navigacija",
-          "body": [
-            "Mobilni signal izgine v večjem delu notranjosti Avstralije in na veliko obalnih odsekih med mesti. Osebni lokacijski oddajnik ali <a data-guide=\"camping-without-phone-signal\">satelitski sporočilnik</a> je standardna oprema za odročna potovanja in ga je poceni najeti.",
-            "Vzemite kartne zemljevide brez povezave in za zares odročne poti še papirnate kot rezervo. Navigacija v telefonu brez prenesenih podatkov in brez signala je slabša kot nič, ker vzbuja napačno samozavest.",
-            "Povejte nekomu svojo pot in pričakovani prihod ter ga obvestite, ko se spremeni. Ta ena navada sproži iskanje ob pravem času in ne šele čez dneve."
-          ],
-          "tips": [
-            "Najemite lokacijski oddajnik za odročne odseke",
-            "Vnaprej prenesite zemljevide brez povezave",
-            "Povejte nekomu svojo pot"
+            "Opremo očistite in prijavite",
+            "Plin kupite po pristanku",
+            "Vzemite dobro spalno vrečo"
           ]
         },
         {
           "heading": "Kaj pustiti doma",
           "body": [
-            "Preveč oblačil, podvojeni kuhinjski pripomočki in špekulativna oprema so tri stvari, ki napolnijo vozilo, ne da bi si zaslužile prostor. Večina potovanj porabi delček tistega, kar je spakirano.",
-            "Teža vpliva na porabo goriva in vodljivost, zlasti v avtodomu. Lažja prtljaga izboljša porabo, stabilnost in čas, ki ga ne porabite za prestavljanje stvari, da pridete do druge.",
-            "Če lahko, pred dolgim potovanjem preživite poskusno noč blizu doma, saj razkrije manjkajoče stvari, ko jih je še lahko kupiti.",
-            "Kompresijski povoji za kačji ugriz so najpomembnejša stvar, ki jo večina popotnikov izpusti, dva pa tehtata skoraj nič."
+            "Doma pustite sekiro, drugi komplet posode, sušilnik za lase in polovico oblačil. Poleti ogenj morda sploh ne bo dovoljen. Na dan <a data-guide=\"campfires-camping-australia\">popolne prepovedi kurjenja</a> je lahko omejen celo plinski kuhalnik, zato imejte s seboj nekaj hrane, ki je ni treba kuhati.",
+            "Teža šteje tudi v avtu. Vsaka dodatna torba pomeni več goriva in jo morate pred spanjem prestaviti. Kar se po treh nočeh še niste dotaknili, lahko gre domov."
           ],
           "tips": [
-            "Večina potovanj porabi delček opreme",
-            "Teža stane gorivo in vodljivost",
-            "Podvojeni kuhinjski pripomočki so običajni krivec"
+            "En lonec, ena ponev",
+            "Za 2 dni hrane brez kuhanja"
+          ]
+        },
+        {
+          "heading": "Pakirajte glede na kamp z aplikacijo AussieCamps",
+          "body": [
+            "Kaj potrebujete, je odvisno od tega, kaj ima kamp. AussieCamps za vsak kraj navede pitno vodo, tuše, elektriko, žare in <a data-guide=\"dump-points-australia-guide\">točke za praznjenje</a>, zato še pred odhodom iz mesta veste, ali morate napolniti posode.",
+            "Shranite postanke in pri vsakem preverite najnižjo nočno temperaturo. Podatki se odprejo brez signala. Aplikacija je za iPhone."
+          ],
+          "tips": [
+            "Filtrirajte po pitni vodi",
+            "Preverite najnižjo, ne najvišje"
           ]
         }
       ],
       "faq": [
         [
-          "Kaj je treba vzeti na kampiranje v Avstraliji?",
-          "Veliko več vode, kot se zdi potrebno, pravo zaščito pred soncem, repelent proti žuželkam, komplet prve pomoči in tople plasti, saj so noči v notranjosti hladne tudi po vročem dnevu. Vodnik seznam razdeli glede na vrsto potovanja."
+          "Kaj morate vzeti s seboj za kampiranje v Avstraliji?",
+          "Šotor, ponjavo za senco, toplo posteljnino, naglavne svetilke, kuhalnik, posode za vsaj 20 litrov vode, zaščito pred soncem, repelent in komplet prve pomoči z dvema širokima elastičnima povojema. Vodnik ima celotno tabelo za dve osebi."
         ],
         [
-          "Kaj ljudje najpogosteje pozabijo na kampiranju v Avstraliji?",
-          "Topla oblačila, način polnjenja naprav brez elektrike in dovolj vode. Nato papirnati zemljevid ali podatke brez povezave, saj signal izgine precej pred začetkom zanimive pokrajine."
+          "Koliko vode potrebujete za kampiranje v Avstraliji?",
+          "Služba za parke Južne Avstralije priporoča 6 litrov na osebo na dan v milem vremenu in 10 litrov v vročini, v odročnih krajih pa še rezervo za tri do štiri dni."
+        ],
+        [
+          "Ali lahko v Avstralijo prinesete opremo za kampiranje?",
+          "Da, če je čista. S čevljev, šotorov in klinov odstranite vso zemljo in semena ter opremo ob prihodu prijavite. Plinske kartuše na letalu niso dovoljene, zato jih kupite tam."
+        ],
+        [
+          "Kaj ljudje na kampiranju v Avstraliji najpogosteje pozabijo?",
+          "Topla oblačila za mrzle noči v notranjosti, ponjavo za senco in dovolj posod za vodo. Sledi 12-voltni polnilnik, saj mnogi kampi v parkih nimajo elektrike."
         ]
       ],
-      "sources": [],
+      "sources": [
+        {
+          "label": "South Australian Arid Lands: varnost v odročni notranjosti"
+        },
+        {
+          "label": "NSW Poisons Information Centre: imobilizacija s pritiskom"
+        },
+        {
+          "label": "Biosecurity Tasmania: oprema za prosti čas"
+        },
+        {
+          "label": "Queensland Government: nevarne morske živali"
+        }
+      ],
       "priceTable": null
     },
     "campervan-road-trip-budget-australia": {

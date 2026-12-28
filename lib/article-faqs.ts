@@ -135,8 +135,35 @@ export const articleFaqs: Record<string, readonly (readonly [string, string])[]>
 
   // --- Trip planning --------------------------------------------------------
   "camping-packing-list-australia": [
-    ["What do you need to pack for camping in Australia?", "Far more water than feels necessary, real sun protection, insect repellent, a first aid kit and warm layers, because inland nights are cold even after a hot day. The guide splits the list by the kind of trip you are doing."],
-    ["What do people most often forget on an Australian camping trip?", "Warm clothing, a way to charge things away from power, and enough water. After that it is a paper map or offline data, because reception disappears well before the interesting country starts."],
+    ["What do you need to pack for camping in Australia?", "A tent, a tarp for shade, warm bedding, head torches, a stove, at least 20 litres of water capacity, sun protection, insect repellent and a first aid kit with two wide elastic bandages. The guide has a full table for two people."],
+    ["How much water should you carry when camping in Australia?", "South Australia's parks service advises 6 litres a person a day in mild weather and 10 litres in the heat, plus a reserve for three to four days in remote areas."],
+    ["Can you bring camping gear into Australia?", "Yes, if it is clean. Remove all soil and seeds from boots, tents and pegs, and declare the gear on arrival. Gas canisters are not allowed on planes, so buy them there."],
+    ["What do people most often forget on an Australian camping trip?", "Warm clothing for cold inland nights, a tarp for shade, and enough water containers. A 12 volt charger comes next, because many park camps have no power."],
+  ],
+  // --- Road trips rewritten as day-by-day plans (28 December 2026) -----------
+  "perth-to-broome-road-trip": [
+    ["How long does it take to drive from Perth to Broome?", "The direct drive is about 2,215 km and 26 hours at the wheel, so three to four days. With Kalbarri, Shark Bay, Ningaloo and Karijini, allow 15 days for about 3,300 km."],
+    ["What is the best time to drive from Perth to Broome?", "May to September. It is dry and the days are warm. From November to April, cyclones and floods can close roads, and the heat is extreme."],
+    ["Are the Ningaloo campsites open after Cyclone Narelle?", "Most camps in Cape Range National Park are open again. All five Nyinggulara National Park camps were still closed on 28 December 2026, and 14 Mile closes from 1 January 2027. Check ParkStay before you go."],
+    ["Do you need a 4WD to drive from Perth to Broome?", "No. The main road is sealed and a campervan can reach Kalbarri, Exmouth and Cape Range. Karijini has some gravel roads, so ask about them after rain and check your hire agreement."],
+  ],
+  "east-coast-road-trip-sydney-cairns": [
+    ["Can you drive from Sydney to Cairns in two weeks?", "Yes. It is about 3,050 km along the coast, or around three hours of driving a day, with one full day off at Airlie Beach. Three or four weeks is more relaxed."],
+    ["How far is Sydney to Cairns by road?", "About 2,410 km and 31 hours of driving by the direct route, or about 3,050 km with the coastal stops in this plan."],
+    ["When is the best time to drive from Sydney to Cairns?", "May to October. The north is dry, and the risk from stinging jellyfish is lower. It is also outside the cyclone season, which is 1 November to 30 April."],
+    ["Can you swim in the sea in north Queensland?", "From November to May, only inside a stinger net and in a full suit. Crocodiles are a risk all year in the north, so follow the signs or use the free lagoons in Airlie Beach and Cairns."],
+  ],
+  "great-ocean-road-camping-guide": [
+    ["Do you have to book to see the Twelve Apostles?", "Yes, since 16 October 2026 visits are booked by time slot on twelveapostles.org.au. Entry is free until 12 April 2027. You may get in without a booking if there is space."],
+    ["Where can you camp on the Great Ocean Road?", "At caravan parks in Torquay, Anglesea, Lorne, Apollo Bay and Port Campbell, or at seven drive-in camps in Great Otway National Park, including Aire River and Johanna Beach. All need a booking."],
+    ["How many days do you need for the Great Ocean Road?", "Three days from Melbourne to Warrnambool, with nights at Apollo Bay and in the Otways. Two days is possible if you turn back at Port Campbell."],
+    ["Can you sleep in your car on the Great Ocean Road?", "No. Councils and the coast authority ban sleeping in vehicles outside marked campsites, and they fine people in season."],
+  ],
+  "south-west-wa-camping-loop": [
+    ["How long do you need for a South West WA road trip?", "Twelve days for the full loop through Margaret River, Albany and Esperance, about 2,150 km. Ten days is enough if you turn back at Albany."],
+    ["Can you still climb the trees near Pemberton?", "Yes. The Gloucester Tree reopened in June 2026 and goes up to 37 m. The Bicentennial Tree is open only to the first platform at 20 m while it is upgraded."],
+    ["How much does it cost to camp at Lucky Bay?", "$21 an adult and $5 for children aged 6 to 15 a night, plus $18 park entry for each vehicle. You must book online, up to 180 days ahead."],
+    ["When is wildflower season in South West WA?", "August to November, moving south as the months pass. September and October are best between Margaret River and Esperance."],
   ],
   "campervan-road-trip-budget-australia": [
     ["How much does a campervan trip around Australia cost?", "Fuel and the vehicle dominate, and campsites are usually the smallest line. The guide breaks a realistic day into vehicle, fuel, camp fees, food and park passes, with dated Australian dollar figures."],

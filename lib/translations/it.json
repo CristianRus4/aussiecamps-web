@@ -870,7 +870,12 @@
     "bcf-vs-anaconda": "Una volta preparata l’attrezzatura, l’<a>app AussieCamps</a> mostra quali campeggi hanno acqua, bagni o corrente, così sai cosa portare.",
     "does-aussiecamps-work-offline": "Se non l’hai ancora provata fuori copertura, <a>scarica AussieCamps per iPhone</a>, è gratuita, e verifica che ricerca, filtri e luoghi salvati continuino a funzionare senza segnale.",
     "aussiecamps-weather-street-view": "Per fare questi controlli sulla tua lista ristretta, <a>scarica AussieCamps per iPhone</a> e apri un luogo qualsiasi per vederne meteo, Street View, foto, tariffe e avvisi.",
-    "aussiecamps-costs-in-your-currency": "Per vedere le tariffe nella tua valuta, <a>scarica AussieCamps per iPhone</a>, poi scegli la valuta nelle impostazioni e imposta una sola volta il tasso di cambio."
+    "aussiecamps-costs-in-your-currency": "Per vedere le tariffe nella tua valuta, <a>scarica AussieCamps per iPhone</a>, poi scegli la valuta nelle impostazioni e imposta una sola volta il tasso di cambio.",
+    "perth-to-broome-road-trip": "Inserisci le soste notturne nell’<a>app AussieCamps</a> per vedere la distanza di ogni tratta e un’alternativa per ogni campeggio nei parchi.",
+    "east-coast-road-trip-sydney-cairns": "Inserisci il percorso nell’<a>app AussieCamps</a> per vedere ogni tratta e i campeggi vicini.",
+    "great-ocean-road-camping-guide": "L’<a>app AussieCamps</a> mostra su un’unica mappa i caravan park della costa e i campeggi degli Otway.",
+    "south-west-wa-camping-loop": "Trova nell’<a>app AussieCamps</a> i campeggi nei parchi e, vicino a ognuno, un’alternativa con corrente.",
+    "camping-packing-list-australia": "Guarda nell’<a>app AussieCamps</a> quali campeggi hanno acqua potabile e corrente, e potrai portare meno roba."
   },
   "pitchUi": {
     "eyebrow": "AussieCamps per iPhone",
@@ -1025,321 +1030,739 @@
   },
   "articles": {
     "great-ocean-road-camping-guide": {
-      "title": "Great Ocean Road: itinerario di 3 giorni tra campeggi e tappe",
-      "description": "Spiagge da surf, curve nella foresta pluviale e un ultimo tramonto sui Twelve Apostles: la Great Ocean Road in tre giorni, con dove dormire. Tre giorni da Torquay, dove si campeggia davvero e quando vedere gli Apostoli.",
-      "region": "Costa di Victoria",
-      "imageAlt": "La costa della Great Ocean Road in Victoria",
-      "intro": "Tre giorni lasciano alla Great Ocean Road il tempo giusto per le passeggiate ai fari, le deviazioni nella foresta e una serata davanti al Southern Ocean. Guida verso ovest partendo da Torquay e fai l’ultima notte vicino a Port Campbell o a Warrnambool.",
+      "title": "Great Ocean Road in campeggio: itinerario di 3 giorni 2027",
+      "description": "Tre giorni sulla Great Ocean Road con un campeggio per notte: nuova prenotazione ai Twelve Apostles, campeggi negli Otway, prezzi dei caravan park e chiusure 2027.",
+      "region": "Costa del Victoria",
+      "imageAlt": "La costa della Great Ocean Road nel Victoria",
+      "intro": "Tre giorni bastano per percorrere la Great Ocean Road da Melbourne a Warrnambool e vedere come si deve gli Otway. La grande novità è ai Twelve Apostles: dal 16 ottobre 2026 bisogna prenotare una fascia oraria prima di arrivare. Pensa prima a quella, poi ai campeggi.",
       "sections": [
         {
-          "heading": "Giorno 1: da Torquay ad Apollo Bay",
+          "heading": "I tre giorni",
           "body": [
-            "Esci presto da Melbourne e fai di Torquay la prima vera tappa. Bells Beach, Point Addis e la strada panoramica sulle scogliere intorno ad Aireys Inlet si godono meglio prima che il traffico del pomeriggio si intensifichi.",
-            "Apollo Bay è una buona scelta per la prima notte. Un holiday park (campeggio-villaggio con bungalow, piscina e servizi) ti dà docce, corrente e la spesa a portata di mano, mentre i campeggi dei parchi nazionali vicini sono una base più tranquilla. Prenota con largo anticipo per i fine settimana d’estate."
+            "Guida da est verso ovest. Sei sul lato dell’oceano, quindi ogni belvedere è una comoda svolta a sinistra. La strada costiera da Melbourne a Warrnambool è di circa 390 km con la deviazione per Cape Otway, ed è lenta: per lunghi tratti si va a 50 o 60 km/h.",
+            "Torna per l’autostrada interna, che da Warrnambool richiede circa tre ore e mezza. Se hai solo due giorni, torna indietro a Port Campbell."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Guida in auto senza soste, da calcoli OSRM su dati OpenStreetMap del 28 dicembre 2026, arrotondati.",
+            "head": [
+              "Giorno",
+              "Percorso",
+              "Distanza",
+              "Guida",
+              "Notte"
+            ],
+            "rows": [
+              [
+                "1",
+                "Melbourne, Torquay, Lorne, Apollo Bay",
+                "196 km",
+                "3 h 10 min",
+                "Apollo Bay"
+              ],
+              [
+                "2",
+                "Apollo Bay, Cape Otway, Johanna Beach",
+                "69 km",
+                "1 h 20 min",
+                "Johanna Beach o Aire River East"
+              ],
+              [
+                "3",
+                "Twelve Apostles, Port Campbell, Warrnambool",
+                "125 km",
+                "2 h",
+                "Warrnambool"
+              ],
+              [
+                "4",
+                "Warrnambool, Melbourne, via interna",
+                "256 km",
+                "3 h 25 min",
+                "A casa"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Giorno 2: Cape Otway e la foresta",
+          "heading": "Ai Twelve Apostles ora si prenota",
           "body": [
-            "Entra nel Great Otway National Park per gli alberi alti, le cascate e la costa di Cape Otway. Aire River East e Aire River West sono basi utili quando le condizioni di accesso vanno bene per il tuo mezzo. Johanna Beach è esposta, ma se il tempo è stabile resta un posto da ricordare.",
-            "Lontano dai paesi la ricezione è debole. Porta acqua, controlla i divieti per il fuoco e non contare di trovare posto in un campeggio piccolo se arrivi tardi. Dopo il tramonto il vento della costa può rendere molto più fredda una serata che le previsioni davano mite."
+            "Il nuovo centro visitatori, Keerray Woorroong, ha aperto a ottobre 2026, e la visita si prenota a orario su twelveapostles.org.au. L’ingresso è gratuito fino al 12 aprile 2027. Il prezzo successivo non era ancora stato annunciato quando abbiamo controllato. Se c’è posto potresti entrare senza prenotazione, ma a gennaio non contarci.",
+            "Il centro visitatori è aperto dalle 8 alle 20, con ultimo ingresso alle 19. Il parcheggio è aperto dalle 6 alle 21. In piena estate il sole tramonta pochi minuti prima delle 21, quindi puoi restare per la luce, ma subito dopo devi uscire. Loch Ard Gorge e Gibson Steps sono lì vicino e sono soste separate."
           ],
           "tips": [
-            "Aire River East Campground",
-            "Johanna Beach Campground",
-            "Apollo Bay Holiday Park"
+            "Prenota l’orario prima del campeggio",
+            "Gratis fino al 12 aprile 2027",
+            "Fuori dal parcheggio entro le 21"
           ]
         },
         {
-          "heading": "Giorno 3: Port Campbell e le scogliere occidentali",
+          "heading": "Campeggiare nel Great Otway National Park",
           "body": [
-            "Arriva presto ai Twelve Apostles, poi prosegui verso Loch Ard Gorge e i belvedere più tranquilli oltre Port Campbell. Il paesaggio rende di più se lasci il tempo di camminare, invece di collezionare punti panoramici dal parabrezza.",
-            "Finisci a Port Campbell oppure continua fino a Warrnambool, dove c’è più scelta di <a data-guide=\"caravan-park-vs-holiday-park\">caravan park</a>, negozi di alimentari e distributori. Se torni a Melbourne, la strada interna è più veloce che rifare la costa."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Percorrila da est a ovest",
-          "body": [
-            "Andando da Melbourne a Warrnambool ti trovi sul lato della strada verso l’oceano, e conta, perché i belvedere sono quasi tutti sulla costa. Nel senso opposto passi il viaggio ad attraversare la corsia contraria per raggiungere ogni sosta.",
-            "La strada è stretta, tortuosa e piena di pullman turistici, e ha un brutto bilancio di incidenti che coinvolgono automobilisti in visita. I sorpassi sono rari e le piazzole di sosta sono piccole: metti in conto una media bassa e lascia passare chi va più veloce.",
-            "Calcola tre giorni come minimo. Se la fai in un giorno solo diventano quattro ore di guida concentrata davanti a posti dove non ti sei fermato: è il rimpianto più comune su questo percorso."
+            "I sette campeggi raggiungibili in auto sono Allenvale, Jamieson Creek, Blanket Bay, Parker Hill, Aire River East, Aire River West e Johanna Beach. Vanno tutti prenotati tramite l’ente della Great Ocean Road, e nessuno ha la corrente. Si sceglie una piazzola numerata, quindi tieni a portata di mano lunghezza e targa del veicolo.",
+            "Johanna Beach e Blanket Bay hanno regole speciali d’estate: dal 19 dicembre al 23 gennaio si prenota una settimana intera, e nel weekend dell’Australia Day tre notti. Gli altri cinque accettano anche una sola notte in qualsiasi periodo. In quella stagione, per la seconda notte scegli Aire River East, che ha 20 piazzole."
           ],
           "tips": [
-            "Guida verso ovest per i belvedere",
-            "Tre giorni come minimo",
-            "Pullman e pochi punti per farsi superare"
+            "Johanna d’estate: minimo sette notti",
+            "Aire River per una notte sola",
+            "Niente corrente, porta l’acqua"
           ]
         },
         {
-          "heading": "Dove si dorme davvero",
+          "heading": "Caravan park: giugno contro gennaio",
           "body": [
-            "Aire River e Johanna Beach sono le opzioni economiche migliori dentro il Great Otway National Park: per entrambe si prenota tramite Parks <a data-guide=\"camping-rules-victoria\">Victoria</a> ed entrambe si riempiono in estate e durante le vacanze scolastiche. Nessuna delle due ha piazzole con corrente.",
-            "Apollo Bay e Port Campbell ospitano i campeggi commerciali con docce, lavanderia e corrente, e sono le soste pratiche per rifiatare in un percorso di tre giorni. Prenota con largo anticipo tra dicembre e gennaio.",
-            "Il <a data-guide=\"is-free-camping-legal-australia\">campeggio libero</a> lungo la strada è praticamente inesistente e molto controllato. Considera il tratto un percorso da fare con alloggi prenotati, non uno da improvvisare."
+            "Per docce e corrente, i caravan park (campeggi attrezzati con piazzole e bungalow) sono nei paesi. La differenza tra le stagioni è enorme, e a fine dicembre i weekend di gennaio stavano già andando esauriti. Una notte infrasettimanale fuori dalle vacanze scolastiche costa molto meno di un sabato di gennaio.",
+            "Su questa costa non si può <a data-guide=\"sleeping-in-car-australia\">dormire in auto</a>. I comuni e l’ente della costa lo vietano fuori dai campeggi segnalati e in alta stagione multano."
           ],
           "tips": [
-            "Prenota in anticipo le piazzole di Parks Victoria",
-            "Campeggio libero praticamente impossibile sulla strada",
-            "Apollo Bay e Port Campbell per i servizi"
+            "Infrasettimana meglio del weekend",
+            "Gennaio: prenota entro ottobre",
+            "Niente notti in auto"
+          ],
+          "table": {
+            "caption": "Piazzola con corrente più economica per due per una notte, dalle pagine di prenotazione dei parchi, lette il 22 dicembre 2026: una notte infrasettimanale a giugno 2027 e sabato 16 gennaio 2027.",
+            "head": [
+              "Caravan park",
+              "Giugno",
+              "Gennaio"
+            ],
+            "rows": [
+              [
+                "Torquay",
+                "62 $",
+                "150 $"
+              ],
+              [
+                "Anglesea",
+                "62 $",
+                "139 $"
+              ],
+              [
+                "Lorne",
+                "47 $",
+                "126 $"
+              ],
+              [
+                "Apollo Bay",
+                "48 $",
+                "Esaurito"
+              ],
+              [
+                "Marengo",
+                "54 $",
+                "148 $"
+              ],
+              [
+                "Port Campbell",
+                "37 $",
+                "60 $"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Il giorno 2 è il più bello: gli Otway",
+          "body": [
+            "I più corrono da Apollo Bay agli Apostles e si perdono la foresta. Dedicale un giorno. Passeggia tra le felci arboree a Maits Rest, scendi al faro di Cape Otway e cerca i koala sugli eucalipti lungo quella strada, senza lasciare l’auto in curva.",
+            "Se piove, le cascate rendono di più. Hopetoun Falls e Triplet Falls sono nell’interno, su strade strette. Col buio, a Melba Gully brillano i glow worm, piccole larve luminose: usa una luce rossa e resta sulla passerella."
+          ],
+          "tips": [
+            "Cascate dopo la pioggia",
+            "Luce rossa per i glow worm"
           ]
         },
         {
-          "heading": "Gli orari giusti per i Twelve Apostles",
+          "heading": "Chiusure, vento e inverno",
           "body": [
-            "Il tramonto è il momento classico ed è anche quello in cui il parcheggio è più pieno, con i pullman che arrivano tutti insieme. All’alba hai una luce simile con una frazione della gente, e la discesa ai Gibson Steps è molto più piacevole di mattina presto.",
-            "I voli in elicottero partono accanto all’area visitatori e offrono l’unica vista che mostra per intero la formazione dei faraglioni. Dipendono dal meteo e conviene prenotarli per la mattina, così in caso di cancellazione si può spostare il volo.",
-            "Loch Ard Gorge, pochi minuti più a ovest, è più tranquilla degli Apostles e forse è la tappa migliore. La storia del naufragio e l’accesso alla spiaggia valgono più dei dieci minuti che la maggior parte della gente le dedica."
+            "Il 16 maggio 2027 la strada tra Lorne e Skenes Creek chiude per la manifestazione podistica. Frane e incendi chiudono altri tratti con poco preavviso, quindi controlla VicTraffic prima di lasciare Melbourne.",
+            "L’inverno è tranquillo ed economico, e da giugno a settembre le balene franche australi si avvicinano a Logans Beach, a Warrnambool. È anche ventoso. Johanna è completamente esposta, quindi quando è in arrivo un fronte scegli la valle dell’Aire River."
           ],
           "tips": [
-            "Meno folla all’alba che al tramonto",
-            "Loch Ard Gorge è più tranquilla",
-            "Prenota i voli per la mattina"
+            "Evita il 16 maggio 2027",
+            "Balene da giugno a settembre",
+            "Col vento forte, Aire River"
           ]
         },
         {
-          "heading": "Gli Otways e gli animali selvatici",
+          "heading": "Organizza la Great Ocean Road con AussieCamps",
           "body": [
-            "Se svolti verso l’interno negli Otways trovi foresta umida ad alto fusto, le Hopetoun Falls, le Triplet Falls e il percorso sopraelevato Otway Fly, tutto a breve distanza dalla strada costiera. È un paesaggio completamente diverso e una buona opzione quando piove.",
-            "Cape Otway è il posto dove di solito si vedono koala selvatici lungo la strada che attraversa i manna gum, anche se il numero cambia con lo stato di salute degli alberi. Osservali dal veicolo senza avvicinarti e non dargli mai da mangiare.",
-            "Nella zona di Melba Gully, dopo il tramonto, compaiono le lucciole luminescenti (glow worms), e la passeggiata è breve e facile. Porta una luce rossa e lascia che gli occhi si abituino al buio, invece di agitare la torcia in giro."
+            "Apri la costa in AussieCamps per vedere su un’unica mappa i <a data-guide=\"caravan-park-vs-holiday-park\">caravan park</a> e i campeggi degli Otway, con servizi e previsioni. Così la scelta del giorno tra Johanna e Aire River è semplice.",
+            "Salvali entrambi, perché nella foresta il segnale è debole e le schede si aprono anche senza. L’app è per iPhone."
           ],
           "tips": [
-            "Gli Otways sono l’opzione per il maltempo",
-            "Koala lungo la strada di Cape Otway",
-            "Luce rossa per le glow worms"
-          ]
-        },
-        {
-          "heading": "Oltre i Twelve Apostles",
-          "body": [
-            "Quasi tutto il traffico fa dietrofront agli Apostles, quindi la costa verso ovest fino a Warrnambool, passando per la Bay of Islands e la Bay of Martyrs, è più tranquilla e forse altrettanto bella. Vale l’ora in più.",
-            "A Warrnambool, tra maggio e ottobre, c’è la nursery delle balene di Logans Beach, ed è una buona ultima notte prima di tornare verso l’interno o di proseguire per il <a data-guide=\"camping-rules-south-australia\">South Australia</a>.",
-            "Port Fairy, all’estremità occidentale, è un villaggio di pescatori ben conservato, con buoni campeggi e molti meno visitatori della metà orientale del percorso: un’ultima notte tranquilla.",
-            "Prima di partire da Melbourne controlla sul sito di Parks <a data-guide=\"camping-rules-victoria\">Victoria</a> lo stato aggiornato dei campeggi, perché lungo questa costa i danni delle tempeste e i lavori di ripristino dopo gli incendi chiudono singoli campeggi con poco preavviso."
-          ],
-          "tips": [
-            "A ovest degli Apostles il traffico cala",
-            "La Bay of Islands è più tranquilla",
-            "Balene a Warrnambool da maggio a ottobre"
+            "Salva Johanna e Aire River",
+            "Prima controlla il vento"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Bisogna prenotare per vedere i Twelve Apostles?",
+          "Sì, dal 16 ottobre 2026 la visita si prenota a fasce orarie su twelveapostles.org.au. L’ingresso è gratuito fino al 12 aprile 2027. Se c’è posto potresti entrare senza prenotazione."
+        ],
+        [
+          "Dove si può campeggiare sulla Great Ocean Road?",
+          "Nei caravan park di Torquay, Anglesea, Lorne, Apollo Bay e Port Campbell, oppure nei sette campeggi raggiungibili in auto del Great Otway National Park, tra cui Aire River e Johanna Beach. In tutti serve la prenotazione."
+        ],
+        [
+          "Quanti giorni servono per la Great Ocean Road?",
+          "Tre giorni da Melbourne a Warrnambool, con le notti ad Apollo Bay e negli Otway. Ne bastano due se torni indietro a Port Campbell."
+        ],
+        [
+          "Si può dormire in auto sulla Great Ocean Road?",
+          "No. I comuni e l’ente della costa vietano di dormire nei veicoli fuori dai campeggi segnalati, e in alta stagione multano."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Calcoli OSRM su dati OpenStreetMap (28 dicembre 2026)"
+        },
+        {
+          "label": "Twelve Apostles: organizza la visita"
+        },
+        {
+          "label": "Great Ocean Road Coast and Parks Authority: campeggi raggiungibili in auto"
+        },
+        {
+          "label": "Premier del Victoria: il nuovo centro visitatori dei Twelve Apostles"
+        }
+      ],
       "priceTable": null
     },
     "east-coast-road-trip-sydney-cairns": {
-      "title": "Da Sydney a Cairns in 14 giorni: road trip in camper e tenda",
-      "description": "Due settimane tra campeggi sulla spiaggia, entroterra verdi e calde mattine del nord: l’itinerario on the road da Sydney a Cairns, tappa per tappa. Il percorso in tre tappe, dove fermarsi due notti, meduse, coccodrilli e carburante.",
-      "region": "Costa orientale",
-      "imageAlt": "Strada tropicale sulla costa orientale del Queensland",
-      "intro": "Da Sydney a Cairns sono circa 2.500 chilometri, senza contare le deviazioni. Quattordici giorni sono pochi: scegli poche soste lunghe invece di dormire ogni sera in una città diversa.",
+      "title": "Da Sydney a Cairns on the road: 14 giorni in campeggio, 2027",
+      "description": "Da Sydney a Cairns in 14 giorni: una tappa per ogni notte, ore di guida, campeggi da 15,50 $ in due, regole su meduse e coccodrilli e stagione delle piogge.",
+      "region": "Costa est",
+      "imageAlt": "Strada tropicale lungo la costa est nel Queensland",
+      "intro": "Da Sydney a Cairns in quattordici giorni si può fare, a patto di accettare una cosa: guiderai circa tre ore quasi ogni giorno. Lungo la costa, con le tappe qui sotto, sono circa 3.050 km, contro i 2.410 km della via diretta. Il programma ha un solo giorno intero senza guida, ad Airlie Beach per le Whitsundays. Se vuoi più spiaggia, prenditi tre o quattro settimane.",
       "sections": [
         {
-          "heading": "Da Sydney alla Mid North Coast",
+          "heading": "Quattordici giorni, una tappa a notte",
           "body": [
-            "Spezza il primo trasferimento intorno a Myall Lakes o a Port Macquarie. Myall Lakes offre acque tranquille e campeggio nel parco nazionale, mentre a Port Macquarie è facile trovare da mangiare, una lavanderia e una piazzola con corrente.",
-            "Svolta verso l’interno per Dorrigo se le passeggiate nella foresta pluviale contano più di un’altra notte in spiaggia. L’altopiano è più fresco, la strada sale ripida e tra i rilievi le nuvole scendono in fretta."
+            "Le giornate lunghe sono la 4, la 5 e la 9. Se resti indietro, rinuncia a Dorrigo o ad Agnes Water prima che al giorno ad Airlie Beach, perché è quello che ti resterà in mente.",
+            "Quasi tutte le compagnie di noleggio fanno pagare un supplemento di sola andata per questo viaggio. Confronta anche il prezzo da Cairns a Sydney: l’itinerario funziona pure al contrario."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Guida in auto senza soste, da calcoli OSRM su dati OpenStreetMap del 28 dicembre 2026, arrotondati. In camper calcola più tempo.",
+            "head": [
+              "Giorno",
+              "Percorso",
+              "Distanza",
+              "Guida"
+            ],
+            "rows": [
+              [
+                "1",
+                "Sydney, Mungo Brush",
+                "240 km",
+                "3 h 10 min"
+              ],
+              [
+                "2",
+                "Mungo Brush, Port Macquarie",
+                "170 km",
+                "2 h 25 min"
+              ],
+              [
+                "3",
+                "Port Macquarie, Dorrigo",
+                "172 km",
+                "2 h 15 min"
+              ],
+              [
+                "4",
+                "Dorrigo, Yamba, Byron Bay",
+                "302 km",
+                "4 h 10 min"
+              ],
+              [
+                "5",
+                "Byron Bay, Noosa",
+                "302 km",
+                "3 h 50 min"
+              ],
+              [
+                "6",
+                "Noosa, Hervey Bay",
+                "181 km",
+                "2 h 35 min"
+              ],
+              [
+                "7",
+                "Hervey Bay, Agnes Water",
+                "235 km",
+                "3 h 5 min"
+              ],
+              [
+                "8",
+                "Agnes Water, Yeppoon",
+                "269 km",
+                "3 h 45 min"
+              ],
+              [
+                "9",
+                "Yeppoon, Cape Hillsborough",
+                "401 km",
+                "5 h 20 min"
+              ],
+              [
+                "10",
+                "Cape Hillsborough, Airlie Beach",
+                "130 km",
+                "1 h 55 min"
+              ],
+              [
+                "11",
+                "Whitsundays",
+                "0 km",
+                "0 min"
+              ],
+              [
+                "12",
+                "Airlie Beach, Townsville",
+                "276 km",
+                "3 h 40 min"
+              ],
+              [
+                "13",
+                "Townsville, Mission Beach",
+                "234 km",
+                "3 h 10 min"
+              ],
+              [
+                "14",
+                "Mission Beach, Cairns",
+                "139 km",
+                "2 h"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Nord del New South Wales e sud-est del Queensland",
+          "heading": "Dove dormire e quanto costa",
           "body": [
-            "Byron Bay è famosa per buoni motivi, ma i <a data-guide=\"caravan-park-vs-holiday-park\">caravan park</a> vicini si riempiono presto e nei periodi di vacanza il traffico è lento. Brunswick Heads, Lennox Head e il Tweed possono essere una base più tranquilla.",
-            "Entrando nel <a data-guide=\"camping-rules-queensland\">Queensland</a>, scegli tra l’entroterra della Gold Coast e la costa. Lo Springbrook National Park aggiunge cascate e notti più fresche. K'gari va pianificata a parte: maree, permessi per il veicolo e guida sulla sabbia."
+            "Due notti sono nei parchi nazionali. Mungo Brush ha 77 piazzole senza corrente tra il lago e il mare, con WC ma senza <a data-guide=\"camping-water-planning\">acqua potabile</a>, e oltre alla piazzola si paga l’ingresso al parco. Smalleys Beach, a Cape Hillsborough, ha piazzole ombreggiate dietro la sabbia, dove il fuoco è consentito negli appositi anelli e i generatori sono vietati.",
+            "Le altre notti si passano negli holiday park (campeggi-villaggio con servizi). La tabella riporta i prezzi più bassi in listino, quindi aspettati di più nelle vacanze scolastiche, soprattutto a Byron Bay e Noosa. Per Dorrigo, chiedi al campeggio."
           ],
           "tips": [
-            "Controlla le date delle vacanze scolastiche",
-            "Verifica le regole per i veicoli a K'gari",
-            "Non guidare stanco dopo una giornata in spiaggia"
+            "Fai acqua prima di Mungo Brush",
+            "Niente generatori a Smalleys Beach",
+            "Prenota prima Byron Bay"
+          ],
+          "table": {
+            "caption": "Prezzo più basso in listino per due persone per una notte, letto a dicembre 2026.",
+            "head": [
+              "Tappa",
+              "Campeggio",
+              "Da"
+            ],
+            "rows": [
+              [
+                "Port Macquarie",
+                "Ingenia Holidays Bonny Hills",
+                "50 $"
+              ],
+              [
+                "Byron Bay",
+                "Ingenia Holidays Byron Bay",
+                "34 $"
+              ],
+              [
+                "Noosa",
+                "Ingenia Holidays Noosa",
+                "43 $"
+              ],
+              [
+                "Hervey Bay",
+                "Ingenia Holidays Hervey Bay",
+                "35 $"
+              ],
+              [
+                "Agnes Water",
+                "1770 Southern Cross",
+                "39 $"
+              ],
+              [
+                "Yeppoon",
+                "NRMA Capricorn Yeppoon",
+                "47 $"
+              ],
+              [
+                "Cape Hillsborough",
+                "Smalleys Beach, parco nazionale",
+                "15,50 $"
+              ],
+              [
+                "Airlie Beach",
+                "NRMA Airlie Beach",
+                "54 $"
+              ],
+              [
+                "Townsville",
+                "BIG4 Townsville Gateway",
+                "29 $"
+              ],
+              [
+                "Mission Beach",
+                "Mission Beach Hideaway",
+                "55 $"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Giorni 1-4: laghi, foresta pluviale e Byron Bay",
+          "body": [
+            "Parti da Sydney dopo il traffico del mattino e arriva a Mungo Brush in tempo per un bagno. Il terzo giorno sali a Dorrigo per la Wonga Walk, un anello di 5,8 km con due cascate che richiede due o tre ore. Vacci al mattino, perché d’estate i temporali si formano dopo pranzo.",
+            "Il quarto giorno si torna sulla costa. Pranza a Yamba e arriva a Byron Bay in tempo per il faro al tramonto. A Byron non si può dormire in van per strada, e i ranger le multe le fanno davvero."
+          ],
+          "tips": [
+            "Wonga Walk prima di pranzo",
+            "Pranzo a Yamba",
+            "A Byron Bay niente notti per strada"
           ]
         },
         {
-          "heading": "Il lungo tratto fino a Cairns",
+          "heading": "Giorni 5-9: da Noosa alla Capricorn Coast",
           "body": [
-            "La distanza tra la Sunshine Coast e Airlie Beach è maggiore di quanto sembri. Dividila intorno ad Agnes Water, Rockhampton o Cape Hillsborough, poi concediti un giorno di riposo ad Airlie Beach.",
-            "Mission Beach è un’ultima tappa più dolce prima di Cairns. A questo punto il clima è tropicale, gli avvisi sui casuari contano e le indicazioni sul nuoto cambiano con la stagione. Prima di entrare in qualsiasi acqua controlla i cartelli locali."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Quattordici giorni sono pochi per questa distanza",
-          "body": [
-            "Da Sydney a Cairns sono circa 2.400 chilometri per la via diretta dell’interno, e molti di più se segui la costa come si deve. Due settimane vogliono dire una media di circa 200 chilometri al giorno con le soste, ed è un ritmo comodo solo se resisti alla tentazione di aggiungere deviazioni.",
-            "L’errore più comune è voler infilare nelle stesse due settimane i Whitsundays, Fraser Island, il Daintree e una gita alla Grande Barriera Corallina. Ognuna richiede almeno due giorni e insieme si mangiano tutto il viaggio.",
-            "Scegli tre punti forti e considera il resto giornate di guida con un tuffo. Se vuoi fare tutto, finisci per passare il viaggio sempre nel veicolo."
+            "Entra nel <a data-guide=\"camping-rules-queensland\">Queensland</a> e fermati a Noosa per la passeggiata sul promontorio. Da Hervey Bay puoi fare un’escursione organizzata di un giorno a K'gari, dove servono un 4x4, una chiatta e un permesso per il veicolo. Ti costa un giorno, quindi prendilo al posto della notte ad Agnes Water.",
+            "Le megattere sostano al largo di Hervey Bay più o meno da luglio a ottobre. Agnes Water ha l’ultima spiaggia da surf prima che la barriera corallina blocchi le onde. Il nono giorno è la tratta più lunga del programma: fai il pieno prima di lasciare Yeppoon e di nuovo a Mackay."
           ],
           "tips": [
-            "Circa 2.400 km per la via diretta",
-            "Scegli tre punti forti, non sei",
-            "200 km al giorno è il ritmo che regge"
+            "K'gari in tour, non in camper",
+            "Balene da luglio a ottobre",
+            "Giornata lunga: Yeppoon-Cape Hillsborough"
           ]
         },
         {
-          "heading": "Le soste che meritano una seconda notte",
+          "heading": "Giorni 10-14: i tropici",
           "body": [
-            "Byron Bay, Noosa, Airlie Beach e Port Douglas sono i posti dove, con una sola notte, devi già rifare i bagagli senza aver fatto niente. Ognuno ha passeggiate, spiagge e gite in barca che richiedono una giornata intera.",
-            "Nel mezzo, Coffs Harbour, Hervey Bay, Rockhampton e Townsville funzionano come soste di transito da una notte, con servizi, carburante e un <a data-guide=\"caravan-park-vs-holiday-park\">caravan park</a>. Non serve cercare di renderle interessanti.",
-            "Se punti alla barriera corallina, Cairns e Port Douglas sono i due punti di partenza ed entrambi richiedono un giorno di margine per il meteo. Le gite alla barriera vengono cancellate abbastanza spesso da rendere una prenotazione per il giorno stesso dell’arrivo un azzardo."
+            "A Cape Hillsborough fatti trovare in spiaggia alle prime luci per vedere i wallaby. Poi raggiungi Airlie Beach, a breve distanza, e prenota la barca per il giorno dopo. Se il vento la fa saltare, ti resta comunque la laguna, che è gratis.",
+            "Salendo verso nord, spezza il viaggio a Townsville. Mission Beach è terra di casuari, quindi rallenta ai cartelli gialli e non dar loro mai da mangiare. Cairns è due ore più avanti. Se vuoi vedere la barriera o la Daintree, aggiungi lì due notti e non cercare di incastrarle."
           ],
           "tips": [
-            "Due notti: Byron, Noosa, Airlie, Port Douglas",
-            "Un giorno di margine per il meteo sulla barriera",
-            "Le città di transito non richiedono niente di speciale"
+            "L’alba a Cape Hillsborough",
+            "In barca il primo giorno intero",
+            "Rallenta per i casuari"
           ]
         },
         {
-          "heading": "Meduse stinger, coccodrilli e bagni",
+          "heading": "Meduse, coccodrilli e stagione delle piogge",
           "body": [
-            "Più o meno da Gladstone verso nord, le meduse stinger (marine stingers) rendono pericoloso nuotare in mare senza protezione all’incirca da novembre a maggio. Reti anti-medusa e mute integrali sono la precauzione standard e i cartelli sono affidabili: seguili, invece di giudicare da quanto l’acqua sembra calma.",
-            "I coccodrilli marini sono presenti nei corsi d’acqua più o meno da Rockhampton in su, compresi fiumi, torrenti e spiagge che sembrano del tutto innocui. Nelle zone dei coccodrilli non nuotare mai, non pulire mai il pesce e non accamparti mai in riva all’acqua, e rispetta ogni cartello di avviso.",
-            "Le opzioni sicure per fare il bagno al nord sono le spiagge sorvegliate dentro le reti anti-medusa, le pozze d’acqua dolce dove i cartelli lo confermano e le tante lagune cittadine. Cairns e Airlie Beach hanno entrambe ottime lagune pubbliche gratuite proprio per questo motivo."
+            "Nel <a data-guide=\"camping-rules-queensland\">Queensland</a> tropicale le meduse pericolose sono più presenti da novembre a maggio. Il bagno più sicuro è in una laguna cittadina. In mare resta dentro la rete antimeduse e indossa una muta integrale, perché le meduse più piccole passano attraverso le maglie. Nel nord i coccodrilli vivono in fiumi, torrenti e sulle spiagge tutto l’anno. L’assenza di un cartello non significa assenza di coccodrilli, quindi campeggia ben lontano dall’acqua.",
+            "La stagione dei cicloni va dal 1º novembre al 30 aprile. Le forti piogge possono chiudere la Bruce Highway per giorni, più spesso tra Ingham e Innisfail. Da maggio a ottobre è il periodo facile per questo viaggio. Controlla QLDTraffic prima di ogni tratta."
           ],
           "tips": [
-            "Stagione delle stinger all’incirca da novembre a maggio",
-            "Coccodrilli da Rockhampton in su",
-            "Il bagno sicuro è nelle lagune cittadine"
+            "Nuota in reti o lagune",
+            "Campeggia lontano dalla riva",
+            "Meglio da maggio a ottobre"
           ]
         },
         {
-          "heading": "Carburante, distanze e l’alternativa interna",
+          "heading": "Organizza Sydney-Cairns con AussieCamps",
           "body": [
-            "La Bruce Highway è la spina dorsale della costa: è percorsa da molti camion, ha lavori in corso e nella <a data-guide=\"best-time-camping-australia\">stagione delle piogge</a> chiude per alluvioni. Per buona parte del percorso non è una strada panoramica, e questo sorprende chi si aspetta viste sull’oceano.",
-            "Su questo percorso il carburante si trova con regolarità, a differenza di gran parte dell’Australia, quindi il problema da pianificare è il tempo, non l’autonomia. A nord di Townsville i prezzi nei roadhouse (stazioni di servizio isolate con bar e spesso camere) salgono in modo evidente.",
-            "Nella stagione delle piogge, all’incirca da novembre ad aprile, alcuni tratti della Bruce chiudono per alluvioni e nel nord tropicale piove sul serio. La stagione secca, da maggio a ottobre, è il momento più semplice per fare questo viaggio."
+            "Inserisci le tredici notti in un viaggio su AussieCamps e vedi la distanza di ogni tratta e il meteo a ogni tappa. Sposta una notte e capisci subito se il giorno dopo diventa una guida di sei ore.",
+            "Salva un secondo campeggio vicino a Byron Bay e Noosa, dove la prima scelta è spesso al completo. L’app è per iPhone."
           ],
           "tips": [
-            "Stagione secca da maggio a ottobre",
-            "La Bruce Highway si allaga nella stagione delle piogge",
-            "Qui il problema non è il carburante"
-          ]
-        },
-        {
-          "heading": "Le isole che valgono la deviazione",
-          "body": [
-            "K'gari, i Whitsundays e Magnetic Island sono le tre deviazioni sulle isole di questo percorso, e ognuna richiede almeno due giorni, trasferimenti compresi. È l’aggiunta di tutte e tre in due settimane a far saltare l’itinerario.",
-            "K'gari richiede un 4x4 e un permesso per il veicolo oppure un tour, e ha regole rigide sulla sicurezza con i dingo, che vanno rispettate. Scegli un’isola e falla bene invece di correre tra tutte e tre.",
-            "Qualunque isola scegli, prenota la gita in barca all’inizio del tuo soggiorno in quella città, così in caso di cancellazione per il meteo si può spostare invece di perderla del tutto.",
-            "La stagione dei cicloni nel nord tropicale va da novembre ad aprile, e un ciclone può chiudere la Bruce Highway e bloccare le gite alla barriera per diversi giorni di fila."
-          ],
-          "tips": [
-            "Ogni isola richiede almeno due giorni",
-            "K'gari richiede 4x4 e permesso",
-            "Scegline una, non tre"
+            "Controlla la distanza di ogni tratta",
+            "Byron Bay e Noosa: un’alternativa"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Si può andare in auto da Sydney a Cairns in due settimane?",
+          "Sì. Lungo la costa sono circa 3.050 km, cioè intorno a tre ore di guida al giorno, con un giorno intero di pausa ad Airlie Beach. Con tre o quattro settimane si va più rilassati."
+        ],
+        [
+          "Quanto distano Sydney e Cairns su strada?",
+          "Circa 2.410 km e 31 ore di guida per la via diretta, oppure circa 3.050 km con le tappe costiere di questo itinerario."
+        ],
+        [
+          "Qual è il periodo migliore per andare in auto da Sydney a Cairns?",
+          "Da maggio a ottobre. Il nord è asciutto e il rischio di meduse urticanti è più basso. La stagione dei cicloni va dal 1º novembre al 30 aprile."
+        ],
+        [
+          "Si può fare il bagno in mare nel nord del Queensland?",
+          "Da novembre a maggio solo dentro una rete antimeduse e con una muta integrale. Nel nord i coccodrilli sono un rischio tutto l’anno, quindi segui i cartelli oppure usa le lagune gratuite di Airlie Beach e Cairns."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Calcoli OSRM su dati OpenStreetMap (28 dicembre 2026)"
+        },
+        {
+          "label": "NSW National Parks: campeggio Mungo Brush"
+        },
+        {
+          "label": "NSW National Parks: Wonga Walk"
+        },
+        {
+          "label": "Queensland Parks: Smalleys Beach"
+        },
+        {
+          "label": "Queensland Parks: permessi per veicoli"
+        },
+        {
+          "label": "Governo del Queensland: animali marini pericolosi"
+        }
+      ],
       "priceTable": null
     },
     "perth-to-broome-road-trip": {
-      "title": "Da Perth a Broome: road trip e campeggi nel Western Australia",
-      "description": "Dune bianche, barriere coralline, gole rosse e la lunga strada luminosa verso nord: il road trip da Perth a Broome, con soste e campeggi. Shark Bay, Ningaloo e Karijini lungo la strada, con distanze, stagione e piogge.",
+      "title": "Da Perth a Broome on the road: 15 giorni in campeggio nel 2027",
+      "description": "Da Perth a Broome in 15 giorni con Kalbarri, Shark Bay, Ningaloo e Karijini: ore di guida, tariffe dei campeggi nei parchi, carburante e cosa è ancora chiuso.",
       "region": "Western Australia",
       "imageAlt": "Scogliere rosse e costa nel Western Australia",
-      "intro": "Andando a nord da Perth, la costa occidentale cambia colore. Il calcare lascia il posto alle gole rosse dei fiumi, alle acque di Ningaloo e ai lunghi tratti del Pilbara prima di Broome.",
+      "intro": "Tirando dritto sulla highway, da Perth a Broome sono circa 2.215 km. Con Kalbarri, Shark Bay, Ningaloo e Karijini diventano circa 3.300 km e 41 ore di guida, quindi prenditi 15 giorni e parti tra maggio e settembre. Nel 2026 un ciclone ha fatto chiudere i campeggi di Ningaloo, e diversi sono ancora chiusi.",
       "sections": [
         {
-          "heading": "Da Perth a Shark Bay",
+          "heading": "I 15 giorni, tratta per tratta",
           "body": [
-            "Per la prima notte scegli Cervantes o Jurien Bay e visita i Pinnacles fuori dalle ore più calde. Prosegui per Kalbarri passando da Geraldton, lasciando tempo sia per le scogliere sul mare sia per i belvedere sulle gole dell’interno.",
-            "Shark Bay è una deviazione, non una sosta veloce lungo la strada. Se vuoi vedere Monkey Mia, Shell Beach e la zona di Francois Peron, fermati almeno due notti a Denham o in un <a data-guide=\"caravan-park-vs-holiday-park\">caravan park</a> nelle vicinanze."
+            "Tre giorni si resta fermi: uno a Kalbarri, uno a Shark Bay e uno a Ningaloo. In un quarto, a Karijini, si fanno solo brevi spostamenti. La giornata più dura è quella da Exmouth a Tom Price, quasi otto ore al volante, quindi parti alle prime luci.",
+            "Hai poco tempo? Salta Karijini e vai da Exmouth a Port Hedland lungo la costa in due giorni. Risparmi due giorni, ma perdi le gole più belle dello stato."
+          ],
+          "tips": [],
+          "table": {
+            "caption": "Guida in auto senza soste, da calcoli OSRM su dati OpenStreetMap del 28 dicembre 2026, arrotondati. In camper o con la roulotte calcola più tempo.",
+            "head": [
+              "Giorno",
+              "Percorso",
+              "Distanza",
+              "Guida"
+            ],
+            "rows": [
+              [
+                "1",
+                "Perth, Cervantes",
+                "198 km",
+                "2 h 30 min"
+              ],
+              [
+                "2",
+                "Cervantes, Geraldton, Kalbarri",
+                "375 km",
+                "4 h 40 min"
+              ],
+              [
+                "3",
+                "Kalbarri",
+                "0 km",
+                "0 min"
+              ],
+              [
+                "4",
+                "Kalbarri, Denham",
+                "375 km",
+                "4 h 20 min"
+              ],
+              [
+                "5",
+                "Shark Bay",
+                "0 km",
+                "0 min"
+              ],
+              [
+                "6",
+                "Denham, Carnarvon",
+                "326 km",
+                "3 h 45 min"
+              ],
+              [
+                "7",
+                "Carnarvon, Coral Bay",
+                "237 km",
+                "2 h 50 min"
+              ],
+              [
+                "8",
+                "Coral Bay, Exmouth",
+                "152 km",
+                "1 h 50 min"
+              ],
+              [
+                "9",
+                "Cape Range",
+                "0 km",
+                "0 min"
+              ],
+              [
+                "10",
+                "Exmouth, Tom Price",
+                "570 km",
+                "7 h 55 min"
+              ],
+              [
+                "11",
+                "Tom Price, Karijini",
+                "109 km",
+                "1 h 30 min"
+              ],
+              [
+                "12",
+                "Karijini",
+                "0 km",
+                "0 min"
+              ],
+              [
+                "13",
+                "Karijini, Port Hedland",
+                "333 km",
+                "4 h"
+              ],
+              [
+                "14",
+                "Port Hedland, Eighty Mile Beach",
+                "246 km",
+                "3 h 15 min"
+              ],
+              [
+                "15",
+                "Eighty Mile Beach, Broome",
+                "375 km",
+                "4 h 40 min"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Quanto costano i campeggi nei parchi",
+          "body": [
+            "Nei campeggi dei parchi nazionali di questa costa si paga a persona e si prenota su ParkStay, il sito dello stato, fino a 180 giorni prima, pagando con Visa o Mastercard. Per un viaggio a luglio vuol dire gennaio. L’ingresso costa 18 $ a veicolo e vale per più parchi nello stesso giorno. Monkey Mia si paga a parte.",
+            "Nei paesi ci sono i <a data-guide=\"caravan-park-vs-holiday-park\">caravan park</a> (campeggi attrezzati con piazzole e bungalow) con la corrente, e te ne servirà uno ogni tre notti per il bucato e l’aria condizionata. Broome, Exmouth e Coral Bay si riempiono per primi."
           ],
           "tips": [
-            "Cervantes",
-            "Kalbarri National Park",
-            "Denham"
+            "Prenota 180 giorni prima",
+            "Si paga con Visa o Mastercard",
+            "Piazzola con corrente ogni tre notti"
+          ],
+          "table": {
+            "caption": "Tariffe di campeggio nei parchi del Western Australia a persona a notte, lette il 28 dicembre 2026. I bambini sotto i 6 anni non pagano.",
+            "head": [
+              "Servizi",
+              "Adulto",
+              "Ridotto",
+              "Bambino 6-15"
+            ],
+            "rows": [
+              [
+                "Nessuno",
+                "10,50 $",
+                "7 $",
+                "5 $"
+              ],
+              [
+                "WC, tavoli o barbecue",
+                "16 $",
+                "10 $",
+                "5 $"
+              ],
+              [
+                "Docce o tettoie",
+                "21 $",
+                "15 $",
+                "5 $"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Ningaloo dopo il ciclone del 2026",
+          "body": [
+            "Nel 2026 il ciclone Narelle ha devastato questa costa. Le strade e la maggior parte dei campeggi di Cape Range hanno riaperto. Tutti e cinque i campeggi del Nyinggulara National Park erano ancora chiusi al nostro controllo del 28 dicembre 2026: Janes Bay, North Lefroy, South Lefroy Bay, Point Billie e Winderabandi. Il campeggio 14 Mile a Warroora chiude del tutto dal 1º gennaio 2027 per lavori di ripristino.",
+            "Osprey Bay ha 46 piazzole a 16 $ per adulto e Kurrajong ne ha 35. Nessuno dei due ha <a data-guide=\"camping-water-planning\">acqua potabile</a>. A Turquoise Bay la corrente va da sud a nord: cammina verso sud lungo la spiaggia, lasciati trasportare indietro sopra i coralli ed esci prima della punta di sabbia all’estremità nord."
+          ],
+          "tips": [
+            "Controlla ParkStay prima di partire",
+            "Porta tutta l’acqua che ti serve",
+            "Esci dall’acqua prima della punta nord"
           ]
         },
         {
-          "heading": "Ningaloo e Karijini",
+          "heading": "Kalbarri e Shark Bay",
           "body": [
-            "Il Cape Range National Park ed Exmouth meritano più notti. Nella stagione secca prenota presto i campeggi del parco nazionale e verifica acqua, ombra e regole sui generatori. Coral Bay è più piccola e spesso affollata.",
-            "La svolta verso l’interno per Karijini aggiunge parecchia distanza. Strade, caldo e accesso alle gole cambiano con le condizioni. Dormi in un campeggio autorizzato e porta più acqua di quanta ne servirebbe in una giornata sulla costa."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Dal Pilbara a Broome",
-          "body": [
-            "Spezza l’ultimo tratto intorno a Port Hedland o a Eighty Mile Beach invece di forzare una giornata lunghissima. I roadhouse (stazioni di servizio isolate con bar e spesso camere) possono avere orari limitati, quindi fai rifornimento prima di averne bisogno.",
-            "A Broome è facile fermarsi per un po’. Nella stagione secca i <a data-guide=\"caravan-park-vs-holiday-park\">caravan park</a> sono al completo, soprattutto durante le vacanze scolastiche e i grandi eventi. Prenota prima di lasciare il Pilbara."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Le distanze cambiano il modo di pianificare",
-          "body": [
-            "Da Perth a Broome sono circa 2.200 chilometri e i paesi sono lontani tra loro, con lunghi tratti in cui il prossimo distributore è a diverse centinaia di chilometri. È il viaggio in cui pianificare l’autonomia smette di essere teoria.",
-            "Dieci giorni sono il minimo per fermarsi a Kalbarri, Shark Bay, Coral Bay ed Exmouth. Con due settimane puoi aggiungere Karijini, la migliore deviazione del percorso, che aggiunge circa 600 chilometri.",
-            "Prenota gli alloggi a Exmouth, Coral Bay e Broome nella stagione secca, perché si riempiono di viaggiatori del sud che scappano dall’inverno e non c’è posto di riserva."
+            "A Kalbarri vai presto a vedere la Nature's Window e la gola del fiume. Da novembre a marzo il Loop Trail è chiuso dopo le 7 di mattina per il caldo. Tra Geraldton e Carnarvon, dopo Northampton gli unici centri abitati sono le roadhouse, stazioni di servizio isolate con bar, quindi fai il pieno a Geraldton.",
+            "Shark Bay è molto lontana dall’autostrada, ed è per questo che si merita due notti. All’andata guarda le stromatoliti di Hamelin Pool e Shell Beach, e la mattina dopo vai a Monkey Mia."
           ],
           "tips": [
-            "Circa 2.200 km",
-            "Dieci giorni come minimo, meglio due settimane",
-            "Al nord nella stagione secca è tutto esaurito"
+            "D’estate, Loop Trail prima delle 7",
+            "Carburante a Geraldton",
+            "Due notti a Denham"
           ]
         },
         {
-          "heading": "Ningaloo è il motivo per partire",
+          "heading": "Karijini: acqua, freddo e piene improvvise",
           "body": [
-            "A Coral Bay e a Turquoise Bay la Ningaloo Reef arriva a pochi metri dalla spiaggia, ed è la grande barriera corallina più accessibile del Paese. Si fa snorkeling direttamente dalla sabbia, senza barca.",
-            "Le gite con gli squali balena si fanno all’incirca da marzo a luglio e le nuotate con le megattere più avanti nella stagione. Per entrambe i posti finiscono presto ed entrambe dipendono dal meteo: tieni un giorno di margine e prenota all’inizio del soggiorno, non alla fine.",
-            "A Turquoise Bay c’è un drift snorkel, dove la corrente ti porta lungo la barriera. Esci prima del banco di sabbia all’estremità meridionale, perché la corrente prosegue oltre e tornare indietro controcorrente è davvero faticoso."
+            "Il Dales Campground ha 153 piazzole senza corrente, niente <a data-guide=\"campfires-camping-australia\">fuochi da campo</a> e niente acqua potabile. Le docce più vicine sono al centro visitatori, a 12 km, che chiude da dicembre a febbraio. Karijini Eco Retreat, dall’altro lato del parco, ha piazzole con corrente. Fai il pieno a Tom Price, perché nel parco non c’è carburante.",
+            "In queste gole sono morte delle persone. Non entrare mai se piove da qualche parte nelle vicinanze. Dopo le forti piogge di Natale 2026, le gole Weano, Hancock e Dales sono state chiuse. Da aprile a settembre le pozze restano molto fredde, quindi porta una maglia in neoprene."
           ],
           "tips": [
-            "Snorkeling direttamente dalla spiaggia",
-            "Squali balena all’incirca da marzo a luglio",
-            "Esci presto dal drift snorkel di Turquoise Bay"
+            "Carburante e spesa a Tom Price",
+            "Se piove, niente gole",
+            "Porta qualcosa di caldo per nuotare"
           ]
         },
         {
-          "heading": "Karijini e le gole",
+          "heading": "Caldo, stagione delle piogge e ultimo tratto a nord",
           "body": [
-            "Il Karijini National Park si trova nell’interno rispetto alla costa e ha le gole più belle del <a data-guide=\"camping-rules-western-australia\">Western Australia</a>: a Dales Gorge, Hancock Gorge e Weano si nuota in pozze profonde. Il parco è isolato e le strade per arrivarci hanno tratti non asfaltati.",
-            "I percorsi nelle gole sono classificati per difficoltà e alcuni sono davvero impegnativi, con passaggi in arrampicata, acqua fredda e spazi stretti. In queste gole sono morte delle persone, e il pericolo specifico è la piena improvvisa dopo la pioggia. Non entrare in una gola se è prevista pioggia in qualsiasi punto a monte.",
-            "Dentro il parco non c’è carburante e i servizi più vicini sono a Tom Price o ad Auski. Arriva con il serbatoio pieno, tanta acqua e cibo a sufficienza, perché i campeggi sono essenziali e non c’è alcun negozio."
+            "La stagione secca va da maggio a ottobre. Da novembre ad aprile cicloni e alluvioni chiudono le strade in tutto il Pilbara, e il caldo rende il campeggio un tormento. Porta dieci litri d’acqua a persona per ogni giorno lontano dai paesi, più una riserva.",
+            "Da Port Hedland a Broome la strada è lunga, piatta e vuota. Le roadhouse di Pardoo e Sandfire sono i principali punti di rifornimento. Spezza il viaggio a Eighty Mile Beach, poi aggiungi una o due notti a Broome alla fine."
           ],
           "tips": [
-            "Nessun distributore dentro Karijini",
-            "Le gole si allagano all’improvviso dopo la pioggia",
-            "Alcuni percorsi sono davvero impegnativi"
+            "Meglio da maggio a settembre",
+            "Dieci litri a persona al giorno",
+            "Non guidare al crepuscolo"
           ]
         },
         {
-          "heading": "Stagione, caldo e stagione delle piogge",
+          "heading": "Organizza Perth-Broome con AussieCamps",
           "body": [
-            "Il percorso funziona nella stagione secca, all’incirca da maggio a ottobre, quando il nord è caldo e asciutto e le strade sono aperte. La <a data-guide=\"best-time-camping-australia\">stagione delle piogge</a> porta caldo estremo, umidità, cicloni e strade chiuse in tutto il Pilbara e nel Kimberley.",
-            "Anche nella stagione secca le temperature di giorno a nord di Carnarvon sono alte e il sole è fortissimo. Porta molta più acqua di quanta sembri necessaria, parti presto per le camminate e usa le ore centrali per stare in un posto all’ombra.",
-            "La stagione dei cicloni va all’incirca da novembre ad aprile nel nord-ovest. Se viaggi in quel periodo, controlla gli avvisi ogni giorno e tieni presente che un ciclone chiude strade e paesi con poco preavviso."
+            "Aggiungi le quattordici soste notturne a un viaggio in AussieCamps e l’app mostra la distanza di ogni tratta. Così vedi in anticipo quando ti aspetta una giornata da 570 km.",
+            "Accanto a ogni campeggio del parco salva un <a data-guide=\"caravan-park-vs-holiday-park\">caravan park</a>, nel caso ParkStay segnali una chiusura. Le schede dei luoghi si aprono anche senza campo, cioè per gran parte di questa strada. L’app è per iPhone."
           ],
           "tips": [
-            "Stagione secca da maggio a ottobre",
-            "Cicloni da novembre ad aprile",
-            "Cammina presto, riposa nelle ore centrali"
-          ]
-        },
-        {
-          "heading": "Shark Bay e le tappe intermedie",
-          "body": [
-            "Shark Bay è un sito Patrimonio dell’Umanità, con i delfini di Monkey Mia, gli stromatoliti di Hamelin Pool e Shell Beach, fatta interamente di conchiglie per metri di profondità. È una deviazione importante dalla highway e merita una giornata intera.",
-            "Kalbarri si trova tra Perth e Shark Bay, con scogliere sul mare e le gole dell’interno, tra cui Nature's Window. Il parco chiude i sentieri quando il caldo è estremo, quindi in estate bisogna partire presto.",
-            "Broome merita due notti, per Cable Beach, per la Staircase to the Moon nelle date giuste e per la storia della pesca delle perle al museo.",
-            "Karijini e Ningaloo sono entrambe molto lontane dalla highway: decidi quale includere prima di partire da Perth, invece di cercare di infilarle tutte e due in un programma stretto."
-          ],
-          "tips": [
-            "Shark Bay è una deviazione da una giornata intera",
-            "Kalbarri chiude i sentieri con il caldo",
-            "Gli stromatoliti valgono una visita"
+            "Un paese di riserva per ogni parco",
+            "Salva tutto prima di Geraldton"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Quanto ci vuole in auto da Perth a Broome?",
+          "Per la via diretta sono circa 2.215 km e 26 ore al volante, quindi da tre a quattro giorni. Con Kalbarri, Shark Bay, Ningaloo e Karijini calcola 15 giorni per circa 3.300 km."
+        ],
+        [
+          "Qual è il periodo migliore per andare da Perth a Broome in auto?",
+          "Da maggio a settembre. È secco e le giornate sono calde. Da novembre ad aprile cicloni e alluvioni possono chiudere le strade, e il caldo è estremo."
+        ],
+        [
+          "I campeggi di Ningaloo sono aperti dopo il ciclone Narelle?",
+          "La maggior parte dei campeggi del Cape Range National Park ha riaperto. Il 28 dicembre 2026 tutti e cinque i campeggi del Nyinggulara National Park erano ancora chiusi, e il 14 Mile chiude dal 1º gennaio 2027. Controlla ParkStay prima di andare."
+        ],
+        [
+          "Serve un 4x4 per andare da Perth a Broome?",
+          "No. La strada principale è asfaltata e in camper si arriva a Kalbarri, Exmouth e Cape Range. Karijini ha alcune strade sterrate, quindi informati dopo la pioggia e controlla il contratto di noleggio."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Calcoli OSRM su dati OpenStreetMap (28 dicembre 2026)"
+        },
+        {
+          "label": "Explore Parks WA: tariffe di campeggio"
+        },
+        {
+          "label": "Explore Parks WA: Cape Range National Park"
+        },
+        {
+          "label": "Explore Parks WA: Karijini National Park"
+        },
+        {
+          "label": "Explore Parks WA: Kalbarri National Park"
+        }
+      ],
       "priceTable": null
     },
     "brisbane-to-cape-tribulation": {
@@ -2218,109 +2641,274 @@
       "priceTable": null
     },
     "south-west-wa-camping-loop": {
-      "title": "Campeggio nel sud-ovest del Western Australia: giro da Perth",
-      "description": "Vigneti, foreste di karri giganti e baie di granito sul bordo verde del Western Australia. Margaret River, foreste di karri, Albany, Esperance e la stagione dei fiori selvatici.",
+      "title": "South West WA on the road: 12 giorni in campeggio da Perth 2027",
+      "description": "Anello di 12 giorni da Perth per Margaret River, foresta di karri, Albany, Esperance e Wave Rock: tappe, campeggi nei parchi, prezzi e alberi da scalare.",
       "region": "Costa del Western Australia",
       "imageAlt": "Baia turchese nel sud-ovest del Western Australia",
-      "intro": "Un giro da Perth a Esperance si può fare in dieci giorni, ma con due settimane Margaret River, le foreste di karri e la costa sud diventano luoghi veri e non semplici soste per fare il pieno.",
+      "intro": "Questo anello tocca Margaret River, la foresta di karri (i giganteschi eucalipti locali), Albany e la sabbia bianca vicino a Esperance, poi taglia verso casa passando da Wave Rock. Sono circa 2.150 km in 12 giorni, tutti fattibili con un’auto normale o un camper. Vieni a settembre o ottobre per i fiori selvatici e le balene, oppure a marzo per l’acqua calda senza folla.",
       "sections": [
         {
-          "heading": "Da Perth ai capi",
+          "heading": "L’anello in 12 giorni",
           "body": [
-            "Vai a sud passando da Bunbury verso Busselton e Margaret River. I <a data-guide=\"caravan-park-vs-holiday-park\">caravan park</a> (campeggi attrezzati con piazzole e bungalow) sono tanti, mentre i campeggi dei parchi nazionali richiedono più attenzione a prenotazione, acqua e condizioni di rischio incendi.",
-            "Hamelin Bay e i capi sono esposti ai cambi di vento. Scegli il lato della costa in base alle previsioni, invece di bloccare ogni notte con mesi di anticipo."
+            "Tre posti meritano due notti: Margaret River, Albany e Lucky Bay. L’unica faticaccia è il ritorno, più di cinque ore fino a Hyden, ma Wave Rock a fine giornata ripaga.",
+            "Con dieci giorni, punta verso casa da Albany e prendi l’Albany Highway fino a Perth, 426 km. Così perdi Esperance, quindi fallo solo se non puoi evitarlo."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Guida in auto senza soste, da calcoli OSRM su dati OpenStreetMap del 28 dicembre 2026, arrotondati.",
+            "head": [
+              "Giorno",
+              "Percorso",
+              "Distanza",
+              "Guida"
+            ],
+            "rows": [
+              [
+                "1",
+                "Perth, Busselton, Margaret River",
+                "274 km",
+                "3 h 25 min"
+              ],
+              [
+                "2",
+                "Margaret River",
+                "0 km",
+                "0 min"
+              ],
+              [
+                "3",
+                "Margaret River, Augusta, Pemberton",
+                "168 km",
+                "2 h 5 min"
+              ],
+              [
+                "4",
+                "Pemberton, Walpole",
+                "120 km",
+                "1 h 35 min"
+              ],
+              [
+                "5",
+                "Walpole, Denmark, Albany",
+                "120 km",
+                "1 h 40 min"
+              ],
+              [
+                "6",
+                "Albany",
+                "0 km",
+                "0 min"
+              ],
+              [
+                "7",
+                "Albany, Bremer Bay",
+                "181 km",
+                "2 h 15 min"
+              ],
+              [
+                "8",
+                "Bremer Bay, Hopetoun",
+                "261 km",
+                "3 h 5 min"
+              ],
+              [
+                "9",
+                "Hopetoun, Esperance, Lucky Bay",
+                "251 km",
+                "3 h 15 min"
+              ],
+              [
+                "10",
+                "Lucky Bay",
+                "0 km",
+                "0 min"
+              ],
+              [
+                "11",
+                "Lucky Bay, Esperance, Hyden",
+                "446 km",
+                "5 h 25 min"
+              ],
+              [
+                "12",
+                "Hyden, Perth",
+                "331 km",
+                "4 h 5 min"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Dalla terra dei karri ad Albany",
+          "heading": "Campeggi e prezzi lungo la strada",
           "body": [
-            "A Pemberton e Walpole il surf lascia il posto a foreste alte, notti più fresche e strade tortuose. Dai all’attrezzatura bagnata il tempo di asciugarsi e fai attenzione agli animali selvatici nei tratti all’ombra.",
-            "Albany è un’ottima sosta di due notti per ripartire, con storia, passeggiate sulla costa, cibo e officine. L’estate resta stagione di incendi anche quando la foresta sembra verde."
+            "I campeggi nei parchi nazionali sono il motivo per fare questo anello, e quelli belli vanno prenotati online, fino a 180 giorni prima. Ogni persona può prenotare una sola piazzola, quindi gli amici devono fare la loro prenotazione. Nessuno ha la corrente.",
+            "Nella maggior parte dei parchi l’ingresso costa 18 $ a veicolo, si paga una volta per tutto il soggiorno e vale per più parchi nello stesso giorno. Il Leeuwin-Naturaliste, dove si trova Conto, non ha biglietto d’ingresso."
           ],
           "tips": [
-            "Pemberton",
-            "Walpole",
-            "Albany"
+            "Prenota prima Lucky Bay",
+            "Una piazzola a persona",
+            "Riempi il serbatoio dell’acqua in paese"
+          ],
+          "table": {
+            "caption": "Prezzo di una notte per due adulti. Campeggi nei parchi: tariffe dello stato per tipo di servizi, lette il 28 dicembre 2026. Caravan park: mercoledì 17 febbraio 2027.",
+            "head": [
+              "Campeggio",
+              "Vicino a",
+              "In due",
+              "Corrente"
+            ],
+            "rows": [
+              [
+                "Conto",
+                "Margaret River",
+                "Da 32 $",
+                "No"
+              ],
+              [
+                "Warren",
+                "Pemberton",
+                "Da 32 $ più ingresso",
+                "No"
+              ],
+              [
+                "Shannon",
+                "Tra Pemberton e Walpole",
+                "Da 32 $ più ingresso",
+                "No"
+              ],
+              [
+                "Bettys Beach",
+                "Albany",
+                "Gratis",
+                "No"
+              ],
+              [
+                "Bremer Bay Caravan Park",
+                "Bremer Bay",
+                "45 $",
+                "Sì"
+              ],
+              [
+                "Hopetoun Beachside",
+                "Hopetoun",
+                "45 $",
+                "Sì"
+              ],
+              [
+                "Lucky Bay",
+                "Esperance",
+                "42 $ più ingresso",
+                "No"
+              ],
+              [
+                "Pink Lake Holiday Park",
+                "Esperance",
+                "54 $",
+                "Sì"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Margaret River senza pullman turistici",
+          "body": [
+            "Conto è un grande campeggio tra gli alberi, a 4 km dalla spiaggia. Non c’è <a data-guide=\"camping-water-planning\">acqua potabile</a>. Da lì in un giorno puoi fare a piedi un pezzo del Cape to Cape Track, vedere la Lake Cave e attraversare in auto i karri di Boranup.",
+            "Scegli una grotta, non tre, e il tratto di costa adatto al vento che tira. Se vuoi degustare vini, prenota un autista. Le cantine sono troppo distanti per andarci a piedi."
+          ],
+          "tips": [
+            "Fai acqua prima di Conto",
+            "Una grotta basta"
           ]
         },
         {
-          "heading": "Esperance e Cape Le Grand",
+          "heading": "La foresta di karri e gli alberi da scalare",
           "body": [
-            "Il tratto da Albany a Esperance è abbastanza lungo da meritare una pausa. Arriva a Cape Le Grand con cibo, acqua e un campeggio già confermato, se dormi dentro il parco.",
-            "Poter accedere alla spiaggia non significa che ogni veicolo possa stare sulla sabbia. Prima di lasciare le strade asfaltate controlla le condizioni locali, i consigli sugli pneumatici e le esclusioni del noleggio."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Fiori selvatici e la stagione",
-          "body": [
-            "La stagione dei fiori selvatici del <a data-guide=\"camping-rules-western-australia\">Western Australia</a> va più o meno da agosto a novembre e si sposta verso sud con l’avanzare dell’anno; il sud-ovest dà il meglio a settembre e ottobre. È una delle più vaste fioriture selvatiche del pianeta.",
-            "La primavera è anche il momento in cui passano le balene e il tempo è mite, il che ne fa la finestra migliore in assoluto per questo giro. L’estate è calda e secca all’interno, anche se la costa resta piacevole.",
-            "L’inverno porta pioggia e freddo al sud-ovest, e anche se le foreste sono bellissime in quella stagione, campeggiare è molto meno comodo e alcune piste sterrate diventano difficili."
+            "Il Gloucester Tree vicino a Pemberton ha riaperto a giugno 2026. Si sale su pioli di metallo, senza imbracatura, fino a una piattaforma panoramica a 37 m. Il Bicentennial Tree è in fase di ristrutturazione e per ora si arriva solo alla prima piattaforma, a 20 m. Nessuno dei due è adatto ai bambini, e con vento o pioggia sono un tormento.",
+            "Warren ha solo sei piazzole lungo il fiume. Se è pieno, Shannon è più grande. Vicino a Walpole, il Tree Top Walk ti porta tra gli alberi di tingle su una passerella in pendenza, senza arrampicarti."
           ],
           "tips": [
-            "Fiori selvatici da agosto a novembre",
-            "Settembre e ottobre sono il picco",
-            "In primavera fiori e balene insieme"
+            "Gloucester Tree: 37 m, senza imbracatura",
+            "Bicentennial Tree: per ora 20 m",
+            "Per tutti gli altri, il Tree Top Walk"
           ]
         },
         {
-          "heading": "Foreste di karri e alberi da scalare",
+          "heading": "Da Albany a Lucky Bay",
           "body": [
-            "Le foreste di karri intorno a Pemberton e Walpole ospitano alcuni dei più alti alberi a legno duro del mondo. La Valley of the Giants Tree Top Walk, vicino a Walpole, è una passerella sospesa a quaranta metri d’altezza tra le chiome.",
-            "Il Gloucester Tree e il Dave Evans Bicentennial Tree sono torri di avvistamento antincendio che si possono scalare, con pioli di metallo conficcati nel tronco e senza imbracatura di sicurezza. Sono davvero esposti e non fanno per chi ha dubbi sulle altezze.",
-            "Le Beedelup Falls e il Karri Forest Explorer drive collegano il meglio del territorio forestale, e al suo interno ci sono diversi campeggi. In alta stagione prenota tramite il sistema dei parchi del WA."
+            "Ad Albany vai a vedere il National Anzac Centre, The Gap e il Natural Bridge. Poi la costa si svuota. Bremer Bay e Hopetoun sono alle due estremità del Fitzgerald River National Park, che in primavera ha i fiori selvatici più belli.",
+            "Lucky Bay ha 56 piazzole su ghiaia, docce che possono essere fredde e canguri in spiaggia. Non si può riservare una piazzola precisa, quindi arriva entro pranzo. Niente fuochi, niente cani e niente <a data-guide=\"camping-water-planning\">acqua potabile</a>. A Esperance fai scorta di acqua, carburante e cibo."
           ],
           "tips": [
-            "Tree Top Walk a Walpole",
-            "Gli alberi da scalare non hanno imbracatura",
-            "In primavera prenota le piazzole dei parchi del WA"
+            "A Lucky Bay entro pranzo",
+            "Spesa a Esperance",
+            "Non dare cibo ai canguri"
           ]
         },
         {
-          "heading": "Margaret River e la costa",
+          "heading": "Stagioni, surf e incendi",
           "body": [
-            "Margaret River è la regione del vino, ma il motivo per campeggiare qui è la costa, con una fila di spot da surf, grotte calcaree e il Cape to Cape Track, che corre per 123 chilometri tra i due fari.",
-            "Le grotte di Jewel, Lake e Mammoth hanno biglietti separati e conviene sceglierne qualcuna invece di farle tutte. La Ngilgi Cave, vicino a Yallingup, è la più accessibile.",
-            "Le degustazioni nelle cantine spesso costano una quota che viene scalata dagli acquisti, e spostarsi in bici da una cantina all’altra qui non è pratico perché le distanze sono più grandi di quanto sembrino. Se vuoi assaggiare come si deve, affidati a un tour."
+            "Da agosto a novembre la fioritura si sposta verso sud. Settembre e ottobre sono i mesi migliori da queste parti, e le balene sono ancora vicine a riva. L’inverno è umido e fresco. Da dicembre a marzo è secco e a Natale c’è folla, e i <a data-guide=\"campfires-camping-australia\">divieti di fuochi</a> sono frequenti anche dove la foresta sembra verde.",
+            "Molte di queste spiagge non hanno bagnini, hanno forti correnti di risacca e ogni tanto qualche squalo. Fai il bagno a Greens Pool vicino a Denmark, dove i massi di granito tengono fuori il mare aperto. Su questa costa stai lontano dagli scogli bagnati: le onde hanno trascinato via delle persone."
           ],
           "tips": [
-            "Il Cape to Cape Track è lungo 123 km",
-            "Scegli una o due grotte",
-            "Le cantine sono troppo distanti per la bici"
+            "Fiori a settembre e ottobre",
+            "Bagno a Greens Pool",
+            "Lontano dagli scogli bagnati"
           ]
         },
         {
-          "heading": "Squali, correnti di risacca e nuotare in sicurezza",
+          "heading": "Organizza l’anello con AussieCamps",
           "body": [
-            "La costa del sud-ovest ha surf vero e forti correnti di risacca, e molte spiagge non sono sorvegliate. Nuota tra le bandiere dove ci sono e, dove non ci sono, pensaci bene prima di entrare in acqua.",
-            "Lungo questa costa ci sono squali bianchi e ci sono stati incidenti. La risposta pratica è evitare alba, tramonto e acqua torbida, non nuotare da solo e rispettare qualsiasi chiusura di spiaggia senza discutere.",
-            "Le correnti di risacca (rip current) causano molti più guai degli squali. Se una ti trascina, non nuotare contro corrente: nuota parallelo alla spiaggia finché non sei uscito dalla corrente, oppure galleggia e fai segnali per chiedere aiuto."
+            "Inserisci le undici notti in un viaggio su AussieCamps: vedi quanto è lunga ogni tratta e che tempo fa a Esperance mentre sei ancora a Margaret River.",
+            "Accanto a ogni campeggio del parco salva un <a data-guide=\"caravan-park-vs-holiday-park\">caravan park</a>. Le schede si aprono anche senza campo, e il segnale lo perderai nella foresta e di nuovo a est di Albany. L’app è per iPhone."
           ],
           "tips": [
-            "Molte spiagge non sono sorvegliate",
-            "Evita alba, tramonto e acqua torbida",
-            "Esci dalla corrente nuotando in parallelo alla riva"
-          ]
-        },
-        {
-          "heading": "Albany e la costa sud",
-          "body": [
-            "Albany ha il National Anzac Centre, uno dei migliori musei del Paese, e nei dintorni The Gap e Natural Bridge sulla costa di granito. La penisola di Torndirrup è esposta e spettacolare.",
-            "Denmark e Walpole, tra Albany e Pemberton, hanno la Valley of the Giants e Greens Pool, dove massi di granito riparano un tratto di mare calmo per nuotare. Questa costa è più fresca e più umida del lato di Margaret River.",
-            "Fremantle e Rottnest Island chiudono il giro dal lato di Perth, e Rottnest è una gita in giornata senza auto, raggiungibile in traghetto.",
-            "Il periodo delle fioriture cambia ogni anno con le piogge, quindi controlla i bollettini aggiornati invece di dare per scontato un intervallo di date fisso quando programmi un viaggio in primavera."
-          ],
-          "tips": [
-            "National Anzac Centre ad Albany",
-            "Greens Pool è un’area riparata per nuotare",
-            "La costa sud è più fresca e più umida"
+            "Campeggio nel parco e riserva in paese",
+            "Salva tutto prima di Pemberton"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Quanto tempo serve per un road trip nel South West WA?",
+          "Dodici giorni per l’anello completo con Margaret River, Albany ed Esperance, circa 2.150 km. Ne bastano dieci se torni indietro da Albany."
+        ],
+        [
+          "Si possono ancora scalare gli alberi vicino a Pemberton?",
+          "Sì. Il Gloucester Tree ha riaperto a giugno 2026 e si sale fino a 37 m. Il Bicentennial Tree, in ristrutturazione, è aperto solo fino alla prima piattaforma, a 20 m."
+        ],
+        [
+          "Quanto costa campeggiare a Lucky Bay?",
+          "21 $ a notte per adulto e 5 $ per i bambini dai 6 ai 15 anni, più 18 $ di ingresso al parco per ogni veicolo. Si prenota online, fino a 180 giorni prima."
+        ],
+        [
+          "Quando fioriscono i fiori selvatici nel South West WA?",
+          "Da agosto a novembre, spostandosi verso sud con il passare dei mesi. Settembre e ottobre sono il periodo migliore tra Margaret River ed Esperance."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Calcoli OSRM su dati OpenStreetMap (28 dicembre 2026)"
+        },
+        {
+          "label": "Explore Parks WA: tariffe di campeggio"
+        },
+        {
+          "label": "Explore Parks WA: Conto Campground"
+        },
+        {
+          "label": "Explore Parks WA: Warren Campground"
+        },
+        {
+          "label": "Explore Parks WA: Lucky Bay Campground"
+        },
+        {
+          "label": "Explore Parks WA: Gloucester Tree"
+        },
+        {
+          "label": "Explore Parks WA: Dave Evans Bicentennial Tree"
+        }
+      ],
       "priceTable": null
     },
     "victoria-high-country-camping": {
@@ -6172,120 +6760,228 @@
       "priceTable": null
     },
     "camping-packing-list-australia": {
-      "title": "Lista dei bagagli per campeggiare in Australia",
-      "description": "Cosa mettere in valigia per caldo e freddo, insetti, lunghi tragitti in auto, pasti semplici e notti senza campo. Riparo, cucina, primo soccorso, attrezzatura di recupero e cosa lasciare a casa.",
+      "title": "Campeggio in Australia: cosa portare, checklist 2027 per viaggio",
+      "description": "Cosa portare in campeggio in Australia: la lista per due persone, quanta acqua serve, cosa cambia tra costa, outback e nord e cosa conviene comprare sul posto.",
       "region": "Australia",
       "imageAlt": "Attrezzatura da campeggio sistemata accanto a un veicolo",
-      "intro": "La lista migliore è quella che segue il percorso e il mezzo. Parti da sicurezza e sonno, e aggiungi il comfort solo finché spazio e carico utile lo permettono.",
+      "intro": "Tutto quello che serve a due persone per campeggiare in Australia entra in un’auto piccola, e le cose che si dimenticano sono le taniche per l’acqua, l’ombra e due bende larghe. La prima tabella è la lista base per auto e tenda. La seconda mostra cosa aggiungere per la costa, l’outback, i tropici e le montagne. Se noleggi un camper, salta le righe su letto e cucina.",
       "sections": [
         {
-          "heading": "Dormire e ripararsi",
+          "heading": "La lista base per due",
           "body": [
-            "Porta un riparo adatto a vento e pioggia, un telo da stendere a terra, un materassino isolante e un sacco a pelo per la notte più fredda che ti aspetti. Prova ogni palo, valvola e cerniera prima di partire.",
-            "Una lampada frontale a testa, e tienine una a portata di mano prima di montare il campo."
+            "Tutto quello che c’è qui sta in un’auto piccola con il sedile posteriore abbassato. Carica partendo dall’ultima riga della tabella, così riparo e luci escono per primi quando arrivi col buio.",
+            "Monta la tenda una volta a casa. È il modo più semplice per scoprire che manca un paletto o che il materassino perde."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Cosa serve a due persone per un viaggio di qualsiasi durata con auto e tenda.",
+            "head": [
+              "Categoria",
+              "Cosa portare",
+              "Quantità"
+            ],
+            "rows": [
+              [
+                "Riparo",
+                "Tenda, picchetti di scorta, telo sottotenda",
+                "1"
+              ],
+              [
+                "Ombra",
+                "Telo o tendalino con pali e tiranti",
+                "1"
+              ],
+              [
+                "Notte",
+                "Materassino, sacco a pelo, cuscino",
+                "2 di ciascuno"
+              ],
+              [
+                "Luce",
+                "Torcia frontale e pile di ricambio",
+                "2"
+              ],
+              [
+                "Acqua",
+                "Tanica da 10 litri con rubinetto",
+                "2 o più"
+              ],
+              [
+                "Cucina",
+                "Fornello, gas, pentola, padella, coltello, accendino",
+                "1 set"
+              ],
+              [
+                "Cibo",
+                "Borsa frigo o frigo, contenitore ermetico",
+                "1 di ciascuno"
+              ],
+              [
+                "Pulizia",
+                "Bacinella, sapone, sacchi per i rifiuti, carta igienica",
+                "1 set"
+              ],
+              [
+                "Sole",
+                "Cappello a tesa larga, crema SPF 50, occhiali da sole",
+                "2 di ciascuno"
+              ],
+              [
+                "Insetti",
+                "Repellente, retina per la testa",
+                "2 di ciascuno"
+              ],
+              [
+                "Pronto soccorso",
+                "Kit più bende elastiche larghe",
+                "2 o più bende"
+              ],
+              [
+                "Vestiti",
+                "Pile, giacca impermeabile, scarpe chiuse",
+                "2 di ciascuno"
+              ],
+              [
+                "Elettricità",
+                "Caricatore 12 volt e power bank",
+                "1 di ciascuno"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Acqua, cibo e cucina",
+          "heading": "Cosa cambia a seconda del viaggio",
           "body": [
-            "Usa taniche adatte all’acqua potabile, un fornelletto semplice dove è permesso e pasti che restano utili se il maltempo allunga il viaggio. Conserva il cibo lontano dagli animali selvatici.",
-            "Controlla i divieti su fuochi e gas. Non cucinare mai, e non accendere apparecchi a combustibile, dove dormi in uno spazio chiuso."
+            "L’Australia ha tanti climi. Nel deserto a luglio la notte può scendere sotto zero dopo una giornata a 20 gradi, mentre a Darwin di notte non rinfresca mai. Per i posti in cui dormirai guarda le minime, non solo le massime."
+          ],
+          "tips": [],
+          "table": {
+            "caption": "Da aggiungere alla lista base.",
+            "head": [
+              "Viaggio",
+              "Aggiungi",
+              "Lascia a casa"
+            ],
+            "rows": [
+              [
+                "Costa est e sud",
+                "Picchetti da sabbia, ombra da spiaggia, costume",
+                "Attrezzi di recupero"
+              ],
+              [
+                "Outback e deserto",
+                "Segnalatore satellitare, seconda ruota di scorta, compressore, sacco a pelo caldo",
+                "Cotone pesante"
+              ],
+              [
+                "Nord tropicale",
+                "Tenda in rete, ventilatore, muta antimeduse da novembre a maggio",
+                "Sacco a pelo pesante"
+              ],
+              [
+                "Montagne e Tasmania",
+                "Sacco a pelo da sotto zero, guanti, pantaloni impermeabili",
+                "Ombra da spiaggia"
+              ],
+              [
+                "Camper a noleggio",
+                "Il tuo cuscino, sedie se non incluse, adattatore di corrente",
+                "Letto e cucina"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Quanta acqua portare",
+          "body": [
+            "L’ente dei parchi del <a data-guide=\"camping-rules-south-australia\">South Australia</a> consiglia 6 litri a persona al giorno con clima mite e 10 litri col caldo, più una riserva per tre o quattro giorni nelle zone remote. Per due persone che attraversano l’outback nella stagione calda, due giorni più tre di riserva fanno 100 litri.",
+            "Sulla costa ne serve molta meno, perché in ogni paese c’è un rubinetto. Portane comunque 20 litri, dato che molti campeggi nei parchi nazionali non ne hanno. Dividila in più contenitori, così una perdita non ti lascia a secco."
           ],
           "tips": [
-            "Scorta d’acqua",
-            "Kit di pronto soccorso",
-            "Lampade frontali",
-            "Abbigliamento a strati per ogni tempo",
-            "Sacchetti per i rifiuti"
+            "6 litri a testa se è mite",
+            "10 litri a testa col caldo",
+            "Più taniche, non una sola"
           ]
         },
         {
-          "heading": "Veicolo e comunicazioni",
+          "heading": "Serpenti, sole e caldo: primo soccorso",
           "body": [
-            "Porta la ruota di scorta giusta, il cric, la chiave per le ruote, un manometro e i liquidi di base. Sui percorsi remoti possono servire attrezzatura di recupero e comunicazione satellitare.",
-            "Scarica prenotazioni, contatti di emergenza e note sul percorso. Avvisa qualcuno di quando aspettarsi il tuo prossimo messaggio."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Protezione da sole e caldo: non è un optional",
-          "body": [
-            "L’Australia ha tra i livelli di UV più alti al mondo e ci si scotta in minuti, non in ore, anche con il cielo coperto. Cappello a tesa larga, crema solare ad alta protezione, occhiali da sole e maniche lunghe leggere vanno nello zaino da giornata, non nel bagagliaio.",
-            "Porta più capacità d’acqua di quanta il viaggio sembri richiederne, più un contenitore di riserva a parte. L’acqua è ciò che trasforma un guasto in un’emergenza quando manca, e finché non serve non pesa niente.",
-            "L’ombra è un’attrezzatura. Un telo o un tendalino cambia un campeggio al nord e nell’interno, dove la differenza tra sole e ombra è quella tra un posto vivibile e uno insopportabile."
+            "I morsi di serpente sono rari, ma per trattarli serve materiale che devi avere già con te. Chiama lo 000, tieni la persona immobile, applica sul morso una benda elastica larga e ben stretta, poi fascia tutto l’arto e steccalo. Non lavare, incidere o succhiare il morso. Lascia la benda fino all’ospedale.",
+            "Scottature e colpi di calore sono molto più frequenti. Indossa una maglia con le maniche, cerca l’ombra dalle 11 alle 15 e aggiungi al kit i sali reidratanti. Porta una scorta sufficiente dei farmaci che prendi, con la ricetta, perché nell’outback le farmacie sono molto distanti."
           ],
           "tips": [
-            "Qui gli UV scottano in pochi minuti",
-            "Contenitore d’acqua di riserva a parte",
-            "Un telo è davvero indispensabile"
+            "Due bende elastiche larghe",
+            "Il morso non va lavato",
+            "Sali reidratanti"
           ]
         },
         {
-          "heading": "Insetti, serpenti e pronto soccorso",
+          "heading": "Se arrivi in aereo: cosa portare e cosa comprare",
           "body": [
-            "Un repellente con DEET o picaridina, zanzariere e una retina per la testa proteggono da zanzare, mosche e moscerini. Le bush fly dell’interno in estate sono così insistenti che la retina smette di far ridere nel giro di un giorno.",
-            "Porta bende compressive per i morsi di serpente, almeno due, e impara la tecnica della fasciatura con immobilizzazione dell’arto. L’antiveleno esiste per tutti i serpenti australiani, ma il problema è arrivarci: è la benda a farti guadagnare tempo.",
-            "Una cassetta di pronto soccorso fatta bene, i farmaci personali in quantità sufficiente e un cartoncino con allergie e patologie contano molto di più quando l’ospedale più vicino è a ore di distanza."
+            "Pulisci scarponi, tenda e picchetti prima di volare. L’Australia controlla che sull’attrezzatura da campeggio non ci siano terra e semi, e all’arrivo devi dichiararla. La <a data-guide=\"camping-rules-tasmania\">Tasmania</a> ha regole proprie, anche per chi arriva dal resto del Paese: tende e scarponi vanno dichiarati e devono essere privi di terra e materiale vegetale.",
+            "Le bombolette di gas non possono andare in aereo, quindi comprale dopo l’atterraggio. Tende, sedie e borse frigo costano poco da BCF, Anaconda, Kmart e Bunnings. Porta invece il tuo sacco a pelo e la torcia frontale, dove la qualità fa la differenza."
           ],
           "tips": [
-            "Retina per le bush fly dell’interno",
-            "Almeno due bende compressive",
-            "Impara il bendaggio compressivo con immobilizzazione"
-          ]
-        },
-        {
-          "heading": "Attrezzatura per il veicolo e il recupero",
-          "body": [
-            "Prima di partire verifica che ci siano ruota di scorta, cric e chiave per le ruote e che tu sappia dove agganciare il cric: sui mezzi a noleggio spesso manca qualcosa. Sui percorsi sterrati due ruote di scorta sono lo standard, non un eccesso di prudenza.",
-            "Un kit per riparare le gomme, un compressore e un manometro risolvono il problema più comune sulle strade sterrate. Sgonfiare un po’ le gomme sulle corrugazioni e rigonfiarle dopo è pratica di base nell’outback.",
-            "Per i viaggi remoti aggiungi tavole di recupero, una cinghia con punti di recupero omologati, cavi per l’avviamento e qualche attrezzo. Senza sapere come usarli non servono a niente, quindi esercitati prima di averne bisogno."
-          ],
-          "tips": [
-            "Due ruote di scorta sui percorsi sterrati",
-            "Compressore e manometro per regolare le pressioni",
-            "Esercitati con il recupero prima di averne bisogno"
-          ]
-        },
-        {
-          "heading": "Comunicazioni e navigazione",
-          "body": [
-            "La copertura del telefono sparisce in gran parte dell’interno dell’Australia e lungo buona parte della costa tra un paese e l’altro. Un localizzatore personale (PLB) o un <a data-guide=\"camping-without-phone-signal\">messaggero satellitare</a> è dotazione standard per i viaggi remoti, e costa poco da noleggiare.",
-            "Scarica in anticipo sul telefono le mappe del percorso e, per le tratte davvero isolate, porta mappe di carta di riserva. Un navigatore sul telefono senza dati scaricati e senza campo è peggio che inutile, perché dà false sicurezze.",
-            "Comunica a qualcuno il percorso e l’ora d’arrivo prevista, e avvisalo se qualcosa cambia. È questa sola abitudine a far partire le ricerche al momento giusto e non giorni dopo."
-          ],
-          "tips": [
-            "Noleggia un PLB per le tratte remote",
-            "Scarica le mappe in anticipo",
-            "Di’ a qualcuno che percorso farai"
+            "Pulisci e dichiara l’attrezzatura",
+            "Il gas si compra dopo l’atterraggio",
+            "Porta il sacco a pelo buono"
           ]
         },
         {
           "heading": "Cosa lasciare a casa",
           "body": [
-            "Troppi vestiti, pentole doppie e attrezzatura «non si sa mai» sono le tre cose che riempiono un veicolo senza meritarsi lo spazio. Quasi tutti i viaggi usano solo una parte di ciò che si porta.",
-            "Il peso conta per i consumi e per la tenuta di strada, soprattutto in un camper. Viaggiare più leggeri migliora consumi e stabilità e riduce il tempo perso a spostare roba per arrivare a quello che serve.",
-            "Se puoi, prima di un viaggio lungo fai una notte di prova vicino a casa: scopri cosa manca quando è ancora facile comprarlo.",
-            "Le bende compressive per i morsi di serpente sono l’oggetto più importante che quasi tutti i viaggiatori dimenticano, e due pesano praticamente niente."
+            "Lascia a casa l’accetta, il secondo set di pentole, l’asciugacapelli e metà dei vestiti. D’estate può darsi che il fuoco non sia proprio permesso. Nei giorni di <a data-guide=\"campfires-camping-australia\">Total Fire Ban</a> (divieto totale di accendere fuochi) può essere limitato anche il fornello a gas, quindi porta del cibo che non richiede cottura.",
+            "Il peso conta anche in auto. Ogni borsa in più consuma carburante e va spostata prima di poter dormire. Dopo tre notti, quello che non hai toccato può tornare a casa."
           ],
           "tips": [
-            "In quasi tutti i viaggi si usa solo una piccola parte dell’attrezzatura",
-            "Il peso costa carburante e tenuta di strada",
-            "Di solito il colpevole sono le pentole doppie"
+            "Una pentola, una padella",
+            "Due giorni di cibo senza cottura"
+          ]
+        },
+        {
+          "heading": "Prepara il campeggio con AussieCamps",
+          "body": [
+            "Cosa ti serve dipende da cosa offre il campeggio. AussieCamps indica per ogni posto acqua potabile, docce, corrente, barbecue e <a data-guide=\"dump-points-australia-guide\">punti di scarico</a>, così prima di lasciare il paese sai se devi riempire le taniche.",
+            "Salva le tappe e controlla la minima notturna di ognuna. Le schede si aprono anche senza campo. L’app è per iPhone."
+          ],
+          "tips": [
+            "Filtra per acqua potabile",
+            "Guarda la minima, non la massima"
           ]
         }
       ],
       "faq": [
         [
-          "Cosa mettere in valigia per campeggiare in Australia?",
-          "Molta più acqua di quanta sembri necessaria, una vera protezione solare, un repellente per insetti, un kit di pronto soccorso e qualche capo pesante da mettere a strati, perché nell’interno le notti sono fredde anche dopo una giornata torrida. La guida divide la lista in base al tipo di viaggio."
+          "Cosa bisogna portare per campeggiare in Australia?",
+          "Una tenda, un telo per l’ombra, un letto caldo, torce frontali, un fornello, contenitori per almeno 20 litri d’acqua, protezione solare, repellente per insetti e un kit di pronto soccorso con due bende elastiche larghe. Nella guida c’è la tabella completa per due persone."
         ],
         [
-          "Cosa dimenticano più spesso i viaggiatori in Australia?",
-          "Vestiti caldi, un modo per ricaricare i dispositivi lontano dalla corrente e abbastanza acqua. Poi una mappa di carta o le mappe scaricate in anticipo sul telefono, perché il segnale sparisce molto prima che inizino i posti più belli."
+          "Quanta acqua bisogna portare in campeggio in Australia?",
+          "L’ente dei parchi del South Australia consiglia 6 litri a persona al giorno con clima mite e 10 litri col caldo, più una riserva per tre o quattro giorni nelle zone remote."
+        ],
+        [
+          "Si può portare l’attrezzatura da campeggio in Australia?",
+          "Sì, se è pulita. Togli ogni traccia di terra e semi da scarponi, tende e picchetti, e dichiara l’attrezzatura all’arrivo. Le bombolette di gas non sono ammesse in aereo, quindi comprale lì."
+        ],
+        [
+          "Cosa si dimentica più spesso in un campeggio in Australia?",
+          "Vestiti caldi per le notti fredde nell’interno, un telo per l’ombra e abbastanza contenitori per l’acqua. Poi viene il caricatore 12 volt, perché in molti campeggi dei parchi non c’è corrente."
         ]
       ],
-      "sources": [],
+      "sources": [
+        {
+          "label": "South Australian Arid Lands: sicurezza nell’outback"
+        },
+        {
+          "label": "NSW Poisons Information Centre: bendaggio a pressione e immobilizzazione"
+        },
+        {
+          "label": "Biosecurity Tasmania: attrezzatura ricreativa"
+        },
+        {
+          "label": "Governo del Queensland: animali marini pericolosi"
+        }
+      ],
       "priceTable": null
     },
     "campervan-road-trip-budget-australia": {

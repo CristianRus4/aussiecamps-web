@@ -684,7 +684,12 @@
     "bcf-vs-anaconda": "Setelah perlengkapan dikemas, <a>aplikasi AussieCamps</a> menunjukkan campground mana yang punya air, toilet, atau listrik, sehingga Anda tahu apa yang perlu dibawa.",
     "does-aussiecamps-work-offline": "Jika Anda belum mencobanya di luar jangkauan sinyal, <a>dapatkan AussieCamps untuk iPhone</a>, gratis diunduh, dan lihat pencarian, filter, serta tempat tersimpan tetap berfungsi tanpa sinyal.",
     "aussiecamps-weather-street-view": "Untuk menjalankan pemeriksaan ini pada daftar pilihan Anda sendiri, <a>dapatkan AussieCamps untuk iPhone</a> lalu buka tempat mana pun untuk melihat cuaca, Street View, foto, biaya, dan peringatannya.",
-    "aussiecamps-costs-in-your-currency": "Untuk melihat biaya dalam mata uang Anda sendiri, <a>dapatkan AussieCamps untuk iPhone</a>, lalu pilih mata uang Anda di pengaturan dan atur kurs konversi sekali saja."
+    "aussiecamps-costs-in-your-currency": "Untuk melihat biaya dalam mata uang Anda sendiri, <a>dapatkan AussieCamps untuk iPhone</a>, lalu pilih mata uang Anda di pengaturan dan atur kurs konversi sekali saja.",
+    "perth-to-broome-road-trip": "Masukkan tempat bermalam Anda ke <a>aplikasi AussieCamps</a> untuk melihat jarak tiap etape dan cadangan untuk setiap area kemah taman.",
+    "east-coast-road-trip-sydney-cairns": "Susun rutenya di <a>aplikasi AussieCamps</a> untuk melihat setiap etape dan area kemah di dekatnya.",
+    "great-ocean-road-camping-guide": "<a>Aplikasi AussieCamps</a> menampilkan caravan park di pesisir dan area kemah Otway dalam satu peta.",
+    "south-west-wa-camping-loop": "Temukan area kemah taman dan cadangan berlistrik di dekat masing-masing di <a>aplikasi AussieCamps</a>.",
+    "camping-packing-list-australia": "Cek area kemah mana yang punya air minum dan listrik di <a>aplikasi AussieCamps</a>, dan bawaan Anda bisa lebih ringkas."
   },
   "pitchUi": {
     "eyebrow": "AussieCamps untuk iPhone",
@@ -1001,321 +1006,739 @@
   },
   "articles": {
     "great-ocean-road-camping-guide": {
-      "title": "Panduan berkemah Great Ocean Road: rute 3 hari",
-      "description": "Pantai ombak, tikungan hutan hujan, dan matahari terbenam terakhir di atas Twelve Apostles. Tiga hari dari Torquay, tempat berkemah yang sebenarnya dan kapan melihat Twelve Apostles.",
+      "title": "Camping Great Ocean Road: Itinerary 3 Hari untuk 2027",
+      "description": "Tiga hari di Great Ocean Road dengan area kemah tiap malam, aturan pesan baru Twelve Apostles, kemah Otway, harga caravan park, dan penutupan jalan 2027.",
       "region": "Victoria Coast",
       "imageAlt": "Pesisir Great Ocean Road di Victoria",
-      "intro": "Tiga hari memberi Great Ocean Road ruang bernapas yang cukup untuk jalan kaki ke mercusuar, jalan memutar hutan, dan satu malam di samping Southern Ocean. Berkendaralah ke barat dari Torquay dan jaga malam terakhir dekat Port Campbell atau Warrnambool.",
+      "intro": "Tiga hari cukup untuk menyusuri Great Ocean Road dari Melbourne ke Warrnambool dan menikmati Otways dengan benar. Perubahan besarnya ada di Twelve Apostles: sejak 16 Oktober 2026, Anda harus memesan slot waktu sebelum datang. Urus itu dulu, baru area kemah.",
       "sections": [
         {
-          "heading": "Hari 1: Torquay ke Apollo Bay",
+          "heading": "Tiga hari perjalanan",
           "body": [
-            "Tinggalkan Melbourne lebih awal dan jadikan Torquay pemberhentian pertama yang layak. Bells Beach, Point Addis, dan jalan puncak tebing di sekitar Aireys Inlet lebih baik dinikmati sebelum lalu lintas sore menumpuk.",
-            "Apollo Bay cocok untuk malam pertama. Holiday park memberi shower, listrik, dan pasokan ulang yang mudah, sedangkan perkemahan taman nasional di dekatnya menawarkan basis lebih tenang. Pesan akhir pekan musim panas jauh hari."
+            "Berkendaralah dari timur ke barat. Anda berada di sisi laut, jadi setiap titik pandang tinggal belok kiri dengan mudah. Jalan pesisirnya sekitar 390 km dari Melbourne ke Warrnambool termasuk memutar ke Cape Otway, dan lajunya lambat: perkirakan 50 sampai 60 km per jam di sebagian besar ruas.",
+            "Pulanglah lewat jalan raya pedalaman, sekitar tiga setengah jam dari Warrnambool. Kalau hanya punya dua hari, berbaliklah di Port Campbell."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Berkendara dengan mobil tanpa berhenti, dari perhitungan rute OSRM pada data OpenStreetMap tanggal 28 Desember 2026, dibulatkan.",
+            "head": [
+              "Hari",
+              "Rute",
+              "Jarak",
+              "Waktu tempuh",
+              "Bermalam"
+            ],
+            "rows": [
+              [
+                "1",
+                "Melbourne, Torquay, Lorne, Apollo Bay",
+                "196 km",
+                "3 jam 10 mnt",
+                "Apollo Bay"
+              ],
+              [
+                "2",
+                "Apollo Bay, Cape Otway, Johanna Beach",
+                "69 km",
+                "1 jam 20 mnt",
+                "Johanna Beach atau Aire River East"
+              ],
+              [
+                "3",
+                "Twelve Apostles, Port Campbell, Warrnambool",
+                "125 km",
+                "2 jam",
+                "Warrnambool"
+              ],
+              [
+                "4",
+                "Warrnambool, Melbourne, pedalaman",
+                "256 km",
+                "3 jam 25 mnt",
+                "Rumah"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Hari 2: Cape Otway dan hutan",
+          "heading": "Twelve Apostles kini wajib dipesan",
           "body": [
-            "Berbelok ke Great Otway National Park untuk hutan tinggi, air terjun, dan pesisir Cape Otway. Aire River East dan Aire River West adalah basis yang berguna saat kondisi akses cocok dengan kendaraan Anda. Johanna Beach terbuka tetapi berkesan dalam cuaca tenang.",
-            "Harapkan sinyal lemah jauh dari kota. Bawa air, periksa pembatasan api, dan jangan mengandalkan tiba terlambat di area perkemahan kecil. Angin pesisir bisa membuat prakiraan ringan terasa jauh lebih dingin setelah matahari terbenam."
+            "Pusat pengunjung baru, Keerray Woorroong, dibuka pada Oktober 2026, dan kunjungan dipesan per jam di twelveapostles.org.au. Masuk gratis sampai 12 April 2027. Harga setelahnya belum diumumkan saat kami cek. Anda mungkin bisa masuk tanpa pesanan jika masih ada tempat, tetapi jangan mengandalkannya pada Januari.",
+            "Pusat pengunjung buka dari pukul 8 pagi sampai 8 malam, dengan kedatangan terakhir pukul 7 malam. Tempat parkir buka dari pukul 6 pagi sampai 9 malam. Di tengah musim panas, matahari terbenam beberapa menit sebelum pukul 9 malam, jadi Anda sempat melihat cahaya berubah tetapi harus langsung pergi sesudahnya. Loch Ard Gorge dan Gibson Steps berada di dekatnya dan merupakan perhentian terpisah."
           ],
           "tips": [
-            "Aire River East Campground",
-            "Johanna Beach Campground",
-            "Apollo Bay Holiday Park"
+            "Pesan slot sebelum area kemah",
+            "Gratis sampai 12 April 2027",
+            "Keluar dari parkiran sebelum 9 malam"
           ]
         },
         {
-          "heading": "Hari 3: Port Campbell dan tebing barat",
+          "heading": "Berkemah di Great Otway National Park",
           "body": [
-            "Capai Twelve Apostles lebih awal, lalu lanjutkan ke Loch Ard Gorge dan titik pandang yang lebih tenang di luar Port Campbell. Pemandangan membaik saat Anda menyisakan waktu untuk berjalan, bukan mengumpulkan titik pandang lewat kaca depan.",
-            "Selesaikan di Port Campbell atau lanjutkan ke Warrnambool untuk pilihan <a data-guide=\"caravan-park-vs-holiday-park\">taman karavan</a>, belanjaan, dan bahan bakar yang lebih luas. Jika Anda kembali ke Melbourne, jalan raya pedalaman lebih cepat daripada menelusuri ulang pesisir."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Berkendaralah ke arah barat",
-          "body": [
-            "Bepergian dari Melbourne ke Warrnambool menempatkan Anda di sisi laut jalan, yang penting pada rute di mana titik pandang hampir semuanya di pesisir. Ke arah timur Anda menghabiskan perjalanan menyeberangi lalu lintas untuk mencapai setiap pemberhentian.",
-            "Jalan sempit, berkelok, dan sibuk dengan bus wisata, dan memiliki catatan kecelakaan buruk yang melibatkan pengemudi pengunjung. Peluang menyalip jarang dan tempat menepi kecil, jadi rencanakan rata-rata lambat dan biarkan lalu lintas lebih cepat lewat.",
-            "Sisakan tiga hari minimum. Dilakukan dalam satu hari menjadi empat jam konsentrasi melewati hal yang tidak Anda singgahi, penyesalan tunggal yang paling umum di rute ini."
+            "Tujuh area kemah yang bisa dicapai mobil adalah Allenvale, Jamieson Creek, Blanket Bay, Parker Hill, Aire River East, Aire River West, dan Johanna Beach. Semuanya wajib dipesan lewat otoritas Great Ocean Road, dan tidak ada yang berlistrik. Anda memilih lokasi bernomor, jadi siapkan panjang kendaraan dan nomor polisi.",
+            "Johanna Beach dan Blanket Bay punya aturan khusus musim panas: dari 19 Desember sampai 23 Januari Anda harus mengambil satu minggu penuh, dan selama akhir pekan Australia Day tiga malam. Lima lainnya bisa dipesan satu malam kapan saja. Pada musim itu, jadikan Aire River East tempat bermalam kedua. Ada 20 lokasi di sana."
           ],
           "tips": [
-            "Berkendara ke barat untuk titik pandang",
-            "Tiga hari minimum",
-            "Lalu lintas bus dan sedikit tempat menyalip"
+            "Johanna musim panas: minimal tujuh malam",
+            "Aire River untuk semalam saja",
+            "Tanpa listrik, bawa air"
           ]
         },
         {
-          "heading": "Di mana perkemahan sebenarnya berada",
+          "heading": "Caravan park: Juni dibanding Januari",
           "body": [
-            "Aire River dan Johanna Beach adalah opsi berbiaya rendah menonjol di Great Otway National Park, keduanya memerlukan pemesanan lewat Parks <a data-guide=\"camping-rules-victoria\">Victoria</a> dan keduanya penuh selama musim panas dan liburan sekolah. Tidak ada yang memiliki lokasi berlistrik.",
-            "Apollo Bay dan Port Campbell memiliki taman komersial dengan shower, binatu, dan listrik, dan itu titik pengaturan ulang praktis pada perjalanan tiga hari. Pesan jauh hari antara Desember dan Januari.",
-            "<a data-guide=\"is-free-camping-legal-australia\">Berkemah gratis</a> di sepanjang jalan itu sendiri pada dasarnya tidak ada dan dipatroli ketat. Perlakukan koridor ini sebagai rute akomodasi yang dipesan, bukan yang bisa Anda lalui dengan improvisasi."
+            "Untuk mandi dan listrik, park-nya ada di kota-kota. Selisih antarmusim sangat besar, dan pada akhir Desember akhir pekan Januari sudah mulai habis terjual. Malam di tengah pekan di luar libur sekolah jauh lebih murah daripada Sabtu di bulan Januari.",
+            "Anda tidak boleh <a data-guide=\"sleeping-in-car-australia\">tidur di mobil</a> di pesisir ini. Dewan lokal dan otoritas pesisir melarangnya di luar area kemah resmi dan mendenda pelanggar saat musim ramai."
           ],
           "tips": [
-            "Pesan lokasi Parks Victoria lebih awal",
-            "Tidak ada berkemah gratis yang realistis di jalan",
-            "Apollo Bay dan Port Campbell untuk layanan"
+            "Tengah pekan lebih baik",
+            "Januari: pesan paling lambat Oktober",
+            "Dilarang tidur di mobil"
+          ],
+          "table": {
+            "caption": "Lokasi berlistrik termurah untuk dua orang per malam, dari halaman pemesanan park, dibaca pada 22 Desember 2026: satu malam tengah pekan pada Juni 2027 dan Sabtu 16 Januari 2027.",
+            "head": [
+              "Park",
+              "Juni",
+              "Januari"
+            ],
+            "rows": [
+              [
+                "Torquay",
+                "$62",
+                "$150"
+              ],
+              [
+                "Anglesea",
+                "$62",
+                "$139"
+              ],
+              [
+                "Lorne",
+                "$47",
+                "$126"
+              ],
+              [
+                "Apollo Bay",
+                "$48",
+                "Habis"
+              ],
+              [
+                "Marengo",
+                "$54",
+                "$148"
+              ],
+              [
+                "Port Campbell",
+                "$37",
+                "$60"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Hari 2 yang terbaik: Otways",
+          "body": [
+            "Kebanyakan orang ngebut dari Apollo Bay ke Apostles dan melewatkan hutannya. Beri satu hari penuh. Berjalanlah di antara pakis pohon di Maits Rest, turun ke mercusuar di Cape Otway, dan carilah koala di pohon eukaliptus sepanjang jalan itu tanpa meninggalkan mobil di tikungan.",
+            "Kalau hujan, air terjunnya justru lebih bagus. Hopetoun dan Triplet Falls ada di pedalaman lewat jalan sempit. Selepas gelap, cacing bercahaya bersinar di Melba Gully: pakai senter merah dan tetap di jalur papan."
+          ],
+          "tips": [
+            "Air terjun sehabis hujan",
+            "Senter merah untuk cacing bercahaya"
           ]
         },
         {
-          "heading": "Mengatur waktu Twelve Apostles",
+          "heading": "Penutupan jalan, angin, dan musim dingin",
           "body": [
-            "Matahari terbenam adalah waktu klasik dan juga saat tempat parkir paling penuh, dengan bus tiba bersamaan. Matahari terbit memberi cahaya sebanding dengan sebagian kecil orang, dan jalan turun ke Gibson Steps jauh lebih menyenangkan di pagi hari.",
-            "Penerbangan helikopter beroperasi dari samping area pengunjung dan memberi satu-satunya pemandangan yang menunjukkan formasi tumpukan penuh. Bergantung cuaca dan layak dipesan untuk pagi agar pembatalan bisa dipindahkan.",
-            "Loch Ard Gorge, beberapa menit lebih ke barat, lebih tenang daripada Apostles dan bisa dibilang pemberhentian yang lebih baik. Kisah kapal karam dan akses pantainya membuatnya lebih layak daripada sepuluh menit yang diberikan kebanyakan orang."
+            "Jalan antara Lorne dan Skenes Creek ditutup pada 16 Mei 2027 untuk festival lari. Longsor dan kebakaran menutup ruas lain secara mendadak, jadi cek VicTraffic sebelum meninggalkan Melbourne.",
+            "Musim dingin sepi dan murah, dan paus sikat selatan mendekat ke Logans Beach di Warrnambool dari Juni sampai September. Anginnya juga kencang. Johanna terbuka sepenuhnya, jadi pilih lembah Aire River saat front cuaca akan datang."
           ],
           "tips": [
-            "Matahari terbit mengalahkan terbenam untuk keramaian",
-            "Loch Ard Gorge lebih tenang",
-            "Pesan penerbangan untuk pagi"
+            "Hindari 16 Mei 2027",
+            "Paus dari Juni sampai September",
+            "Aire River saat angin kencang"
           ]
         },
         {
-          "heading": "Otways dan satwa liar",
+          "heading": "Rencanakan Great Ocean Road di AussieCamps",
           "body": [
-            "Berbelok ke pedalaman Otways memberi hutan basah tinggi, Hopetoun Falls, Triplet Falls, dan jalan kanopi Otway Fly, semuanya dalam jarak berkendara singkat dari jalan pesisir. Lanskap yang sepenuhnya berbeda dan opsi cuaca basah yang bagus.",
-            "Cape Otway adalah tempat andal melihat koala liar di sepanjang jalan melalui pohon manna gum, meskipun jumlahnya berfluktuasi dengan kesehatan pohon. Amati dari kendaraan daripada mendekat, dan jangan pernah memberi makan.",
-            "Cacing bercahaya muncul di area Melba Gully setelah gelap, dan jalan kakinya singkat dan mudah. Bawa lampu merah dan biarkan mata Anda menyesuaikan daripada menyapukan senter."
+            "Buka pesisir ini di AussieCamps untuk melihat <a data-guide=\"caravan-park-vs-holiday-park\">caravan park</a> dan area kemah Otway dalam satu peta, lengkap dengan fasilitas dan prakiraan cuaca. Memilih antara Johanna dan Aire River pada hari itu jadi gampang.",
+            "Simpan keduanya, karena sinyal di hutan lemah dan detailnya bisa dibuka tanpa sinyal. Aplikasinya untuk iPhone."
           ],
           "tips": [
-            "Otways adalah opsi cuaca basah",
-            "Koala di sepanjang jalan Cape Otway",
-            "Lampu merah untuk cacing bercahaya"
-          ]
-        },
-        {
-          "heading": "Di luar Twelve Apostles",
-          "body": [
-            "Sebagian besar lalu lintas berbalik di Apostles, yang berarti pesisir ke barat sampai Warrnambool melalui Bay of Islands dan Bay of Martyrs lebih tenang dan bisa dibilang sama bagus. Layak satu jam tambahan.",
-            "Warrnambool sendiri memiliki tempat pembesaran paus Logans Beach antara Mei dan Oktober dan berfungsi sebagai malam terakhir sebelum berbelok ke pedalaman atau melanjutkan ke <a data-guide=\"camping-rules-south-australia\">South Australia</a>.",
-            "Port Fairy di ujung barat adalah kota nelayan terpelihara dengan perkemahan bagus dan jauh lebih sedikit pengunjung daripada separuh timur rute, yang menjadikannya malam terakhir yang tenang.",
-            "Periksa situs Parks <a data-guide=\"camping-rules-victoria\">Victoria</a> untuk status area perkemahan terkini sebelum meninggalkan Melbourne, karena kerusakan badai dan pekerjaan pemulihan kebakaran menutup lokasi individual dengan pemberitahuan singkat di sepanjang pesisir ini."
-          ],
-          "tips": [
-            "Lalu lintas menipis di barat Apostles",
-            "Bay of Islands lebih tenang",
-            "Paus di Warrnambool Mei sampai Oktober"
+            "Simpan Johanna dan Aire River",
+            "Cek angin dulu"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Apakah harus memesan untuk melihat Twelve Apostles?",
+          "Ya, sejak 16 Oktober 2026 kunjungan dipesan per slot waktu di twelveapostles.org.au. Masuk gratis sampai 12 April 2027. Anda mungkin bisa masuk tanpa pesanan jika masih ada tempat."
+        ],
+        [
+          "Di mana bisa berkemah di Great Ocean Road?",
+          "Di caravan park di Torquay, Anglesea, Lorne, Apollo Bay, dan Port Campbell, atau di tujuh area kemah yang bisa dicapai mobil di Great Otway National Park, termasuk Aire River dan Johanna Beach. Semuanya perlu dipesan."
+        ],
+        [
+          "Perlu berapa hari untuk Great Ocean Road?",
+          "Tiga hari dari Melbourne ke Warrnambool, dengan bermalam di Apollo Bay dan di Otways. Dua hari cukup jika Anda berbalik di Port Campbell."
+        ],
+        [
+          "Bolehkah tidur di mobil di Great Ocean Road?",
+          "Tidak. Dewan lokal dan otoritas pesisir melarang tidur di kendaraan di luar area kemah resmi, dan mendenda pelanggar saat musim ramai."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Perhitungan rute OSRM pada data OpenStreetMap (dihitung 28 Desember 2026)"
+        },
+        {
+          "label": "Twelve Apostles: rencanakan kunjungan"
+        },
+        {
+          "label": "Great Ocean Road Coast and Parks Authority: area kemah yang bisa dicapai mobil"
+        },
+        {
+          "label": "Premier of Victoria: pusat pengunjung baru Twelve Apostles"
+        }
+      ],
       "priceTable": null
     },
     "east-coast-road-trip-sydney-cairns": {
-      "title": "Sydney ke Cairns: road trip berkemah 14 hari",
-      "description": "Dua minggu perkemahan pantai, daerah pedalaman hijau, dan pagi utara yang hangat. Rute dalam tiga tahap, tempat menginap dua malam, ubur-ubur, buaya dan bahan bakar.",
+      "title": "Road Trip Sydney ke Cairns: Itinerary Camping 14 Hari 2027",
+      "description": "Sydney ke Cairns dalam 14 hari: perhentian tiap malam, waktu tempuh, harga kemah mulai $15.50 untuk berdua, aturan soal stinger dan buaya, serta musim hujan.",
       "region": "East Coast",
-      "imageAlt": "Jalan pantai timur tropis di Queensland",
-      "intro": "Sydney ke Cairns sekitar 2,500 kilometer sebelum jalan memutar. Empat belas hari itu cepat, jadi pilih beberapa pemberhentian panjang daripada tidur di kota berbeda setiap malam.",
+      "imageAlt": "Jalan di pesisir timur yang tropis di Queensland",
+      "intro": "Empat belas hari dari Sydney ke Cairns bisa dijalani kalau Anda menerima satu hal: hampir setiap hari Anda menyetir sekitar tiga jam. Rute pesisir dengan perhentian di bawah ini sekitar 3.050 km, dibanding 2.410 km lewat rute langsung. Rencana ini punya satu hari penuh tanpa menyetir, di Airlie Beach untuk Whitsundays. Kalau ingin lebih lama di pantai, ambil tiga atau empat minggu.",
       "sections": [
         {
-          "heading": "Sydney ke Mid North Coast",
+          "heading": "Empat belas hari, satu perhentian tiap malam",
           "body": [
-            "Bagi perjalanan pertama di sekitar Myall Lakes atau Port Macquarie. Myall Lakes membawa air tenang dan berkemah di taman nasional, sedangkan Port Macquarie memudahkan makanan, binatu, dan lokasi berlistrik.",
-            "Berbelok ke pedalaman untuk Dorrigo jika jalan kaki di hutan hujan lebih penting daripada satu malam pantai lagi. Dataran tinggi itu lebih sejuk, jalan menanjak tajam, dan awan bisa cepat turun di sekitar pegunungan."
+            "Hari ke-4, 5, dan 9 adalah yang panjang. Kalau tertinggal dari jadwal, coret Dorrigo atau Agnes Water sebelum mencoret hari di Airlie Beach, karena hari itulah yang paling dikenang orang.",
+            "Sebagian besar perusahaan sewa mengenakan biaya sekali jalan untuk perjalanan ini. Bandingkan juga harga dari Cairns ke Sydney: rencana ini bisa dibalik."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Berkendara dengan mobil tanpa berhenti, dari perhitungan rute OSRM pada data OpenStreetMap tanggal 28 Desember 2026, dibulatkan. Dengan campervan, sediakan waktu lebih.",
+            "head": [
+              "Hari",
+              "Rute",
+              "Jarak",
+              "Waktu tempuh"
+            ],
+            "rows": [
+              [
+                "1",
+                "Sydney, Mungo Brush",
+                "240 km",
+                "3 jam 10 mnt"
+              ],
+              [
+                "2",
+                "Mungo Brush, Port Macquarie",
+                "170 km",
+                "2 jam 25 mnt"
+              ],
+              [
+                "3",
+                "Port Macquarie, Dorrigo",
+                "172 km",
+                "2 jam 15 mnt"
+              ],
+              [
+                "4",
+                "Dorrigo, Yamba, Byron Bay",
+                "302 km",
+                "4 jam 10 mnt"
+              ],
+              [
+                "5",
+                "Byron Bay, Noosa",
+                "302 km",
+                "3 jam 50 mnt"
+              ],
+              [
+                "6",
+                "Noosa, Hervey Bay",
+                "181 km",
+                "2 jam 35 mnt"
+              ],
+              [
+                "7",
+                "Hervey Bay, Agnes Water",
+                "235 km",
+                "3 jam 5 mnt"
+              ],
+              [
+                "8",
+                "Agnes Water, Yeppoon",
+                "269 km",
+                "3 jam 45 mnt"
+              ],
+              [
+                "9",
+                "Yeppoon, Cape Hillsborough",
+                "401 km",
+                "5 jam 20 mnt"
+              ],
+              [
+                "10",
+                "Cape Hillsborough, Airlie Beach",
+                "130 km",
+                "1 jam 55 mnt"
+              ],
+              [
+                "11",
+                "Whitsundays",
+                "0 km",
+                "0 mnt"
+              ],
+              [
+                "12",
+                "Airlie Beach, Townsville",
+                "276 km",
+                "3 jam 40 mnt"
+              ],
+              [
+                "13",
+                "Townsville, Mission Beach",
+                "234 km",
+                "3 jam 10 mnt"
+              ],
+              [
+                "14",
+                "Mission Beach, Cairns",
+                "139 km",
+                "2 jam"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Northern NSW dan Queensland tenggara",
+          "heading": "Tempat tidur dan biayanya",
           "body": [
-            "Byron Bay populer dengan alasan yang baik, tetapi <a data-guide=\"caravan-park-vs-holiday-park\">taman karavan</a> di dekatnya penuh lebih awal dan lalu lintas lambat saat liburan. Brunswick Heads, Lennox Head, dan Tweed bisa menjadi basis yang lebih tenang.",
-            "Menyeberang ke <a data-guide=\"camping-rules-queensland\">Queensland</a>, pilih antara daerah pedalaman Gold Coast dan pesisir. Springbrook National Park menambah air terjun dan malam yang lebih sejuk. K'gari memerlukan perencanaan terpisah untuk pasang surut, izin kendaraan, dan berkendara di pasir."
+            "Dua malam dihabiskan di taman nasional. Mungo Brush punya 77 lokasi tanpa listrik di antara danau dan laut, dengan toilet tetapi tanpa <a data-guide=\"camping-water-planning\">air minum</a>, dan tiket masuk taman dibayar di luar biaya lokasi. Smalleys Beach di Cape Hillsborough punya lokasi teduh di balik pantai, tempat api boleh dinyalakan di ring api tetapi genset dilarang.",
+            "Malam lainnya di holiday park. Tabel menunjukkan harga terendah yang mereka cantumkan, jadi siapkan lebih saat libur sekolah, terutama di Byron Bay dan Noosa. Untuk Dorrigo, tanyakan ke pengelola park."
           ],
           "tips": [
-            "Periksa tanggal liburan sekolah",
-            "Pastikan aturan kendaraan K'gari",
-            "Jangan mengemudi dalam keadaan lelah setelah hari di pantai"
+            "Isi air sebelum Mungo Brush",
+            "Tanpa genset di Smalleys Beach",
+            "Pesan Byron Bay lebih dulu"
+          ],
+          "table": {
+            "caption": "Harga terendah yang tercantum untuk dua orang per malam, dibaca Desember 2026.",
+            "head": [
+              "Perhentian",
+              "Area kemah",
+              "Mulai"
+            ],
+            "rows": [
+              [
+                "Port Macquarie",
+                "Ingenia Holidays Bonny Hills",
+                "$50"
+              ],
+              [
+                "Byron Bay",
+                "Ingenia Holidays Byron Bay",
+                "$34"
+              ],
+              [
+                "Noosa",
+                "Ingenia Holidays Noosa",
+                "$43"
+              ],
+              [
+                "Hervey Bay",
+                "Ingenia Holidays Hervey Bay",
+                "$35"
+              ],
+              [
+                "Agnes Water",
+                "1770 Southern Cross",
+                "$39"
+              ],
+              [
+                "Yeppoon",
+                "NRMA Capricorn Yeppoon",
+                "$47"
+              ],
+              [
+                "Cape Hillsborough",
+                "Smalleys Beach, taman nasional",
+                "$15.50"
+              ],
+              [
+                "Airlie Beach",
+                "NRMA Airlie Beach",
+                "$54"
+              ],
+              [
+                "Townsville",
+                "BIG4 Townsville Gateway",
+                "$29"
+              ],
+              [
+                "Mission Beach",
+                "Mission Beach Hideaway",
+                "$55"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Hari 1 sampai 4: danau, hutan hujan, dan Byron Bay",
+          "body": [
+            "Tinggalkan Sydney setelah jam sibuk pagi dan sampai di Mungo Brush masih sempat berenang. Pada hari ketiga, naik ke Dorrigo untuk Wonga Walk, lintasan 5,8 km melewati dua air terjun yang makan waktu dua sampai tiga jam. Pergilah pagi hari, karena badai musim panas terbentuk selepas makan siang.",
+            "Hari keempat turun kembali ke pesisir. Makan siang di Yamba dan sampai di Byron Bay tepat waktu untuk melihat matahari terbenam di mercusuar. Di Byron, Anda tidak boleh tidur di van di pinggir jalan, dan petugas memang mendenda."
+          ],
+          "tips": [
+            "Wonga Walk sebelum makan siang",
+            "Makan siang di Yamba",
+            "Dilarang menginap di jalan Byron Bay"
           ]
         },
         {
-          "heading": "Perjalanan panjang ke Cairns",
+          "heading": "Hari 5 sampai 9: Noosa ke Capricorn Coast",
           "body": [
-            "Jarak antara Sunshine Coast dan Airlie Beach lebih besar daripada tampaknya. Bagi di sekitar Agnes Water, Rockhampton, atau Cape Hillsborough, lalu beri Airlie Beach satu hari istirahat.",
-            "Mission Beach adalah pemberhentian terakhir yang lebih lembut sebelum Cairns. Pada titik ini iklimnya tropis, peringatan kasuari penting, dan saran berenang berubah menurut musim. Periksa rambu setempat sebelum masuk ke air mana pun."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Empat belas hari ketat untuk jarak ini",
-          "body": [
-            "Sydney ke Cairns sekitar 2,400 kilometer lewat rute pedalaman langsung dan jauh lebih banyak jika Anda mengikuti pesisir dengan benar. Dua minggu berarti rata-rata sekitar 200 kilometer sehari dengan pemberhentian, yang nyaman hanya jika Anda menahan diri menambah jalan memutar.",
-            "Kesalahan umum adalah mencoba memasukkan Whitsundays, Fraser Island, Daintree, dan perjalanan Great Barrier Reef dalam dua minggu yang sama. Masing-masing memerlukan dua hari minimum, dan bersama-sama menghabiskan seluruh perjalanan.",
-            "Pilih tiga sorotan dan perlakukan sisanya sebagai hari berkendara dengan berenang. Mencoba melakukan semuanya menghasilkan perjalanan di mana Anda terus-menerus berada di kendaraan."
+            "Masuk ke <a data-guide=\"camping-rules-queensland\">Queensland</a> dan singgah di Noosa untuk jalan kaki di tanjungnya. Dari Hervey Bay Anda bisa ikut tur sehari ke K'gari, yang memerlukan 4WD, tongkang, dan izin kendaraan. Turnya makan sehari penuh, jadi lewatkan malam di Agnes Water agar muat.",
+            "Paus bungkuk beristirahat di lepas pantai Hervey Bay dari sekitar Juli sampai Oktober. Agnes Water punya pantai selancar terakhir sebelum terumbu karang memutus ombak. Hari kesembilan adalah rute terpanjang dalam rencana ini: isi bensin sebelum meninggalkan Yeppoon dan isi lagi di Mackay."
           ],
           "tips": [
-            "Sekitar 2,400 km langsung",
-            "Pilih tiga sorotan, bukan enam",
-            "200 km sehari adalah kecepatan yang realistis"
+            "K'gari ikut tur, bukan naik campervan",
+            "Paus: Juli sampai Oktober",
+            "Jauh: Yeppoon ke Cape Hillsborough"
           ]
         },
         {
-          "heading": "Pemberhentian yang membenarkan malam kedua",
+          "heading": "Hari 10 sampai 14: daerah tropis",
           "body": [
-            "Byron Bay, Noosa, Airlie Beach, dan Port Douglas adalah tempat di mana satu malam membuat Anda berkemas sebelum sempat melakukan apa pun. Masing-masing memiliki jalan kaki, pantai, dan perjalanan perahu yang memerlukan satu hari penuh.",
-            "Di antaranya, Coffs Harbour, Hervey Bay, Rockhampton, dan Townsville berfungsi sebagai pemberhentian transit satu malam dengan layanan, bahan bakar, dan <a data-guide=\"caravan-park-vs-holiday-park\">taman karavan</a>. Tidak perlu membuatnya menarik.",
-            "Jika Anda menuju terumbu, Cairns dan Port Douglas adalah dua titik keberangkatan dan keduanya memerlukan satu hari cadangan untuk cuaca. Perjalanan terumbu sering dibatalkan sehingga pemesanan untuk hari kedatangan yang sama adalah perjudian."
+            "Di Cape Hillsborough, datanglah ke pantai begitu terang untuk melihat walabi. Lalu tempuh jarak pendek ke Airlie Beach dan pesan kapal untuk keesokan harinya. Kalau dibatalkan karena angin, masih ada laguna yang gratis.",
+            "Pecah perjalanan ke utara di Townsville. Mission Beach adalah wilayah kasuari, jadi pelankan kendaraan saat melihat rambu kuning dan jangan pernah memberi makan. Cairns dua jam lagi. Kalau ingin ke terumbu karang atau Daintree, tambah dua malam di sana dan jangan dipaksakan masuk jadwal."
           ],
           "tips": [
-            "Dua malam: Byron, Noosa, Airlie, Port Douglas",
-            "Hari cadangan untuk cuaca terumbu",
-            "Kota transit tidak memerlukan hal khusus"
+            "Fajar di Cape Hillsborough",
+            "Naik kapal di hari penuh pertama",
+            "Pelan-pelan, ada kasuari"
           ]
         },
         {
-          "heading": "Ubur-ubur, buaya, dan berenang",
+          "heading": "Stinger, buaya, dan musim hujan",
           "body": [
-            "Di utara sekitar Gladstone, ubur-ubur laut membuat berenang di laut tanpa perlindungan tidak aman kira-kira dari November sampai Mei. Jaring ubur-ubur dan pakaian seluruh tubuh adalah tindakan pencegahan standar dan rambunya andal, jadi ikuti itu daripada menilai dari seberapa tenang airnya.",
-            "Buaya muara ada di perairan dari sekitar Rockhampton ke utara, dan itu mencakup sungai, anak sungai, dan pantai yang tampak sepenuhnya tidak berbahaya. Jangan pernah berenang, membersihkan ikan, atau berkemah di tepi air di wilayah buaya, dan patuhi setiap rambu peringatan.",
-            "Opsi berenang yang aman di utara adalah pantai berpatroli di dalam jaring ubur-ubur, kolam air tawar yang dikonfirmasi rambu, dan banyak laguna kota. Cairns dan Airlie Beach keduanya memiliki laguna publik gratis yang sangat baik justru karena alasan ini."
+            "Ubur-ubur berbahaya paling banyak di <a data-guide=\"camping-rules-queensland\">Queensland</a> tropis dari November sampai Mei. Tempat berenang paling aman adalah laguna di kota. Di laut, tetaplah di dalam jaring stinger dan pakai baju pelindung seluruh badan, karena ubur-ubur terkecil bisa lolos dari jaring. Buaya hidup di sungai, anak sungai, dan pantai di utara sepanjang tahun. Tidak ada rambu bukan berarti tidak ada buaya, jadi berkemahlah jauh dari air.",
+            "Musim siklon berlangsung dari 1 November sampai 30 April. Hujan lebat bisa menutup Bruce Highway berhari-hari, paling sering antara Ingham dan Innisfail. Mei sampai Oktober adalah waktu yang mudah untuk perjalanan ini. Cek QLDTraffic sebelum setiap etape."
           ],
           "tips": [
-            "Musim ubur-ubur kira-kira November sampai Mei",
-            "Buaya dari Rockhampton ke utara",
-            "Laguna kota adalah tempat berenang yang aman"
+            "Berenang di jaring atau laguna",
+            "Berkemah jauh dari tepi air",
+            "Mei sampai Oktober paling baik"
           ]
         },
         {
-          "heading": "Bahan bakar, jarak, dan alternatif pedalaman",
+          "heading": "Rencanakan Sydney ke Cairns di AussieCamps",
           "body": [
-            "Bruce Highway adalah tulang punggung pesisir dan membawa lalu lintas truk padat, pekerjaan jalan, dan penutupan banjir di <a data-guide=\"best-time-camping-australia\">musim hujan</a>. Ini bukan jalan yang indah di sebagian besar panjangnya, yang mengejutkan orang yang mengharapkan pemandangan laut.",
-            "Bahan bakar tersedia secara teratur di rute ini, tidak seperti sebagian besar Australia, jadi masalah perencanaannya adalah waktu, bukan jangkauan. Harga roadhouse di utara Townsville naik nyata.",
-            "Di musim hujan, kira-kira dari November sampai April, ruas Bruce ditutup karena banjir dan utara tropis mendapat hujan serius. Musim kemarau dari Mei sampai Oktober adalah waktu yang mudah untuk perjalanan ini."
+            "Susun tiga belas malam itu sebagai satu perjalanan di AussieCamps dan Anda melihat jarak setiap etape serta cuaca di setiap perhentian. Geser satu malam dan langsung ketahuan apakah hari berikutnya jadi enam jam menyetir.",
+            "Simpan area kemah kedua di dekat Byron Bay dan Noosa, tempat pilihan pertama sering penuh. Aplikasinya untuk iPhone."
           ],
           "tips": [
-            "Musim kemarau adalah Mei sampai Oktober",
-            "Bruce Highway banjir saat musim hujan",
-            "Bahan bakar bukan kendala di sini"
-          ]
-        },
-        {
-          "heading": "Jalan memutar pulau yang layak waktunya",
-          "body": [
-            "K'gari, Whitsundays, dan Magnetic Island adalah tiga jalan memutar pulau di rute ini, dan masing-masing memerlukan setidaknya dua hari termasuk transfer. Menambahkan ketiganya dalam dua minggu adalah yang merusak rencana perjalanan.",
-            "K'gari memerlukan penggerak empat roda dan izin kendaraan atau tur, dan memiliki aturan keselamatan dingo ketat yang harus diikuti. Pilih satu pulau dan lakukan dengan benar daripada terburu-buru ke ketiganya.",
-            "Pulau mana pun yang Anda pilih, pesan perjalanan perahu di awal menginap Anda di kota itu agar pembatalan cuaca bisa dijadwalkan ulang, bukan hilang sepenuhnya.",
-            "Musim siklon di utara tropis berlangsung dari November sampai April, dan satu sistem bisa menutup Bruce Highway dan menghentikan perjalanan terumbu selama beberapa hari sekaligus."
-          ],
-          "tips": [
-            "Setiap pulau memerlukan dua hari minimum",
-            "K'gari memerlukan 4WD dan izin",
-            "Pilih satu, bukan tiga"
+            "Cek jarak tiap etape",
+            "Cadangan untuk Byron Bay dan Noosa"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Bisakah berkendara dari Sydney ke Cairns dalam dua minggu?",
+          "Bisa. Jaraknya sekitar 3.050 km menyusuri pesisir, atau sekitar tiga jam menyetir sehari, dengan satu hari penuh libur di Airlie Beach. Tiga atau empat minggu lebih santai."
+        ],
+        [
+          "Berapa jauh Sydney ke Cairns lewat darat?",
+          "Sekitar 2.410 km dan 31 jam menyetir lewat rute langsung, atau sekitar 3.050 km dengan perhentian pesisir dalam rencana ini."
+        ],
+        [
+          "Kapan waktu terbaik berkendara dari Sydney ke Cairns?",
+          "Mei sampai Oktober. Wilayah utara kering, dan risiko sengatan ubur-ubur lebih rendah. Musim siklon berlangsung dari 1 November sampai 30 April."
+        ],
+        [
+          "Bolehkah berenang di laut di Queensland utara?",
+          "Dari November sampai Mei, hanya di dalam jaring stinger dan dengan baju pelindung seluruh badan. Buaya berisiko sepanjang tahun di utara, jadi ikuti rambu atau pakai laguna gratis di Airlie Beach dan Cairns."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Perhitungan rute OSRM pada data OpenStreetMap (dihitung 28 Desember 2026)"
+        },
+        {
+          "label": "NSW National Parks: Mungo Brush campground"
+        },
+        {
+          "label": "NSW National Parks: Wonga walk"
+        },
+        {
+          "label": "Queensland Parks: Smalleys Beach"
+        },
+        {
+          "label": "Queensland Parks: izin kendaraan"
+        },
+        {
+          "label": "Queensland Government: biota laut berbahaya"
+        }
+      ],
       "priceTable": null
     },
     "perth-to-broome-road-trip": {
-      "title": "Road trip berkemah Perth ke Broome",
-      "description": "Bukit pasir putih, terumbu karang, ngarai merah, dan jalan panjang cerah ke utara. Shark Bay, Ningaloo dan Karijini di sepanjang jalan, dengan jarak, musim dan musim hujan.",
+      "title": "Road Trip Perth ke Broome: Rencana Camping 15 Hari 2027",
+      "description": "Perth ke Broome dalam 15 hari lewat Kalbarri, Shark Bay, Ningaloo, dan Karijini: waktu tempuh tiap etape, tarif kemah taman, jarak tanpa SPBU, dan yang masih tutup.",
       "region": "Western Australia",
       "imageAlt": "Tebing merah dan pesisir di Western Australia",
-      "intro": "Pesisir barat berganti warna saat Anda berkendara ke utara dari Perth. Batu kapur memberi jalan kepada ngarai sungai merah, air Ningaloo, dan ruas Pilbara yang panjang sebelum Broome.",
+      "intro": "Lurus lewat jalan raya, Perth ke Broome sekitar 2.215 km. Dengan Kalbarri, Shark Bay, Ningaloo, dan Karijini, jaraknya menjadi sekitar 3.300 km dan 41 jam menyetir, jadi sediakan 15 hari dan pergilah antara Mei dan September. Siklon menutup area kemah Ningaloo pada 2026, dan beberapa masih tutup.",
       "sections": [
         {
-          "heading": "Perth ke Shark Bay",
+          "heading": "15 hari, etape demi etape",
           "body": [
-            "Gunakan Cervantes atau Jurien Bay untuk malam pertama dan kunjungi Pinnacles di luar bagian terpanas hari itu. Lanjutkan melalui Geraldton ke Kalbarri, sisakan waktu untuk tebing pesisir dan titik pandang ngarai pedalaman.",
-            "Shark Bay adalah jalan memutar, bukan pemberhentian tepi jalan singkat. Berbasislah di sekitar Denham atau <a data-guide=\"caravan-park-vs-holiday-park\">taman karavan</a> di dekatnya setidaknya dua malam jika Anda menginginkan Monkey Mia, Shell Beach, dan daerah Francois Peron."
+            "Tiga hari bebas dari jalan: masing-masing satu di Kalbarri, Shark Bay, dan Ningaloo. Hari keempat, di Karijini, hanya berisi jarak pendek. Hari terberat adalah dari Exmouth ke Tom Price, hampir delapan jam menyetir, jadi berangkatlah begitu terang.",
+            "Waktu terbatas? Lewatkan Karijini dan berkendaralah dari Exmouth ke Port Hedland menyusuri pesisir dalam dua hari. Anda menghemat dua hari, tetapi kehilangan ngarai-ngarai terbaik di negara bagian ini."
+          ],
+          "tips": [],
+          "table": {
+            "caption": "Berkendara dengan mobil tanpa berhenti, dari perhitungan rute OSRM pada data OpenStreetMap tanggal 28 Desember 2026, dibulatkan. Dengan campervan atau menarik karavan, sediakan waktu lebih.",
+            "head": [
+              "Hari",
+              "Rute",
+              "Jarak",
+              "Waktu tempuh"
+            ],
+            "rows": [
+              [
+                "1",
+                "Perth, Cervantes",
+                "198 km",
+                "2 jam 30 mnt"
+              ],
+              [
+                "2",
+                "Cervantes, Geraldton, Kalbarri",
+                "375 km",
+                "4 jam 40 mnt"
+              ],
+              [
+                "3",
+                "Kalbarri",
+                "0 km",
+                "0 mnt"
+              ],
+              [
+                "4",
+                "Kalbarri, Denham",
+                "375 km",
+                "4 jam 20 mnt"
+              ],
+              [
+                "5",
+                "Shark Bay",
+                "0 km",
+                "0 mnt"
+              ],
+              [
+                "6",
+                "Denham, Carnarvon",
+                "326 km",
+                "3 jam 45 mnt"
+              ],
+              [
+                "7",
+                "Carnarvon, Coral Bay",
+                "237 km",
+                "2 jam 50 mnt"
+              ],
+              [
+                "8",
+                "Coral Bay, Exmouth",
+                "152 km",
+                "1 jam 50 mnt"
+              ],
+              [
+                "9",
+                "Cape Range",
+                "0 km",
+                "0 mnt"
+              ],
+              [
+                "10",
+                "Exmouth, Tom Price",
+                "570 km",
+                "7 jam 55 mnt"
+              ],
+              [
+                "11",
+                "Tom Price, Karijini",
+                "109 km",
+                "1 jam 30 mnt"
+              ],
+              [
+                "12",
+                "Karijini",
+                "0 km",
+                "0 mnt"
+              ],
+              [
+                "13",
+                "Karijini, Port Hedland",
+                "333 km",
+                "4 jam"
+              ],
+              [
+                "14",
+                "Port Hedland, Eighty Mile Beach",
+                "246 km",
+                "3 jam 15 mnt"
+              ],
+              [
+                "15",
+                "Eighty Mile Beach, Broome",
+                "375 km",
+                "4 jam 40 mnt"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Biaya kemah di taman",
+          "body": [
+            "Area kemah taman nasional di pesisir ini memungut tarif per orang, dan dipesan di situs ParkStay milik negara bagian hingga 180 hari sebelumnya, dengan pembayaran Visa atau Mastercard. Untuk perjalanan bulan Juli, artinya sejak Januari. Tiket masuk $18 per kendaraan dan berlaku untuk beberapa taman pada hari yang sama. Monkey Mia menarik biaya terpisah.",
+            "Kota-kotanya punya <a data-guide=\"caravan-park-vs-holiday-park\">caravan park</a> berlistrik, dan Anda akan membutuhkannya setiap malam ketiga untuk mencuci dan AC. Broome, Exmouth, dan Coral Bay paling cepat penuh."
           ],
           "tips": [
-            "Cervantes",
-            "Kalbarri National Park",
-            "Denham"
+            "Pesan 180 hari sebelumnya",
+            "Bayar dengan Visa atau Mastercard",
+            "Lokasi berlistrik tiap malam ketiga"
+          ],
+          "table": {
+            "caption": "Tarif berkemah di taman Western Australia per orang per malam, dibaca pada 28 Desember 2026. Anak di bawah 6 tahun gratis.",
+            "head": [
+              "Fasilitas",
+              "Dewasa",
+              "Konsesi",
+              "Anak 6 sampai 15"
+            ],
+            "rows": [
+              [
+                "Tidak ada",
+                "$10.50",
+                "$7",
+                "$5"
+              ],
+              [
+                "Toilet, meja, atau barbeku",
+                "$16",
+                "$10",
+                "$5"
+              ],
+              [
+                "Pancuran atau saung",
+                "$21",
+                "$15",
+                "$5"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Ningaloo setelah siklon 2026",
+          "body": [
+            "Siklon Narelle memorak-porandakan pesisir ini pada 2026. Jalan dan sebagian besar area kemah Cape Range sudah dibuka lagi. Kelima area kemah di Nyinggulara National Park masih tutup saat kami cek pada 28 Desember 2026: Janes Bay, North Lefroy, South Lefroy Bay, Point Billie, dan Winderabandi. Area kemah 14 Mile di Warroora tutup total mulai 1 Januari 2027 untuk perbaikan.",
+            "Osprey Bay punya 46 lokasi seharga $16 per dewasa dan Kurrajong punya 35. Keduanya tidak punya <a data-guide=\"camping-water-planning\">air minum</a>. Di Turquoise Bay, arus mengalir dari selatan ke utara: berjalanlah ke selatan menyusuri pantai, biarkan diri hanyut kembali di atas terumbu karang, dan keluar dari air sebelum tanjung berpasir di ujung utara."
+          ],
+          "tips": [
+            "Cek ParkStay sebelum berangkat",
+            "Bawa semua air sendiri",
+            "Keluar air sebelum tanjung utara"
           ]
         },
         {
-          "heading": "Ningaloo dan Karijini",
+          "heading": "Kalbarri dan Shark Bay",
           "body": [
-            "Cape Range National Park dan Exmouth layak beberapa malam. Pesan perkemahan taman nasional lebih awal di musim kemarau dan pastikan kondisi air, keteduhan, dan generator. Coral Bay lebih kecil dan sering ramai.",
-            "Belokan pedalaman ke Karijini menambah jarak yang serius. Jalan, panas, dan akses ngarai berubah dengan kondisi. Menginaplah di area perkemahan yang diizinkan dan bawa air lebih banyak daripada yang disarankan hari pesisir."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Pilbara ke Broome",
-          "body": [
-            "Pecah perjalanan akhir di sekitar Port Hedland atau Eighty Mile Beach daripada memaksa hari yang sangat panjang. Roadhouse bisa memiliki jam terbatas, jadi isi bahan bakar sebelum Anda memerlukannya.",
-            "Broome adalah tempat yang mudah untuk berhenti bergerak sebentar. <a data-guide=\"caravan-park-vs-holiday-park\">Taman karavan</a> penuh dipesan di musim kemarau, terutama sekitar liburan sekolah dan acara besar. Reservasi sebelum meninggalkan Pilbara."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Jarak mengubah cara Anda merencanakan",
-          "body": [
-            "Perth ke Broome sekitar 2,200 kilometer dan kota-kotanya berjauhan, dengan ruas panjang di mana bahan bakar berikutnya beberapa ratus kilometer jauhnya. Ini perjalanan di mana perencanaan jangkauan berhenti menjadi teoretis.",
-            "Sepuluh hari adalah minimum yang memungkinkan pemberhentian di Kalbarri, Shark Bay, Coral Bay, dan Exmouth. Dua minggu memungkinkan Anda menambah Karijini, jalan memutar terbaik di rute dan menambah sekitar 600 kilometer.",
-            "Pesan akomodasi di Exmouth, Coral Bay, dan Broome di musim kemarau, karena penuh dengan pelancong selatan yang lari dari musim dingin dan tidak ada kapasitas luapan."
+            "Di Kalbarri, datanglah pagi-pagi ke Nature's Window dan ngarai sungainya. Dari November sampai Maret, Loop Trail ditutup setelah pukul 7 pagi karena panas. Antara Geraldton dan Carnarvon, satu-satunya permukiman setelah Northampton hanyalah roadhouse, jadi isi bensin di Geraldton.",
+            "Shark Bay jauh dari jalan raya, karena itu diberi dua malam. Lihat stromatolit di Hamelin Pool dan Shell Beach dalam perjalanan masuk, lalu Monkey Mia keesokan paginya."
           ],
           "tips": [
-            "Sekitar 2,200 km",
-            "Sepuluh hari minimum, dua minggu lebih baik",
-            "Musim kemarau penuh dipesan di utara"
+            "Musim panas: Loop Trail sebelum 7 pagi",
+            "Isi bensin di Geraldton",
+            "Dua malam di Denham"
           ]
         },
         {
-          "heading": "Ningaloo adalah alasan untuk pergi",
+          "heading": "Karijini: air, dingin, dan banjir bandang",
           "body": [
-            "Ningaloo Reef berada dalam beberapa meter dari pantai di Coral Bay dan Turquoise Bay, yang menjadikannya terumbu besar yang paling mudah diakses di negeri ini. Anda bisa snorkeling langsung dari pasir tanpa perahu.",
-            "Tur hiu paus berjalan kira-kira dari Maret sampai Juli dan berenang dengan paus bungkuk lebih belakangan di musim. Keduanya penuh dipesan dan keduanya bergantung cuaca, jadi sisakan satu hari cadangan dan pesan lebih awal selama menginap Anda, bukan di akhir.",
-            "Turquoise Bay memiliki snorkel hanyut di mana arus membawa Anda di sepanjang terumbu. Keluarlah sebelum gosong pasir di ujung selatan, karena arus berlanjut melewatinya dan berenang kembali melawannya benar-benar sulit."
+            "Dales Campground punya 153 lokasi tanpa listrik, tanpa <a data-guide=\"campfires-camping-australia\">api unggun</a>, dan tanpa air minum. Pancuran terdekat ada di pusat pengunjung, 12 km jauhnya, yang tutup dari Desember sampai Februari. Karijini Eco Retreat, di sisi lain taman, punya lokasi berlistrik. Isi bensin di Tom Price, karena di dalam taman tidak ada SPBU.",
+            "Sudah ada orang yang tewas di ngarai-ngarai ini. Jangan pernah masuk jika ada hujan di mana pun di sekitarnya. Setelah hujan lebat saat Natal 2026, ngarai Weano, Hancock, dan Dales ditutup. Air di kolam-kolamnya tetap sangat dingin dari April sampai September, jadi bawa baju selam atasan."
           ],
           "tips": [
-            "Snorkeling langsung dari pantai",
-            "Hiu paus kira-kira Maret sampai Juli",
-            "Keluar dari hanyut Turquoise Bay lebih awal"
+            "Bensin dan makanan di Tom Price",
+            "Ada hujan, jangan masuk ngarai",
+            "Bawa baju hangat untuk berenang"
           ]
         },
         {
-          "heading": "Karijini dan ngarai",
+          "heading": "Panas, musim hujan, dan etape terakhir ke utara",
           "body": [
-            "Karijini National Park berada di pedalaman dari pesisir dan memiliki daerah ngarai terbaik di <a data-guide=\"camping-rules-western-australia\">Western Australia</a>, dengan Dales Gorge, Hancock Gorge, dan Weano semuanya menawarkan berenang di kolam dalam. Taman ini terpencil dan jalan masuknya mencakup ruas tanpa aspal.",
-            "Jalan kaki ngarai bertingkat dan sebagian benar-benar serius, melibatkan memanjat, air dingin, dan ruang sempit. Orang telah meninggal di ngarai ini, dan banjir bandang setelah hujan adalah bahaya spesifiknya. Jangan memasuki ngarai jika hujan diperkirakan di mana pun di hulu.",
-            "Tidak ada bahan bakar di dalam taman dan layanan terdekat di Tom Price atau Auski. Tiba dengan tangki penuh, air yang banyak, dan makanan cukup, karena area perkemahan dasar dan tidak ada toko."
+            "Musim kemarau berlangsung dari Mei sampai Oktober. Dari November sampai April, siklon dan banjir menutup jalan di seluruh Pilbara dan panasnya membuat camping menyiksa. Bawa sepuluh liter air per orang untuk setiap hari Anda jauh dari kota, ditambah cadangan.",
+            "Dari Port Hedland ke Broome jalannya panjang, datar, dan sepi. Roadhouse Pardoo dan Sandfire adalah tempat utama mengisi bensin. Pecah perjalanan di Eighty Mile Beach, lalu tambahkan satu atau dua malam di Broome di akhir."
           ],
           "tips": [
-            "Tidak ada bahan bakar di dalam Karijini",
-            "Ngarai banjir bandang setelah hujan",
-            "Beberapa jalan kaki benar-benar serius"
+            "Mei sampai September paling baik",
+            "Sepuluh liter per orang per hari",
+            "Jangan menyetir saat senja"
           ]
         },
         {
-          "heading": "Musim, panas, dan musim hujan",
+          "heading": "Rencanakan Perth ke Broome di AussieCamps",
           "body": [
-            "Rute ini berfungsi di musim kemarau, kira-kira Mei sampai Oktober, saat utara hangat dan kering dan jalan terbuka. <a data-guide=\"best-time-camping-australia\">Musim hujan</a> membawa panas ekstrem, kelembapan, siklon, dan penutupan jalan di seluruh Pilbara dan Kimberley.",
-            "Bahkan di musim kemarau suhu siang hari di utara Carnarvon tinggi dan matahari parah. Bawa air jauh lebih banyak daripada yang terasa perlu, mulai jalan kaki lebih awal, dan perlakukan tengah hari sebagai waktu untuk berada di tempat teduh.",
-            "Musim siklon berlangsung kira-kira November sampai April di barat laut. Jika Anda bepergian pada jendela itu, pantau peringatan setiap hari dan pahami bahwa siklon akan menutup jalan dan kota dengan sedikit pemberitahuan."
+            "Masukkan empat belas tempat bermalam ke dalam perjalanan di AussieCamps dan jarak tiap etape akan tampil. Dengan begitu, hari yang berjarak 570 km sudah terlihat dari jauh.",
+            "Simpan satu <a data-guide=\"caravan-park-vs-holiday-park\">caravan park</a> di dekat tiap area kemah taman, kalau-kalau ParkStay menunjukkan penutupan. Detail tempat bisa dibuka tanpa sinyal, dan sebagian besar jalan ini memang tanpa sinyal. Aplikasinya untuk iPhone."
           ],
           "tips": [
-            "Musim kemarau Mei sampai Oktober",
-            "Siklon November sampai April",
-            "Berjalan lebih awal, istirahat di tengah hari"
-          ]
-        },
-        {
-          "heading": "Shark Bay dan pemberhentian di antaranya",
-          "body": [
-            "Shark Bay adalah kawasan Warisan Dunia dengan lumba-lumba Monkey Mia, stromatolit di Hamelin Pool, dan Shell Beach, yang seluruhnya terbuat dari cangkang sedalam beberapa meter. Jalan memutar yang besar dari jalan raya dan layak satu hari penuh.",
-            "Kalbarri berada antara Perth dan Shark Bay dengan tebing pesisir dan ngarai pedalaman termasuk Nature's Window. Taman menutup jalur saat panas ekstrem, jadi kunjungan musim panas memerlukan awal yang pagi.",
-            "Broome sendiri layak dua malam untuk Cable Beach, Staircase to the Moon pada tanggal yang tepat, dan sejarah mutiara di museum.",
-            "Karijini dan Ningaloo sama-sama berada jauh dari jalan raya, jadi putuskan mana yang Anda masukkan sebelum meninggalkan Perth daripada mencoba memasukkan keduanya dalam jadwal ketat."
-          ],
-          "tips": [
-            "Shark Bay adalah jalan memutar sehari penuh",
-            "Kalbarri menutup jalur saat panas",
-            "Stromatolit layak dilihat"
+            "Kemah taman plus cadangan di kota",
+            "Simpan semua sebelum Geraldton"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Berapa lama berkendara dari Perth ke Broome?",
+          "Lewat rute langsung sekitar 2.215 km dan 26 jam menyetir, jadi tiga sampai empat hari. Dengan Kalbarri, Shark Bay, Ningaloo, dan Karijini, sediakan 15 hari untuk sekitar 3.300 km."
+        ],
+        [
+          "Kapan waktu terbaik berkendara dari Perth ke Broome?",
+          "Mei sampai September. Cuacanya kering dan siangnya hangat. Dari November sampai April, siklon dan banjir bisa menutup jalan, dan panasnya ekstrem."
+        ],
+        [
+          "Apakah area kemah Ningaloo sudah buka setelah Siklon Narelle?",
+          "Sebagian besar area kemah di Cape Range National Park sudah buka lagi. Kelima area kemah Nyinggulara National Park masih tutup pada 28 Desember 2026, dan 14 Mile tutup mulai 1 Januari 2027. Cek ParkStay sebelum berangkat."
+        ],
+        [
+          "Perlukah 4WD untuk berkendara dari Perth ke Broome?",
+          "Tidak. Jalan utamanya beraspal dan campervan bisa mencapai Kalbarri, Exmouth, dan Cape Range. Karijini punya beberapa jalan kerikil, jadi tanyakan kondisinya sehabis hujan dan cek perjanjian sewa Anda."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Perhitungan rute OSRM pada data OpenStreetMap (dihitung 28 Desember 2026)"
+        },
+        {
+          "label": "Explore Parks WA: tarif berkemah"
+        },
+        {
+          "label": "Explore Parks WA: Cape Range National Park"
+        },
+        {
+          "label": "Explore Parks WA: Karijini National Park"
+        },
+        {
+          "label": "Explore Parks WA: Kalbarri National Park"
+        }
+      ],
       "priceTable": null
     },
     "brisbane-to-cape-tribulation": {
@@ -2194,109 +2617,274 @@
       "priceTable": null
     },
     "south-west-wa-camping-loop": {
-      "title": "Lingkaran berkemah South West WA dari Perth",
-      "description": "Kebun anggur, hutan karri raksasa, dan teluk granit di tepi hijau Western Australia. Margaret River, hutan karri, Albany, Esperance dan musim bunga liar.",
-      "region": "Pesisir Western Australia",
-      "imageAlt": "Teluk biru kehijauan di barat daya Western Australia",
-      "intro": "Lingkaran Perth ke Esperance bisa memakan sepuluh hari, tetapi dua minggu membuat Margaret River, hutan karri, dan pesisir selatan terasa seperti tempat, bukan pemberhentian bahan bakar.",
+      "title": "Road Trip South West WA: Rute Camping 12 Hari dari Perth 2027",
+      "description": "Rute 12 hari dari Perth lewat Margaret River, hutan karri, Albany, dan Esperance, pulang via Wave Rock: rute harian, kemah taman, harga, dan pohon panjat.",
+      "region": "Western Australia Coast",
+      "imageAlt": "Teluk berair biru kehijauan di barat daya Western Australia",
+      "intro": "Rute melingkar ini mencakup Margaret River, hutan karri, Albany, dan pasir putih dekat Esperance, lalu memotong pulang lewat Wave Rock. Panjangnya sekitar 2.150 km dalam 12 hari, dan semuanya bisa dilalui mobil biasa atau campervan. Datanglah pada September atau Oktober untuk bunga liar dan paus, atau pada Maret untuk air hangat tanpa keramaian.",
       "sections": [
         {
-          "heading": "Perth ke tanjung",
+          "heading": "Rute 12 hari",
           "body": [
-            "Menujulah ke selatan melalui Bunbury menuju Busselton dan Margaret River. <a data-guide=\"caravan-park-vs-holiday-park\">Taman karavan</a> berlimpah, sedangkan perkemahan taman nasional memerlukan perhatian lebih pada pemesanan, air, dan kondisi api.",
-            "Hamelin Bay dan tanjung terpapar angin yang berubah. Pilih sisi pesisir yang cocok dengan prakiraan daripada mengunci setiap malam berbulan-bulan sebelumnya."
+            "Tiga tempat mendapat dua malam: Margaret River, Albany, dan Lucky Bay. Satu-satunya yang melelahkan adalah perjalanan pulang, lebih dari lima jam ke Hyden, dan Wave Rock di penghujung hari membayarnya.",
+            "Kalau hanya punya sepuluh hari, pulanglah dari Albany lewat Albany Highway ke Perth, 426 km. Anda kehilangan Esperance, jadi lakukan hanya jika terpaksa."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Berkendara dengan mobil tanpa berhenti, dari perhitungan rute OSRM pada data OpenStreetMap tanggal 28 Desember 2026, dibulatkan.",
+            "head": [
+              "Hari",
+              "Rute",
+              "Jarak",
+              "Waktu tempuh"
+            ],
+            "rows": [
+              [
+                "1",
+                "Perth, Busselton, Margaret River",
+                "274 km",
+                "3 jam 25 mnt"
+              ],
+              [
+                "2",
+                "Margaret River",
+                "0 km",
+                "0 mnt"
+              ],
+              [
+                "3",
+                "Margaret River, Augusta, Pemberton",
+                "168 km",
+                "2 jam 5 mnt"
+              ],
+              [
+                "4",
+                "Pemberton, Walpole",
+                "120 km",
+                "1 jam 35 mnt"
+              ],
+              [
+                "5",
+                "Walpole, Denmark, Albany",
+                "120 km",
+                "1 jam 40 mnt"
+              ],
+              [
+                "6",
+                "Albany",
+                "0 km",
+                "0 mnt"
+              ],
+              [
+                "7",
+                "Albany, Bremer Bay",
+                "181 km",
+                "2 jam 15 mnt"
+              ],
+              [
+                "8",
+                "Bremer Bay, Hopetoun",
+                "261 km",
+                "3 jam 5 mnt"
+              ],
+              [
+                "9",
+                "Hopetoun, Esperance, Lucky Bay",
+                "251 km",
+                "3 jam 15 mnt"
+              ],
+              [
+                "10",
+                "Lucky Bay",
+                "0 km",
+                "0 mnt"
+              ],
+              [
+                "11",
+                "Lucky Bay, Esperance, Hyden",
+                "446 km",
+                "5 jam 25 mnt"
+              ],
+              [
+                "12",
+                "Hyden, Perth",
+                "331 km",
+                "4 jam 5 mnt"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Daerah karri ke Albany",
+          "heading": "Area kemah dan harga sepanjang rute",
           "body": [
-            "Pemberton dan Walpole menukar ombak dengan hutan tinggi, malam lebih sejuk, dan jalan berkelok. Beri perlengkapan basah waktu untuk mengering dan waspadai satwa liar melalui ruas teduh.",
-            "Albany menjadi pengaturan ulang dua malam yang sangat baik dengan sejarah, jalan kaki pesisir, makanan, dan bengkel. Musim panas tetap musim api bahkan saat hutan terasa hijau."
+            "Area kemah taman nasional adalah alasan menjalani rute ini, dan yang bagus wajib dipesan daring, hingga 180 hari sebelumnya. Setiap orang hanya bisa memesan satu lokasi, jadi teman perlu memesan sendiri. Tidak ada yang berlistrik.",
+            "Tiket masuk di sebagian besar taman $18 per kendaraan, dibayar sekali untuk masa inap Anda, dan berlaku untuk beberapa taman pada hari yang sama. Leeuwin-Naturaliste, tempat Conto berada, tidak memungut tiket masuk."
           ],
           "tips": [
-            "Pemberton",
-            "Walpole",
-            "Albany"
+            "Pesan Lucky Bay dulu",
+            "Satu lokasi per orang",
+            "Isi tangki air di kota"
+          ],
+          "table": {
+            "caption": "Harga untuk dua orang dewasa per malam. Kemah taman: tarif negara bagian menurut jenis fasilitas, dibaca pada 28 Desember 2026. Caravan park: Rabu 17 Februari 2027.",
+            "head": [
+              "Area kemah",
+              "Dekat",
+              "Berdua",
+              "Listrik"
+            ],
+            "rows": [
+              [
+                "Conto",
+                "Margaret River",
+                "Mulai $32",
+                "Tidak"
+              ],
+              [
+                "Warren",
+                "Pemberton",
+                "Mulai $32 plus tiket masuk",
+                "Tidak"
+              ],
+              [
+                "Shannon",
+                "Pemberton ke Walpole",
+                "Mulai $32 plus tiket masuk",
+                "Tidak"
+              ],
+              [
+                "Bettys Beach",
+                "Albany",
+                "Gratis",
+                "Tidak"
+              ],
+              [
+                "Bremer Bay Caravan Park",
+                "Bremer Bay",
+                "$45",
+                "Ya"
+              ],
+              [
+                "Hopetoun Beachside",
+                "Hopetoun",
+                "$45",
+                "Ya"
+              ],
+              [
+                "Lucky Bay",
+                "Esperance",
+                "$42 plus tiket masuk",
+                "Tidak"
+              ],
+              [
+                "Pink Lake Holiday Park",
+                "Esperance",
+                "$54",
+                "Ya"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Margaret River tanpa bus wisata",
+          "body": [
+            "Conto adalah area kemah luas di tengah pepohonan, 4 km dari pantai. Tidak ada <a data-guide=\"camping-water-planning\">air minum</a>. Dari sana, dalam sehari Anda bisa menyusuri sepenggal Cape to Cape Track, melihat Lake Cave, dan berkendara melewati pohon karri di Boranup.",
+            "Pilih satu gua, bukan tiga, dan satu bentang pesisir yang sesuai dengan arah angin hari itu. Kalau ingin mencicipi anggur, sewa sopir. Tempat-tempat cicip anggurnya terlalu berjauhan untuk ditempuh jalan kaki."
+          ],
+          "tips": [
+            "Isi air sebelum ke Conto",
+            "Satu gua sudah cukup"
           ]
         },
         {
-          "heading": "Esperance dan Cape Le Grand",
+          "heading": "Hutan karri dan pohon panjat",
           "body": [
-            "Perjalanan dari Albany ke Esperance cukup panjang untuk layak istirahat. Capai Cape Le Grand dengan makanan, air, dan area perkemahan yang dipastikan jika menginap di dalam taman.",
-            "Akses pantai bukan janji bahwa setiap kendaraan layak di pasir. Periksa kondisi setempat, saran ban, dan pengecualian sewa sebelum meninggalkan jalan beraspal."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Bunga liar dan musim",
-          "body": [
-            "Musim bunga liar <a data-guide=\"camping-rules-western-australia\">Western Australia</a> berlangsung kira-kira Agustus sampai November, bergerak ke selatan seiring tahun berjalan, dan barat daya paling indah di bulan September dan Oktober. Salah satu pameran bunga liar terbesar di planet ini.",
-            "Musim semi juga saat paus lewat dan cuaca ringan, yang menjadikannya jendela tunggal terbaik untuk lingkaran ini. Musim panas panas dan kering di pedalaman, meskipun pesisir tetap menyenangkan.",
-            "Musim dingin membawa hujan dan dingin ke barat daya, dan meskipun hutan indah di dalamnya, berkemah jauh kurang nyaman dan beberapa jalur tanpa aspal menjadi sulit."
+            "Gloucester Tree dekat Pemberton dibuka kembali pada Juni 2026. Anda memanjat pasak logam tanpa tali pengaman menuju anjungan pandang setinggi 37 m. Bicentennial Tree sedang diperbaiki, dan untuk sementara hanya bisa dipanjat sampai anjungan pertama di 20 m. Keduanya tidak cocok untuk anak-anak, dan sangat tidak enak saat berangin atau hujan.",
+            "Warren hanya punya enam lokasi di tepi sungai. Kalau penuh, Shannon lebih besar. Di dekat Walpole, Tree Top Walk membawa Anda menembus pohon tingle di atas jalur landai, tanpa memanjat sama sekali."
           ],
           "tips": [
-            "Bunga liar Agustus sampai November",
-            "September dan Oktober adalah puncaknya",
-            "Musim semi menggabungkan bunga dan paus"
+            "Gloucester Tree: 37 m, tanpa pengaman",
+            "Bicentennial Tree: sementara 20 m",
+            "Tree Top Walk untuk yang lain"
           ]
         },
         {
-          "heading": "Hutan karri dan pohon yang bisa dipanjat",
+          "heading": "Albany ke Lucky Bay",
           "body": [
-            "Hutan karri di sekitar Pemberton dan Walpole memuat beberapa pohon kayu keras tertinggi di dunia. Valley of the Giants Tree Top Walk dekat Walpole adalah jalan layang menggantung empat puluh meter melalui kanopi.",
-            "Gloucester Tree dan Dave Evans Bicentennial Tree adalah menara api yang bisa dipanjat dengan paku logam dipaku ke batang dan tanpa harness pengaman. Benar-benar terbuka dan bukan untuk siapa pun yang ragu soal ketinggian.",
-            "Beedelup Falls dan Karri Forest Explorer drive menghubungkan yang terbaik dari daerah hutan, dan ada beberapa area perkemahan di dalamnya. Pesan lewat sistem taman WA di musim puncak."
+            "Di Albany, kunjungi National Anzac Centre, the Gap, dan Natural Bridge. Setelah itu pesisirnya sepi. Bremer Bay dan Hopetoun berada di kedua ujung Fitzgerald River National Park, yang punya bunga liar terbaik di musim semi.",
+            "Lucky Bay punya 56 lokasi berkerikil, pancuran yang mungkin airnya dingin, dan kanguru di pantai. Anda tidak bisa memesan lokasi tertentu, jadi tibalah sebelum makan siang. Tanpa api, tanpa anjing, dan tanpa <a data-guide=\"camping-water-planning\">air minum</a>. Isi air, bensin, dan makanan di Esperance."
           ],
           "tips": [
-            "Tree Top Walk di Walpole",
-            "Pohon panjat tidak memiliki harness",
-            "Pesan lokasi taman WA di musim semi"
+            "Sampai Lucky Bay sebelum makan siang",
+            "Belanja di Esperance",
+            "Jangan beri makan kanguru"
           ]
         },
         {
-          "heading": "Margaret River dan pesisir",
+          "heading": "Musim, ombak, dan api",
           "body": [
-            "Margaret River adalah wilayah anggur tetapi garis pantainya alasan berkemah di sini, dengan deretan ombak selancar, gua batu kapur, dan jalur Cape to Cape sepanjang 123 kilometer di antara dua mercusuar.",
-            "Gua di Jewel, Lake, dan Mammoth diberi tiket terpisah dan layak dipilih di antaranya daripada melakukan semuanya. Ngilgi Cave dekat Yallingup yang paling mudah diakses.",
-            "Pencicipan di cellar door sering dikenai biaya yang dikreditkan terhadap pembelian, dan bersepeda di antaranya tidak praktis di sini karena jaraknya lebih besar daripada tampaknya. Gunakan tur jika Anda ingin mencicipi dengan layak."
+            "Bunga liar bergerak ke selatan dari Agustus sampai November. September dan Oktober adalah bulan terbaik di sini, dan paus masih dekat pantai. Musim dingin basah dan sejuk. Dari Desember sampai Maret cuacanya kering, ramai saat Natal, dan <a data-guide=\"campfires-camping-australia\">larangan api</a> sering berlaku bahkan saat hutan tampak hijau.",
+            "Banyak pantai ini tanpa penjaga pantai, berarus balik kuat, dan sesekali ada hiu. Berenanglah di Greens Pool dekat Denmark, tempat bongkahan granit menahan laut lepas. Jauhi batu karang basah di pesisir ini: ombak pernah menyapu orang dari atasnya."
           ],
           "tips": [
-            "Jalur Cape to Cape 123 km",
-            "Pilih satu atau dua gua",
-            "Kilang anggur terlalu tersebar untuk bersepeda"
+            "Bunga: September dan Oktober",
+            "Berenang di Greens Pool",
+            "Jauhi batu basah"
           ]
         },
         {
-          "heading": "Hiu, arus rip, dan berenang dengan aman",
+          "heading": "Rencanakan rutenya di AussieCamps",
           "body": [
-            "Pesisir barat daya memiliki ombak sungguhan dan arus rip kuat, dan banyak pantai tanpa patroli. Berenanglah di antara bendera di tempat ada dan, di tempat tidak, berhati-hatilah soal memasuki air sama sekali.",
-            "Hiu putih ada di sepanjang pesisir ini dan ada insiden. Tanggapan praktisnya adalah menghindari fajar, senja, dan air keruh, menghindari berenang sendirian, dan mengikuti penutupan pantai tanpa berdebat.",
-            "Arus rip menyebabkan jauh lebih banyak masalah daripada hiu. Jika terjebak di salah satunya, jangan berenang melawannya: berenanglah sejajar pantai sampai keluar dari tarikan, atau mengapung dan beri isyarat minta tolong."
+            "Masukkan sebelas malam itu ke dalam perjalanan AussieCamps dan Anda melihat panjang setiap etape serta cuaca di Esperance selagi masih di Margaret River.",
+            "Simpan satu <a data-guide=\"caravan-park-vs-holiday-park\">caravan park</a> di dekat tiap area kemah taman. Detailnya bisa dibuka tanpa sinyal, yang akan hilang di hutan dan lagi di timur Albany. Aplikasinya untuk iPhone."
           ],
           "tips": [
-            "Banyak pantai tanpa patroli",
-            "Hindari fajar, senja, dan air keruh",
-            "Berenang sejajar untuk keluar dari rip"
-          ]
-        },
-        {
-          "heading": "Albany dan pesisir selatan",
-          "body": [
-            "Albany memiliki National Anzac Centre, salah satu museum yang lebih baik di negeri ini, dan the Gap dan Natural Bridge di pesisir granit di dekatnya. Semenanjung Torndirrup terbuka dan spektakuler.",
-            "Denmark dan Walpole antara Albany dan Pemberton memiliki Valley of the Giants dan Greens Pool, tempat batu granit melindungi area berenang yang tenang. Pesisir ini lebih sejuk dan lebih basah daripada sisi Margaret River.",
-            "Fremantle dan Rottnest Island mengapit lingkaran di ujung Perth, dan Rottnest adalah perjalanan sehari tanpa mobil yang dicapai dengan feri.",
-            "Waktu bunga liar bergeser setiap tahun menurut curah hujan, jadi periksa laporan terkini daripada mengasumsikan rentang tanggal tetap saat merencanakan perjalanan musim semi."
-          ],
-          "tips": [
-            "National Anzac Centre di Albany",
-            "Greens Pool adalah tempat berenang terlindung",
-            "Pesisir selatan lebih sejuk dan lebih basah"
+            "Kemah taman plus cadangan di kota",
+            "Simpan sebelum Pemberton"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Perlu berapa lama untuk road trip di South West WA?",
+          "Dua belas hari untuk rute penuh lewat Margaret River, Albany, dan Esperance, sekitar 2.150 km. Sepuluh hari cukup jika Anda berbalik di Albany."
+        ],
+        [
+          "Apakah pohon di dekat Pemberton masih bisa dipanjat?",
+          "Bisa. Gloucester Tree dibuka kembali pada Juni 2026 dan bisa dipanjat sampai 37 m. Bicentennial Tree hanya dibuka sampai anjungan pertama di 20 m selama diperbaiki."
+        ],
+        [
+          "Berapa biaya berkemah di Lucky Bay?",
+          "$21 per dewasa dan $5 per anak usia 6 sampai 15 per malam, ditambah tiket masuk taman $18 per kendaraan. Anda wajib memesan daring, hingga 180 hari sebelumnya."
+        ],
+        [
+          "Kapan musim bunga liar di South West WA?",
+          "Agustus sampai November, bergerak ke selatan seiring bulan berganti. September dan Oktober paling bagus antara Margaret River dan Esperance."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Perhitungan rute OSRM pada data OpenStreetMap (dihitung 28 Desember 2026)"
+        },
+        {
+          "label": "Explore Parks WA: tarif berkemah"
+        },
+        {
+          "label": "Explore Parks WA: Conto Campground"
+        },
+        {
+          "label": "Explore Parks WA: Warren Campground"
+        },
+        {
+          "label": "Explore Parks WA: Lucky Bay Campground"
+        },
+        {
+          "label": "Explore Parks WA: Gloucester Tree"
+        },
+        {
+          "label": "Explore Parks WA: Dave Evans Bicentennial Tree"
+        }
+      ],
       "priceTable": null
     },
     "victoria-high-country-camping": {
@@ -6148,120 +6736,228 @@
       "priceTable": null
     },
     "camping-packing-list-australia": {
-      "title": "Daftar perlengkapan berkemah Australia",
-      "description": "Berkemaslah untuk panas, dingin, serangga, perjalanan panjang, makanan sederhana, dan malam di luar jangkauan sinyal. Tempat berteduh, memasak, P3K, perlengkapan recovery dan apa yang ditinggal di rumah.",
+      "title": "Daftar Barang Camping Australia 2027: Checklist per Perjalanan",
+      "description": "Checklist camping di Australia: apa yang dibawa untuk dua orang, berapa banyak air, apa bedanya untuk pantai, outback, dan utara, serta apa yang bisa dibeli di sana.",
       "region": "Australia",
-      "imageAlt": "Perlengkapan berkemah dikemas di samping kendaraan",
-      "intro": "Daftar perlengkapan terbaik sesuai dengan rute dan kendaraan. Mulailah dengan keselamatan dan tidur, lalu tambahkan kenyamanan hanya selama ruang dan muatan memungkinkan.",
+      "imageAlt": "Perlengkapan camping dikemas di samping kendaraan",
+      "intro": "Semua yang dibutuhkan dua orang untuk camping di Australia muat di satu mobil kecil, dan yang sering terlupa adalah wadah air, peneduh, dan dua perban lebar. Tabel pertama berisi daftar dasar untuk mobil dan tenda. Tabel kedua menunjukkan tambahan untuk pantai, outback, daerah tropis, dan pegunungan. Kalau menyewa campervan, lewati baris perlengkapan tidur dan dapur.",
       "sections": [
         {
-          "heading": "Tidur dan tempat berlindung",
+          "heading": "Daftar dasar untuk dua orang",
           "body": [
-            "Bawa tempat berlindung yang cocok untuk angin dan hujan, lapisan alas, insulasi, dan kantong tidur untuk malam terdingin yang diperkirakan. Uji setiap tiang, katup, dan ritsleting sebelum berangkat.",
-            "Bawa satu headlamp per orang dan simpan satu di tempat mudah dijangkau sebelum perkemahan dipasang."
+            "Semua ini muat di mobil kecil dengan kursi belakang dilipat. Muat barang mulai dari baris terakhir tabel, supaya tenda dan lampu keluar lebih dulu saat Anda tiba setelah gelap.",
+            "Cobalah pasang tenda di rumah sekali. Itu cara termudah untuk mengetahui ada tiang yang hilang atau kasur yang bocor."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Kebutuhan dua orang untuk perjalanan berapa pun lamanya dengan mobil dan tenda.",
+            "head": [
+              "Kelompok",
+              "Barang",
+              "Jumlah"
+            ],
+            "rows": [
+              [
+                "Tempat berteduh",
+                "Tenda, pasak cadangan, alas tenda",
+                "1"
+              ],
+              [
+                "Peneduh",
+                "Terpal atau awning dengan tiang dan tali",
+                "1"
+              ],
+              [
+                "Tidur",
+                "Kasur, kantong tidur, bantal",
+                "Masing-masing 2"
+              ],
+              [
+                "Penerangan",
+                "Senter kepala dan baterai cadangan",
+                "2"
+              ],
+              [
+                "Air",
+                "Wadah 10 liter berkeran",
+                "2 atau lebih"
+              ],
+              [
+                "Dapur",
+                "Kompor, gas, panci, wajan, pisau, pemantik",
+                "1 set"
+              ],
+              [
+                "Makanan",
+                "Kotak pendingin atau kulkas, kotak makanan kedap",
+                "Masing-masing 1"
+              ],
+              [
+                "Cuci-mencuci",
+                "Baskom, sabun, kantong sampah, tisu toilet",
+                "1 set"
+              ],
+              [
+                "Matahari",
+                "Topi lebar, tabir surya SPF 50, kacamata hitam",
+                "Masing-masing 2"
+              ],
+              [
+                "Serangga",
+                "Obat antiserangga, jaring kepala",
+                "Masing-masing 2"
+              ],
+              [
+                "P3K",
+                "Kotak P3K plus perban elastis lebar",
+                "2 perban atau lebih"
+              ],
+              [
+                "Pakaian",
+                "Jaket fleece, jas hujan, sepatu tertutup",
+                "Masing-masing 2"
+              ],
+              [
+                "Daya",
+                "Pengisi daya 12 volt dan power bank",
+                "Masing-masing 1"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Air, makanan, dan memasak",
+          "heading": "Yang berbeda menurut perjalanan",
           "body": [
-            "Gunakan wadah air yang aman untuk makanan, kompor sederhana di tempat yang diizinkan, dan makanan yang tetap berguna jika cuaca menunda perjalanan. Simpan makanan jauh dari satwa liar.",
-            "Periksa pembatasan api dan gas. Jangan pernah memasak atau menjalankan peralatan berbahan bakar di ruang tidur tertutup."
+            "Australia punya banyak iklim. Malam di gurun pada bulan Juli bisa turun di bawah nol setelah siang 20 derajat, sedangkan malam di Darwin tidak pernah sejuk sama sekali. Cek suhu terendah, bukan hanya tertinggi, di tempat Anda akan tidur."
+          ],
+          "tips": [],
+          "table": {
+            "caption": "Tambahkan ini ke daftar dasar.",
+            "head": [
+              "Perjalanan",
+              "Tambahkan",
+              "Tinggalkan"
+            ],
+            "rows": [
+              [
+                "Pesisir timur dan selatan",
+                "Pasak pasir, peneduh pantai, baju renang",
+                "Alat evakuasi kendaraan"
+              ],
+              [
+                "Outback dan gurun",
+                "Suar satelit, ban serep kedua, kompresor, kantong tidur hangat",
+                "Katun tebal"
+              ],
+              [
+                "Utara tropis",
+                "Tenda jaring, kipas, baju anti-stinger November sampai Mei",
+                "Kantong tidur tebal"
+              ],
+              [
+                "Pegunungan dan Tasmania",
+                "Kantong tidur suhu di bawah nol, sarung tangan, celana kedap air",
+                "Peneduh pantai"
+              ],
+              [
+                "Sewa campervan",
+                "Bantal sendiri, kursi jika tidak disediakan, adaptor listrik",
+                "Perlengkapan tidur dan dapur"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Berapa banyak air yang perlu dibawa",
+          "body": [
+            "Dinas taman <a data-guide=\"camping-rules-south-australia\">South Australia</a> menyarankan 6 liter per orang per hari saat cuaca sedang dan 10 liter saat panas, ditambah cadangan untuk tiga sampai empat hari di daerah terpencil. Untuk dua orang yang melintasi outback di musim panas, dua hari plus cadangan tiga hari berarti 100 liter.",
+            "Di pesisir kebutuhannya jauh lebih sedikit, karena setiap kota punya keran. Tetap bawa 20 liter, karena banyak area kemah taman nasional tidak punya air. Bagi ke beberapa wadah, supaya satu kebocoran tidak menghabiskan semua persediaan."
           ],
           "tips": [
-            "Cadangan air",
-            "Kotak P3K",
-            "Headlamp",
-            "Lapisan cuaca",
-            "Kantong sampah"
+            "6 liter per orang saat cuaca sedang",
+            "10 liter per orang saat panas",
+            "Beberapa wadah, jangan satu"
           ]
         },
         {
-          "heading": "Kendaraan dan komunikasi",
+          "heading": "P3K untuk gigitan ular, matahari, dan panas",
           "body": [
-            "Bawa ban cadangan yang benar, dongkrak, alat roda, pengukur tekanan ban, dan cairan dasar. Rute terpencil mungkin memerlukan perlengkapan pemulihan dan komunikasi satelit.",
-            "Unduh pemesanan, kontak darurat, dan catatan rute. Beri tahu seseorang kapan harus mengharapkan check-in berikutnya."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Perlengkapan matahari dan panas bukan pilihan",
-          "body": [
-            "Australia memiliki tingkat UV tertinggi di mana pun dan terbakar hanya memakan menit, bukan jam, termasuk pada hari mendung. Topi lebar, tabir surya faktor tinggi, kacamata hitam, dan lengan panjang ringan termasuk di tas harian, bukan bagasi.",
-            "Bawa kapasitas air lebih banyak daripada yang tampaknya diperlukan perjalanan, plus wadah cadangan terpisah. Air adalah barang yang ketiadaannya mengubah kendaraan mogok menjadi darurat, dan tidak berbobot apa pun sampai Anda memerlukannya.",
-            "Keteduhan adalah perlengkapan. Terpal atau awning mengubah area perkemahan di utara dan pedalaman, di mana selisih antara matahari dan teduh adalah selisih antara bisa dipakai dan tak tertahankan."
+            "Gigitan ular jarang terjadi, tetapi penanganannya butuh perlengkapan yang harus sudah Anda punya. Telepon 000, jaga korban tetap diam, balutkan perban elastis lebar dengan kencang di atas gigitan, lalu perban seluruh tungkai atau lengan itu dan pasang bidai. Jangan cuci, sayat, atau isap bekas gigitan. Biarkan perban terpasang sampai di rumah sakit.",
+            "Terbakar matahari dan kepanasan jauh lebih sering terjadi. Pakai baju berlengan, berteduhlah dari pukul sebelas sampai tiga, dan masukkan garam rehidrasi ke kotak P3K. Bawa obat rutin Anda dalam jumlah cukup, beserta resepnya, karena apotek di outback letaknya berjauhan."
           ],
           "tips": [
-            "UV membakar dalam hitungan menit di sini",
-            "Wadah air cadangan terpisah",
-            "Terpal benar-benar penting"
+            "Dua perban elastis lebar",
+            "Jangan cuci bekas gigitan",
+            "Garam rehidrasi"
           ]
         },
         {
-          "heading": "Serangga, ular, dan P3K",
+          "heading": "Datang naik pesawat: apa yang dibawa dan dibeli",
           "body": [
-            "Penolak serangga dengan DEET atau picaridin, kasa serangga, dan jaring kepala mencakup nyamuk, lalat, dan agas. Lalat semak di pedalaman saat musim panas begitu gigih sehingga jaring kepala berhenti lucu dalam sehari.",
-            "Bawa perban kompresi untuk gigitan ular, setidaknya dua, dan ketahui teknik imobilisasi tekanan. Antivenom ada untuk semua ular Australia tetapi mencapainya adalah masalahnya, jadi perban yang membeli waktu.",
-            "Kotak P3K yang layak, obat pribadi dalam jumlah cukup, dan kartu yang mencatat alergi dan kondisi semuanya lebih penting saat rumah sakit terdekat berjam-jam jauhnya."
+            "Bersihkan sepatu bot, tenda, dan pasak sebelum terbang. Australia memeriksa perlengkapan camping untuk mencari tanah dan biji-bijian, dan Anda wajib melaporkannya saat tiba. <a data-guide=\"camping-rules-tasmania\">Tasmania</a> punya aturan sendiri, bahkan untuk yang datang dari daratan utama: tenda dan sepatu bot wajib dilaporkan serta bebas dari tanah dan bahan tanaman.",
+            "Tabung gas tidak boleh dibawa di pesawat, jadi belilah setelah mendarat. Tenda, kursi, dan kotak pendingin murah di BCF, Anaconda, Kmart, dan Bunnings. Bawa kantong tidur dan senter kepala sendiri, karena di dua barang itu kualitas sangat terasa."
           ],
           "tips": [
-            "Jaring kepala untuk lalat semak pedalaman",
-            "Dua perban kompresi minimum",
-            "Pelajari imobilisasi tekanan"
+            "Bersihkan dan laporkan barang",
+            "Beli gas setelah mendarat",
+            "Bawa kantong tidur yang bagus"
           ]
         },
         {
-          "heading": "Kendaraan dan perlengkapan pemulihan",
+          "heading": "Yang sebaiknya ditinggal di rumah",
           "body": [
-            "Pastikan ban cadangan, dongkrak, dan kunci roda ada dan Anda tahu titik dongkrak sebelum berangkat, karena kendaraan sewaan sering tiba kekurangan salah satunya. Di rute kerikil, dua ban cadangan adalah standar, bukan opsi berhati-hati.",
-            "Kit perbaikan ban, kompresor, dan pengukur tekanan menangani masalah paling umum di jalan tanpa aspal. Menurunkan tekanan untuk jalan bergelombang dan mengisi ulang sesudahnya adalah praktik dasar outback.",
-            "Untuk perjalanan terpencil tambahkan papan pemulihan, tali snatch dengan titik pemulihan berating, kabel jumper, dan perkakas dasar. Tidak ada yang membantu tanpa tahu cara memakainya, jadi berlatihlah sebelum Anda memerlukannya."
+            "Tinggalkan kapak, set panci kedua, pengering rambut, dan separuh pakaian Anda. Di musim panas, Anda mungkin tidak boleh menyalakan api sama sekali. Pada hari <a data-guide=\"campfires-camping-australia\">larangan api total</a>, kompor gas pun bisa dibatasi, jadi siapkan makanan yang tidak perlu dimasak.",
+            "Di mobil pun, berat tetap berpengaruh. Setiap tas tambahan memakan bahan bakar dan harus dipindahkan dulu sebelum Anda bisa tidur. Setelah tiga malam, apa pun yang belum disentuh boleh pulang."
           ],
           "tips": [
-            "Dua ban cadangan di rute kerikil",
-            "Kompresor dan pengukur untuk tekanan",
-            "Latih pemulihan sebelum Anda memerlukannya"
+            "Satu panci, satu wajan",
+            "Makanan tanpa masak untuk dua hari"
           ]
         },
         {
-          "heading": "Komunikasi dan navigasi",
+          "heading": "Berkemas sesuai area kemah dengan AussieCamps",
           "body": [
-            "Cakupan seluler hilang di sebagian besar pedalaman Australia dan banyak pesisir antar kota. Personal locator beacon atau <a data-guide=\"camping-without-phone-signal\">pengirim pesan satelit</a> adalah perlengkapan standar untuk perjalanan terpencil dan murah disewa.",
-            "Bawa peta offline dan, untuk rute yang benar-benar terpencil, peta kertas sebagai cadangan. Navigasi ponsel tanpa data terunduh dan tanpa sinyal lebih buruk daripada tidak berguna karena mengundang kepercayaan diri palsu.",
-            "Beri tahu seseorang rute dan perkiraan kedatangan Anda, dan perbarui mereka saat berubah. Satu kebiasaan itu yang memicu pencarian pada waktu yang tepat, bukan berhari-hari kemudian."
+            "Kebutuhan Anda tergantung apa yang tersedia di area kemah. AussieCamps mencantumkan air minum, pancuran, listrik, barbeku, dan <a data-guide=\"dump-points-australia-guide\">dump point</a> di tiap tempat, jadi sebelum meninggalkan kota Anda sudah tahu apakah wadah perlu diisi.",
+            "Simpan tempat singgah Anda dan cek suhu terendah malam di masing-masing. Detailnya bisa dibuka tanpa sinyal. Aplikasinya untuk iPhone."
           ],
           "tips": [
-            "Sewa PLB untuk ruas terpencil",
-            "Unduh peta offline sebelumnya",
-            "Beri tahu seseorang rute Anda"
-          ]
-        },
-        {
-          "heading": "Apa yang ditinggalkan di rumah",
-          "body": [
-            "Pakaian berlebihan, peralatan masak ganda, dan perlengkapan spekulatif adalah tiga hal yang memenuhi kendaraan tanpa membalas ruangnya. Sebagian besar perjalanan memakai sebagian kecil dari yang dikemas.",
-            "Berat penting untuk bahan bakar dan penanganan, terutama di campervan. Mengemas lebih ringan memperbaiki konsumsi, kestabilan, dan waktu yang dihabiskan memindahkan barang untuk mencapai yang lain.",
-            "Lakukan satu malam uji coba dekat rumah sebelum perjalanan panjang jika bisa, karena itu mengungkap barang yang hilang selagi masih mudah dibeli.",
-            "Perban kompresi untuk gigitan ular adalah satu barang terpenting yang ditinggalkan kebanyakan pelancong, dan dua di antaranya nyaris tidak berbobot."
-          ],
-          "tips": [
-            "Sebagian besar perjalanan memakai sebagian kecil perlengkapan",
-            "Berat memakan bahan bakar dan penanganan",
-            "Peralatan masak ganda adalah pelaku yang biasa"
+            "Saring menurut air minum",
+            "Cek suhu terendah, bukan tertinggi"
           ]
         }
       ],
       "faq": [
         [
-          "Apa yang perlu dibawa untuk berkemah di Australia?",
-          "Air jauh lebih banyak daripada yang terasa perlu, perlindungan matahari yang nyata, penolak serangga, kotak P3K, dan lapisan hangat, karena malam pedalaman dingin bahkan setelah hari yang panas. Panduan membagi daftar menurut jenis perjalanan yang Anda lakukan."
+          "Apa saja yang perlu dibawa untuk camping di Australia?",
+          "Tenda, terpal untuk peneduh, perlengkapan tidur yang hangat, senter kepala, kompor, wadah air berkapasitas minimal 20 liter, pelindung matahari, obat antiserangga, dan kotak P3K dengan dua perban elastis lebar. Panduan ini memuat tabel lengkap untuk dua orang."
         ],
         [
-          "Apa yang paling sering terlupakan orang pada perjalanan berkemah Australia?",
-          "Pakaian hangat, cara mengisi daya jauh dari listrik, dan air yang cukup. Setelah itu peta kertas atau data offline, karena sinyal hilang jauh sebelum daerah yang menarik dimulai."
+          "Berapa banyak air yang perlu dibawa saat camping di Australia?",
+          "Dinas taman South Australia menyarankan 6 liter per orang per hari saat cuaca sedang dan 10 liter saat panas, ditambah cadangan untuk tiga sampai empat hari di daerah terpencil."
+        ],
+        [
+          "Bolehkah membawa perlengkapan camping ke Australia?",
+          "Boleh, asalkan bersih. Buang semua tanah dan biji dari sepatu bot, tenda, dan pasak, lalu laporkan barangnya saat tiba. Tabung gas tidak boleh dibawa di pesawat, jadi beli di sana."
+        ],
+        [
+          "Apa yang paling sering terlupa saat camping di Australia?",
+          "Pakaian hangat untuk malam dingin di pedalaman, terpal untuk peneduh, dan wadah air yang cukup. Berikutnya pengisi daya 12 volt, karena banyak area kemah taman tidak punya listrik."
         ]
       ],
-      "sources": [],
+      "sources": [
+        {
+          "label": "South Australian Arid Lands: keselamatan di outback"
+        },
+        {
+          "label": "NSW Poisons Information Centre: imobilisasi dengan tekanan"
+        },
+        {
+          "label": "Biosecurity Tasmania: perlengkapan rekreasi"
+        },
+        {
+          "label": "Queensland Government: biota laut berbahaya"
+        }
+      ],
       "priceTable": null
     },
     "campervan-road-trip-budget-australia": {

@@ -35,7 +35,7 @@
 
 ### great-ocean-road-caravan-parks-torquay-lorne-apollo-bay (public from 2027-01-11)
 
-- In `great-ocean-road-camping-guide`, Where the camping actually is, paragraph 2: Our Great Ocean Road caravan parks guide compares the parks from Torquay to Port Campbell, with prices.
+- In `great-ocean-road-camping-guide`, section Caravan parks: June against January, second paragraph (end): Our Great Ocean Road caravan parks guide compares the parks from Torquay to Port Campbell, with prices.
 - In `free-camping-near-geelong-great-ocean-road`, Foreshore holiday parks section, first paragraph: Our Great Ocean Road caravan parks guide has the nightly prices for each park.
 
 ### camping-forster-seal-rocks (public from 2027-01-28)
@@ -163,7 +163,7 @@
 
 - In `australia-three-week-campervan-route`, section The route at a glance, second paragraph (end): With a fourth week, our four week campervan itinerary runs from Sydney to Cairns instead.
 - In `two-week-campervan-itinerary-sydney-brisbane`, section The 14 days at a glance, first paragraph (end): With twice the time, our four week campervan itinerary carries on to Cairns.
-- In `east-coast-road-trip-sydney-cairns`, section Fourteen days is tight for this distance, third paragraph (end): If you can stretch the trip, our four week campervan itinerary covers the same coast at half the pace.
+- In `east-coast-road-trip-sydney-cairns`, section Fourteen days, one stop a night, second paragraph (end): If you can stretch the trip, our four week campervan itinerary covers the same coast at half the pace.
 
 ### australia-and-new-zealand-one-trip (public from 2027-09-27)
 

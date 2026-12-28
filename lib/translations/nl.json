@@ -870,7 +870,12 @@
     "bcf-vs-anaconda": "Zodra de uitrusting is ingepakt, toont de <a>AussieCamps-app</a> welke campings water, toiletten of stroom hebben, zodat je weet wat je moet meenemen.",
     "does-aussiecamps-work-offline": "Heb je het nog niet buiten bereik geprobeerd, <a>download AussieCamps voor iPhone</a>, gratis, en ontdek dat zoeken, filters en opgeslagen plekken ook zonder bereik blijven werken.",
     "aussiecamps-weather-street-view": "Om deze controles op je eigen selectie uit te voeren, <a>download je AussieCamps voor iPhone</a> en open je een plek om het weer, Street View, foto's, tarieven en meldingen te zien.",
-    "aussiecamps-costs-in-your-currency": "Om de tarieven in je eigen munt te zien, <a>download je AussieCamps voor iPhone</a>, kies je je valuta in de instellingen en stel je de wisselkoers één keer in."
+    "aussiecamps-costs-in-your-currency": "Om de tarieven in je eigen munt te zien, <a>download je AussieCamps voor iPhone</a>, kies je je valuta in de instellingen en stel je de wisselkoers één keer in.",
+    "perth-to-broome-road-trip": "Zet de overnachtingen in de <a>AussieCamps-app</a> en zie de afstand van elke etappe en een reserveplek bij elke parkcamping.",
+    "east-coast-road-trip-sydney-cairns": "Stel de route samen in de <a>AussieCamps-app</a> en zie elke etappe en de campings die er dichtbij liggen.",
+    "great-ocean-road-camping-guide": "De <a>AussieCamps-app</a> toont de caravanparken aan de kust en de campings in de Otways op één kaart.",
+    "south-west-wa-camping-loop": "Vind de parkcampings en bij elk een reserveplek met stroom in de <a>AussieCamps-app</a>.",
+    "camping-packing-list-australia": "Zoek in de <a>AussieCamps-app</a> op welke campings drinkwater en stroom hebben, dan kun je minder inpakken."
   },
   "pitchUi": {
     "eyebrow": "AussieCamps voor iPhone",
@@ -1025,321 +1030,739 @@
   },
   "articles": {
     "great-ocean-road-camping-guide": {
-      "title": "Kampeergids voor de Great Ocean Road: een route van 3 dagen",
-      "description": "Surfstranden, bochten door het regenwoud en een laatste zonsondergang boven de Twelve Apostles. Drie dagen vanaf Torquay, waar je echt kunt kamperen en wanneer je de Apostelen ziet.",
+      "title": "Kamperen Great Ocean Road: route van 3 dagen voor 2027",
+      "description": "Drie dagen Great Ocean Road met elke nacht een camping: reserveren voor de Twelve Apostles, campings in de Otways, caravanparkprijzen en afsluitingen 2027.",
       "region": "Kust van Victoria",
-      "imageAlt": "Kust van de Great Ocean Road in Victoria",
-      "intro": "Drie dagen geven de Great Ocean Road genoeg ademruimte voor wandelingen naar vuurtorens, omwegen door het bos en een avond naast de Southern Ocean. Rijd westwaarts vanaf Torquay en houd de laatste nacht bij Port Campbell of Warrnambool.",
+      "imageAlt": "De kust langs de Great Ocean Road in Victoria",
+      "intro": "Drie dagen is genoeg om de Great Ocean Road van Melbourne naar Warrnambool te rijden en de Otways goed te zien. De grote verandering zit bij de Twelve Apostles: sinds 16 oktober 2026 moet je vooraf een tijdslot reserveren. Regel dat eerst, en dan pas de campings.",
       "sections": [
         {
-          "heading": "Dag 1: Torquay naar Apollo Bay",
+          "heading": "De drie dagen",
           "body": [
-            "Vertrek vroeg uit Melbourne en maak van Torquay de eerste echte stop. Bells Beach, Point Addis en de weg langs de kliffen rond Aireys Inlet zijn beter te genieten voordat het verkeer in de middag opbouwt.",
-            "Apollo Bay werkt goed voor de eerste nacht. Een vakantiepark geeft je douches, stroom en makkelijke bevoorrading, terwijl kampen in nationale parken in de buurt een rustiger uitvalsbasis bieden. Boek zomerweekenden ruim vooruit."
+            "Rij van oost naar west. Je rijdt dan aan de oceaankant, dus bij elk uitzichtpunt sla je makkelijk linksaf. De kustweg van Melbourne naar Warrnambool is met de omweg naar Cape Otway ongeveer 390 km, en het gaat langzaam: reken op grote stukken op 50 tot 60 km per uur.",
+            "Terug rij je over de highway door het binnenland, vanaf Warrnambool ongeveer drie en een half uur. Heb je maar twee dagen, keer dan om bij Port Campbell."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Rijtijden met de auto zonder stops, berekend met OSRM-routering op OpenStreetMap-gegevens op 28 december 2026, afgerond.",
+            "head": [
+              "Dag",
+              "Route",
+              "Afstand",
+              "Rijtijd",
+              "Nacht"
+            ],
+            "rows": [
+              [
+                "1",
+                "Melbourne, Torquay, Lorne, Apollo Bay",
+                "196 km",
+                "3 uur 10 min",
+                "Apollo Bay"
+              ],
+              [
+                "2",
+                "Apollo Bay, Cape Otway, Johanna Beach",
+                "69 km",
+                "1 uur 20 min",
+                "Johanna Beach of Aire River East"
+              ],
+              [
+                "3",
+                "Twelve Apostles, Port Campbell, Warrnambool",
+                "125 km",
+                "2 uur",
+                "Warrnambool"
+              ],
+              [
+                "4",
+                "Warrnambool, Melbourne, binnenland",
+                "256 km",
+                "3 uur 25 min",
+                "Thuis"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Dag 2: Cape Otway en het bos",
+          "heading": "Voor de Twelve Apostles moet je nu reserveren",
           "body": [
-            "Ga Great Otway National Park in voor hoog bos, watervallen en de kust van Cape Otway. Aire River East en Aire River West zijn nuttige uitvalsbases als de toegangsomstandigheden bij je voertuig passen. Johanna Beach is open maar gedenkwaardig bij rustig weer.",
-            "Verwacht zwak bereik weg van plaatsen. Neem water mee, check brandbeperkingen en reken er niet op laat aan te komen op een kleine camping. Wind aan de kust kan een milde voorspelling na zonsondergang veel kouder laten voelen."
+            "Het nieuwe bezoekerscentrum, Keerray Woorroong, opende in oktober 2026, en je reserveert een tijdstip op twelveapostles.org.au. De toegang is gratis tot en met 12 april 2027. De prijs daarna was nog niet bekend toen we keken. Zonder reservering kom je er misschien in als er plek is, maar reken daar in januari niet op.",
+            "Het bezoekerscentrum is open van 8.00 tot 20.00 uur, met de laatste binnenkomst om 19.00 uur. De parkeerplaats is open van 6.00 tot 21.00 uur. Midden in de zomer gaat de zon een paar minuten voor 21.00 uur onder, dus je kunt blijven voor het avondlicht, maar je moet meteen daarna weg. Loch Ard Gorge en Gibson Steps liggen vlakbij en zijn aparte stops."
           ],
           "tips": [
-            "Aire River East Campground",
-            "Johanna Beach Campground",
-            "Apollo Bay Holiday Park"
+            "Eerst het tijdslot, dan de camping",
+            "Gratis tot en met 12 april 2027",
+            "Om 21.00 uur van de parkeerplaats"
           ]
         },
         {
-          "heading": "Dag 3: Port Campbell en de kliffen in het westen",
+          "heading": "Kamperen in Great Otway National Park",
           "body": [
-            "Bereik de Twelve Apostles vroeg en ga dan verder naar Loch Ard Gorge en de rustigere uitkijkpunten voorbij Port Campbell. Het landschap wordt mooier als je tijd laat om te wandelen in plaats van uitkijkpunten door een voorruit te verzamelen.",
-            "Eindig in Port Campbell of ga door naar Warrnambool voor een bredere keuze aan <a data-guide=\"caravan-park-vs-holiday-park\">caravanparken</a>, boodschappen en brandstof. Als je terugkeert naar Melbourne, is de snelweg door het binnenland sneller dan de kust terug volgen."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Rij hem westwaarts",
-          "body": [
-            "Van Melbourne naar Warrnambool reizen zet je aan de oceaankant van de weg, wat telt op een route waar de uitkijkpunten bijna allemaal aan de kust liggen. Oostwaarts steek je de hele reis het verkeer over om elke stop te bereiken.",
-            "De weg is smal, kronkelig en druk met touringcars, en heeft een slecht ongevallenverleden met bezoekende bestuurders. Gelegenheden om in te halen zijn zeldzaam en de uitwijkplekken zijn klein, dus reken op een laag gemiddelde en laat sneller verkeer erlangs.",
-            "Reken minimaal drie dagen. In één dag wordt het vier uur concentratie langs dingen waarvoor je niet hebt gestopt, wat het meest voorkomende spijt op deze route is."
+            "De zeven campings waar je met de auto kunt komen zijn Allenvale, Jamieson Creek, Blanket Bay, Parker Hill, Aire River East, Aire River West en Johanna Beach. Je moet ze allemaal reserveren via de Great Ocean Road Authority, en nergens is stroom. Je kiest een genummerde plek, dus houd de lengte en het kenteken van je voertuig bij de hand.",
+            "Voor Johanna Beach en Blanket Bay gelden speciale zomerregels: van 19 december tot en met 23 januari moet je een hele week boeken, en in het weekend van Australia Day drie nachten. Bij de andere vijf kun je altijd voor één nacht terecht. Maak in die periode van Aire River East je tweede nacht. Die heeft 20 plekken."
           ],
           "tips": [
-            "Rij westwaarts voor de uitkijkpunten",
-            "Minimaal drie dagen",
-            "Verkeer met touringcars en weinig inhaalplekken"
+            "Zomer: Johanna minstens zeven nachten",
+            "Eén nacht? Aire River",
+            "Geen stroom, neem water mee"
           ]
         },
         {
-          "heading": "Waar het kamperen echt is",
+          "heading": "Caravanparken: juni tegenover januari",
           "body": [
-            "Aire River en Johanna Beach zijn de uitblinkers onder de goedkope opties in Great Otway National Park, beide met boeken via Parks <a data-guide=\"camping-rules-victoria\">Victoria</a> en beide die in de zomer en in schoolvakanties vollopen. Geen van beide heeft plekken met stroom.",
-            "Apollo Bay en Port Campbell hebben de commerciële parken met douches, wasruimte en stroom, en ze zijn de praktische resetpunten op een rit van drie dagen. Boek deze ruim vooruit tussen december en januari.",
-            "<a data-guide=\"is-free-camping-legal-australia\">Gratis kamperen</a> langs de weg zelf bestaat in feite niet en wordt zwaar gecontroleerd. Behandel de corridor als een route met geboekte accommodatie en niet als een waar je doorheen kunt improviseren."
+            "Voor douches en stroom moet je naar de parken in de plaatsen. Het verschil tussen de seizoenen is enorm, en eind december raakten de januariweekenden al uitverkocht. Een doordeweekse nacht buiten de schoolvakanties kost veel minder dan een zaterdag in januari.",
+            "Aan deze kust mag je niet <a data-guide=\"sleeping-in-car-australia\">in je auto slapen</a>. De councils en de kustbeheerder verbieden dat buiten aangewezen campings en delen in het seizoen boetes uit."
           ],
           "tips": [
-            "Boek plekken van Parks Victoria vooruit",
-            "Geen realistisch gratis kamperen langs de weg",
-            "Apollo Bay en Port Campbell voor voorzieningen"
+            "Doordeweeks is beter dan weekend",
+            "Januari vóór oktober boeken",
+            "Niet in de auto slapen"
+          ],
+          "table": {
+            "caption": "Goedkoopste plek met stroom voor twee voor één nacht, van de boekingspagina's van de parken, geraadpleegd op 22 december 2026: een doordeweekse nacht in juni 2027 en zaterdag 16 januari 2027.",
+            "head": [
+              "Park",
+              "Juni",
+              "Januari"
+            ],
+            "rows": [
+              [
+                "Torquay",
+                "A$ 62",
+                "A$ 150"
+              ],
+              [
+                "Anglesea",
+                "A$ 62",
+                "A$ 139"
+              ],
+              [
+                "Lorne",
+                "A$ 47",
+                "A$ 126"
+              ],
+              [
+                "Apollo Bay",
+                "A$ 48",
+                "Uitverkocht"
+              ],
+              [
+                "Marengo",
+                "A$ 54",
+                "A$ 148"
+              ],
+              [
+                "Port Campbell",
+                "A$ 37",
+                "A$ 60"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Dag 2 is de mooiste: de Otways",
+          "body": [
+            "De meeste mensen haasten zich van Apollo Bay naar de Apostles en missen het bos. Trek er een dag voor uit. Wandel bij Maits Rest tussen de boomvarens, rij door naar de vuurtoren van Cape Otway en kijk langs die weg uit naar koala's in de eucalyptussen, zonder de auto in een bocht stil te zetten.",
+            "Regent het, dan zijn de watervallen mooier. Hopetoun Falls en Triplet Falls liggen in het binnenland aan smalle wegen. Na donker lichten in Melba Gully de gloeiwormen op: gebruik rood licht en blijf op het vlonderpad."
+          ],
+          "tips": [
+            "Watervallen na regen",
+            "Rood licht bij de gloeiwormen"
           ]
         },
         {
-          "heading": "De Twelve Apostles timen",
+          "heading": "Afsluitingen, wind en winter",
           "body": [
-            "Zonsondergang is het klassieke moment en ook wanneer de parkeerplaats het volst is, met touringcars die in één keer aankomen. Zonsopgang geeft je vergelijkbaar licht met een fractie van de mensen, en de wandeling naar beneden naar Gibson Steps is veel prettiger vroeg.",
-            "De helikoptervluchten vertrekken naast het bezoekersgebied en geven het enige uitzicht dat de volledige formatie van de rotspilaren toont. Ze zijn afhankelijk van het weer en de moeite waard om voor de ochtend te boeken zodat een annulering kan worden verplaatst.",
-            "Loch Ard Gorge, een paar minuten verder naar het westen, is rustiger dan de Apostles en aantoonbaar de betere stop. Het verhaal van het scheepswrak en de toegang tot het strand maken het meer dan de tien minuten waard die de meeste mensen eraan geven."
+            "De weg tussen Lorne en Skenes Creek is op 16 mei 2027 dicht vanwege het hardloopfestival. Aardverschuivingen en branden sluiten soms op korte termijn andere stukken af, dus check VicTraffic voor je uit Melbourne vertrekt.",
+            "De winter is rustig en goedkoop, en van juni tot en met september komen zuidkapers (southern right whales) dicht bij Logans Beach in Warrnambool. Het waait er dan ook. Johanna ligt volledig open voor de wind, dus kies het dal van Aire River als er een front aankomt."
           ],
           "tips": [
-            "Zonsopgang verslaat zonsondergang qua drukte",
-            "Loch Ard Gorge is rustiger",
-            "Boek vluchten voor de ochtend"
+            "Mijd 16 mei 2027",
+            "Walvissen van juni tot september",
+            "Bij harde wind: Aire River"
           ]
         },
         {
-          "heading": "De Otways en het wild",
+          "heading": "Plan de Great Ocean Road in AussieCamps",
           "body": [
-            "Het binnenland van de Otways in draaien geeft je hoog nat bos, Hopetoun Falls, Triplet Falls en de boomtopwandeling Otway Fly, allemaal op korte rijafstand van de kustweg. Het is een volledig ander landschap en een goede optie bij nat weer.",
-            "Cape Otway is de betrouwbare plek om wilde koala's te zien langs de weg door de manna-gombomen, al zijn aantallen veranderd met de gezondheid van de bomen. Kijk vanuit het voertuig naar ze in plaats van ze te benaderen, en voer ze nooit.",
-            "Gloeiwormen verschijnen na het donker in het gebied van Melba Gully, en de wandeling is kort en makkelijk. Neem een rood licht mee en laat je ogen wennen in plaats van met een zaklamp rond te zwaaien."
+            "Open de kust in AussieCamps en zie de <a data-guide=\"caravan-park-vs-holiday-park\">caravanparken</a> en de campings in de Otways op één kaart, met voorzieningen en weersverwachting. Zo kies je op de dag zelf makkelijk tussen Johanna en Aire River.",
+            "Bewaar ze allebei, want in het bos is het bereik slecht en de gegevens openen ook zonder. De app is er voor iPhone."
           ],
           "tips": [
-            "De Otways zijn de optie bij nat weer",
-            "Koala's langs de weg naar Cape Otway",
-            "Rood licht voor de gloeiwormen"
-          ]
-        },
-        {
-          "heading": "Voorbij de Twelve Apostles",
-          "body": [
-            "Het meeste verkeer keert om bij de Apostles, wat betekent dat de kust westwaarts naar Warrnambool via de Bay of Islands en de Bay of Martyrs rustiger en aantoonbaar even goed is. Het is het extra uur waard.",
-            "Warrnambool zelf heeft de walvissenkraamkamer van Logans Beach tussen mei en oktober en werkt als laatste nacht voordat je het binnenland in draait of doorgaat naar <a data-guide=\"camping-rules-south-australia\">South Australia</a>.",
-            "Port Fairy aan het westelijke uiteinde is een bewaard visserstadje met goed kamperen en veel minder bezoekers dan de oostelijke helft van de route, wat het een rustige laatste nacht maakt.",
-            "Check de site van Parks <a data-guide=\"camping-rules-victoria\">Victoria</a> voor de actuele status van campings voordat je Melbourne verlaat, want stormschade en herstelwerk na brand sluiten op deze kust op korte termijn afzonderlijke plekken."
-          ],
-          "tips": [
-            "Het verkeer neemt af ten westen van de Apostles",
-            "Bay of Islands is rustiger",
-            "Walvissen bij Warrnambool van mei tot oktober"
+            "Bewaar Johanna en Aire River",
+            "Check eerst de wind"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Moet je reserveren om de Twelve Apostles te zien?",
+          "Ja, sinds 16 oktober 2026 reserveer je een tijdslot op twelveapostles.org.au. De toegang is gratis tot en met 12 april 2027. Zonder reservering kom je er misschien in als er plek is."
+        ],
+        [
+          "Waar kun je kamperen aan de Great Ocean Road?",
+          "Op caravanparken in Torquay, Anglesea, Lorne, Apollo Bay en Port Campbell, of op zeven campings in Great Otway National Park waar je met de auto kunt komen, waaronder Aire River en Johanna Beach. Overal moet je reserveren."
+        ],
+        [
+          "Hoeveel dagen heb je nodig voor de Great Ocean Road?",
+          "Drie dagen van Melbourne naar Warrnambool, met een nacht in Apollo Bay en een in de Otways. Twee dagen kan als je bij Port Campbell omkeert."
+        ],
+        [
+          "Mag je in je auto slapen aan de Great Ocean Road?",
+          "Nee. De councils en de kustbeheerder verbieden slapen in voertuigen buiten aangewezen campings en delen in het seizoen boetes uit."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OSRM-routering op OpenStreetMap-gegevens (berekend op 28 december 2026)"
+        },
+        {
+          "label": "Twelve Apostles: plan je bezoek"
+        },
+        {
+          "label": "Great Ocean Road Coast and Parks Authority: campings voor auto en camper"
+        },
+        {
+          "label": "Premier of Victoria: nieuw bezoekerscentrum Twelve Apostles"
+        }
+      ],
       "priceTable": null
     },
     "east-coast-road-trip-sydney-cairns": {
-      "title": "Van Sydney naar Cairns: een kampeerroadtrip van 14 dagen",
-      "description": "Twee weken met strandkampen, groen achterland en warme ochtenden in het noorden. De route in drie etappes, waar je twee nachten blijft, kwallen, krokodillen en brandstof.",
-      "region": "Oostkust",
-      "imageAlt": "Tropische weg aan de oostkust in Queensland",
-      "intro": "Van Sydney naar Cairns is ongeveer 2.500 kilometer vóór omwegen. Veertien dagen is snel, dus kies een paar lange stops in plaats van elke nacht in een andere plaats te slapen.",
+      "title": "Roadtrip Sydney naar Cairns: kampeerroute 14 dagen 2027",
+      "description": "In 14 dagen van Sydney naar Cairns: een stop voor elke nacht, rijtijden, campingprijzen vanaf A$ 15,50 voor twee, regels voor kwallen en krokodillen, regentijd.",
+      "region": "East Coast",
+      "imageAlt": "Tropische kustweg in Queensland",
+      "intro": "In veertien dagen van Sydney naar Cairns kan, als je één ding accepteert: je rijdt bijna elke dag ongeveer drie uur. De kustroute met de stops hieronder is ongeveer 3.050 km, tegen 2.410 km rechtstreeks. In het plan zit één hele dag zonder rijden, in Airlie Beach voor de Whitsundays. Wil je meer strand, trek dan drie of vier weken uit.",
       "sections": [
         {
-          "heading": "Van Sydney naar de Mid North Coast",
+          "heading": "Veertien dagen, elke nacht één stop",
           "body": [
-            "Onderbreek de eerste rit rond Myall Lakes of Port Macquarie. Myall Lakes brengt rustig water en kamperen in een nationaal park, terwijl Port Macquarie eten, was en een plek met stroom makkelijk maakt.",
-            "Ga het binnenland in voor Dorrigo als wandelingen door het regenwoud meer tellen dan nog een nacht aan het strand. Het plateau is koeler, de weg klimt steil en wolken kunnen snel rond de bergketens neerdalen."
+            "Dag 4, 5 en 9 zijn de lange. Loop je achter, schrap dan Dorrigo of Agnes Water voor je de dag in Airlie Beach schrapt, want die dag blijft je bij.",
+            "De meeste verhuurders rekenen voor deze rit een toeslag voor enkele huur. Vergelijk ook de prijs van Cairns naar Sydney: het plan werkt ook andersom."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Rijtijden met de auto zonder stops, berekend met OSRM-routering op OpenStreetMap-gegevens op 28 december 2026, afgerond. Reken met een camper op meer tijd.",
+            "head": [
+              "Dag",
+              "Route",
+              "Afstand",
+              "Rijtijd"
+            ],
+            "rows": [
+              [
+                "1",
+                "Sydney, Mungo Brush",
+                "240 km",
+                "3 uur 10 min"
+              ],
+              [
+                "2",
+                "Mungo Brush, Port Macquarie",
+                "170 km",
+                "2 uur 25 min"
+              ],
+              [
+                "3",
+                "Port Macquarie, Dorrigo",
+                "172 km",
+                "2 uur 15 min"
+              ],
+              [
+                "4",
+                "Dorrigo, Yamba, Byron Bay",
+                "302 km",
+                "4 uur 10 min"
+              ],
+              [
+                "5",
+                "Byron Bay, Noosa",
+                "302 km",
+                "3 uur 50 min"
+              ],
+              [
+                "6",
+                "Noosa, Hervey Bay",
+                "181 km",
+                "2 uur 35 min"
+              ],
+              [
+                "7",
+                "Hervey Bay, Agnes Water",
+                "235 km",
+                "3 uur 5 min"
+              ],
+              [
+                "8",
+                "Agnes Water, Yeppoon",
+                "269 km",
+                "3 uur 45 min"
+              ],
+              [
+                "9",
+                "Yeppoon, Cape Hillsborough",
+                "401 km",
+                "5 uur 20 min"
+              ],
+              [
+                "10",
+                "Cape Hillsborough, Airlie Beach",
+                "130 km",
+                "1 uur 55 min"
+              ],
+              [
+                "11",
+                "Whitsundays",
+                "0 km",
+                "0 min"
+              ],
+              [
+                "12",
+                "Airlie Beach, Townsville",
+                "276 km",
+                "3 uur 40 min"
+              ],
+              [
+                "13",
+                "Townsville, Mission Beach",
+                "234 km",
+                "3 uur 10 min"
+              ],
+              [
+                "14",
+                "Mission Beach, Cairns",
+                "139 km",
+                "2 uur"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Noord-NSW en het zuidoosten van Queensland",
+          "heading": "Waar je slaapt en wat het kost",
           "body": [
-            "Byron Bay is niet voor niets populair, maar <a data-guide=\"caravan-park-vs-holiday-park\">caravanparken</a> in de buurt lopen vroeg vol en het verkeer is in vakanties traag. Brunswick Heads, Lennox Head en de Tweed kunnen een rustigere uitvalsbasis bieden.",
-            "Als je de grens met <a data-guide=\"camping-rules-queensland\">Queensland</a> oversteekt, kies dan tussen het achterland van de Gold Coast en de kust. Springbrook National Park voegt watervallen en koelere nachten toe. K'gari vraagt aparte planning voor getijden, vergunningen voor voertuigen en rijden op zand."
+            "Twee nachten sta je in een nationaal park. Mungo Brush heeft 77 plekken zonder stroom tussen het meer en de zee, met toiletten maar zonder <a data-guide=\"camping-water-planning\">drinkwater</a>, en bovenop de plek betaal je parktoegang. Smalleys Beach bij Cape Hillsborough heeft plekken in de schaduw achter het zand, waar je in de vuurringen een vuurtje mag stoken en generatoren verboden zijn.",
+            "De andere nachten sta je op holiday parks (uitgebreide campings). De tabel toont de laagste prijzen die ze vermelden, dus reken in de schoolvakanties op meer, vooral in Byron Bay en Noosa. Vraag de prijs in Dorrigo na bij de camping."
           ],
           "tips": [
-            "Check de data van schoolvakanties",
-            "Bevestig de regels voor voertuigen op K'gari",
-            "Rijd niet moe na een dag aan het strand"
+            "Vul water vóór Mungo Brush",
+            "Geen generatoren op Smalleys Beach",
+            "Boek Byron Bay eerst"
+          ],
+          "table": {
+            "caption": "Laagste vermelde prijs voor twee personen voor één nacht, geraadpleegd in december 2026.",
+            "head": [
+              "Stop",
+              "Camping",
+              "Vanaf"
+            ],
+            "rows": [
+              [
+                "Port Macquarie",
+                "Ingenia Holidays Bonny Hills",
+                "A$ 50"
+              ],
+              [
+                "Byron Bay",
+                "Ingenia Holidays Byron Bay",
+                "A$ 34"
+              ],
+              [
+                "Noosa",
+                "Ingenia Holidays Noosa",
+                "A$ 43"
+              ],
+              [
+                "Hervey Bay",
+                "Ingenia Holidays Hervey Bay",
+                "A$ 35"
+              ],
+              [
+                "Agnes Water",
+                "1770 Southern Cross",
+                "A$ 39"
+              ],
+              [
+                "Yeppoon",
+                "NRMA Capricorn Yeppoon",
+                "A$ 47"
+              ],
+              [
+                "Cape Hillsborough",
+                "Smalleys Beach, nationaal park",
+                "A$ 15,50"
+              ],
+              [
+                "Airlie Beach",
+                "NRMA Airlie Beach",
+                "A$ 54"
+              ],
+              [
+                "Townsville",
+                "BIG4 Townsville Gateway",
+                "A$ 29"
+              ],
+              [
+                "Mission Beach",
+                "Mission Beach Hideaway",
+                "A$ 55"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Dag 1 tot 4: meren, regenwoud en Byron Bay",
+          "body": [
+            "Vertrek na de ochtendspits uit Sydney, dan kun je bij Mungo Brush nog zwemmen. Klim op dag drie naar Dorrigo voor de Wonga Walk, een rondwandeling van 5,8 km langs twee watervallen die twee tot drie uur duurt. Ga 's ochtends, want in de zomer ontstaan na de middag vaak onweersbuien.",
+            "Op dag vier daal je weer af naar de kust. Lunch in Yamba en zorg dat je bij zonsondergang bij de vuurtoren van Byron Bay bent. In Byron mag je niet in een camper op straat slapen, en de rangers delen echt boetes uit."
+          ],
+          "tips": [
+            "Wonga Walk vóór de lunch",
+            "Lunch in Yamba",
+            "Niet op straat slapen in Byron Bay"
           ]
         },
         {
-          "heading": "De lange rit naar Cairns",
+          "heading": "Dag 5 tot 9: van Noosa naar de Capricorn Coast",
           "body": [
-            "De afstand tussen de Sunshine Coast en Airlie Beach is groter dan hij lijkt. Verdeel hem rond Agnes Water, Rockhampton of Cape Hillsborough en geef Airlie Beach dan een rustdag.",
-            "Mission Beach is een zachtere laatste stop voor Cairns. Op dit punt is het klimaat tropisch, tellen waarschuwingen voor kasuarissen en verandert het zwemadvies per seizoen. Check lokale borden voordat je het water in gaat."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Veertien dagen is krap voor deze afstand",
-          "body": [
-            "Van Sydney naar Cairns is grofweg 2.400 kilometer over de directe route door het binnenland en aanzienlijk meer als je de kust goed volgt. Twee weken betekent gemiddeld ongeveer 200 kilometer per dag met stops, wat alleen comfortabel is als je weerstand biedt aan het toevoegen van omwegen.",
-            "De veelgemaakte fout is de Whitsundays, Fraser Island, de Daintree en een tocht naar het Great Barrier Reef in dezelfde twee weken proberen te stoppen. Elk daarvan vraagt minimaal twee dagen, en samen verbruiken ze de hele reis.",
-            "Kies drie hoogtepunten en behandel de rest als rijdagen met een duik. Alles proberen te doen levert een reis op waarin je constant in het voertuig zat."
+            "Steek de grens met <a data-guide=\"camping-rules-queensland\">Queensland</a> over en stop in Noosa voor de wandeling over de landtong. Vanuit Hervey Bay kun je met een dagtour naar K'gari, waar je anders een 4WD, een veerpont en een voertuigvergunning voor nodig hebt. De tour duurt een hele dag, dus sla er de nacht in Agnes Water voor over.",
+            "Van ongeveer juli tot en met oktober rusten bultruggen voor de kust van Hervey Bay. Agnes Water heeft het laatste surfstrand voor het rif de deining tegenhoudt. Dag negen is de langste rit van het plan: tank voor je uit Yeppoon vertrekt en nog eens in Mackay."
           ],
           "tips": [
-            "Ongeveer 2.400 km direct",
-            "Kies drie hoogtepunten, geen zes",
-            "200 km per dag is het realistische tempo"
+            "K'gari met een tour, niet met de camper",
+            "Walvissen: juli tot oktober",
+            "Lange dag: Yeppoon–Cape Hillsborough"
           ]
         },
         {
-          "heading": "De stops die een tweede nacht rechtvaardigen",
+          "heading": "Dag 10 tot 14: de tropen",
           "body": [
-            "Byron Bay, Noosa, Airlie Beach en Port Douglas zijn de plekken waar je met één nacht al aan het inpakken bent voordat je iets hebt gedaan. Elk heeft wandelingen, stranden en boottochten die een hele dag vragen.",
-            "Daartussen werken Coffs Harbour, Hervey Bay, Rockhampton en Townsville als transitstops van één nacht met voorzieningen, brandstof en een <a data-guide=\"caravan-park-vs-holiday-park\">caravanpark</a>. Het is niet nodig die interessant te maken.",
-            "Als je naar het rif gaat, zijn Cairns en Port Douglas de twee vertrekpunten en beide vragen een reservedag voor het weer. Riftochten worden vaak genoeg geannuleerd dat een boeking voor de dag van aankomst een gok is."
+            "Sta bij Cape Hillsborough bij het eerste licht op het strand voor de wallaby's. Rij dan het korte stuk naar Airlie Beach en boek de boot voor de volgende dag. Gaat die vanwege de wind niet door, dan heb je altijd nog de lagune, en die is gratis.",
+            "Onderbreek de rit naar het noorden in Townsville. Mission Beach is kasuarisgebied, dus minder vaart bij de gele borden en voer er nooit een. Cairns is nog twee uur verder. Wil je naar het rif of de Daintree, plak er dan twee nachten aan en prop ze er niet tussen."
           ],
           "tips": [
-            "Twee nachten: Byron, Noosa, Airlie, Port Douglas",
-            "Reservedag voor het weer op het rif",
-            "Transitplaatsen vragen niets bijzonders"
+            "Zonsopkomst op Cape Hillsborough",
+            "Boot op je eerste hele dag",
+            "Langzaam rijden voor kasuarissen"
           ]
         },
         {
-          "heading": "Kwallen, krokodillen en zwemmen",
+          "heading": "Kwallen, krokodillen en de regentijd",
           "body": [
-            "Ten noorden van ongeveer Gladstone maken zeekwallen onbeschermd zwemmen in de oceaan grofweg van november tot mei onveilig. Kwallennetten en pakken voor het hele lichaam zijn de standaardvoorzorg en de bebording is betrouwbaar, dus volg die in plaats van te oordelen naar hoe kalm het water eruitziet.",
-            "Zoutwaterkrokodillen zijn aanwezig in water vanaf ongeveer Rockhampton naar het noorden, en dat omvat rivieren, kreken en stranden die volkomen onschuldig lijken. Zwem, maak vis schoon of kampeer nooit aan de waterkant in krokodillengebied en volg elk waarschuwingsbord.",
-            "De veilige zwemopties in het noorden zijn bewaakte stranden binnen kwallennetten, zoetwaterpoelen waar borden het bevestigen en de vele lagunes in plaatsen. Cairns en Airlie Beach hebben daarom allebei uitstekende gratis openbare lagunes."
+            "Gevaarlijke kwallen (stingers) zijn in tropisch <a data-guide=\"camping-rules-queensland\">Queensland</a> het ergst van november tot en met mei. Het veiligst zwem je in een lagune in de stad. Blijf in zee binnen het kwallennet en draag een pak dat je hele lichaam bedekt, want de kleinste kwallen glippen door de mazen. Krokodillen leven het hele jaar in rivieren, kreken en op stranden in het noorden. Geen bord betekent niet dat er geen krokodil is, dus sta ruim van het water af.",
+            "Het cycloonseizoen loopt van 1 november tot en met 30 april. Zware regen kan de Bruce Highway dagenlang afsluiten, meestal tussen Ingham en Innisfail. Van mei tot en met oktober is deze rit het makkelijkst. Check QLDTraffic voor elke etappe."
           ],
           "tips": [
-            "Kwallenseizoen grofweg november tot mei",
-            "Krokodillen vanaf Rockhampton naar het noorden",
-            "Lagunes in plaatsen zijn de veilige duik"
+            "Zwem in netten of lagunes",
+            "Kampeer ver van de oever",
+            "Mei tot oktober is het best"
           ]
         },
         {
-          "heading": "Brandstof, afstanden en het alternatief door het binnenland",
+          "heading": "Plan Sydney naar Cairns in AussieCamps",
           "body": [
-            "De Bruce Highway is de ruggengraat langs de kust en draagt zwaar vrachtverkeer, wegwerkzaamheden en afsluitingen door overstromingen in het <a data-guide=\"best-time-camping-australia\">regenseizoen</a>. Het is over een groot deel van zijn lengte geen schilderachtige weg, wat mensen verrast die uitzicht op de oceaan verwachten.",
-            "Brandstof is langs deze route regelmatig beschikbaar, anders dan in het grootste deel van Australië, dus het planningsprobleem is tijd en niet bereik. Prijzen bij roadhouses ten noorden van Townsville stijgen merkbaar.",
-            "In het regenseizoen, grofweg van november tot april, sluiten delen van de Bruce door overstromingen en krijgt het tropische noorden serieuze regen. Het droge seizoen van mei tot oktober is de rechttoe rechtaan tijd om deze rit te doen."
+            "Zet de dertien nachten als reis in AussieCamps en je ziet de afstand van elke etappe en het weer bij elke stop. Verschuif je één nacht, dan zie je meteen of de volgende dag een rit van zes uur wordt.",
+            "Bewaar bij Byron Bay en Noosa een tweede camping, want de eerste keus is daar vaak vol. De app is er voor iPhone."
           ],
           "tips": [
-            "Het droge seizoen is mei tot oktober",
-            "De Bruce Highway overstroomt in het regenseizoen",
-            "Brandstof is hier niet de beperking"
-          ]
-        },
-        {
-          "heading": "Omwegen naar eilanden die de tijd waard zijn",
-          "body": [
-            "K'gari, de Whitsundays en Magnetic Island zijn de drie omwegen naar eilanden op deze route, en elk vraagt minimaal twee dagen inclusief overtochten. Alle drie aan twee weken toevoegen is wat het schema breekt.",
-            "K'gari vraagt vierwielaandrijving en een vergunning voor voertuigen of een tour, en heeft strenge veiligheidsregels voor dingo's die moeten worden gevolgd. Kies één eiland en doe het goed in plaats van alle drie te haasten.",
-            "Welke eilanden je ook kiest, boek de boottocht vroeg in je verblijf in die plaats zodat een annulering door het weer kan worden verplaatst in plaats van helemaal verloren te gaan.",
-            "Het cyclonenseizoen in het tropische noorden loopt van november tot april, en een systeem kan de Bruce Highway sluiten en riftochten enkele dagen achtereen laten uitvallen."
-          ],
-          "tips": [
-            "Elk eiland vraagt minimaal twee dagen",
-            "K'gari vraagt 4WD en een vergunning",
-            "Kies er één en niet drie"
+            "Check de afstand per etappe",
+            "Tweede keus voor Byron Bay en Noosa"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Kun je in twee weken van Sydney naar Cairns rijden?",
+          "Ja. Langs de kust is het ongeveer 3.050 km, of zo'n drie uur rijden per dag, met één hele vrije dag in Airlie Beach. Met drie of vier weken reis je relaxter."
+        ],
+        [
+          "Hoe ver is Sydney naar Cairns over de weg?",
+          "Ongeveer 2.410 km en 31 uur rijden via de directe route, of ongeveer 3.050 km met de kuststops uit dit plan."
+        ],
+        [
+          "Wat is de beste tijd om van Sydney naar Cairns te rijden?",
+          "Mei tot en met oktober. Het noorden is dan droog en de kans op gevaarlijke kwallen kleiner. Het cycloonseizoen loopt van 1 november tot en met 30 april."
+        ],
+        [
+          "Kun je in het noorden van Queensland in zee zwemmen?",
+          "Van november tot en met mei alleen binnen een kwallennet en in een pak dat je hele lichaam bedekt. Krokodillen zijn in het noorden het hele jaar een risico, dus volg de borden of gebruik de gratis lagunes in Airlie Beach en Cairns."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OSRM-routering op OpenStreetMap-gegevens (berekend op 28 december 2026)"
+        },
+        {
+          "label": "NSW National Parks: Mungo Brush campground"
+        },
+        {
+          "label": "NSW National Parks: Wonga walk"
+        },
+        {
+          "label": "Queensland Parks: Smalleys Beach"
+        },
+        {
+          "label": "Queensland Parks: voertuigvergunningen"
+        },
+        {
+          "label": "Queensland Government: gevaarlijke zeedieren"
+        }
+      ],
       "priceTable": null
     },
     "perth-to-broome-road-trip": {
-      "title": "Kampeerroadtrip van Perth naar Broome",
-      "description": "Witte duinen, koraalriffen, rode kloven en de lange heldere weg naar het noorden. Shark Bay, Ningaloo en Karijini onderweg, met afstanden, het seizoen en de regentijd.",
+      "title": "Roadtrip Perth naar Broome: campingplan van 15 dagen 2027",
+      "description": "In 15 dagen van Perth naar Broome via Kalbarri, Shark Bay, Ningaloo en Karijini: rijtijden, tarieven van parkcampings, tankpunten en wat nog dicht is.",
       "region": "Western Australia",
       "imageAlt": "Rode kliffen en kust in Western Australia",
-      "intro": "De westkust verandert van kleur als je vanuit Perth naar het noorden rijdt. Kalksteen maakt plaats voor rode rivierkloven, het water van Ningaloo en de lange stukken in de Pilbara vóór Broome.",
+      "intro": "Van Perth naar Broome is het rechtstreeks over de highway ongeveer 2.215 km. Met Kalbarri, Shark Bay, Ningaloo en Karijini erbij wordt het ongeveer 3.300 km en 41 uur rijden. Trek er dus 15 dagen voor uit en ga tussen mei en september. Door een cycloon gingen in 2026 de campings bij Ningaloo dicht, en meerdere zijn dat nog steeds.",
       "sections": [
         {
-          "heading": "Van Perth naar Shark Bay",
+          "heading": "De 15 dagen, etappe voor etappe",
           "body": [
-            "Gebruik Cervantes of Jurien Bay voor de eerste nacht en bezoek de Pinnacles buiten het heetste deel van de dag. Ga door via Geraldton naar Kalbarri en laat tijd voor zowel de kustkliffen als de uitkijkpunten bij de kloven in het binnenland.",
-            "Shark Bay is een omweg en geen snelle stop langs de weg. Neem je uitvalsbasis rond Denham of een nabijgelegen <a data-guide=\"caravan-park-vs-holiday-park\">caravanpark</a> voor minstens twee nachten als je Monkey Mia, Shell Beach en het gebied van Francois Peron wilt zien."
+            "Op drie dagen blijft de camper staan: één in Kalbarri, één in Shark Bay en één bij Ningaloo. Op een vierde, in Karijini, rij je alleen korte stukjes. De zwaarste dag is van Exmouth naar Tom Price, bijna acht uur achter het stuur, dus vertrek bij het eerste licht.",
+            "Weinig tijd? Sla Karijini over en rij in twee dagen langs de kust van Exmouth naar Port Hedland. Dat scheelt twee dagen, maar je mist de mooiste kloven van de staat."
+          ],
+          "tips": [],
+          "table": {
+            "caption": "Rijtijden met de auto zonder stops, berekend met OSRM-routering op OpenStreetMap-gegevens op 28 december 2026, afgerond. Reken op meer tijd met een camper of caravan.",
+            "head": [
+              "Dag",
+              "Route",
+              "Afstand",
+              "Rijtijd"
+            ],
+            "rows": [
+              [
+                "1",
+                "Perth, Cervantes",
+                "198 km",
+                "2 uur 30 min"
+              ],
+              [
+                "2",
+                "Cervantes, Geraldton, Kalbarri",
+                "375 km",
+                "4 uur 40 min"
+              ],
+              [
+                "3",
+                "Kalbarri",
+                "0 km",
+                "0 min"
+              ],
+              [
+                "4",
+                "Kalbarri, Denham",
+                "375 km",
+                "4 uur 20 min"
+              ],
+              [
+                "5",
+                "Shark Bay",
+                "0 km",
+                "0 min"
+              ],
+              [
+                "6",
+                "Denham, Carnarvon",
+                "326 km",
+                "3 uur 45 min"
+              ],
+              [
+                "7",
+                "Carnarvon, Coral Bay",
+                "237 km",
+                "2 uur 50 min"
+              ],
+              [
+                "8",
+                "Coral Bay, Exmouth",
+                "152 km",
+                "1 uur 50 min"
+              ],
+              [
+                "9",
+                "Cape Range",
+                "0 km",
+                "0 min"
+              ],
+              [
+                "10",
+                "Exmouth, Tom Price",
+                "570 km",
+                "7 uur 55 min"
+              ],
+              [
+                "11",
+                "Tom Price, Karijini",
+                "109 km",
+                "1 uur 30 min"
+              ],
+              [
+                "12",
+                "Karijini",
+                "0 km",
+                "0 min"
+              ],
+              [
+                "13",
+                "Karijini, Port Hedland",
+                "333 km",
+                "4 uur"
+              ],
+              [
+                "14",
+                "Port Hedland, Eighty Mile Beach",
+                "246 km",
+                "3 uur 15 min"
+              ],
+              [
+                "15",
+                "Eighty Mile Beach, Broome",
+                "375 km",
+                "4 uur 40 min"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Wat parkcampings kosten",
+          "body": [
+            "Campings in de nationale parken aan deze kust rekenen per persoon, en je boekt ze tot 180 dagen vooruit via ParkStay, de boekingssite van de staat. Je betaalt met Visa of Mastercard. Voor een reis in juli is dat dus in januari. De parktoegang is A$ 18 per voertuig en geldt op dezelfde dag voor meerdere parken. Monkey Mia rekent apart.",
+            "In de plaatsen vind je <a data-guide=\"caravan-park-vs-holiday-park\">caravanparken</a> met stroom, en om de drie nachten wil je er zo een, voor de was en de airco. Broome, Exmouth en Coral Bay zitten het eerst vol."
           ],
           "tips": [
-            "Cervantes",
-            "Kalbarri National Park",
-            "Denham"
+            "Boek 180 dagen vooruit",
+            "Betalen met Visa of Mastercard",
+            "Om de drie nachten stroom"
+          ],
+          "table": {
+            "caption": "Tarieven voor kamperen in de parken van Western Australia per persoon per nacht, geraadpleegd op 28 december 2026. Kinderen onder de 6 zijn gratis.",
+            "head": [
+              "Voorzieningen",
+              "Volwassene",
+              "Met korting",
+              "Kind 6 tot 15"
+            ],
+            "rows": [
+              [
+                "Geen",
+                "A$ 10,50",
+                "A$ 7",
+                "A$ 5"
+              ],
+              [
+                "Toiletten, tafels of barbecues",
+                "A$ 16",
+                "A$ 10",
+                "A$ 5"
+              ],
+              [
+                "Douches of schuilhutten",
+                "A$ 21",
+                "A$ 15",
+                "A$ 5"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Ningaloo na de cycloon van 2026",
+          "body": [
+            "Cycloon Narelle richtte in 2026 grote schade aan langs deze kust. De wegen en de meeste campings in Cape Range zijn weer open. Alle vijf campings in Nyinggulara National Park waren nog dicht toen we op 28 december 2026 keken: Janes Bay, North Lefroy, South Lefroy Bay, Point Billie en Winderabandi. De 14 Mile-camping in Warroora gaat vanaf 1 januari 2027 helemaal dicht voor herstelwerk.",
+            "Osprey Bay heeft 46 plekken voor A$ 16 per volwassene en Kurrajong heeft er 35. Geen van beide heeft <a data-guide=\"camping-water-planning\">drinkwater</a>. Bij Turquoise Bay loopt de stroming van zuid naar noord: loop over het strand naar het zuiden, laat je terugdrijven over het koraal en ga het water uit vóór de zandpunt aan de noordkant."
+          ],
+          "tips": [
+            "Check ParkStay voor vertrek",
+            "Neem al je water mee",
+            "Eruit vóór de noordelijke zandpunt"
           ]
         },
         {
-          "heading": "Ningaloo en Karijini",
+          "heading": "Kalbarri en Shark Bay",
           "body": [
-            "Cape Range National Park en Exmouth verdienen meerdere nachten. Reserveer de campings in nationale parken vroeg in het droge seizoen en bevestig de voorwaarden voor water, schaduw en generatoren. Coral Bay is kleiner en vaak druk.",
-            "De afslag naar het binnenland richting Karijini voegt serieuze afstand toe. Wegen, hitte en toegang tot de kloven veranderen met de omstandigheden. Overnacht op een toegestane camping en neem meer water mee dan een kustdag zou doen vermoeden."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "De Pilbara naar Broome",
-          "body": [
-            "Verdeel de laatste etappe rond Port Hedland of Eighty Mile Beach in plaats van een heel lange dag te forceren. Roadhouses kunnen beperkte openingstijden hebben, dus tank voordat het nodig is.",
-            "Broome is een makkelijke plek om even niet te bewegen. <a data-guide=\"caravan-park-vs-holiday-park\">Caravanparken</a> zijn in het droge seizoen uitverkocht, vooral rond schoolvakanties en grote evenementen. Reserveer voordat je de Pilbara verlaat."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Afstanden veranderen hoe je plant",
-          "body": [
-            "Van Perth naar Broome is ongeveer 2.200 kilometer en de plaatsen liggen ver uit elkaar, met lange stukken waar de volgende brandstof enkele honderden kilometers verderop is. Dit is de reis waarop het plannen van je bereik niet langer theoretisch is.",
-            "Tien dagen is het minimum waarmee je kunt stoppen bij Kalbarri, Shark Bay, Coral Bay en Exmouth. Met twee weken kun je Karijini toevoegen, de beste omweg op de route, die ongeveer 600 kilometer toevoegt.",
-            "Reserveer accommodatie in Exmouth, Coral Bay en Broome in het droge seizoen, want ze zitten vol met reizigers uit het zuiden die de winter ontvluchten en er is geen overloopcapaciteit."
+            "Bekijk in Kalbarri Nature's Window en de rivierkloof vroeg op de dag. Van november tot en met maart is de Loop Trail na 7.00 uur dicht vanwege de hitte. Tussen Geraldton en Carnarvon kom je na Northampton alleen nog roadhouses (tankstations met eten) tegen, dus tank in Geraldton.",
+            "Shark Bay ligt een heel eind van de highway, daarom krijgt het twee nachten. Bekijk op de heenweg de stromatolieten bij Hamelin Pool en Shell Beach, en de volgende ochtend Monkey Mia."
           ],
           "tips": [
-            "Ongeveer 2.200 km",
-            "Tien dagen minimaal, twee weken beter",
-            "Het droge seizoen is in het noorden uitverkocht"
+            "'s Zomers: Loop Trail vóór 7.00 uur",
+            "Tank in Geraldton",
+            "Twee nachten in Denham"
           ]
         },
         {
-          "heading": "Ningaloo is de reden om te gaan",
+          "heading": "Karijini: water, kou en plotselinge overstromingen",
           "body": [
-            "Ningaloo Reef komt bij Coral Bay en Turquoise Bay tot op een paar meter van het strand, waardoor het het meest toegankelijke grote rif van het land is. Je kunt direct vanaf het zand snorkelen zonder boot.",
-            "Tours naar walvishaaien lopen van ongeveer maart tot juli en zwemmen met bultruggen later in het seizoen. Beide zijn uitverkocht en beide zijn afhankelijk van het weer, dus reken op een reservedag en boek vroeg in je verblijf in plaats van aan het eind.",
-            "Turquoise Bay heeft een driftsnorkel waarbij de stroming je langs het rif voert. Ga eruit vóór de zandbank aan de zuidkant, want de stroming gaat erachter door en terugzwemmen tegen de stroming in is echt zwaar."
+            "Dales Campground heeft 153 plekken zonder stroom, geen drinkwater, en <a data-guide=\"campfires-camping-australia\">kampvuren</a> zijn niet toegestaan. De dichtstbijzijnde douches zijn bij het bezoekerscentrum, 12 km verderop, dat van december tot en met februari dicht is. Karijini Eco Retreat, aan de andere kant van het park, heeft plekken met stroom. Tank in Tom Price, want in het park kan dat niet.",
+            "In deze kloven zijn mensen omgekomen. Ga er nooit in als het ergens in de buurt regent. Na zware regen met Kerst 2026 waren de kloven Weano, Hancock en Dales dicht. De poelen blijven van april tot en met september erg koud, dus neem een wetsuitshirt mee."
           ],
           "tips": [
-            "Snorkel direct vanaf het strand",
-            "Walvishaaien ongeveer van maart tot juli",
-            "Ga er vroeg uit bij de driftsnorkel van Turquoise Bay"
+            "Brandstof en eten in Tom Price",
+            "Bij regen geen kloof in",
+            "Neem iets warms mee om in te zwemmen"
           ]
         },
         {
-          "heading": "Karijini en de kloven",
+          "heading": "Hitte, regentijd en de laatste rit naar het noorden",
           "body": [
-            "Karijini National Park ligt in het binnenland vanaf de kust en heeft het beste kloofgebied van <a data-guide=\"camping-rules-western-australia\">Western Australia</a>, met Dales Gorge, Hancock Gorge en Weano, die allemaal zwemmen in diepe poelen bieden. Het park is afgelegen en de wegen erheen hebben onverharde stukken.",
-            "De wandelingen door de kloven hebben een niveau en sommige zijn echt serieus, met klauteren, koud water en kleine ruimtes. In deze kloven zijn mensen omgekomen, en plotselinge overstromingen na regen zijn het specifieke gevaar. Ga een kloof niet in als er ergens stroomopwaarts regen wordt voorspeld.",
-            "Er is geen brandstof in het park en de dichtstbijzijnde voorzieningen zijn bij Tom Price of Auski. Kom aan met een volle tank, veel water en genoeg eten, want de campings zijn eenvoudig en er is geen winkel."
+            "Het droge seizoen loopt van mei tot en met oktober. Van november tot en met april sluiten cyclonen en overstromingen wegen in de hele Pilbara en is kamperen door de hitte geen pretje. Neem voor elke dag dat je ver van de bewoonde wereld bent tien liter water per persoon mee, plus een reserve.",
+            "Van Port Hedland naar Broome is de weg lang, vlak en leeg. De roadhouses van Pardoo en Sandfire zijn de belangrijkste plekken om te tanken. Onderbreek de rit op Eighty Mile Beach en plak er aan het eind een of twee nachten in Broome aan vast."
           ],
           "tips": [
-            "Geen brandstof in Karijini",
-            "Kloven overstromen plotseling na regen",
-            "Sommige wandelingen zijn echt serieus"
+            "Mei tot september is het best",
+            "Tien liter per persoon per dag",
+            "Niet rijden in de schemering"
           ]
         },
         {
-          "heading": "Seizoen, hitte en de regentijd",
+          "heading": "Plan Perth naar Broome in AussieCamps",
           "body": [
-            "Deze route werkt in het droge seizoen, ongeveer van mei tot oktober, als het noorden warm en droog is en de wegen open zijn. Het <a data-guide=\"best-time-camping-australia\">natte seizoen</a> brengt extreme hitte, vochtigheid, cyclonen en afgesloten wegen in de Pilbara en Kimberley.",
-            "Ook in het droge seizoen zijn de temperaturen overdag ten noorden van Carnarvon hoog en is de zon fel. Neem veel meer water mee dan nodig lijkt, begin wandelingen vroeg en zie het midden van de dag als tijd om ergens in de schaduw te zijn.",
-            "Het cyclonenseizoen loopt ongeveer van november tot april in het noordwesten. Als je in die periode reist, volg dan dagelijks de waarschuwingen en begrijp dat een cycloon wegen en plaatsen met weinig waarschuwing afsluit."
+            "Zet de veertien overnachtingen in een reis in AussieCamps en je ziet de afstand van elke etappe. Zo zie je een dag van 570 km aankomen.",
+            "Bewaar bij elke parkcamping een <a data-guide=\"caravan-park-vs-holiday-park\">caravanpark</a>, voor als ParkStay een sluiting meldt. De gegevens van een plek openen zonder bereik, en dat heb je op het grootste deel van deze weg niet. De app is er voor iPhone."
           ],
           "tips": [
-            "Het droge seizoen is van mei tot oktober",
-            "Cyclonen van november tot april",
-            "Wandel vroeg, rust tijdens het middaguur"
-          ]
-        },
-        {
-          "heading": "Shark Bay en de stops ertussen",
-          "body": [
-            "Shark Bay is een gebied op de Werelderfgoedlijst met de dolfijnen van Monkey Mia, de stromatolieten bij Hamelin Pool en Shell Beach, dat helemaal uit schelpen bestaat die meters diep liggen. Het is een flinke omweg van de snelweg en een hele dag waard.",
-            "Kalbarri ligt tussen Perth en Shark Bay met kustkliffen en de kloven in het binnenland, waaronder Nature's Window. Het park sluit paden bij extreme hitte, dus bezoeken in de zomer vragen om een vroege start.",
-            "Broome zelf verdient twee nachten voor Cable Beach, de Staircase to the Moon op de juiste data en de geschiedenis van de parelvisserij in het museum.",
-            "Karijini en Ningaloo liggen allebei ver van de snelweg, dus bepaal welke je meeneemt voordat je Perth verlaat in plaats van te proberen beide in een krap schema te proppen."
-          ],
-          "tips": [
-            "Shark Bay is een omweg van een hele dag",
-            "Kalbarri sluit paden bij hitte",
-            "Stromatolieten zijn het zien waard"
+            "Een stadscamping als reserve",
+            "Bewaar alles vóór Geraldton"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Hoe lang rij je van Perth naar Broome?",
+          "Rechtstreeks is het ongeveer 2.215 km en 26 uur achter het stuur, dus drie tot vier dagen. Met Kalbarri, Shark Bay, Ningaloo en Karijini reken je op 15 dagen voor ongeveer 3.300 km."
+        ],
+        [
+          "Wat is de beste tijd om van Perth naar Broome te rijden?",
+          "Mei tot en met september. Dan is het droog en zijn de dagen warm. Van november tot en met april kunnen cyclonen en overstromingen wegen afsluiten en is de hitte extreem."
+        ],
+        [
+          "Zijn de campings bij Ningaloo open na cycloon Narelle?",
+          "De meeste campings in Cape Range National Park zijn weer open. Alle vijf campings in Nyinggulara National Park waren op 28 december 2026 nog dicht, en 14 Mile sluit vanaf 1 januari 2027. Check ParkStay voor je gaat."
+        ],
+        [
+          "Heb je een 4WD nodig om van Perth naar Broome te rijden?",
+          "Nee. De hoofdweg is verhard en met een camper kom je in Kalbarri, Exmouth en Cape Range. Karijini heeft wat gravelwegen, dus vraag daar na regen naar en check je huurcontract."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OSRM-routering op OpenStreetMap-gegevens (berekend op 28 december 2026)"
+        },
+        {
+          "label": "Explore Parks WA: kampeertarieven"
+        },
+        {
+          "label": "Explore Parks WA: Cape Range National Park"
+        },
+        {
+          "label": "Explore Parks WA: Karijini National Park"
+        },
+        {
+          "label": "Explore Parks WA: Kalbarri National Park"
+        }
+      ],
       "priceTable": null
     },
     "brisbane-to-cape-tribulation": {
@@ -2218,109 +2641,274 @@
       "priceTable": null
     },
     "south-west-wa-camping-loop": {
-      "title": "Kampeerlus door het zuidwesten van WA vanaf Perth",
-      "description": "Wijngaarden, reusachtig karri-bos en granieten baaien aan de groene rand van Western Australia. Margaret River, karribossen, Albany, Esperance en het wilde bloemenseizoen.",
+      "title": "Roadtrip South West WA: kampeerronde van 12 dagen 2027",
+      "description": "Rondje van 12 dagen vanuit Perth via Margaret River, het karribos, Albany en Esperance, terug langs Wave Rock: ritten per dag, parkcampings, prijzen, klimbomen.",
       "region": "Kust van Western Australia",
       "imageAlt": "Turquoise baai in het zuidwesten van Western Australia",
-      "intro": "Een lus van Perth naar Esperance kan tien dagen duren, maar met twee weken voelen Margaret River, de karri-bossen en de zuidkust als plekken en niet als tankstops.",
+      "intro": "Dit rondje neemt Margaret River mee, het karribos, Albany en het witte zand bij Esperance, en snijdt dan langs Wave Rock terug naar huis. Het is ongeveer 2.150 km in 12 dagen, en alles is te doen met een gewone auto of camper. Kom in september of oktober voor wilde bloemen en walvissen, of in maart voor warm water zonder de drukte.",
       "sections": [
         {
-          "heading": "Van Perth naar de kapen",
+          "heading": "Het rondje in 12 dagen",
           "body": [
-            "Rijd naar het zuiden via Bunbury richting Busselton en Margaret River. <a data-guide=\"caravan-park-vs-holiday-park\">Caravanparken</a> zijn er volop, terwijl campings in nationale parken meer aandacht vragen voor reserveren, water en brandomstandigheden.",
-            "Hamelin Bay en de kapen zijn blootgesteld aan wisselende wind. Kies de kant van de kust die bij de voorspelling past in plaats van elke nacht maanden vooruit vast te leggen."
+            "Op drie plekken blijf je twee nachten: Margaret River, Albany en Lucky Bay. Alleen de terugweg is een lange zit, ruim vijf uur naar Hyden, maar Wave Rock aan het eind van de dag maakt veel goed.",
+            "Heb je tien dagen, draai dan in Albany om en neem de Albany Highway naar Perth, 426 km. Je mist dan Esperance, dus doe dat alleen als het niet anders kan."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Rijtijden met de auto zonder stops, berekend met OSRM-routering op OpenStreetMap-gegevens op 28 december 2026, afgerond.",
+            "head": [
+              "Dag",
+              "Route",
+              "Afstand",
+              "Rijtijd"
+            ],
+            "rows": [
+              [
+                "1",
+                "Perth, Busselton, Margaret River",
+                "274 km",
+                "3 uur 25 min"
+              ],
+              [
+                "2",
+                "Margaret River",
+                "0 km",
+                "0 min"
+              ],
+              [
+                "3",
+                "Margaret River, Augusta, Pemberton",
+                "168 km",
+                "2 uur 5 min"
+              ],
+              [
+                "4",
+                "Pemberton, Walpole",
+                "120 km",
+                "1 uur 35 min"
+              ],
+              [
+                "5",
+                "Walpole, Denmark, Albany",
+                "120 km",
+                "1 uur 40 min"
+              ],
+              [
+                "6",
+                "Albany",
+                "0 km",
+                "0 min"
+              ],
+              [
+                "7",
+                "Albany, Bremer Bay",
+                "181 km",
+                "2 uur 15 min"
+              ],
+              [
+                "8",
+                "Bremer Bay, Hopetoun",
+                "261 km",
+                "3 uur 5 min"
+              ],
+              [
+                "9",
+                "Hopetoun, Esperance, Lucky Bay",
+                "251 km",
+                "3 uur 15 min"
+              ],
+              [
+                "10",
+                "Lucky Bay",
+                "0 km",
+                "0 min"
+              ],
+              [
+                "11",
+                "Lucky Bay, Esperance, Hyden",
+                "446 km",
+                "5 uur 25 min"
+              ],
+              [
+                "12",
+                "Hyden, Perth",
+                "331 km",
+                "4 uur 5 min"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Karri-land naar Albany",
+          "heading": "Campings en prijzen onderweg",
           "body": [
-            "Pemberton en Walpole ruilen branding in voor hoog bos, koelere nachten en kronkelende wegen. Geef natte spullen tijd om te drogen en let op wilde dieren op schaduwrijke stukken.",
-            "Albany is een uitstekende reset van twee nachten, met geschiedenis, kustwandelingen, eten en reparaties. De zomer blijft brandseizoen, ook als het bos groen aanvoelt."
+            "De campings in de nationale parken zijn de reden om dit rondje te doen, en de goede moet je online reserveren, tot 180 dagen vooruit. Per persoon kun je maar één plek boeken, dus vrienden moeten zelf reserveren. Nergens is stroom.",
+            "De toegang is in de meeste parken A$ 18 per voertuig, die je één keer per verblijf betaalt en die op dezelfde dag voor meerdere parken geldt. Leeuwin-Naturaliste, waar Conto ligt, vraagt geen toegang."
           ],
           "tips": [
-            "Pemberton",
-            "Walpole",
-            "Albany"
+            "Boek Lucky Bay eerst",
+            "Eén plek per persoon",
+            "Vul je watertank in de plaatsen"
+          ],
+          "table": {
+            "caption": "Prijs voor twee volwassenen voor één nacht. Parkcampings: tarieven van de staat per type voorzieningen, geraadpleegd op 28 december 2026. Caravanparken: woensdag 17 februari 2027.",
+            "head": [
+              "Camping",
+              "Bij",
+              "Voor twee",
+              "Stroom"
+            ],
+            "rows": [
+              [
+                "Conto",
+                "Margaret River",
+                "Vanaf A$ 32",
+                "Nee"
+              ],
+              [
+                "Warren",
+                "Pemberton",
+                "Vanaf A$ 32 plus toegang",
+                "Nee"
+              ],
+              [
+                "Shannon",
+                "Pemberton tot Walpole",
+                "Vanaf A$ 32 plus toegang",
+                "Nee"
+              ],
+              [
+                "Bettys Beach",
+                "Albany",
+                "Gratis",
+                "Nee"
+              ],
+              [
+                "Bremer Bay Caravan Park",
+                "Bremer Bay",
+                "A$ 45",
+                "Ja"
+              ],
+              [
+                "Hopetoun Beachside",
+                "Hopetoun",
+                "A$ 45",
+                "Ja"
+              ],
+              [
+                "Lucky Bay",
+                "Esperance",
+                "A$ 42 plus toegang",
+                "Nee"
+              ],
+              [
+                "Pink Lake Holiday Park",
+                "Esperance",
+                "A$ 54",
+                "Ja"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Margaret River zonder touringcar",
+          "body": [
+            "Conto is een grote camping tussen de bomen, 4 km van het strand. Er is geen <a data-guide=\"camping-water-planning\">drinkwater</a>. Vanaf hier kun je op één dag een stuk van de Cape to Cape Track lopen, Lake Cave bekijken en door de karribomen van Boranup rijden.",
+            "Kies één grot, niet drie, en het stuk kust dat past bij de wind van die dag. Wil je wijn proeven, regel dan een chauffeur. De wijnhuizen liggen te ver uit elkaar om te lopen."
+          ],
+          "tips": [
+            "Water inslaan voor Conto",
+            "Eén grot is genoeg"
           ]
         },
         {
-          "heading": "Esperance en Cape Le Grand",
+          "heading": "Karribos en de klimbomen",
           "body": [
-            "De rit van Albany naar Esperance is lang genoeg om een pauze te verdienen. Kom aan bij Cape Le Grand met eten, water en een bevestigde camping als je in het park verblijft.",
-            "Toegang tot het strand is geen belofte dat elk voertuig op het zand thuishoort. Check lokale omstandigheden, advies over banden en uitsluitingen in je huurcontract voordat je verharde wegen verlaat."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Wilde bloemen en het seizoen",
-          "body": [
-            "Het seizoen van wilde bloemen in <a data-guide=\"camping-rules-western-australia\">Western Australia</a> loopt ruwweg van augustus tot november en trekt in de loop van het jaar naar het zuiden, en het zuidwesten is op zijn mooist in september en oktober. Het is een van de grootste vertoningen van wilde bloemen op de planeet.",
-            "De lente is ook wanneer de walvissen langstrekken en het weer mild is, wat haar het beste venster voor deze lus maakt. De zomer is heet en droog in het binnenland, al blijft de kust aangenaam.",
-            "De winter brengt regen en kou naar het zuidwesten, en hoewel de bossen er prachtig in zijn, is kamperen aanzienlijk minder comfortabel en worden sommige onverharde paden moeilijk."
+            "De Gloucester Tree bij Pemberton is in juni 2026 weer opengegaan. Je klimt via metalen pinnen, zonder zekering, naar een uitkijkplatform op 37 m. De Bicentennial Tree wordt opgeknapt, en voorlopig kun je alleen tot het eerste platform op 20 m. Geen van beide is geschikt voor kinderen, en bij wind of regen is het geen pretje.",
+            "Warren heeft maar zes plekken langs de rivier. Is het vol, dan is Shannon groter. Bij Walpole loop je op de Tree Top Walk over een loopbrug tussen de tingle trees (reusachtige eucalyptussen), zonder te klimmen."
           ],
           "tips": [
-            "Wilde bloemen van augustus tot november",
-            "September en oktober zijn de piek",
-            "De lente combineert bloemen en walvissen"
+            "Gloucester Tree: 37 m, geen zekering",
+            "Bicentennial Tree: nu tot 20 m",
+            "Tree Top Walk voor alle anderen"
           ]
         },
         {
-          "heading": "Karri-bossen en de klimbomen",
+          "heading": "Van Albany naar Lucky Bay",
           "body": [
-            "De karri-bossen rond Pemberton en Walpole bevatten enkele van de hoogste loofbomen ter wereld. De Valley of the Giants Tree Top Walk bij Walpole is een hangend looppad veertig meter hoog door het bladerdak.",
-            "De Gloucester Tree en de Dave Evans Bicentennial Tree zijn beklimbare brandtorens met metalen pinnen in de stam geslagen en zonder veiligheidsharnas. Ze zijn echt onbeschut en niet voor wie twijfelt over hoogtes.",
-            "Beedelup Falls en de Karri Forest Explorer-route verbinden het beste van het bosgebied, en er zijn meerdere campings binnen. Reserveer in het hoogseizoen via het parkensysteem van WA."
+            "Bekijk in Albany het National Anzac Centre, de Gap en Natural Bridge. Daarna wordt de kust leeg. Bremer Bay en Hopetoun liggen aan de twee uiteinden van Fitzgerald River National Park, waar in het voorjaar de mooiste wilde bloemen bloeien.",
+            "Lucky Bay heeft 56 plekken op gravel, douches die koud kunnen zijn en kangoeroes op het strand. Je kunt geen bepaalde plek reserveren, dus kom vóór de lunch aan. Geen vuur, geen honden en geen <a data-guide=\"camping-water-planning\">drinkwater</a>. Sla in Esperance water, brandstof en eten in."
           ],
           "tips": [
-            "Tree Top Walk bij Walpole",
-            "Klimbomen hebben geen harnas",
-            "Reserveer plekken in parken van WA in de lente"
+            "Vóór de lunch op Lucky Bay",
+            "Boodschappen in Esperance",
+            "Voer de kangoeroes niet"
           ]
         },
         {
-          "heading": "Margaret River en de kust",
+          "heading": "Seizoenen, branding en vuur",
           "body": [
-            "Margaret River is het wijngebied, maar de kustlijn is de reden om hier te kamperen, met een reeks surfplekken, kalksteengrotten en het Cape to Cape-pad van 123 kilometer tussen de twee vuurtorens.",
-            "De grotten bij Jewel, Lake en Mammoth hebben aparte kaartjes en het is beter er een paar uit te kiezen dan ze allemaal te doen. Ngilgi Cave bij Yallingup is het best toegankelijk.",
-            "Proeverijen bij wijnhuizen rekenen vaak een bedrag dat wordt verrekend met aankopen, en fietsen ertussen is hier niet praktisch omdat de afstanden groter zijn dan ze lijken. Gebruik een tour als je goed wilt proeven."
+            "De wilde bloemen trekken van augustus tot en met november naar het zuiden. September en oktober zijn hier de beste maanden, en de walvissen zwemmen dan nog dicht bij de kust. De winter is nat en koel. Van december tot en met maart is het droog en met Kerst druk, en <a data-guide=\"campfires-camping-australia\">stookverboden</a> komen vaak voor, ook waar het bos groen lijkt.",
+            "Veel van deze stranden hebben geen strandwachten, sterke muistromen en af en toe een haai. Zwem bij Greens Pool in de buurt van Denmark, waar granietblokken de zee tegenhouden. Blijf aan deze kust van natte rotsen af: golven hebben er mensen af gespoeld."
           ],
           "tips": [
-            "Het Cape to Cape-pad is 123 km",
-            "Kies een of twee grotten",
-            "Wijnhuizen liggen te ver uit elkaar om te fietsen"
+            "Bloemen: september en oktober",
+            "Zwem bij Greens Pool",
+            "Blijf van natte rotsen af"
           ]
         },
         {
-          "heading": "Haaien, stromingen en veilig zwemmen",
+          "heading": "Plan het rondje in AussieCamps",
           "body": [
-            "De kust van het zuidwesten heeft echte branding en sterke stromingen, en veel stranden hebben geen toezicht. Zwem tussen de vlaggen waar ze er zijn en wees waar ze er niet zijn voorzichtig met het water in gaan.",
-            "Witte haaien komen langs deze kust voor en er zijn incidenten geweest. De praktische reactie is zonsopgang, schemering en troebel water te vermijden, niet alleen te zwemmen en elke sluiting van een strand zonder discussie te volgen.",
-            "Rip currents veroorzaken veel meer problemen dan haaien. Zwem er als je erin zit niet tegenin: zwem evenwijdig aan het strand tot je uit de trek bent, of blijf drijven en geef een signaal voor hulp."
+            "Zet de elf nachten in een reis in AussieCamps en je ziet hoe lang elke etappe is en wat het weer in Esperance doet terwijl je nog in Margaret River zit.",
+            "Bewaar bij elke parkcamping een <a data-guide=\"caravan-park-vs-holiday-park\">caravanpark</a>. De gegevens openen zonder bereik, en dat raak je kwijt in het bos en weer ten oosten van Albany. De app is er voor iPhone."
           ],
           "tips": [
-            "Veel stranden hebben geen toezicht",
-            "Vermijd zonsopgang, schemering en troebel water",
-            "Zwem evenwijdig uit een rip current"
-          ]
-        },
-        {
-          "heading": "Albany en de zuidkust",
-          "body": [
-            "Albany heeft het National Anzac Centre, een van de betere musea van het land, en de Gap en Natural Bridge aan de granieten kust in de buurt. Het schiereiland Torndirrup is onbeschut en spectaculair.",
-            "Denmark en Walpole tussen Albany en Pemberton hebben de Valley of the Giants en Greens Pool, waar granieten rotsblokken een rustig zwemgebied beschutten. Deze kust is koeler en natter dan de kant van Margaret River.",
-            "Fremantle en Rottnest Island vormen de uiteinden van de lus aan de kant van Perth, en Rottnest is een dagtrip zonder auto die je met de veerboot bereikt.",
-            "De timing van wilde bloemen verschuift elk jaar met de regenval, dus check actuele berichten in plaats van uit te gaan van een vaste periode als je een reis in de lente plant."
-          ],
-          "tips": [
-            "National Anzac Centre in Albany",
-            "Greens Pool is beschut zwemmen",
-            "De zuidkust is koeler en natter"
+            "Parkcamping plus reserve in de stad",
+            "Bewaar alles vóór Pemberton"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Hoelang heb je nodig voor een roadtrip door South West WA?",
+          "Twaalf dagen voor het hele rondje via Margaret River, Albany en Esperance, ongeveer 2.150 km. Tien dagen is genoeg als je in Albany omkeert."
+        ],
+        [
+          "Kun je nog in de bomen bij Pemberton klimmen?",
+          "Ja. De Gloucester Tree is in juni 2026 weer opengegaan en gaat tot 37 m. De Bicentennial Tree is tijdens het opknappen alleen open tot het eerste platform op 20 m."
+        ],
+        [
+          "Wat kost kamperen bij Lucky Bay?",
+          "A$ 21 per volwassene en A$ 5 voor kinderen van 6 tot en met 15 per nacht, plus A$ 18 parktoegang per voertuig. Je moet online reserveren, tot 180 dagen vooruit."
+        ],
+        [
+          "Wanneer is het bloemenseizoen in South West WA?",
+          "Van augustus tot en met november, waarbij het in de loop van de maanden naar het zuiden opschuift. September en oktober zijn tussen Margaret River en Esperance het best."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OSRM-routering op OpenStreetMap-gegevens (berekend op 28 december 2026)"
+        },
+        {
+          "label": "Explore Parks WA: kampeertarieven"
+        },
+        {
+          "label": "Explore Parks WA: Conto Campground"
+        },
+        {
+          "label": "Explore Parks WA: Warren Campground"
+        },
+        {
+          "label": "Explore Parks WA: Lucky Bay Campground"
+        },
+        {
+          "label": "Explore Parks WA: Gloucester Tree"
+        },
+        {
+          "label": "Explore Parks WA: Dave Evans Bicentennial Tree"
+        }
+      ],
       "priceTable": null
     },
     "victoria-high-country-camping": {
@@ -6172,120 +6760,228 @@
       "priceTable": null
     },
     "camping-packing-list-australia": {
-      "title": "Paklijst voor kamperen in Australië",
-      "description": "Pak in voor hitte, kou, insecten, lange ritten, eenvoudige maaltijden en nachten buiten bereik. Onderdak, koken, EHBO, bergingsuitrusting en wat je thuislaat.",
+      "title": "Paklijst kamperen in Australië 2027: checklist per reis",
+      "description": "Paklijst voor kamperen in Australië: wat je met zijn tweeën meeneemt, hoeveel water, wat anders is aan de kust, in de outback en in het noorden, en wat je koopt.",
       "region": "Australië",
-      "imageAlt": "Kampeeruitrusting ingepakt naast een voertuig",
-      "intro": "De beste paklijst past bij de route en het voertuig. Begin met veiligheid en slaap en voeg pas comfort toe zolang ruimte en laadvermogen het toestaan.",
+      "imageAlt": "Kampeerspullen ingepakt naast een voertuig",
+      "intro": "Alles wat je met zijn tweeën nodig hebt om in Australië te kamperen past in één kleine auto, en wat mensen vergeten zijn watercontainers, schaduw en twee brede zwachtels. De eerste tabel is de basislijst voor auto en tent. De tweede laat zien wat je erbij neemt voor de kust, de outback, de tropen en de bergen. Huur je een camper, sla dan de regels voor beddengoed en keuken over.",
       "sections": [
         {
-          "heading": "Slapen en onderdak",
+          "heading": "De basispaklijst voor twee",
           "body": [
-            "Neem een tent mee die bij wind en regen past, een ondergrond, isolatie en een slaapzak voor de koudste verwachte nacht. Test elke stang, ventiel en rits voordat je vertrekt.",
-            "Neem een hoofdlamp per persoon mee en houd er een binnen handbereik voordat het kamp is opgezet."
+            "Dit past allemaal in een kleine auto met de achterbank neergeklapt. Begin bij het inladen met de laatste regel van de tabel, dan komen tent en licht er als eerste uit als je na donker aankomt.",
+            "Zet de tent thuis een keer op. Zo ontdek je het makkelijkst dat er een stok ontbreekt of een matras lek is."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Wat je met zijn tweeën nodig hebt voor een reis van elke lengte met auto en tent.",
+            "head": [
+              "Groep",
+              "Meenemen",
+              "Aantal"
+            ],
+            "rows": [
+              [
+                "Onderdak",
+                "Tent, extra haringen, grondzeil",
+                "1"
+              ],
+              [
+                "Schaduw",
+                "Tarp of luifel met stokken en lijnen",
+                "1"
+              ],
+              [
+                "Slapen",
+                "Matras, slaapzak, kussen",
+                "Elk 2"
+              ],
+              [
+                "Licht",
+                "Hoofdlamp en reservebatterijen",
+                "2"
+              ],
+              [
+                "Water",
+                "Jerrycan van 10 liter met kraantje",
+                "2 of meer"
+              ],
+              [
+                "Keuken",
+                "Brander, gas, pan, koekenpan, mes, aansteker",
+                "1 set"
+              ],
+              [
+                "Eten",
+                "Koelbox of koelkast, afsluitbare voorraadbak",
+                "Elk 1"
+              ],
+              [
+                "Wassen",
+                "Teiltje, zeep, vuilniszakken, wc-papier",
+                "1 set"
+              ],
+              [
+                "Zon",
+                "Hoed met brede rand, zonnebrand SPF 50, zonnebril",
+                "Elk 2"
+              ],
+              [
+                "Insecten",
+                "Insectenwerend middel, hoofdnet",
+                "Elk 2"
+              ],
+              [
+                "EHBO",
+                "EHBO-set plus brede elastische zwachtels",
+                "2 zwachtels of meer"
+              ],
+              [
+                "Kleding",
+                "Fleece, regenjas, dichte schoenen",
+                "Elk 2"
+              ],
+              [
+                "Stroom",
+                "12V-lader en powerbank",
+                "Elk 1"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Water, eten en koken",
+          "heading": "Wat verandert per soort reis",
           "body": [
-            "Gebruik voor voedsel geschikte watercontainers, een eenvoudig fornuis waar dat is toegestaan en maaltijden die bruikbaar blijven als het weer de reis vertraagt. Berg eten op uit de buurt van wild.",
-            "Check beperkingen voor vuur en gas. Kook nooit en gebruik nooit een apparaat op brandstof in een afgesloten slaapruimte."
+            "Australië heeft veel klimaten. Een woestijnnacht in juli kan na een dag van 20 graden tot onder nul zakken, en in Darwin koelt het 's nachts helemaal niet af. Check voor de plekken waar je slaapt dus ook de minimumtemperatuur, niet alleen de maximum."
+          ],
+          "tips": [],
+          "table": {
+            "caption": "Neem dit mee bovenop de basislijst.",
+            "head": [
+              "Reis",
+              "Extra",
+              "Thuislaten"
+            ],
+            "rows": [
+              [
+                "Oost- en zuidkust",
+                "Zandharingen, strandschaduw, zwemkleding",
+                "Bergingsspullen"
+              ],
+              [
+                "Outback en woestijn",
+                "Satellietnoodbaken, tweede reserveband, compressor, warme slaapzak",
+                "Zwaar katoen"
+              ],
+              [
+                "Tropisch noorden",
+                "Tent van gaas, ventilator, kwallenpak van november tot en met mei",
+                "Dikke slaapzak"
+              ],
+              [
+                "Bergen en Tasmania",
+                "Slaapzak voor onder nul, handschoenen, waterdichte broek",
+                "Strandschaduw"
+              ],
+              [
+                "Camperhuur",
+                "Eigen kussen, stoelen als die ontbreken, stekkeradapter",
+                "Beddengoed en keuken"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Hoeveel water neem je mee",
+          "body": [
+            "De parkendienst van <a data-guide=\"camping-rules-south-australia\">South Australia</a> adviseert 6 liter per persoon per dag bij mild weer en 10 liter bij hitte, plus in afgelegen gebied een reserve voor drie tot vier dagen. Steek je met zijn tweeën in het warme seizoen de outback over, dan is twee dagen plus drie in reserve 100 liter.",
+            "Aan de kust heb je veel minder nodig, want in elke plaats is een kraan. Neem toch 20 liter mee, want veel campings in nationale parken hebben geen water. Verdeel het over meerdere containers, zodat je door één lek niet zonder zit."
           ],
           "tips": [
-            "Waterreserve",
-            "EHBO-set",
-            "Hoofdlampen",
-            "Kleding voor het weer",
-            "Afvalzakken"
+            "Milde dagen: 6 liter per persoon",
+            "Hitte: 10 liter per persoon",
+            "Meerdere containers, niet één"
           ]
         },
         {
-          "heading": "Voertuig en communicatie",
+          "heading": "EHBO bij slangen, zon en hitte",
           "body": [
-            "Neem het juiste reservewiel, een krik, een wielsleutel, een bandenspanningsmeter en basisvloeistoffen mee. Afgelegen routes kunnen bergingsmateriaal en satellietcommunicatie vragen.",
-            "Download boekingen, noodcontacten en routenotities. Vertel iemand wanneer je de volgende melding kunt verwachten."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Uitrusting voor zon en hitte is niet optioneel",
-          "body": [
-            "Australië heeft een van de hoogste uv-niveaus ter wereld en verbranden gaat in minuten en niet in uren, ook op bewolkte dagen. Een hoed met brede rand, zonnebrandcrème met hoge factor, een zonnebril en lange lichte mouwen horen in de dagtas en niet in de kofferbak.",
-            "Neem meer wateropslag mee dan de reis nodig lijkt te hebben, plus een aparte reservecontainer. Water is het ding waarvan het ontbreken een pechgeval in een noodgeval verandert, en het weegt niets totdat je het nodig hebt.",
-            "Schaduw is uitrusting. Een zeil of luifel verandert een kampeerplek in het noorden en in het binnenland, waar het verschil tussen zon en schaduw het verschil is tussen bruikbaar en ondraaglijk."
+            "Slangenbeten zijn zeldzaam, maar voor de behandeling heb je spullen nodig die je al bij je moet hebben. Bel 000, houd het slachtoffer stil, leg stevig een brede elastische zwachtel over de beet, verbind daarna het hele ledemaat en spalk het. De beet niet wassen, insnijden of uitzuigen. Laat het verband zitten tot in het ziekenhuis.",
+            "Verbranding door de zon en hitte komen veel vaker voor. Draag een shirt met mouwen, zoek van elf tot drie de schaduw op en doe ORS-zakjes in de EHBO-set. Neem genoeg mee van medicijnen die je gebruikt, met het recept, want apotheken in de outback liggen ver uit elkaar."
           ],
           "tips": [
-            "Uv verbrandt hier in minuten",
-            "Aparte reservecontainer voor water",
-            "Een zeil is echt essentieel"
+            "Twee brede elastische zwachtels",
+            "De beet niet wassen",
+            "ORS-zakjes"
           ]
         },
         {
-          "heading": "Insecten, slangen en EHBO",
+          "heading": "Met het vliegtuig: meenemen of daar kopen",
           "body": [
-            "Een afweermiddel met DEET of picaridine, horren en een hoofdnet dekken muggen, vliegen en kriebelmuggen. Bushvliegen in het binnenland zijn in de zomer zo meedogenloos dat een hoofdnet binnen een dag niet meer grappig is.",
-            "Neem compressieverbanden voor slangenbeten mee, minstens twee, en ken de techniek van drukimmobilisatie. Tegengif bestaat voor alle Australische slangen maar er komen is het probleem, dus het verband is wat tijd koopt.",
-            "Een goede EHBO-set, persoonlijke medicatie in voldoende hoeveelheid en een kaart met allergieën en aandoeningen tellen allemaal zwaarder als het dichtstbijzijnde ziekenhuis uren verderop is."
+            "Maak je schoenen, tent en haringen schoon voor je vliegt. Australië controleert kampeerspullen op aarde en zaden, en je moet ze bij aankomst aangeven. <a data-guide=\"camping-rules-tasmania\">Tasmania</a> heeft eigen regels, ook als je van het vasteland komt: tenten en schoenen moet je aangeven en ze moeten vrij zijn van aarde en plantenresten.",
+            "Gasflessen en gaspatronen mogen niet mee in het vliegtuig, dus koop ze na de landing. Tenten, stoelen en koelboxen zijn goedkoop bij BCF, Anaconda, Kmart en Bunnings. Neem je eigen slaapzak en hoofdlamp mee, want daarbij maakt kwaliteit verschil."
           ],
           "tips": [
-            "Hoofdnet voor bushvliegen in het binnenland",
-            "Minimaal twee compressieverbanden",
-            "Leer drukimmobilisatie"
+            "Spullen schoonmaken en aangeven",
+            "Koop gas na de landing",
+            "Neem de goede slaapzak mee"
           ]
         },
         {
-          "heading": "Voertuig en bergingsmateriaal",
+          "heading": "Wat je thuis kunt laten",
           "body": [
-            "Bevestig dat het reservewiel, de krik en de wielsleutel er zijn en dat je de plekken voor de krik kent voordat je vertrekt, want huurvoertuigen komen er vaak zonder een van de drie. Op routes over grind zijn twee reservewielen de standaard en niet de voorzichtige optie.",
-            "Een bandenreparatieset, een compressor en een bandenspanningsmeter dekken het meest voorkomende probleem op onverharde wegen. De spanning verlagen voor wasbord en daarna weer oppompen is basispraktijk in de outback.",
-            "Voeg voor afgelegen reizen bergingsplaten toe, een trekband met goedgekeurde bergingspunten, startkabels en basisgereedschap. Niets daarvan helpt als je niet weet hoe je het gebruikt, dus oefen voordat je het nodig hebt."
+            "Laat de bijl, de tweede pannenset, de föhn en de helft van je kleren thuis. In de zomer mag je misschien helemaal geen vuur maken. Op een dag met een <a data-guide=\"campfires-camping-australia\">Total Fire Ban</a> (volledig stookverbod) kan zelfs een gasbrander aan beperkingen gebonden zijn, dus neem ook eten mee dat je niet hoeft te koken.",
+            "Ook in een auto telt gewicht. Elke extra tas kost brandstof en moet verplaatst worden voor je kunt slapen. Wat je na drie nachten niet hebt aangeraakt, kan naar huis."
           ],
           "tips": [
-            "Twee reservewielen op routes over grind",
-            "Compressor en manometer voor de bandenspanning",
-            "Oefen bergen voordat je het nodig hebt"
+            "Eén pan, één koekenpan",
+            "Twee dagen eten zonder koken"
           ]
         },
         {
-          "heading": "Communicatie en navigatie",
+          "heading": "Inpakken voor de camping met AussieCamps",
           "body": [
-            "Mobiel bereik verdwijnt in het grootste deel van het binnenland van Australië en een groot deel van de kust tussen plaatsen. Een persoonlijke noodzender of <a data-guide=\"camping-without-phone-signal\">satellietbaken</a> is standaarduitrusting voor reizen naar afgelegen gebieden en goedkoop te huren.",
-            "Neem offline kaarten mee en voor echt afgelegen routes papieren kaarten als reserve. Navigatie op de telefoon zonder gedownloade gegevens en zonder bereik is erger dan nutteloos omdat het valse zekerheid geeft.",
-            "Vertel iemand je route en verwachte aankomst en werk hem bij als het verandert. Die ene gewoonte is wat een zoekactie op het juiste moment in gang zet en niet dagen later."
+            "Wat je nodig hebt, hangt af van wat de camping heeft. AussieCamps toont per plek drinkwater, douches, stroom, barbecues en <a data-guide=\"dump-points-australia-guide\">lozingspunten (dump points)</a>, zodat je voor vertrek uit de stad weet of je de containers moet vullen.",
+            "Bewaar je stops en check bij elk de nachttemperatuur. De gegevens openen zonder bereik. De app is er voor iPhone."
           ],
           "tips": [
-            "Huur een noodzender voor afgelegen etappes",
-            "Download offline kaarten vooraf",
-            "Vertel iemand je route"
-          ]
-        },
-        {
-          "heading": "Wat je thuis moet laten",
-          "body": [
-            "Te veel kleding, dubbel kookgerei en uitrusting voor het geval dat zijn de drie dingen die een voertuig vullen zonder hun ruimte te verdienen. De meeste reizen gebruiken een fractie van wat is ingepakt.",
-            "Gewicht telt voor brandstof en voor de wegligging, vooral in een camper. Lichter inpakken verbetert het verbruik, de stabiliteit en de tijd die je kwijt bent aan dingen verplaatsen om bij iets anders te komen.",
-            "Doe als het kan een proefnacht dicht bij huis voor een lange reis, want die laat de ontbrekende dingen zien terwijl ze nog makkelijk te kopen zijn.",
-            "Compressieverbanden voor slangenbeten zijn het belangrijkste item dat de meeste reizigers weglaten, en twee ervan wegen bijna niets."
-          ],
-          "tips": [
-            "De meeste reizen gebruiken een fractie van de uitrusting",
-            "Gewicht kost brandstof en wegligging",
-            "Dubbel kookgerei is de gebruikelijke boosdoener"
+            "Filter op drinkwater",
+            "Check de minimum, niet de maximum"
           ]
         }
       ],
       "faq": [
         [
-          "Wat moet je inpakken om in Australië te kamperen?",
-          "Veel meer water dan nodig voelt, echte zonbescherming, insectenwerend middel, een EHBO-set en warme lagen, want nachten in het binnenland zijn koud, zelfs na een hete dag. De gids splitst de lijst op naar het soort reis dat je maakt."
+          "Wat moet je meenemen om in Australië te kamperen?",
+          "Een tent, een tarp voor schaduw, warm beddengoed, hoofdlampen, een brander, ruimte voor minstens 20 liter water, zonbescherming, insectenwerend middel en een EHBO-set met twee brede elastische zwachtels. De gids heeft een volledige tabel voor twee personen."
         ],
         [
-          "Wat vergeten mensen het vaakst op een Australische kampeerreis?",
-          "Warme kleding, een manier om dingen op te laden zonder stroom en genoeg water. Daarna is het een papieren kaart of offline gegevens, want het bereik verdwijnt ruim voordat het interessante gebied begint."
+          "Hoeveel water moet je meenemen als je in Australië kampeert?",
+          "De parkendienst van South Australia adviseert 6 liter per persoon per dag bij mild weer en 10 liter bij hitte, plus in afgelegen gebieden een reserve voor drie tot vier dagen."
+        ],
+        [
+          "Mag je kampeerspullen meenemen naar Australië?",
+          "Ja, als ze schoon zijn. Haal alle aarde en zaden van schoenen, tenten en haringen en geef de spullen bij aankomst aan. Gasflessen en gaspatronen mogen niet in het vliegtuig, dus koop die daar."
+        ],
+        [
+          "Wat vergeten mensen het vaakst op een kampeerreis in Australië?",
+          "Warme kleding voor koude nachten in het binnenland, een tarp voor schaduw en genoeg watercontainers. Daarna komt een 12V-lader, want veel parkcampings hebben geen stroom."
         ]
       ],
-      "sources": [],
+      "sources": [
+        {
+          "label": "South Australian Arid Lands: veiligheid in de outback"
+        },
+        {
+          "label": "NSW Poisons Information Centre: drukverband en immobilisatie"
+        },
+        {
+          "label": "Biosecurity Tasmania: recreatie-uitrusting"
+        },
+        {
+          "label": "Queensland Government: gevaarlijke zeedieren"
+        }
+      ],
       "priceTable": null
     },
     "campervan-road-trip-budget-australia": {

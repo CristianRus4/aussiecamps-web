@@ -684,7 +684,12 @@
     "bcf-vs-anaconda": "Ha a felszerelés összepakolva, az <a>AussieCamps alkalmazás</a> megmutatja, mely kempingekben van víz, mosdó vagy áram, így tudod, mit vigyél magaddal.",
     "does-aussiecamps-work-offline": "Ha még nem próbáltad ki térerő nélkül, <a>töltsd le az AussieCamps-et iPhone-ra</a>, ingyen letölthető, és nézd meg, hogy a keresés, a szűrők és a mentett helyek jel nélkül is működnek.",
     "aussiecamps-weather-street-view": "Hogy ezeket az ellenőrzéseket a saját listádon is lefuttasd, <a>töltsd le az AussieCamps-et iPhone-ra</a>, és nyiss meg bármelyik helyet az időjárásáért, Street View-jáért, fotóiért, díjaiért és figyelmeztetéseiért.",
-    "aussiecamps-costs-in-your-currency": "Hogy a díjakat a saját pénznemedben lásd, <a>töltsd le az AussieCamps-et iPhone-ra</a>, majd válaszd ki a pénznemedet a beállításokban, és egyszer add meg az átváltási árfolyamot."
+    "aussiecamps-costs-in-your-currency": "Hogy a díjakat a saját pénznemedben lásd, <a>töltsd le az AussieCamps-et iPhone-ra</a>, majd válaszd ki a pénznemedet a beállításokban, és egyszer add meg az átváltási árfolyamot.",
+    "perth-to-broome-road-trip": "Vedd fel az éjszakai megállókat az <a>AussieCamps alkalmazásba</a>, és lásd a szakaszok hosszát, minden parki kemping mellett egy tartalékkal.",
+    "east-coast-road-trip-sydney-cairns": "Állítsd össze az útvonalat az <a>AussieCamps alkalmazásban</a>, és lásd a szakaszokat és a közeli kempingeket.",
+    "great-ocean-road-camping-guide": "Az <a>AussieCamps alkalmazás</a> egy térképen mutatja a part lakókocsiparkjait és az otwayi kempingeket.",
+    "south-west-wa-camping-loop": "Keresd meg a parki kempingeket és mindegyik közelében egy áramos tartalékot az <a>AussieCamps alkalmazásban</a>.",
+    "camping-packing-list-australia": "Nézd meg az <a>AussieCamps alkalmazásban</a>, mely kempingekben van ivóvíz és áram, és kevesebbet kell csomagolnod."
   },
   "pitchUi": {
     "eyebrow": "AussieCamps iPhone-ra",
@@ -1001,321 +1006,739 @@
   },
   "articles": {
     "great-ocean-road-camping-guide": {
-      "title": "Great Ocean Road kempingútmutató: 3 napos útvonal",
-      "description": "Szörfstrandok, esőerdei kanyarok és egy záró naplemente a Twelve Apostles felett. Három nap Torquayből, hol lehet valóban kempingezni, és mikor látni az Apostolokat.",
+      "title": "Great Ocean Road kemping: 3 napos útiterv 2027-re",
+      "description": "Három nap a Great Ocean Roadon, minden éjszakára kempinggel: új foglalási szabály a Twelve Apostlesnél, otwayi kempingek, lakókocsiparki árak és 2027-es útlezárások.",
       "region": "Victoria partvidéke",
       "imageAlt": "A Great Ocean Road partvidéke Victoriában",
-      "intro": "Három nap elég levegőt ad a Great Ocean Roadnak a világítótorony-sétákhoz, az erdei kitérőkhöz és egy estéhez a Déli-óceán mellett. Hajtson nyugat felé Torquay-ból, és az utolsó éjszakát töltse Port Campbell vagy Warrnambool közelében.",
+      "intro": "Három nap elég arra, hogy végigmenj a Great Ocean Roadon Melbourne-ből Warrnamboolba, és rendesen megnézd az Otways vidékét. A nagy változás a Twelve Apostlesnél van: 2026. október 16. óta érkezés előtt idősávot kell foglalni. Először ezt intézd el, utána a kempingeket.",
       "sections": [
         {
-          "heading": "1. nap: Torquay-tól Apollo Bayig",
+          "heading": "A három nap",
           "body": [
-            "Induljon korán Melbourne-ből, és az első igazi megálló legyen Torquay. A Bells Beach, a Point Addis és az Aireys Inlet körüli sziklaszirti út élvezetesebb, mielőtt délután felépül a forgalom.",
-            "Apollo Bay jó az első éjszakára. Egy nyaralópark zuhanyt, áramot és könnyű utánpótlást ad, a közeli nemzeti parki kempingek pedig csendesebb bázist kínálnak. A nyári hétvégéket jó előre foglalja le."
+            "Keletről nyugat felé haladj. Így az óceán felőli oldalon vagy, és minden kilátóhoz egyszerűen balra kell lekanyarodni. A parti út Melbourne-től Warrnamboolig, a Cape Otway-i kitérővel kb. 390 km, és lassú: hosszú szakaszokon óránként 50–60 km-rel számolj.",
+            "Hazafelé a belső főúton menj, Warrnamboolból ez kb. három és fél óra. Ha csak két napod van, Port Campbellnél fordulj vissza."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Autóval, megállás nélkül, az OpenStreetMap adataira épülő OSRM útvonaltervezés 2026. december 28-i számítása alapján, kerekítve.",
+            "head": [
+              "Nap",
+              "Útvonal",
+              "Táv",
+              "Menetidő",
+              "Éjszaka"
+            ],
+            "rows": [
+              [
+                "1",
+                "Melbourne, Torquay, Lorne, Apollo Bay",
+                "196 km",
+                "3 óra 10 perc",
+                "Apollo Bay"
+              ],
+              [
+                "2",
+                "Apollo Bay, Cape Otway, Johanna Beach",
+                "69 km",
+                "1 óra 20 perc",
+                "Johanna Beach vagy Aire River East"
+              ],
+              [
+                "3",
+                "Twelve Apostles, Port Campbell, Warrnambool",
+                "125 km",
+                "2 óra",
+                "Warrnambool"
+              ],
+              [
+                "4",
+                "Warrnambool, Melbourne, a belső úton",
+                "256 km",
+                "3 óra 25 perc",
+                "Otthon"
+              ]
+            ]
+          }
         },
         {
-          "heading": "2. nap: Cape Otway és az erdő",
+          "heading": "A Twelve Apostleshez ma már foglalás kell",
           "body": [
-            "Térjen be a Great Otway Nemzeti Parkba magas erdőért, vízesésekért és a Cape Otway partjáért. Az Aire River East és az Aire River West hasznos bázisok, ha a megközelíthetőség megfelel a járművének. A Johanna Beach kitett, de stabil időben emlékezetes.",
-            "A városokon kívül gyenge térerőre számítson. Vigyen vizet, nézze meg a tűzgyújtási korlátozásokat, és ne számítson arra, hogy későn érkezhet egy kis kempingbe. A parti szél miatt egy enyhe előrejelzés is sokkal hidegebbnek tűnhet napnyugta után."
+            "Az új látogatóközpont, a Keerray Woorroong 2026 októberében nyílt meg, a látogatást pedig időpontra kell foglalni a twelveapostles.org.au oldalon. 2027. április 12-ig a belépés ingyenes. Hogy utána mennyi lesz, azt az ellenőrzésünkkor még nem jelentették be. Ha van hely, foglalás nélkül is bejuthatsz, de januárban erre ne számíts.",
+            "A látogatóközpont reggel 8-tól este 8-ig van nyitva, utoljára este 7-kor lehet érkezni. A parkoló reggel 6-tól este 9-ig használható. Nyár közepén a nap pár perccel este 9 előtt nyugszik le, így a fények játékát még látod, de utána azonnal indulnod kell. A Loch Ard Gorge és a Gibson Steps a közelben van, de külön megállók."
           ],
           "tips": [
-            "Aire River East Campground",
-            "Johanna Beach Campground",
-            "Apollo Bay Holiday Park"
+            "Előbb az idősávot foglald, aztán a kempinget",
+            "2027. április 12-ig ingyenes",
+            "Este 9-ig el a parkolóból"
           ]
         },
         {
-          "heading": "3. nap: Port Campbell és a nyugati sziklák",
+          "heading": "Kempingezés a Great Otway Nemzeti Parkban",
           "body": [
-            "Korán érjen a Twelve Apostleshoz, majd folytassa a Loch Ard Gorge-hoz és a Port Campbellen túli csendesebb kilátókhoz. A táj jobb lesz, ha időt hagy a sétára ahelyett, hogy a kilátókat a szélvédőn át gyűjtené.",
-            "Fejezze be Port Campbellben, vagy menjen tovább Warrnamboolba, ahol szélesebb a <a data-guide=\"caravan-park-vs-holiday-park\">lakókocsiparkok</a>, az élelmiszerboltok és az üzemanyag választéka. Ha Melbourne-be tér vissza, a szárazföldi autópálya gyorsabb, mint ugyanazon a parti úton visszamenni."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Nyugat felé vezessen",
-          "body": [
-            "Ha Melbourne-ből Warrnamboolba utazik, az út óceán felőli oldalán halad, ami olyan útvonalon számít, ahol a kilátók szinte mind a parton vannak. Kelet felé az egész utat azzal tölti, hogy az ellenforgalmon át kell kelnie minden megállóhoz.",
-            "Az út keskeny, kanyargós, tele van túrabuszokkal, és a látogató sofőrök érintettségével rossz baleseti statisztikát mutat. Az előzési lehetőségek ritkák, a kitérők kicsik, ezért lassú átlaggal számoljon, és engedje el a gyorsabb forgalmat.",
-            "Legalább három napot szánjon rá. Egy nap alatt négy óra összpontosítás lesz olyan dolgok mellett, amelyeknél nem állt meg, és ez ennek az útvonalnak az egyetlen leggyakoribb megbánása."
+            "Hét autóval megközelíthető kemping van: Allenvale, Jamieson Creek, Blanket Bay, Parker Hill, Aire River East, Aire River West és Johanna Beach. Mindegyiket a Great Ocean Road hatóságnál kell lefoglalni, és egyikben sincs áram. Számozott helyet választasz, ezért legyen kéznél a járműved hossza és rendszáma.",
+            "Johanna Beachen és Blanket Bayben külön nyári szabályok vannak: december 19. és január 23. között csak teljes hétre lehet foglalni, az Australia Day hétvégéjén pedig három éjszakára. A másik ötben bármikor megszállhatsz egyetlen éjszakára. Ebben az időszakban a második éjszakád legyen Aire River East. Ott 20 hely van."
           ],
           "tips": [
-            "A kilátók miatt nyugat felé vezessen",
-            "Legalább három nap",
-            "Túrabuszok és kevés előzőhely"
+            "Johanna nyáron: legalább 7 éjszaka",
+            "Egy éjszakára Aire River",
+            "Nincs áram, vigyél vizet"
           ]
         },
         {
-          "heading": "Hol van valójában a kempingezés",
+          "heading": "Lakókocsiparkok: június kontra január",
           "body": [
-            "Az Aire River és a Johanna Beach a kiemelkedő olcsó lehetőségek a Great Otway Nemzeti Parkon belül, mindkettő foglalást igényel a Parks <a data-guide=\"camping-rules-victoria\">Victoria</a>-n keresztül, és mindkettő megtelik nyáron és az iskolai szünetekben. Egyiknek sincsenek áramos helyei.",
-            "Apollo Bay és Port Campbell ad otthont a zuhannyal, mosodával és árammal rendelkező kereskedelmi parkoknak, és ezek a gyakorlati feltöltőpontok egy háromnapos úton. Decembertől januárig ezeket jó előre foglalja le.",
-            "<a data-guide=\"is-free-camping-legal-australia\">Ingyenes kempingezés</a> magán az út mentén lényegében nincs, és erősen ellenőrzik. Tekintse a folyosót foglalt szállású útvonalnak, nem olyannak, amelyen rögtönözni lehet."
+            "Zuhanyt és áramot a városok parkjaiban találsz. Hatalmas a különbség az évszakok között, és december végére a januári hétvégék már kezdtek betelni. Az iskolai szüneteken kívüli hétköznap éjszaka sokkal olcsóbb, mint egy januári szombat.",
+            "Ezen a parton nem <a data-guide=\"sleeping-in-car-australia\">alhatsz az autódban</a>. A települési önkormányzatok és a parti hatóság a kijelölt kempingeken kívül tiltja, és szezonban bírságol."
           ],
           "tips": [
-            "A Parks Victoria helyeket foglalja előre",
-            "Az úton nincs reális ingyenes kempingezés",
-            "Apollo Bay és Port Campbell a szolgáltatásokért"
+            "Hétköznap olcsóbb, mint hétvégén",
+            "Januárra foglalj októberig",
+            "Autóban alvás tilos"
+          ],
+          "table": {
+            "caption": "A legolcsóbb áramos hely két főre egy éjszakára a parkok foglalási oldalairól, 2026. december 22-i állapot: egy 2027. júniusi hétköznap, illetve 2027. január 16., szombat.",
+            "head": [
+              "Park",
+              "Június",
+              "Január"
+            ],
+            "rows": [
+              [
+                "Torquay",
+                "$62",
+                "$150"
+              ],
+              [
+                "Anglesea",
+                "$62",
+                "$139"
+              ],
+              [
+                "Lorne",
+                "$47",
+                "$126"
+              ],
+              [
+                "Apollo Bay",
+                "$48",
+                "Betelt"
+              ],
+              [
+                "Marengo",
+                "$54",
+                "$148"
+              ],
+              [
+                "Port Campbell",
+                "$37",
+                "$60"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "A 2. nap a legjobb: az Otways",
+          "body": [
+            "A legtöbben Apollo Bayből egyenesen az Apostlesig rohannak, és kihagyják az erdőt. Szánj rá egy napot. Sétálj a páfrányfák között Maits Restnél, menj le a Cape Otway-i világítótoronyhoz, és keresd a koalákat az út menti gumifákon, de ne kanyarban szállj ki az autóból.",
+            "Esőben a vízesések még szebbek. A Hopetoun és a Triplet Falls beljebb, keskeny utak mentén van. Sötétedés után Melba Gullyban világítanak a szentjánosbogár-lárvák: piros fényt használj, és maradj a pallóúton."
+          ],
+          "tips": [
+            "Eső után a vízesések",
+            "Piros fény a világító lárvákhoz"
           ]
         },
         {
-          "heading": "A Twelve Apostles időzítése",
+          "heading": "Lezárások, szél és tél",
           "body": [
-            "A naplemente a klasszikus időpont, és egyben ilyenkor a legtelibb a parkoló, a buszok egyszerre érkeznek. A napkelte hasonló fényt ad az emberek töredékével, és a Gibson Steps-hez levezető séta korán sokkal kellemesebb.",
-            "A helikopteres repülések a látogatóközpont mellől indulnak, és ez az egyetlen kilátás, amely a teljes sziklaoszlop-képződményt megmutatja. Az időjárástól függenek, és érdemes őket reggelre foglalni, hogy lemondás esetén át lehessen tenni.",
-            "A Loch Ard Gorge, néhány perccel nyugatabbra, csendesebb, mint az Apostles, és vitathatatlanul jobb megálló. A hajóroncs története és a strandra jutás többet ér annál a tíz percnél, amit a legtöbben szánnak rá."
+            "A Lorne és Skenes Creek közötti utat 2027. május 16-án a futófesztivál miatt lezárják. Más szakaszokat földcsuszamlás vagy tűz miatt rövid határidővel zárhatnak le, ezért Melbourne elhagyása előtt nézd meg a VicTraffic oldalt.",
+            "Télen csendes és olcsó, júniustól szeptemberig pedig déli simabálnák jönnek egészen közel a warrnambooli Logans Beachhez. Viszont szeles is. Johanna teljesen védtelen, ezért ha front közeleg, menj az Aire folyó völgyébe."
           ],
           "tips": [
-            "A napkelte megveri a naplementét a tömegben",
-            "A Loch Ard Gorge csendesebb",
-            "A járatokat reggelre foglalja"
+            "Kerüld 2027. május 16-át",
+            "Bálnák júniustól szeptemberig",
+            "Ha fúj a szél: Aire River"
           ]
         },
         {
-          "heading": "Az Otways és a vadvilág",
+          "heading": "Tervezd meg a Great Ocean Roadot az AussieCampsben",
           "body": [
-            "Ha befelé fordul az Otwaysbe, magas nedves erdőt, a Hopetoun Fallst, a Triplet Fallst és az Otway Fly lombkoronasétányt kapja, mind rövid autóútra a parti úttól. Teljesen más táj, és jó lehetőség esős időre.",
-            "Cape Otway a megbízható hely vad koalák megpillantására a mannaeukaliptuszok között vezető út mentén, bár a számuk a fák egészségével együtt ingadozott. Figyelje őket a járműből ahelyett, hogy megközelítené őket, és soha ne etesse őket.",
-            "Szentjánosbogarak a Melba Gully környékén jelennek meg sötétedés után, és a séta rövid és könnyű. Vigyen vörös fényt, és hagyja, hogy a szeme hozzászokjon, ahelyett, hogy a zseblámpát körbeforgatná."
+            "Nyisd meg a partvidéket az AussieCampsben, és egy térképen látod a <a data-guide=\"caravan-park-vs-holiday-park\">lakókocsiparkokat</a> és az otwayi kempingeket, felszereltséggel és előrejelzéssel. Így aznap könnyű választani Johanna és Aire River között.",
+            "Mentsd el mindkettőt, mert az erdőben gyenge a térerő, az adatok viszont anélkül is megnyílnak. Az alkalmazás iPhone-ra érhető el."
           ],
           "tips": [
-            "Az Otways az esős időjárási lehetőség",
-            "Koalák a Cape Otway úton",
-            "Vörös fény a szentjánosbogarakhoz"
-          ]
-        },
-        {
-          "heading": "A Twelve Apostlesen túl",
-          "body": [
-            "A forgalom nagy része az Apostlesnél megfordul, ami azt jelenti, hogy a Bay of Islandsen és a Bay of Martyrson át Warrnamboolig vezető nyugati part csendesebb, és vitathatatlanul ugyanolyan jó. Megér egy plusz órát.",
-            "Warrnamboolban maga is megvan a Logans Beach bálnaszülőhelye májustól októberig, és az utolsó éjszakára jó, mielőtt befelé fordul vagy <a data-guide=\"camping-rules-south-australia\">Dél-Ausztrália</a> felé folytatja.",
-            "Port Fairy a nyugati végén megőrzött halászváros jó kempingezéssel és jóval kevesebb látogatóval, mint az útvonal keleti fele, ezért nyugodt utolsó éjszakát kínál.",
-            "Melbourne elhagyása előtt nézze meg a Parks <a data-guide=\"camping-rules-victoria\">Victoria</a> oldalán a kempingek aktuális állapotát, mert a viharkárok és a tűz utáni helyreállítási munkák ezen a parton rövid határidővel zárnak le egyes helyeket."
-          ],
-          "tips": [
-            "Az Apostlesen túl ritkul a forgalom",
-            "A Bay of Islands csendesebb",
-            "Bálnák Warrnamboolnál májustól októberig"
+            "Mentsd el: Johanna és Aire River",
+            "Előbb nézd meg a szelet"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Kell foglalni a Twelve Apostles megtekintéséhez?",
+          "Igen, 2026. október 16. óta a látogatást idősávra kell foglalni a twelveapostles.org.au oldalon. 2027. április 12-ig a belépés ingyenes. Ha van hely, foglalás nélkül is bejuthatsz."
+        ],
+        [
+          "Hol lehet kempingezni a Great Ocean Road mentén?",
+          "Lakókocsiparkokban Torquayben, Anglesea-ben, Lorne-ban, Apollo Bayben és Port Campbellben, vagy a Great Otway Nemzeti Park hét autóval megközelíthető kempingjében, köztük Aire Rivernél és Johanna Beachen. Mindegyikhez foglalás kell."
+        ],
+        [
+          "Hány nap kell a Great Ocean Roadra?",
+          "Melbourne-ből Warrnamboolig három nap, egy éjszakával Apollo Bayben és eggyel az Otways vidékén. Két nap is lehetséges, ha Port Campbellnél visszafordulsz."
+        ],
+        [
+          "Lehet autóban aludni a Great Ocean Road mentén?",
+          "Nem. A települési önkormányzatok és a parti hatóság a kijelölt kempingeken kívül tiltja a járműben alvást, és szezonban bírságol."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OSRM útvonaltervezés OpenStreetMap-adatokon (2026. december 28-i számítás)"
+        },
+        {
+          "label": "Twelve Apostles: tervezd meg a látogatást"
+        },
+        {
+          "label": "Great Ocean Road Coast and Parks Authority: autóval elérhető kempingek"
+        },
+        {
+          "label": "Victoria miniszterelnöke: új látogatóközpont a Twelve Apostlesnél"
+        }
+      ],
       "priceTable": null
     },
     "east-coast-road-trip-sydney-cairns": {
-      "title": "Sydney és Cairns között: 14 napos kempingezős road trip",
-      "description": "Két hét strandkempingekkel, zöld hátsó vidékkel és meleg északi reggelekkel. Az útvonal három szakaszban, hol érdemes két éjszakát maradni, medúzák, krokodilok és üzemanyag.",
-      "region": "Keleti partvidék",
+      "title": "Road trip Sydneyből Cairnsbe: 14 napos kempingterv, 2027",
+      "description": "Sydneyből Cairnsbe 14 nap alatt: megálló minden éjszakára, menetidők, kempingárak két főre $15,50-tól, medúza- és krokodilszabályok, és az esős évszak.",
+      "region": "Keleti part",
       "imageAlt": "Trópusi tengerparti út Queenslandben",
-      "intro": "Sydney és Cairns között kitérők nélkül nagyjából 2500 kilométer az út. Tizennégy nap rövid idő, ezért néhány hosszabb megállót válassz ahelyett, hogy minden éjjel más városban aludnál.",
+      "intro": "Tizennégy nap alatt Sydneyből Cairnsbe el lehet jutni, ha elfogadsz egy dolgot: szinte minden nap kb. három órát fogsz vezetni. A parti útvonal az alábbi megállókkal kb. 3 050 km, a közvetlen út 2 410 km. A tervben egy teljes vezetés nélküli nap van, Airlie Beachen, a Whitsunday-szigetek miatt. Ha többet strandolnál, szánj rá három-négy hetet.",
       "sections": [
         {
-          "heading": "Sydneytől a Mid North Coastig",
+          "heading": "Tizennégy nap, éjszakánként egy megálló",
           "body": [
-            "Az első utat Myall Lakes vagy Port Macquarie körül szakítsd meg. Myall Lakes csendes vizet és nemzeti parki kempingezést kínál, Port Macquarie-ban pedig az étel, a mosás és az áramos hely könnyen megoldható.",
-            "Fordulj be a szárazföld felé Dorrigóhoz, ha az esőerdei sétáknak nagyobb a jelentősége, mint még egy strandos éjszakának. A fennsík hűvösebb, az út élesen emelkedik, és a felhő gyorsan leülhet a hegyek körül."
+            "A 4., az 5. és a 9. nap a hosszú. Ha csúszásban vagy, inkább Dorrigót vagy Agnes Watert hagyd ki, ne az Airlie Beach-i napot, mert arra fogsz emlékezni.",
+            "Erre az útra a legtöbb kölcsönző egyirányú bérleti felárat számol. Nézd meg a Cairnsből Sydneybe tartó irány árát is: a terv fordítva is működik."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Autóval, megállás nélkül, az OpenStreetMap adataira épülő OSRM útvonaltervezés 2026. december 28-i számítása alapján, kerekítve. Lakóautóval számolj több idővel.",
+            "head": [
+              "Nap",
+              "Útvonal",
+              "Táv",
+              "Menetidő"
+            ],
+            "rows": [
+              [
+                "1",
+                "Sydney, Mungo Brush",
+                "240 km",
+                "3 óra 10 perc"
+              ],
+              [
+                "2",
+                "Mungo Brush, Port Macquarie",
+                "170 km",
+                "2 óra 25 perc"
+              ],
+              [
+                "3",
+                "Port Macquarie, Dorrigo",
+                "172 km",
+                "2 óra 15 perc"
+              ],
+              [
+                "4",
+                "Dorrigo, Yamba, Byron Bay",
+                "302 km",
+                "4 óra 10 perc"
+              ],
+              [
+                "5",
+                "Byron Bay, Noosa",
+                "302 km",
+                "3 óra 50 perc"
+              ],
+              [
+                "6",
+                "Noosa, Hervey Bay",
+                "181 km",
+                "2 óra 35 perc"
+              ],
+              [
+                "7",
+                "Hervey Bay, Agnes Water",
+                "235 km",
+                "3 óra 5 perc"
+              ],
+              [
+                "8",
+                "Agnes Water, Yeppoon",
+                "269 km",
+                "3 óra 45 perc"
+              ],
+              [
+                "9",
+                "Yeppoon, Cape Hillsborough",
+                "401 km",
+                "5 óra 20 perc"
+              ],
+              [
+                "10",
+                "Cape Hillsborough, Airlie Beach",
+                "130 km",
+                "1 óra 55 perc"
+              ],
+              [
+                "11",
+                "Whitsunday-szigetek",
+                "0 km",
+                "0 perc"
+              ],
+              [
+                "12",
+                "Airlie Beach, Townsville",
+                "276 km",
+                "3 óra 40 perc"
+              ],
+              [
+                "13",
+                "Townsville, Mission Beach",
+                "234 km",
+                "3 óra 10 perc"
+              ],
+              [
+                "14",
+                "Mission Beach, Cairns",
+                "139 km",
+                "2 óra"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Észak-Új-Dél-Wales és délkelet-Queensland",
+          "heading": "Hol aludj, és mennyibe kerül",
           "body": [
-            "Byron Bay nem véletlenül népszerű, de a közeli <a data-guide=\"caravan-park-vs-holiday-park\">lakókocsiparkok</a> korán megtelnek, és szünetekben lassú a forgalom. Brunswick Heads, Lennox Head és a Tweed nyugodtabb bázist adhat.",
-            "<a data-guide=\"camping-rules-queensland\">Queenslandbe</a> átlépve válassz a Gold Coast hátsó vidéke és a part között. A Springbrook National Park vízeséseket és hűvösebb éjszakákat ad. K'gari külön tervezést igényel a dagály, a járműengedélyek és a homokban vezetés miatt."
+            "Két éjszakát nemzeti parkban töltesz. Mungo Brushban 77 áram nélküli hely van a tó és a tenger között, vécével, de <a data-guide=\"camping-water-planning\">ivóvíz</a> nélkül, és a helydíjon felül a parkbelépőt is fizetni kell. A Cape Hillsborough-i Smalleys Beachen árnyas helyek sorakoznak a homok mögött, a kijelölt tűzrakó gyűrűkben szabad tüzet rakni, aggregátort viszont nem szabad használni.",
+            "A többi éjszakán nyaralóparkban alszol. A táblázat a meghirdetett legalacsonyabb árakat mutatja, ezért iskolai szünetben számíts többre, főleg Byron Bayben és Noosában. Dorrigóban kérdezd meg a parkot."
           ],
           "tips": [
-            "Nézd meg az iskolai szünetek dátumait",
-            "Erősítsd meg a K'gari járműszabályokat",
-            "Strandos nap után ne vezess fáradtan"
+            "Vízvétel Mungo Brush előtt",
+            "Smalleys Beach: aggregátor tilos",
+            "Byron Bayt foglald először"
+          ],
+          "table": {
+            "caption": "A legalacsonyabb meghirdetett ár két főre egy éjszakára, 2026 decemberében ellenőrizve.",
+            "head": [
+              "Megálló",
+              "Kemping",
+              "Ártól"
+            ],
+            "rows": [
+              [
+                "Port Macquarie",
+                "Ingenia Holidays Bonny Hills",
+                "$50"
+              ],
+              [
+                "Byron Bay",
+                "Ingenia Holidays Byron Bay",
+                "$34"
+              ],
+              [
+                "Noosa",
+                "Ingenia Holidays Noosa",
+                "$43"
+              ],
+              [
+                "Hervey Bay",
+                "Ingenia Holidays Hervey Bay",
+                "$35"
+              ],
+              [
+                "Agnes Water",
+                "1770 Southern Cross",
+                "$39"
+              ],
+              [
+                "Yeppoon",
+                "NRMA Capricorn Yeppoon",
+                "$47"
+              ],
+              [
+                "Cape Hillsborough",
+                "Smalleys Beach, nemzeti park",
+                "$15,50"
+              ],
+              [
+                "Airlie Beach",
+                "NRMA Airlie Beach",
+                "$54"
+              ],
+              [
+                "Townsville",
+                "BIG4 Townsville Gateway",
+                "$29"
+              ],
+              [
+                "Mission Beach",
+                "Mission Beach Hideaway",
+                "$55"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "1–4. nap: tavak, esőerdő és Byron Bay",
+          "body": [
+            "A reggeli csúcs után indulj el Sydneyből, és Mungo Brushnál még megmártózhatsz. A harmadik napon kapaszkodj fel Dorrigóba a Wonga Walkra: ez egy 5,8 km-es körtúra két vízesés mellett, két-három óra. Délelőtt menj, mert nyáron ebéd után gyűlnek a viharfelhők.",
+            "A negyedik napon visszaereszkedsz a partra. Ebédelj Yambában, és érj Byron Baybe a naplementére a világítótoronynál. Byronban nem alhatsz az utcán lakóautóban, és a felügyelők tényleg bírságolnak."
+          ],
+          "tips": [
+            "Wonga Walk ebéd előtt",
+            "Ebéd Yambában",
+            "Byron Bayben utcán alvás tilos"
           ]
         },
         {
-          "heading": "A hosszú szakasz Cairnsig",
+          "heading": "5–9. nap: Noosától a Capricorn Coastig",
           "body": [
-            "A Sunshine Coast és Airlie Beach közötti távolság nagyobb, mint amilyennek látszik. Oszd fel Agnes Water, Rockhampton vagy Cape Hillsborough körül, aztán adj Airlie Beachnek egy pihenőnapot.",
-            "Mission Beach szelídebb utolsó megálló Cairns előtt. Ekkorra már trópusi az éghajlat, a kazuárokra vonatkozó figyelmeztetések számítanak, és a fürdési tanácsok évszakonként változnak. Bármilyen vízbe lépés előtt nézd meg a helyi táblákat."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Tizennégy nap szűk ennyi távolságra",
-          "body": [
-            "Sydney és Cairns között nagyjából 2400 kilométer a közvetlen szárazföldi útvonalon, és jóval több, ha rendesen a partot követed. Két hét azt jelenti, hogy megállókkal napi nagyjából 200 kilométert kell átlagolnod, ami csak akkor kényelmes, ha ellenállsz a kitérők hozzáadásának.",
-            "A gyakori hiba, hogy a Whitsundayst, Fraser Islandet, a Daintree-t és egy Great Barrier Reef-kirándulást is ugyanabba a két hétbe akarják belezsúfolni. Mindegyikhez legalább két nap kell, és együtt felemésztik az egész utat.",
-            "Válassz három fénypontot, a többit kezeld vezetőnapnak egy fürdéssel. Ha mindent meg akarsz csinálni, az olyan utat eredményez, ahol folyamatosan a járműben ültél."
+            "Lépj át <a data-guide=\"camping-rules-queensland\">Queenslandbe</a>, és állj meg Noosában a hegyfoki sétára. Hervey Bayből egynapos túrával eljuthatsz K'gari szigetére, ahová terepjáró, komp és járműengedély kell. Ez egy napodba kerül, ezért az Agnes Water-i éjszaka helyett iktasd be.",
+            "Körülbelül júliustól októberig hosszúszárnyú bálnák pihennek Hervey Bay előtt. Agnes Waternél van az utolsó szörfstrand, mielőtt a zátony elfogja a hullámzást. A kilencedik nap a terv leghosszabb útja: tankolj tele Yeppoon elhagyása előtt, majd Mackayben még egyszer."
           ],
           "tips": [
-            "Közvetlenül nagyjából 2400 km",
-            "Három fénypontot válassz, ne hatot",
-            "A napi 200 km a reális tempó"
+            "K'gari: szervezett túrával, ne lakóautóval",
+            "Bálnák júliustól októberig",
+            "Hosszú nap: Yeppoon–Cape Hillsborough"
           ]
         },
         {
-          "heading": "A megállók, amelyek megérnek egy második éjszakát",
+          "heading": "10–14. nap: a trópusok",
           "body": [
-            "Byron Bay, Noosa, Airlie Beach és Port Douglas azok a helyek, ahol egyetlen éjszaka után már csomagolhatsz, mielőtt bármit csináltál volna. Mindegyiken vannak sétautak, strandok és hajókirándulások, amelyekhez egy teljes nap kell.",
-            "Köztük Coffs Harbour, Hervey Bay, Rockhampton és Townsville egyéjszakás átmenő megállóként működik szolgáltatásokkal, üzemanyaggal és egy <a data-guide=\"caravan-park-vs-holiday-park\">lakókocsiparkkal</a>. Ezeket nem kell érdekessé tenni.",
-            "Ha a zátony felé tartasz, Cairns és Port Douglas a két indulási pont, és mindkettőnél kell egy tartalék nap az időjárás miatt. A zátonykirándulásokat elég gyakran lemondják ahhoz, hogy az érkezés napjára szóló foglalás szerencsejáték legyen."
+            "Cape Hillsborough-nál pirkadatkor légy a parton a wallabyk miatt. Utána jön a rövid út Airlie Beachre, ahol foglald le a hajót másnapra. Ha a szél miatt törlik, még mindig ott a lagúnastrand, amely ingyenes.",
+            "Észak felé Townsville-ben oszd meg az utat. Mission Beach kazuárvidék, ezért a sárga tábláknál lassíts, és soha ne etesd őket. Cairns még két órára van. Ha a zátonyt vagy a Daintree-t is látni akarod, tegyél hozzá két éjszakát, ne próbáld bezsúfolni."
           ],
           "tips": [
-            "Két éjszaka: Byron, Noosa, Airlie, Port Douglas",
-            "Tartalék nap a zátony időjárása miatt",
-            "Az átmenő városok nem igényelnek semmi különöset"
+            "Napkelte Cape Hillsborough-nál",
+            "Hajóút az első teljes napon",
+            "Kazuárok miatt lassíts"
           ]
         },
         {
-          "heading": "Medúzák, krokodilok és fürdés",
+          "heading": "Medúzák, krokodilok és az esős évszak",
           "body": [
-            "Nagyjából Gladstone-tól északra a tengeri medúzák (stingerek) novembertől májusig védelem nélkül veszélyessé teszik az óceáni fürdést. A medúzahálók és a teljes testet fedő ruhák a szokásos óvintézkedések, a táblák megbízhatók, ezért kövesd őket, ne a víz nyugodtsága alapján ítélj.",
-            "A sósvízi krokodilok nagyjából Rockhamptontól északra jelen vannak a vízfolyásokban, és ez magában foglalja a teljesen ártalmatlannak látszó folyókat, patakokat és strandokat is. Krokodilos vidéken soha ne fürödj, ne tisztíts halat és ne kempingezz a víz szélén, és tartsd be minden figyelmeztető táblát.",
-            "A biztonságos fürdési lehetőségek északon az őrzött strandok medúzahálók mögött, az édesvízi medencék, ahol tábla megerősíti, és a sok városi lagúna. Cairnsben és Airlie Beachen is kiváló ingyenes nyilvános lagúna van pontosan ezért."
+            "A trópusi <a data-guide=\"camping-rules-queensland\">Queenslandben</a> a veszélyes medúzák novembertől májusig jelentik a legnagyobb gondot. A legbiztonságosabb a városi lagúnastrandon fürödni. A tengerben maradj a medúzahálón belül, és viselj teljes testet fedő ruhát, mert a legkisebb medúzák átcsúsznak a háló szemein. Északon egész évben élnek krokodilok a folyókban, a patakokban és a strandokon. Attól, hogy nincs tábla, még lehet krokodil, ezért a víztől jó messze verj tábort.",
+            "A ciklonszezon november 1-jétől április 30-ig tart. A heves esők napokra lezárhatják a Bruce Highwayt, leggyakrabban Ingham és Innisfail között. Ehhez az úthoz májustól októberig a legkönnyebb az időszak. Minden szakasz előtt nézd meg a QLDTraffic oldalt."
           ],
           "tips": [
-            "A medúzaszezon nagyjából novembertől májusig tart",
-            "Krokodilok Rockhamptontól északra",
-            "A városi lagúnák a biztonságos fürdés"
+            "Fürdés hálón belül vagy lagúnában",
+            "Táborozz a parttól távol",
+            "Májustól októberig a legjobb"
           ]
         },
         {
-          "heading": "Üzemanyag, távolságok és a szárazföldi alternatíva",
+          "heading": "Tervezd meg a Sydney–Cairns utat az AussieCampsben",
           "body": [
-            "A Bruce Highway a parti gerincút, és nagy teherforgalmat, útépítéseket és az <a data-guide=\"best-time-camping-australia\">esős évszakban</a> árvízi lezárásokat visel. Hosszának nagy részén nem festői út, ami meglepi azokat, akik óceáni kilátásra számítanak.",
-            "Ezen az útvonalon, Ausztrália nagy részével ellentétben, rendszeresen kapható üzemanyag, ezért a tervezési kérdés az idő, nem a hatótávolság. A Townsville-től északra lévő roadhouse-ok árai észrevehetően emelkednek.",
-            "Az esős évszakban, nagyjából novembertől áprilisig, a Bruce egyes szakaszait árvíz miatt lezárják, és a trópusi északon komoly eső esik. A májustól októberig tartó száraz évszak az egyszerű időszak erre az útra."
+            "Állítsd össze a tizenhárom éjszakát egy útként az AussieCampsben, és látod minden szakasz hosszát és minden megálló időjárását. Ha áthelyezel egy éjszakát, rögtön kiderül, hogy a következő nap hatórás vezetéssé válik-e.",
+            "Byron Bay és Noosa közelében ments el egy második kempinget is, mert ott az első választás gyakran tele van. Az alkalmazás iPhone-ra érhető el."
           ],
           "tips": [
-            "A száraz évszak májustól októberig tart",
-            "A Bruce Highway elönt az esős évszakban",
-            "Az üzemanyag itt nem szűk keresztmetszet"
-          ]
-        },
-        {
-          "heading": "Szigetkitérők, amelyek megérik az időt",
-          "body": [
-            "K'gari, a Whitsundays és a Magnetic Island ezen az útvonalon a három szigetkitérő, és mindegyikhez legalább két nap kell az átkelésekkel együtt. Mindhármat egy két hétbe zsúfolni az, ami széttöri az útitervet.",
-            "K'gari-hoz négykerékhajtás és járműengedély vagy túra kell, és szigorú dingóbiztonsági szabályai vannak, amelyeket be kell tartani. Válassz egy szigetet, és azt csináld rendesen, ahelyett, hogy mindhármat összekapkodnád.",
-            "Bármelyik szigetet is választod, a hajókirándulást foglald korán az adott városban töltött időd elején, hogy az időjárás miatti lemondást át lehessen ütemezni, ne vesszen el teljesen.",
-            "A trópusi északon a ciklonszezon novembertől áprilisig tart, és egy rendszer napokra lezárhatja a Bruce Highwayt és földhöz kötheti a zátonykirándulásokat."
-          ],
-          "tips": [
-            "Mindegyik szigethez minimum két nap kell",
-            "K'gari-hoz 4WD és engedély kell",
-            "Egyet válassz, ne hármat"
+            "Nézd meg a szakaszok hosszát",
+            "Tartalék Byron Baynél és Noosánál"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "El lehet jutni autóval Sydneyből Cairnsbe két hét alatt?",
+          "Igen. A part mentén kb. 3 050 km, vagyis napi nagyjából három óra vezetés, egy teljes pihenőnappal Airlie Beachen. Három-négy hét alatt kényelmesebb."
+        ],
+        [
+          "Milyen messze van Cairns Sydneytől közúton?",
+          "A közvetlen úton kb. 2 410 km és 31 óra vezetés, a tervben szereplő parti megállókkal pedig kb. 3 050 km."
+        ],
+        [
+          "Mikor a legjobb Sydneyből Cairnsbe autózni?",
+          "Májustól októberig. Északon száraz az idő, és kisebb a csípős medúzák veszélye. A ciklonszezon november 1-jétől április 30-ig tart."
+        ],
+        [
+          "Lehet fürdeni a tengerben Észak-Queenslandben?",
+          "Novembertől májusig csak medúzahálón belül, teljes testet fedő ruhában. Északon a krokodilok egész évben veszélyt jelentenek, ezért kövesd a táblákat, vagy fürödj az ingyenes lagúnastrandokon Airlie Beachen és Cairnsben."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OSRM útvonaltervezés OpenStreetMap-adatokon (2026. december 28-i számítás)"
+        },
+        {
+          "label": "NSW National Parks: Mungo Brush kemping"
+        },
+        {
+          "label": "NSW National Parks: Wonga Walk"
+        },
+        {
+          "label": "Queensland Parks: Smalleys Beach"
+        },
+        {
+          "label": "Queensland Parks: járműengedélyek"
+        },
+        {
+          "label": "Queensland kormánya: veszélyes tengeri élőlények"
+        }
+      ],
       "priceTable": null
     },
     "perth-to-broome-road-trip": {
-      "title": "Perth-Broome kempinges autóút",
-      "description": "Fehér dűnék, korallzátonyok, vörös szurdokok és a hosszú, fényes út északra. Shark Bay, Ningaloo és Karijini útközben, távolságokkal, szezonnal és esős évszakkal.",
+      "title": "Road trip Perthből Broome-ba: 15 napos kempingterv, 2027",
+      "description": "Perthből Broome-ba 15 nap alatt: Kalbarri, Shark Bay, Ningaloo és Karijini, napi menetidőkkel, parki kempingdíjakkal, benzinkutakkal és a még zárva tartó helyekkel.",
       "region": "Nyugat-Ausztrália",
       "imageAlt": "Vörös sziklák és tengerpart Nyugat-Ausztráliában",
-      "intro": "A nyugati part színe megváltozik, ahogy Perthből északra haladunk. A mészkövet vörös folyószurdokok, a Ningaloo vize és a Pilbara hosszú szakaszai váltják fel Broome előtt.",
+      "intro": "Egyenesen a főúton Perth és Broome között kb. 2 215 km a táv. Kalbarrival, Shark Bayjel, Ningalooval és Karijinivel együtt kb. 3 300 km és 41 óra vezetés lesz belőle, ezért szánj rá 15 napot, és május és szeptember között indulj. 2026-ban egy ciklon miatt bezártak a ningalooi kempingek, és több még mindig nem nyitott ki.",
       "sections": [
         {
-          "heading": "Perth-Shark Bay",
+          "heading": "A 15 nap szakaszról szakaszra",
           "body": [
-            "Az első éjszakára válasszuk Cervantest vagy Jurien Bayt, és a Pinnacles-t a legforróbb napszakon kívül látogassuk meg. Folytassuk az utat Geraldtonon át Kalbarriig, és hagyjunk időt mind a tengerparti sziklákra, mind a belső szurdokkilátókra.",
-            "A Shark Bay kitérő, nem gyors út menti megálló. Denham vagy egy közeli <a data-guide=\"caravan-park-vs-holiday-park\">lakókocsipark</a> körül szálljunk meg legalább két éjszakára, ha a Monkey Miát, a Shell Beacht és a Francois Peron vidékét szeretnénk látni."
+            "Három napon nem kell útra kelni: egy-egy Kalbarriban, Shark Baynél és Ningaloonál. A negyedik napon, Karijiniben, csak keveset kell vezetni. A legkeményebb nap Exmouthból Tom Price-ba visz, csaknem nyolc óra a volánnál, ezért indulj pirkadatkor.",
+            "Kevés az időd? Hagyd ki Karijinit, és Exmouthból a part mentén két nap alatt menj Port Hedlandbe. Így két napot nyersz, de lemaradsz az állam legszebb szurdokairól."
+          ],
+          "tips": [],
+          "table": {
+            "caption": "Autóval, megállás nélkül, az OpenStreetMap adataira épülő OSRM útvonaltervezés 2026. december 28-i számítása alapján, kerekítve. Lakóautóval vagy vontatmánnyal számolj több idővel.",
+            "head": [
+              "Nap",
+              "Útvonal",
+              "Táv",
+              "Menetidő"
+            ],
+            "rows": [
+              [
+                "1",
+                "Perth, Cervantes",
+                "198 km",
+                "2 óra 30 perc"
+              ],
+              [
+                "2",
+                "Cervantes, Geraldton, Kalbarri",
+                "375 km",
+                "4 óra 40 perc"
+              ],
+              [
+                "3",
+                "Kalbarri",
+                "0 km",
+                "0 perc"
+              ],
+              [
+                "4",
+                "Kalbarri, Denham",
+                "375 km",
+                "4 óra 20 perc"
+              ],
+              [
+                "5",
+                "Shark Bay",
+                "0 km",
+                "0 perc"
+              ],
+              [
+                "6",
+                "Denham, Carnarvon",
+                "326 km",
+                "3 óra 45 perc"
+              ],
+              [
+                "7",
+                "Carnarvon, Coral Bay",
+                "237 km",
+                "2 óra 50 perc"
+              ],
+              [
+                "8",
+                "Coral Bay, Exmouth",
+                "152 km",
+                "1 óra 50 perc"
+              ],
+              [
+                "9",
+                "Cape Range",
+                "0 km",
+                "0 perc"
+              ],
+              [
+                "10",
+                "Exmouth, Tom Price",
+                "570 km",
+                "7 óra 55 perc"
+              ],
+              [
+                "11",
+                "Tom Price, Karijini",
+                "109 km",
+                "1 óra 30 perc"
+              ],
+              [
+                "12",
+                "Karijini",
+                "0 km",
+                "0 perc"
+              ],
+              [
+                "13",
+                "Karijini, Port Hedland",
+                "333 km",
+                "4 óra"
+              ],
+              [
+                "14",
+                "Port Hedland, Eighty Mile Beach",
+                "246 km",
+                "3 óra 15 perc"
+              ],
+              [
+                "15",
+                "Eighty Mile Beach, Broome",
+                "375 km",
+                "4 óra 40 perc"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Mennyibe kerülnek a parki kempingek",
+          "body": [
+            "Ezen a parton a nemzeti parki kempingek személyenként számolnak díjat, és az állam ParkStay oldalán lehet őket foglalni, legfeljebb 180 nappal előre, Visa vagy Mastercard kártyával. Egy júliusi úthoz ez januárt jelent. A belépő járművenként $18, és ugyanazon a napon több parkra is érvényes. Monkey Miában külön kell fizetni.",
+            "A városokban áramos <a data-guide=\"caravan-park-vs-holiday-park\">lakókocsiparkok</a> várnak, és a mosás meg a légkondi miatt minden harmadik éjszaka szükséged is lesz egyre. Broome, Exmouth és Coral Bay telik meg először."
           ],
           "tips": [
-            "Cervantes",
-            "Kalbarri Nemzeti Park",
-            "Denham"
+            "Foglalj 180 nappal előre",
+            "Fizetés: Visa vagy Mastercard",
+            "Minden harmadik éjjel áramos hely"
+          ],
+          "table": {
+            "caption": "Nyugat-ausztráliai parki kempingdíjak személyenként és éjszakánként, 2026. december 28-i állapot. 6 év alatt ingyenes.",
+            "head": [
+              "Felszereltség",
+              "Felnőtt",
+              "Kedvezményes",
+              "Gyerek (6–15)"
+            ],
+            "rows": [
+              [
+                "Nincs",
+                "$10,50",
+                "$7",
+                "$5"
+              ],
+              [
+                "Vécé, asztal vagy grillsütő",
+                "$16",
+                "$10",
+                "$5"
+              ],
+              [
+                "Zuhany vagy esőbeálló",
+                "$21",
+                "$15",
+                "$5"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Ningaloo a 2026-os ciklon után",
+          "body": [
+            "2026-ban a Narelle ciklon feldúlta ezt a partszakaszt. Az utak és a Cape Range kempingjeinek többsége újra nyitva van. A Nyinggulara Nemzeti Park mind az öt kempingje még zárva volt, amikor 2026. december 28-án ellenőriztük: Janes Bay, North Lefroy, South Lefroy Bay, Point Billie és Winderabandi. A Warroora 14 Mile kempingje 2027. január 1-jétől javítás miatt teljesen bezár.",
+            "Osprey Bayben 46 hely van, felnőtteknek $16-ért, Kurrajongban pedig 35. Egyikben sincs <a data-guide=\"camping-water-planning\">ivóvíz</a>. A Turquoise Baynél az áramlás délről északra tart: sétálj dél felé a parton, sodródj vissza a korallok fölött, és még az északi végén lévő homokfok előtt szállj ki a vízből."
+          ],
+          "tips": [
+            "Indulás előtt nézd meg a ParkStayt",
+            "Minden vizet vigyél magaddal",
+            "Az északi fok előtt gyere ki a vízből"
           ]
         },
         {
-          "heading": "Ningaloo és Karijini",
+          "heading": "Kalbarri és Shark Bay",
           "body": [
-            "A Cape Range Nemzeti Park és Exmouth több éjszakát érdemel. A nemzeti parki táborokat a száraz évszak elején foglaljuk le korán, és erősítsük meg a víz, az árnyék és a generátor feltételeit. A Coral Bay kisebb, és gyakran zsúfolt.",
-            "A Karijini felé vezető belső elágazás komoly távolságot ad hozzá. Az utak, a hőség és a szurdokok megközelíthetősége a körülményekkel változik. Szálljunk meg engedélyezett kempingben, és vigyünk több vizet, mint amennyit egy tengerparti nap sugallna."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Pilbara-Broome",
-          "body": [
-            "A végső szakaszt Port Hedland vagy az Eighty Mile Beach körül törjük meg ahelyett, hogy nagyon hosszú napot erőltetnénk. A roadhouse-ok nyitvatartása korlátozott lehet, ezért tankoljunk, mielőtt szükség lenne rá.",
-            "Broome könnyen megállásra csábít egy időre. A <a data-guide=\"caravan-park-vs-holiday-park\">lakókocsiparkok</a> a száraz évszakban betelnek, különösen az iskolai szünetek és a nagy események idején. Foglaljunk, mielőtt elhagyjuk a Pilbarát."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "A távolságok megváltoztatják a tervezést",
-          "body": [
-            "Perth és Broome között nagyjából 2200 kilométer a távolság, a városok messze vannak egymástól, és hosszú szakaszokon a következő üzemanyag több száz kilométerre van. Ez az az út, ahol a hatótávolság tervezése már nem elméleti kérdés.",
-            "Tíz nap az a minimum, amely lehetővé teszi a megállást Kalbarriban, a Shark Bayen, Coral Bayben és Exmouthban. Két hét alatt beiktathatjuk a Karijinit is, amely az útvonal egyetlen legjobb kitérője, és nagyjából 600 kilométert ad hozzá.",
-            "Foglaljunk szállást Exmouthban, Coral Bayben és Broome-ban a száraz évszakban, mert megtelnek a téli hidegből menekülő déli utazókkal, és nincs túlcsorduló kapacitás."
+            "Kalbarriban korán nézd meg a Nature's Windowt és a folyószurdokot. Novembertől márciusig a hőség miatt a Loop Trail reggel 7 után zárva van. Geraldton és Carnarvon között Northampton után csak útszéli benzinkutas fogadók vannak, ezért Geraldtonban tankolj tele.",
+            "Shark Bay messze esik a főúttól, ezért kap két éjszakát. Odafelé nézd meg a Hamelin Pool sztromatolitjait és a Shell Beachet, másnap reggel pedig Monkey Miát."
           ],
           "tips": [
-            "Nagyjából 2200 km",
-            "Minimum tíz nap, két hét jobb",
-            "A száraz évszakban északon betelik minden"
+            "Nyáron Loop Trail reggel 7 előtt",
+            "Tankolás Geraldtonban",
+            "Két éjszaka Denhamben"
           ]
         },
         {
-          "heading": "A Ningaloo az oka, hogy érdemes menni",
+          "heading": "Karijini: víz, hideg és villámárvizek",
           "body": [
-            "A Ningaloo-zátony a Coral Baynél és a Turquoise Baynél néhány méterre megközelíti a partot, így ez az ország legkönnyebben elérhető nagy zátonya. Közvetlenül a homokról is lehet snorkelezni, hajó nélkül.",
-            "A cetcápa-túrák nagyjából márciustól júliusig tartanak, a púposbálna-úszások pedig az évszak későbbi részében. Mindkettő betelik, és mindkettő időjárásfüggő, ezért hagyjunk egy tartalék napot, és a tartózkodás elején foglaljunk, ne a végén.",
-            "A Turquoise Bayen van egy sodródó snorkelezőhely, ahol az áramlat végigviszi az embert a zátonyon. Szálljunk ki a déli végén lévő homokpad előtt, mert az áramlat azon túl is folytatódik, és az ellene való visszaúszás igazán nehéz."
+            "A Dales Campgroundon 153 áram nélküli hely van, <a data-guide=\"campfires-camping-australia\">tábortüzet</a> rakni nem lehet, és ivóvíz sincs. A legközelebbi zuhany 12 km-re, a látogatóközpontban van, amely decembertől februárig zárva tart. A park túloldalán lévő Karijini Eco Retreatben vannak áramos helyek. Tom Price-ban tankolj, mert a parkban nincs benzinkút.",
+            "Ezekben a szurdokokban haltak már meg emberek. Ha bárhol a közelben esik, ne menj le. A 2026-os karácsonyi felhőszakadások után a Weano, a Hancock és a Dales szurdokot lezárták. A tavacskák vize áprilistól szeptemberig nagyon hideg, ezért vigyél neoprén felsőt."
           ],
           "tips": [
-            "Snorkelezés közvetlenül a partról",
-            "Cetcápák nagyjából márciustól júliusig",
-            "A Turquoise Bay sodródását időben hagyjuk el"
+            "Tankolás és ennivaló Tom Price-ban",
+            "Ha esik, nincs szurdoktúra",
+            "Csomagolj meleg holmit a fürdéshez"
           ]
         },
         {
-          "heading": "Karijini és a szurdokok",
+          "heading": "Hőség, esős évszak és a hajrá észak felé",
           "body": [
-            "A Karijini Nemzeti Park a parttól beljebb fekszik, és <a data-guide=\"camping-rules-western-australia\">Nyugat-Ausztrália</a> legjobb szurdokvidékét rejti, a Dales Gorge, a Hancock Gorge és a Weano mind mély tavakban kínál úszást. A park távoli, és a bevezető utak szilárd burkolat nélküli szakaszokat is tartalmaznak.",
-            "A szurdoksétákat besorolták, és némelyik valóban komoly, mászást, hideg vizet és szűk tereket foglal magában. Emberek haltak meg ezekben a szurdokokban, és az eső utáni hirtelen áradás a különös veszély. Ne menjünk be a szurdokba, ha bárhol a felső szakaszon esőt jósolnak.",
-            "A parkon belül nincs üzemanyag, a legközelebbi szolgáltatások Tom Price-nál vagy Auskinál vannak. Teli tartállyal, bőséges vízzel és elegendő élelemmel érkezzünk, mert a kempingek egyszerűek, és nincs bolt."
+            "A száraz évszak májustól októberig tart. Novembertől áprilisig a Pilbarában ciklonok és árvizek zárják le az utakat, a hőségben pedig kínszenvedés a kempingezés. Minden lakott helyektől távol töltött napra vigyél személyenként 10 liter vizet, plusz tartalékot.",
+            "Port Hedlandtól Broome-ig az út hosszú, sík és kihalt. A fő tankolási pontok a Pardoo és a Sandfire roadhouse. Az Eighty Mile Beachen oszd ketté a távot, a végén pedig tölts még egy-két éjszakát Broome-ban."
           ],
           "tips": [
-            "A Karijiniben nincs üzemanyag",
-            "A szurdokokban esők után hirtelen áradás lehet",
-            "Egyes séták valóban komolyak"
+            "Májustól szeptemberig a legjobb",
+            "10 liter fejenként naponta",
+            "Szürkületkor ne vezess"
           ]
         },
         {
-          "heading": "Évszak, hőség és az esős időszak",
+          "heading": "Tervezd meg a Perth–Broome utat az AussieCampsben",
           "body": [
-            "Ez az útvonal a száraz évszakban működik, nagyjából májustól októberig, amikor az észak meleg és száraz, az utak pedig nyitva vannak. Az <a data-guide=\"best-time-camping-australia\">esős évszak</a> szélsőséges hőséget, páratartalmat, ciklonokat és útlezárásokat hoz a Pilbarán és a Kimberleyben.",
-            "A száraz évszakban is magasak a nappali hőmérsékletek Carnarvontól északra, és erős a nap. Vigyünk sokkal több vizet, mint amennyit szükségesnek érzünk, korán induljunk a sétákra, és a nap közepét tekintsük árnyékos helyen töltendő időnek.",
-            "A ciklonszezon az északnyugaton nagyjából novembertől áprilisig tart. Ha ebben az időszakban utazunk, naponta figyeljük a figyelmeztetéseket, és tudjuk, hogy egy ciklon kevés előzetes értesítéssel lezárja az utakat és a városokat."
+            "Vedd fel a tizennégy éjszakai megállót egy útba az AussieCampsben, és az alkalmazás mutatja minden szakasz hosszát. Így előre látod, ha egy 570 km-es nap közeleg.",
+            "Minden parki kemping mellé ments el egy <a data-guide=\"caravan-park-vs-holiday-park\">lakókocsiparkot</a> is arra az esetre, ha a ParkStay lezárást jelez. A helyek adatai térerő nélkül is megnyílnak, márpedig ezen az úton nagyrészt nincs. Az alkalmazás iPhone-ra érhető el."
           ],
           "tips": [
-            "A száraz évszak májustól októberig tart",
-            "Ciklonok novembertől áprilisig",
-            "Korán induljunk sétára, délben pihenjünk"
-          ]
-        },
-        {
-          "heading": "Shark Bay és a köztes megállók",
-          "body": [
-            "A Shark Bay világörökségi terület, ahol a Monkey Mia delfinjei, a Hamelin Pool sztromatolitjai és a Shell Beach található, amely teljes egészében méter mélyen felhalmozódott kagylókból áll. Jelentős kitérő az autópályától, és egy egész napot megér.",
-            "Kalbarri Perth és a Shark Bay között fekszik tengerparti sziklákkal és belső szurdokokkal, köztük a Nature's Window-val. A park szélsőséges hőségben lezárja az ösvényeket, ezért nyári látogatásnál korán kell indulni.",
-            "Maga Broome két éjszakát érdemel a Cable Beach, a megfelelő napokon a Staircase to the Moon és a múzeum gyöngyhalászati története miatt.",
-            "A Karijini és a Ningaloo egyaránt messze esik az autópályától, ezért Perth elhagyása előtt döntsük el, melyiket iktatjuk be, ne próbáljuk mindkettőt szoros menetrendbe zsúfolni."
-          ],
-          "tips": [
-            "A Shark Bay egész napos kitérő",
-            "Kalbarri hőségben lezárja az ösvényeket",
-            "A sztromatolitokat érdemes megnézni"
+            "Parki kemping mellé városi tartalék",
+            "Ments el mindent Geraldton előtt"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Mennyi idő autóval Perthből Broome-ba?",
+          "A közvetlen út kb. 2 215 km és 26 óra vezetés, vagyis három-négy nap. Kalbarrival, Shark Bayjel, Ningalooval és Karijinivel számolj 15 napot kb. 3 300 km-re."
+        ],
+        [
+          "Mikor a legjobb Perthből Broome-ba autózni?",
+          "Májustól szeptemberig. Ilyenkor száraz az idő, és melegek a nappalok. Novembertől áprilisig ciklonok és árvizek zárhatják le az utakat, a hőség pedig szélsőséges."
+        ],
+        [
+          "Nyitva vannak a ningalooi kempingek a Narelle ciklon után?",
+          "A Cape Range Nemzeti Park kempingjeinek többsége újra nyitva van. A Nyinggulara Nemzeti Park mind az öt kempingje még zárva volt 2026. december 28-án, a 14 Mile pedig 2027. január 1-jétől zár be. Indulás előtt nézd meg a ParkStayt."
+        ],
+        [
+          "Kell terepjáró (4WD) a Perth–Broome úthoz?",
+          "Nem. A főút aszfaltozott, és lakóautóval is el lehet jutni Kalbarriba, Exmouthba és Cape Range-be. Karijiniben van néhány kavicsos út, ezért eső után érdeklődj róluk, és nézd meg a bérleti szerződésedet."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OSRM útvonaltervezés OpenStreetMap-adatokon (2026. december 28-i számítás)"
+        },
+        {
+          "label": "Explore Parks WA: kempingdíjak"
+        },
+        {
+          "label": "Explore Parks WA: Cape Range Nemzeti Park"
+        },
+        {
+          "label": "Explore Parks WA: Karijini Nemzeti Park"
+        },
+        {
+          "label": "Explore Parks WA: Kalbarri Nemzeti Park"
+        }
+      ],
       "priceTable": null
     },
     "brisbane-to-cape-tribulation": {
@@ -2194,109 +2617,274 @@
       "priceTable": null
     },
     "south-west-wa-camping-loop": {
-      "title": "Nyugat-Ausztrália délnyugati kempingkörútja Perthből",
-      "description": "Szőlőültetvények, óriási karri erdők és gránitöblök Nyugat-Ausztrália zöld szélén. Margaret River, karrierdők, Albany, Esperance és a vadvirágszezon.",
+      "title": "Road trip Délnyugat-Ausztráliában: 12 napos kempingkör, 2027",
+      "description": "12 napos kör Perthből: Margaret River, karri erdők, Albany, Esperance, vissza a Wave Rock felé. Napi szakaszok, parki kempingek, árak és megmászható fák.",
       "region": "Nyugat-Ausztrália partvidéke",
       "imageAlt": "Türkizkék öböl Nyugat-Ausztrália délnyugati részén",
-      "intro": "A Perthtől Esperance-ig tartó körút tíz nap alatt is bejárható, de két hét alatt Margaret River, a karri erdők és a déli partvidék már nem csupán tankolóhelynek, hanem igazi úti célnak tűnik.",
+      "intro": "Ez a kör érinti Margaret Rivert, a karri erdőket, Albanyt és az Esperance környéki fehér homokot, majd a Wave Rock mellett kanyarodik haza. 12 nap alatt kb. 2 150 km, és egy átlagos autóval vagy lakóautóval az egész végigjárható. Vadvirágokért és bálnákért gyere szeptemberben vagy októberben, meleg vízért és tömeg nélkül márciusban.",
       "sections": [
         {
-          "heading": "Perthtől a fokokig",
+          "heading": "A kör 12 napban",
           "body": [
-            "Induljon délnek Bunburyn át Busselton és Margaret River felé. A <a data-guide=\"caravan-park-vs-holiday-park\">lakókocsiparkokból</a> bőven van, a nemzeti parki kempingeknél viszont jobban oda kell figyelni a foglalásra, a vízre és a tűzveszélyi helyzetre.",
-            "A Hamelin Bay és a fokok ki vannak téve a változó szélnek. Válassza azt a partszakaszt, amelyik az előrejelzéshez illik, ne foglaljon le minden éjszakát hónapokkal előre."
+            "Három hely kap két éjszakát: Margaret River, Albany és Lucky Bay. Csak a visszaút húzós, több mint öt óra Hydenig, de a nap végén a Wave Rock kárpótol.",
+            "Ha tíz napod van, Albanynál fordulj hazafelé, és menj az Albany Highwayen Perthbe, ez 426 km. Így kimarad Esperance, ezért csak akkor tedd, ha muszáj."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Autóval, megállás nélkül, az OpenStreetMap adataira épülő OSRM útvonaltervezés 2026. december 28-i számítása alapján, kerekítve.",
+            "head": [
+              "Nap",
+              "Útvonal",
+              "Táv",
+              "Menetidő"
+            ],
+            "rows": [
+              [
+                "1",
+                "Perth, Busselton, Margaret River",
+                "274 km",
+                "3 óra 25 perc"
+              ],
+              [
+                "2",
+                "Margaret River",
+                "0 km",
+                "0 perc"
+              ],
+              [
+                "3",
+                "Margaret River, Augusta, Pemberton",
+                "168 km",
+                "2 óra 5 perc"
+              ],
+              [
+                "4",
+                "Pemberton, Walpole",
+                "120 km",
+                "1 óra 35 perc"
+              ],
+              [
+                "5",
+                "Walpole, Denmark, Albany",
+                "120 km",
+                "1 óra 40 perc"
+              ],
+              [
+                "6",
+                "Albany",
+                "0 km",
+                "0 perc"
+              ],
+              [
+                "7",
+                "Albany, Bremer Bay",
+                "181 km",
+                "2 óra 15 perc"
+              ],
+              [
+                "8",
+                "Bremer Bay, Hopetoun",
+                "261 km",
+                "3 óra 5 perc"
+              ],
+              [
+                "9",
+                "Hopetoun, Esperance, Lucky Bay",
+                "251 km",
+                "3 óra 15 perc"
+              ],
+              [
+                "10",
+                "Lucky Bay",
+                "0 km",
+                "0 perc"
+              ],
+              [
+                "11",
+                "Lucky Bay, Esperance, Hyden",
+                "446 km",
+                "5 óra 25 perc"
+              ],
+              [
+                "12",
+                "Hyden, Perth",
+                "331 km",
+                "4 óra 5 perc"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Karri vidék Albanyig",
+          "heading": "Kempingek és árak útközben",
           "body": [
-            "Pemberton és Walpole a szörföt magas erdőre, hűvösebb éjszakákra és kanyargós utakra cseréli. Hagyjon időt a nedves felszerelés száradására, és az árnyékos szakaszokon figyeljen a vadakra.",
-            "Albany kiváló kétéjszakás pihenőhely történelemmel, parti sétákkal, étellel és javítási lehetőségekkel. A nyár akkor is tűzveszélyes évszak, ha az erdő zöldnek tűnik."
+            "Ezt a kört a nemzeti parki kempingek miatt érdemes megtenni, a jókat pedig online kell lefoglalni, legfeljebb 180 nappal előre. Egy ember csak egy helyet foglalhat, ezért a barátaidnak saját foglalás kell. Áram egyikben sincs.",
+            "A legtöbb parkban a belépő járművenként $18, a tartózkodásra egyszer kell fizetni, és ugyanazon a napon több parkra is érvényes. A Leeuwin-Naturaliste parkban, ahol Conto van, nincs belépő."
           ],
           "tips": [
-            "Pemberton",
-            "Walpole",
-            "Albany"
+            "Először Lucky Bayt foglald",
+            "Fejenként egy hely",
+            "A víztartályt városban töltsd fel"
+          ],
+          "table": {
+            "caption": "Egy éjszaka ára két felnőttre. Parki kempingek: állami díjak felszereltség szerint, 2026. december 28-i állapot. Lakókocsiparkok: 2027. február 17., szerda.",
+            "head": [
+              "Kemping",
+              "Közel",
+              "Két főre",
+              "Áram"
+            ],
+            "rows": [
+              [
+                "Conto",
+                "Margaret River",
+                "$32-tól",
+                "Nincs"
+              ],
+              [
+                "Warren",
+                "Pemberton",
+                "$32-tól, plusz belépő",
+                "Nincs"
+              ],
+              [
+                "Shannon",
+                "Pemberton és Walpole között",
+                "$32-tól, plusz belépő",
+                "Nincs"
+              ],
+              [
+                "Bettys Beach",
+                "Albany",
+                "Ingyenes",
+                "Nincs"
+              ],
+              [
+                "Bremer Bay Caravan Park",
+                "Bremer Bay",
+                "$45",
+                "Van"
+              ],
+              [
+                "Hopetoun Beachside",
+                "Hopetoun",
+                "$45",
+                "Van"
+              ],
+              [
+                "Lucky Bay",
+                "Esperance",
+                "$42, plusz belépő",
+                "Nincs"
+              ],
+              [
+                "Pink Lake Holiday Park",
+                "Esperance",
+                "$54",
+                "Van"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Margaret River turistabusz nélkül",
+          "body": [
+            "Conto nagy kemping a fák között, 4 km-re a strandtól. <a data-guide=\"camping-water-planning\">Ivóvíz</a> nincs. Innen egy nap alatt végigsétálhatsz a Cape to Cape Track egy szakaszán, megnézheted a Lake Cave barlangot, és átautózhatsz Boranup karri erdején.",
+            "Egy barlangot válassz, ne hármat, és azt a partszakaszt, amelyik az aznapi szélhez illik. Ha borkóstolnál, fogadj sofőrt. A pincészetek túl messze vannak egymástól a gyalogláshoz."
+          ],
+          "tips": [
+            "Conto előtt vételezz vizet",
+            "Egy barlang elég"
           ]
         },
         {
-          "heading": "Esperance és Cape Le Grand",
+          "heading": "Karri erdő és a megmászható fák",
           "body": [
-            "Az Albany és Esperance közötti út elég hosszú ahhoz, hogy megérdemeljen egy szünetet. Cape Le Grandba élelemmel, vízzel és, ha a parkon belül szállna meg, megerősített kempingfoglalással érkezzen.",
-            "A tengerparti hozzáférés nem jelenti azt, hogy minden jármű a homokra való. Mielőtt elhagyja a burkolt utakat, nézze meg a helyi viszonyokat, a gumiabroncsokra vonatkozó tanácsokat és a bérleti kizárásokat."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Vadvirágok és az évszak",
-          "body": [
-            "<a data-guide=\"camping-rules-western-australia\">Nyugat-Ausztrália</a> vadvirágszezonja nagyjából augusztustól novemberig tart, és az év előrehaladtával dél felé halad, a délnyugat pedig szeptemberben és októberben a legszebb. A bolygó egyik legnagyobb vadvirágkiállítása.",
-            "Tavasszal vonulnak el a bálnák is, és enyhe az idő, ezért ez a körút egyetlen legjobb időszaka. A nyár forró és száraz a szárazföld belsejében, bár a part kellemes marad.",
-            "A tél esőt és hideget hoz a délnyugatra, és bár az erdők ilyenkor is gyönyörűek, a kempingezés jóval kevésbé kényelmes, néhány burkolatlan ösvény pedig nehezen járhatóvá válik."
+            "A Pemberton melletti Gloucester Tree 2026 júniusában nyílt meg újra. Fémcsapokon mászol fel, biztosítóheveder nélkül, egy 37 m magasan lévő kilátóhoz. A Bicentennial Tree felújítás alatt áll, egyelőre csak a 20 m-es első pihenőig lehet felmenni. Gyerekeknek egyik sem való, szélben vagy esőben pedig mindkettő gyötrelmes.",
+            "Warrenben mindössze hat hely van a folyó mellett. Ha tele van, Shannon nagyobb. Walpole közelében a Tree Top Walk függő rámpán vezet végig a tingle eukaliptuszok között, mászás nélkül."
           ],
           "tips": [
-            "Vadvirágok augusztustól novemberig",
-            "Szeptember és október a csúcs",
-            "A tavasz egyesíti a virágokat és a bálnákat"
+            "Gloucester Tree: 37 m, heveder nélkül",
+            "Bicentennial Tree: egyelőre 20 m",
+            "Mindenki másnak: Tree Top Walk"
           ]
         },
         {
-          "heading": "Karri erdők és a megmászható fák",
+          "heading": "Albanytől Lucky Bayig",
           "body": [
-            "A Pemberton és Walpole körüli karri erdőkben él a világ legmagasabb keményfái közül néhány. A Walpole melletti Valley of the Giants Tree Top Walk egy negyven méter magasan, a lombkoronán át vezető függőhíd.",
-            "A Gloucester Tree és a Dave Evans Bicentennial Tree megmászható tűzfigyelő fák, a törzsbe vert fémszegekkel és biztonsági heveder nélkül. Valóban kitettek, és nem valók annak, aki bizonytalan a magasságban.",
-            "A Beedelup Falls és a Karri Forest Explorer útvonal az erdővidék legjobbjait köti össze, és több kemping is található benne. Főszezonban foglaljon a WA parkrendszerén keresztül."
+            "Albanyban nézd meg a National Anzac Centre-t, a Gapet és a Natural Bridge sziklahidat. Utána elnéptelenedik a part. Bremer Bay és Hopetoun a Fitzgerald River Nemzeti Park két végén fekszik, ahol tavasszal a legszebbek a vadvirágok.",
+            "Lucky Bayben 56 kavicsos hely van, a zuhany lehet, hogy hideg, a strandon pedig kenguruk ugrálnak. Konkrét helyet nem lehet foglalni, ezért érkezz ebédre. Tűz, kutya és <a data-guide=\"camping-water-planning\">ivóvíz</a> nincs. Vizet, üzemanyagot és ennivalót Esperance-ben szerezz be."
           ],
           "tips": [
-            "Tree Top Walk Walpole-nál",
-            "A megmászható fákon nincs heveder",
-            "Tavasszal foglaljon WA parki helyeket"
+            "Lucky Bayre érkezz ebédig",
+            "Bevásárlás Esperance-ben",
+            "Ne etesd a kengurukat"
           ]
         },
         {
-          "heading": "Margaret River és a partvidék",
+          "heading": "Évszakok, hullámok és tűz",
           "body": [
-            "Margaret River borvidék, de a kempingezés oka a tengerpart: szörfös helyek sora, mészkőbarlangok és a Cape to Cape ösvény, amely 123 kilométeren át köti össze a két világítótornyot.",
-            "A Jewel, a Lake és a Mammoth barlangba külön jegyet kell venni, és érdemes választani közülük, nem mindet végigjárni. A Yallingup melletti Ngilgi Cave a legkönnyebben megközelíthető.",
-            "A pincészeti kóstolók gyakran díjat kérnek, amelyet a vásárlás árából jóváírnak, és a kerékpározás közöttük itt nem praktikus, mert a távolságok nagyobbak, mint amilyennek látszanak. Ha rendesen szeretne kóstolni, vegyen igénybe egy túrát."
+            "A vadvirágzás augusztustól novemberig halad dél felé. Errefelé szeptember és október a legjobb hónap, és a bálnák is még a part közelében vannak. A tél nedves és hűvös. Decembertől márciusig száraz az idő, karácsonykor nagy a forgalom, és gyakori a <a data-guide=\"campfires-camping-australia\">tűzgyújtási tilalom</a> még ott is, ahol zöldnek látszik az erdő.",
+            "Sok itteni strandon nincs vízimentő, erős a visszaáramlás, és néha cápa is felbukkan. Fürödj a Denmark melletti Greens Poolban, ahol gránitsziklák tartják távol a tengert. Ezen a parton ne állj nedves sziklákra: a hullámok sodortak már le róluk embereket."
           ],
           "tips": [
-            "A Cape to Cape ösvény 123 km",
-            "Válasszon egy-két barlangot",
-            "A pincészetek túl messze vannak egymástól a kerékpározáshoz"
+            "Virágok: szeptember és október",
+            "Fürdés a Greens Poolban",
+            "Nedves sziklára ne lépj"
           ]
         },
         {
-          "heading": "Cápák, sodrások és biztonságos fürdés",
+          "heading": "Tervezd meg a kört az AussieCampsben",
           "body": [
-            "A délnyugati part valódi hullámokkal és erős sodrásokkal rendelkezik, és sok strand nincs őrzött. Ahol vannak zászlók, azok között fürödjön, ahol nincsenek, legyen óvatos a vízbe lépéssel.",
-            "A fehér cápák jelen vannak ezen a partvidéken, és voltak már incidensek. A gyakorlati válasz: kerülje a hajnalt, az alkonyatot és a zavaros vizet, ne fürödjön egyedül, és vita nélkül tartsa be a strandlezárásokat.",
-            "A sodrások sokkal több bajt okoznak, mint a cápák. Ha elkapja egy, ne ússzon ellene: ússzon a partral párhuzamosan, amíg ki nem kerül a húzásból, vagy lebegjen és jelezzen segítségért."
+            "Vedd fel a tizenegy éjszakát egy útba az AussieCampsben, és látod, milyen hosszúak az egyes szakaszok, és milyen idő van Esperance-ben, miközben még Margaret Riverben vagy.",
+            "Minden parki kemping mellé ments el egy <a data-guide=\"caravan-park-vs-holiday-park\">lakókocsiparkot</a>. Az adatok térerő nélkül is megnyílnak, ami az erdőben és Albanytől keletre is elmegy. Az alkalmazás iPhone-ra érhető el."
           ],
           "tips": [
-            "Sok strand nem őrzött",
-            "Kerülje a hajnalt, az alkonyatot és a zavaros vizet",
-            "Sodrásból a partral párhuzamosan ússzon ki"
-          ]
-        },
-        {
-          "heading": "Albany és a déli partvidék",
-          "body": [
-            "Albanyben található a National Anzac Centre, az ország egyik jobb múzeuma, a közelben pedig a Gap és a Natural Bridge a gránitos parton. A Torndirrup-félsziget kitett és lenyűgöző.",
-            "Denmark és Walpole Albany és Pemberton között a Valley of the Giantst és a Greens Poolt kínálja, ahol gránitsziklák védik a nyugodt fürdőhelyet. Ez a partszakasz hűvösebb és csapadékosabb, mint a Margaret River felőli oldal.",
-            "Fremantle és Rottnest Island a körút perthi végét fogják közre, Rottnest pedig autómentes, komppal elérhető egynapos kirándulás.",
-            "A vadvirágzás időpontja évről évre változik a csapadéktól függően, ezért tavaszi út tervezésekor nézze meg az aktuális jelentéseket, ne feltételezzen rögzített dátumtartományt."
-          ],
-          "tips": [
-            "National Anzac Centre Albanyben",
-            "A Greens Pool védett fürdőhely",
-            "A déli part hűvösebb és csapadékosabb"
+            "Parki kemping és városi tartalék",
+            "Mentsd el Pemberton előtt"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Mennyi idő kell egy road tripre Délnyugat-Ausztráliában?",
+          "A teljes körhöz Margaret Riveren, Albanyn és Esperance-en át tizenkét nap, kb. 2 150 km. Tíz nap is elég, ha Albanynál visszafordulsz."
+        ],
+        [
+          "Fel lehet még mászni a Pemberton melletti fákra?",
+          "Igen. A Gloucester Tree 2026 júniusában nyílt meg újra, és 37 m magasra lehet feljutni. A Bicentennial Tree a felújítás idején csak a 20 m-es első pihenőig mászható."
+        ],
+        [
+          "Mennyibe kerül a kempingezés Lucky Bayben?",
+          "Éjszakánként $21 felnőtteknek és $5 a 6–15 éves gyerekeknek, plusz járművenként $18 parkbelépő. Online kell foglalni, legfeljebb 180 nappal előre."
+        ],
+        [
+          "Mikor van vadvirágszezon Délnyugat-Ausztráliában?",
+          "Augusztustól novemberig, a hónapok múlásával egyre délebbre. Margaret River és Esperance között szeptember és október a legjobb."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OSRM útvonaltervezés OpenStreetMap-adatokon (2026. december 28-i számítás)"
+        },
+        {
+          "label": "Explore Parks WA: kempingdíjak"
+        },
+        {
+          "label": "Explore Parks WA: Conto Campground"
+        },
+        {
+          "label": "Explore Parks WA: Warren Campground"
+        },
+        {
+          "label": "Explore Parks WA: Lucky Bay Campground"
+        },
+        {
+          "label": "Explore Parks WA: Gloucester Tree"
+        },
+        {
+          "label": "Explore Parks WA: Dave Evans Bicentennial Tree"
+        }
+      ],
       "priceTable": null
     },
     "victoria-high-country-camping": {
@@ -6148,120 +6736,228 @@
       "priceTable": null
     },
     "camping-packing-list-australia": {
-      "title": "Ausztráliai kempingezés csomagolási lista",
-      "description": "Csomagolj hőségre, hidegre, rovarokra, hosszú utakra, egyszerű ételekre és a térerőn kívüli éjszakákra. Menedék, főzés, elsősegély, mentőfelszerelés, és mi maradjon otthon.",
+      "title": "Kempingezős csomaglista Ausztráliához 2027: útfajták szerint",
+      "description": "Kempinges ellenőrzőlista Ausztráliához: mit csomagolj két főre, mennyi vizet vigyél, mi változik a parton, az outbackben és északon, és mit érdemes ott venni.",
       "region": "Ausztrália",
-      "imageAlt": "Egy jármű mellé bepakolt kempingfelszerelés",
-      "intro": "A legjobb csomagolási lista az útvonalhoz és a járműhöz igazodik. Kezdd a biztonsággal és az alvással, a kényelmi cikkeket pedig csak addig add hozzá, amíg a hely és a megengedett terhelés engedi.",
+      "imageAlt": "Kempingfelszerelés egy jármű mellett bepakolva",
+      "intro": "Minden, ami két embernek kell az ausztráliai kempingezéshez, elfér egy kis autóban, és amit el szoktak felejteni: víztartály, árnyékoló és két széles rugalmas pólya. Az első táblázat az alaplista autóhoz és sátorhoz. A második megmutatja, mit vigyél még a partra, az outbackbe, a trópusokra és a hegyekbe. Ha lakóautót bérelsz, a hálófelszerelés és a konyha sorait kihagyhatod.",
       "sections": [
         {
-          "heading": "Alvás és menedék",
+          "heading": "Az alaplista két főre",
           "body": [
-            "Vigyél szélnek és esőnek ellenálló sátrat, talajszigetelő réteget, szigetelést és a várható leghidegebb éjszakához illő hálózsákot. Indulás előtt próbálj ki minden rudat, szelepet és cipzárat.",
-            "Személyenként legyen egy fejlámpa, és az egyik legyen kéznél még a tábor felállítása előtt."
+            "Az itt felsoroltak lehajtott hátsó ülésekkel elférnek egy kis autóban. A táblázat utolsó sorával kezdd a bepakolást, így sötétben érkezve a sátor és a lámpa kerül elő először.",
+            "Állítsd fel egyszer otthon a sátrat. Így derül ki a legkönnyebben, ha hiányzik egy merevítő, vagy ereszt a matrac."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Ami két embernek kell egy bármilyen hosszú autós, sátras útra.",
+            "head": [
+              "Csoport",
+              "Mit vigyél",
+              "Mennyit"
+            ],
+            "rows": [
+              [
+                "Sátor",
+                "Sátor, tartalék cövekek, sátoralj-ponyva",
+                "1"
+              ],
+              [
+                "Árnyék",
+                "Ponyva vagy napellenző rudakkal, kötelekkel",
+                "1"
+              ],
+              [
+                "Alvás",
+                "Matrac, hálózsák, párna",
+                "2-2 db"
+              ],
+              [
+                "Világítás",
+                "Fejlámpa és pótelem",
+                "2"
+              ],
+              [
+                "Víz",
+                "10 literes csapos tartály",
+                "2 vagy több"
+              ],
+              [
+                "Konyha",
+                "Főző, gáz, lábas, serpenyő, kés, öngyújtó",
+                "1 készlet"
+              ],
+              [
+                "Élelem",
+                "Hűtőtáska vagy hűtő, zárható ételdoboz",
+                "1-1 db"
+              ],
+              [
+                "Tisztálkodás",
+                "Lavór, szappan, szemeteszsák, vécépapír",
+                "1 készlet"
+              ],
+              [
+                "Napvédelem",
+                "Széles karimájú kalap, SPF 50 naptej, napszemüveg",
+                "2-2 db"
+              ],
+              [
+                "Rovarok",
+                "Rovarriasztó, fejre való szúnyogháló",
+                "2-2 db"
+              ],
+              [
+                "Elsősegély",
+                "Elsősegélycsomag és széles rugalmas pólyák",
+                "2 vagy több pólya"
+              ],
+              [
+                "Ruházat",
+                "Polár, esőkabát, zárt cipő",
+                "2-2 db"
+              ],
+              [
+                "Áram",
+                "12 voltos töltő és powerbank",
+                "1-1 db"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Víz, étel és főzés",
+          "heading": "Mi változik az úttól függően",
           "body": [
-            "Használj élelmiszer-biztonságos víztárolókat, ahol szabad, egyszerű gázfőzőt, és olyan ételeket, amelyek akkor is jók, ha az időjárás miatt csúszik az út. Az ételt tartsd távol a vadállatoktól.",
-            "Nézd meg a tűz- és gázhasználati korlátozásokat. Soha ne főzz és ne üzemeltess üzemanyaggal működő eszközt zárt alvótérben."
+            "Ausztráliában sokféle éghajlat van. Júliusban a sivatagban egy 20 fokos nap után éjjel fagypont alá is eshet a hőmérséklet, Darwinban viszont éjjel sem hűl le a levegő. Azokon a helyeken, ahol aludni fogsz, ne csak a nappali, hanem az éjszakai hőmérsékletet is nézd meg."
+          ],
+          "tips": [],
+          "table": {
+            "caption": "Ezeket add az alaplistához.",
+            "head": [
+              "Út",
+              "Vidd még",
+              "Maradhat"
+            ],
+            "rows": [
+              [
+                "Keleti és déli part",
+                "Homokcövek, strandárnyékoló, fürdőruha",
+                "Mentőfelszerelés elakadáshoz"
+              ],
+              [
+                "Outback és sivatag",
+                "Műholdas vészjeladó, második pótkerék, kompresszor, meleg hálózsák",
+                "Vastag pamutruha"
+              ],
+              [
+                "Trópusi észak",
+                "Szúnyoghálós sátor, ventilátor, medúzavédő ruha novembertől májusig",
+                "Vastag hálózsák"
+              ],
+              [
+                "Hegyek és Tasmania",
+                "Fagypont alá való hálózsák, kesztyű, vízálló nadrág",
+                "Strandárnyékoló"
+              ],
+              [
+                "Bérelt lakóautó",
+                "Saját párna, székek, ha nincs a bérletben, hálózati adapter",
+                "Ágynemű és konyha"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Mennyi vizet vigyél",
+          "body": [
+            "<a data-guide=\"camping-rules-south-australia\">Dél-Ausztrália</a> parkszolgálata enyhe időben személyenként napi 6 litert, hőségben 10 litert javasol, a távoli vidékeken pedig ezen felül három-négy napnyi tartalékot. Ha két ember a meleg évszakban átkel az outbacken, két nap plusz három nap tartalék 100 liter.",
+            "A parton jóval kevesebb is elég, mert minden városban van csap. Azért vigyél 20 litert, mert sok nemzeti parki kempingben nincs víz. Oszd el több tartályba, hogy egyetlen szivárgás miatt ne maradj víz nélkül."
           ],
           "tips": [
-            "Víztartalék",
-            "Elsősegély-készlet",
-            "Fejlámpák",
-            "Időjárásálló rétegek",
-            "Hulladékzsákok"
+            "Enyhe időben 6 liter fejenként",
+            "Hőségben 10 liter fejenként",
+            "Több tartály, ne egyetlen"
           ]
         },
         {
-          "heading": "Jármű és kommunikáció",
+          "heading": "Elsősegély: kígyómarás, nap és hőség",
           "body": [
-            "Vidd magaddal a megfelelő pótkereket, emelőt, kerékkulcsot, guminyomásmérőt és az alapvető folyadékokat. A távoli útvonalakon kiszabadító felszerelésre és műholdas kommunikációra is szükség lehet.",
-            "Töltsd le a foglalásokat, a vészhelyzeti kapcsolatokat és az útvonaljegyzeteket. Mondd meg valakinek, mikor várható a következő jelentkezésed."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "A napvédő és hőség elleni felszerelés nem opcionális",
-          "body": [
-            "Ausztráliában a világ legmagasabb UV-szintjei közé tartoznak, és az leégés percek alatt bekövetkezik, nem órák alatt, borús napokon is. A széles karimájú kalap, a magas faktorú naptej, a napszemüveg és a hosszú, könnyű ujjak a napi hátizsákba valók, nem a csomagtartóba.",
-            "Vigyél több víztároló kapacitást, mint amennyire az útnak látszólag szüksége van, és külön tartalék tartályt is. A víz az az eszköz, amelynek hiánya egy lerobbanást vészhelyzetté változtat, és amíg nincs rá szükség, semmit sem nyom.",
-            "Az árnyék is felszerelés. Egy ponyva vagy napellenző átalakítja a kempinghelyet északon és a belső területeken, ahol a nap és az árnyék közötti különbség a használható és az elviselhetetlen közötti különbség."
+            "A kígyómarás ritka, de az ellátásához olyan eszközök kellenek, amelyeknek már nálad kell lenniük. Hívd a 000-t, tartsd a sérültet mozdulatlanul, tegyél a marásra szorosan egy széles rugalmas pólyát, majd pólyázd be az egész végtagot, és rögzítsd sínnel. A sebet ne mosd le, ne vágd fel és ne szívd ki. A kötés maradjon fenn a kórházig.",
+            "A leégés és a hőártalom sokkal gyakoribb. Viselj ujjas felsőt, tizenegy és három óra között húzódj árnyékba, és tegyél a csomagba folyadékpótló sót. Vigyél elég gyógyszert a szedettekből, a recepttel együtt, mert az outbackben messze vannak egymástól a patikák."
           ],
           "tips": [
-            "Az UV itt percek alatt éget",
-            "Külön tartalék víztartály",
-            "A ponyva valóban nélkülözhetetlen"
+            "Két széles rugalmas pólya",
+            "A marást ne mosd le",
+            "Folyadékpótló só"
           ]
         },
         {
-          "heading": "Rovarok, kígyók és elsősegély",
+          "heading": "Repülővel jössz: mit hozz, mit vegyél ott",
           "body": [
-            "A DEET vagy pikaridin tartalmú riasztó, a szúnyoghálók és a fejháló védenek a szúnyogok, legyek és szúnyogféle apró rovarok ellen. A belső területek nyári bokorlegyei annyira kitartóak, hogy a fejháló egy nap után már nem is tűnik viccesnek.",
-            "Vigyél kompressziós kötést kígyómarásra, legalább kettőt, és ismerd a nyomásos rögzítés technikáját. Az összes ausztráliai kígyóra létezik ellenméreg, de a gond az, hogy eljuss hozzá, ezért a kötés az, ami időt nyer.",
-            "A rendes elsősegély-készlet, a személyes gyógyszerek elegendő mennyiségben, valamint az allergiákat és betegségeket feltüntető kártya mind sokkal fontosabb, ha a legközelebbi kórház órákra van."
+            "Repülés előtt tisztítsd meg a bakancsot, a sátrat és a cövekeket. Ausztráliában ellenőrzik, hogy nincs-e föld vagy mag a kempingfelszerelésen, és érkezéskor be kell jelentened. <a data-guide=\"camping-rules-tasmania\">Tasmaniának</a> külön szabályai vannak, még a szárazföldről érkezőkre is: a sátrat és a bakancsot be kell jelenteni, és nem lehet rajtuk föld vagy növényi maradvány.",
+            "Gázpalackot nem vihetsz repülőre, ezért leszállás után vegyél. Sátor, szék és hűtőtáska olcsón kapható a BCF, az Anaconda, a Kmart és a Bunnings üzleteiben. A hálózsákot és a fejlámpát hozd magaddal, ezeknél számít a minőség."
           ],
           "tips": [
-            "Fejháló a belső területek bokorlegyei ellen",
-            "Legalább két kompressziós kötés",
-            "Tanuld meg a nyomásos rögzítést"
-          ]
-        },
-        {
-          "heading": "Jármű és kiszabadító felszerelés",
-          "body": [
-            "Indulás előtt ellenőrizd, hogy megvan a pótkerék, az emelő és a kerékkulcs, és hogy tudod, hol vannak az emelési pontok, mert a bérelt járművekből gyakran hiányzik valamelyik. Kavicsos úton a két pótkerék a szokásos, nem az óvatos választás.",
-            "A gumijavító készlet, a kompresszor és a guminyomásmérő megoldja a burkolatlan utak leggyakoribb problémáját. A guminyomás csökkentése a hullámos úton, majd a visszafújás utána az outback alapgyakorlata.",
-            "Távoli utazáshoz vigyél kiszabadító lapokat, vontatószíjat névleges rögzítési pontokkal, indítókábelt és alapszerszámokat. Semmi sem segít, ha nem tudod használni, ezért gyakorold, mielőtt szükséged lenne rá."
-          ],
-          "tips": [
-            "Két pótkerék kavicsos utakon",
-            "Kompresszor és mérő a nyomásokhoz",
-            "Gyakorold a kiszabadítást, mielőtt kell"
-          ]
-        },
-        {
-          "heading": "Kommunikáció és navigáció",
-          "body": [
-            "A mobilhálózat Ausztrália belső területeinek nagy részén és a part menti városok közötti szakaszok jó részén megszűnik. A személyi helyzetjelző jeladó vagy a <a data-guide=\"camping-without-phone-signal\">műholdas üzenetküldő</a> a távoli utazás alapfelszerelése, és olcsón bérelhető.",
-            "Vigyél offline térképeket, és igazán távoli útvonalakon tartaléknak papírtérképet is. A letöltött adatok és térerő nélküli telefonos navigáció rosszabb, mint a haszontalan, mert hamis magabiztosságra csábít.",
-            "Mondd meg valakinek az útvonaladat és a várható érkezést, és szólj, ha változik. Ez az egyetlen szokás indítja el a keresést a megfelelő időben, nem napokkal később."
-          ],
-          "tips": [
-            "Bérelj PLB-t a távoli szakaszokra",
-            "Töltsd le előre az offline térképeket",
-            "Mondd meg valakinek az útvonalad"
+            "Tisztítsd meg és jelentsd be",
+            "Gázt leszállás után vegyél",
+            "Hozd a jó hálózsákot"
           ]
         },
         {
           "heading": "Mit hagyj otthon",
           "body": [
-            "A felesleges ruha, a duplán vitt edények és a találgatásból vitt felszerelés az a három dolog, amely megtölti a járművet anélkül, hogy kiérdemelné a helyét. A legtöbb út a bepakoltak töredékét használja.",
-            "A súly számít az üzemanyag és a vezethetőség szempontjából, különösen lakóautóban. A könnyebb pakolás javítja a fogyasztást, a stabilitást és azt az időt, amit más dolgok átrakosgatásával töltesz, hogy elérj valamit.",
-            "Ha tudsz, tarts egy próbaéjszakát otthon közelében a hosszú út előtt, mert így kiderülnek a hiányzó dolgok, amíg még könnyű megvenni őket.",
-            "A kígyómarásra való kompressziós kötés az egyetlen legfontosabb tétel, amit a legtöbb utazó kihagy, és kettő belőle szinte semmit sem nyom."
+            "Hagyd otthon a fejszét, a második edénykészletet, a hajszárítót és a ruháid felét. Nyáron előfordulhat, hogy egyáltalán nem gyújthatsz tüzet. <a data-guide=\"campfires-camping-australia\">Teljes tűzgyújtási tilalom</a> idején még a gázfőző használatát is korlátozhatják, ezért vigyél olyan ennivalót is, amelyet nem kell főzni.",
+            "A súly az autóban is számít. Minden plusz táska üzemanyagba kerül, és lefekvés előtt arrébb kell pakolni. Amihez három éjszaka után sem nyúltál, az mehet haza."
           ],
           "tips": [
-            "A legtöbb út a felszerelés töredékét használja",
-            "A súly üzemanyagba és vezethetőségbe kerül",
-            "A duplán vitt edények a szokásos bűnösök"
+            "Egy lábas, egy serpenyő",
+            "Két napra főzést nem igénylő étel"
+          ]
+        },
+        {
+          "heading": "Pakolj a kempinghez az AussieCamps segítségével",
+          "body": [
+            "Hogy mire lesz szükséged, az azon múlik, mi van a kempingben. Az AussieCamps minden helynél feltünteti az ivóvizet, a zuhanyt, az áramot, a grillsütőt és az <a data-guide=\"dump-points-australia-guide\">ürítőállomásokat</a>, így még a városban tudod, meg kell-e tölteni a tartályokat.",
+            "Mentsd el a megállóidat, és mindegyiknél nézd meg az éjszakai minimumot. Az adatok térerő nélkül is megnyílnak. Az alkalmazás iPhone-ra érhető el."
+          ],
+          "tips": [
+            "Szűrj ivóvízre",
+            "A minimumot nézd, ne a maximumot"
           ]
         }
       ],
       "faq": [
         [
-          "Mit kell csomagolni ausztráliai kempingezéshez?",
-          "Sokkal több vizet, mint amennyi szükségesnek tűnik, valódi napvédelmet, rovarriasztót, elsősegély-készletet és meleg rétegeket, mert a belső területeken az éjszakák hidegek, még forró nap után is. Az útmutató az útipus szerint bontja a listát."
+          "Mit csomagoljak az ausztráliai kempingezéshez?",
+          "Sátrat, árnyékot adó ponyvát, meleg hálófelszerelést, fejlámpát, főzőt, legalább 20 liter víznek való tartályt, napvédőt, rovarriasztót és elsősegélycsomagot két széles rugalmas pólyával. Az útmutatóban részletes táblázat van két főre."
         ],
         [
-          "Mit felejtenek el leggyakrabban az ausztráliai kempingezők?",
-          "A meleg ruhát, a tápellátáson kívüli töltési lehetőséget és a elegendő vizet. Ezután a papírtérképet vagy az offline adatokat, mert a térerő jóval az érdekes vidék kezdete előtt eltűnik."
+          "Mennyi vizet vigyek kempingezéshez Ausztráliában?",
+          "Dél-Ausztrália parkszolgálata enyhe időben személyenként napi 6 litert, hőségben 10 litert javasol, a távoli vidékeken pedig ezen felül három-négy napnyi tartalékot."
+        ],
+        [
+          "Be lehet vinni kempingfelszerelést Ausztráliába?",
+          "Igen, ha tiszta. Távolíts el minden földet és magot a bakancsról, a sátorról és a cövekekről, és érkezéskor jelentsd be a felszerelést. Gázpalack nem vihető repülőre, azt ott vedd meg."
+        ],
+        [
+          "Mit felejtenek el leggyakrabban egy ausztráliai kempingútra?",
+          "Meleg ruhát a hideg belföldi éjszakákra, árnyékot adó ponyvát és elég víztartályt. Utána a 12 voltos töltő következik, mert sok parki kempingben nincs áram."
         ]
       ],
-      "sources": [],
+      "sources": [
+        {
+          "label": "South Australian Arid Lands: biztonság az outbackben"
+        },
+        {
+          "label": "NSW Poisons Information Centre: nyomókötés és rögzítés"
+        },
+        {
+          "label": "Biosecurity Tasmania: szabadidős felszerelés"
+        },
+        {
+          "label": "Queensland kormánya: veszélyes tengeri élőlények"
+        }
+      ],
       "priceTable": null
     },
     "campervan-road-trip-budget-australia": {

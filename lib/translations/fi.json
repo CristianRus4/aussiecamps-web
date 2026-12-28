@@ -684,7 +684,12 @@
     "bcf-vs-anaconda": "Kun varusteet on pakattu, <a>AussieCamps-sovellus</a> näyttää, millä leirintäalueilla on vettä, vessoja tai sähköä, joten tiedät mitä ottaa mukaan.",
     "does-aussiecamps-work-offline": "Jos et ole vielä kokeillut sitä kuuluvuusalueen ulkopuolella, <a>lataa AussieCamps iPhonelle</a>, se on ilmainen, ja katso haun, suodattimien ja tallennettujen paikkojen toimivan ilman kenttää.",
     "aussiecamps-weather-street-view": "Tehdäksesi nämä tarkistukset omalle suosikkilistallesi <a>lataa AussieCamps iPhonelle</a> ja avaa mikä tahansa paikka nähdäksesi sen sään, Street Viewn, kuvat, maksut ja tiedotteet.",
-    "aussiecamps-costs-in-your-currency": "Nähdäksesi maksut omassa valuutassasi <a>lataa AussieCamps iPhonelle</a>, valitse sitten asetuksista valuuttasi ja aseta muuntokurssi kerran."
+    "aussiecamps-costs-in-your-currency": "Nähdäksesi maksut omassa valuutassasi <a>lataa AussieCamps iPhonelle</a>, valitse sitten asetuksista valuuttasi ja aseta muuntokurssi kerran.",
+    "perth-to-broome-road-trip": "Lisää yöpymiset <a>AussieCamps-sovellukseen</a>, niin näet kunkin osuuden pituuden ja varapaikan jokaiselle puistoleirille.",
+    "east-coast-road-trip-sydney-cairns": "Kokoa reitti <a>AussieCamps-sovellukseen</a>, niin näet jokaisen osuuden ja lähellä olevat leirintäalueet.",
+    "great-ocean-road-camping-guide": "<a>AussieCamps-sovellus</a> näyttää rannikon asuntovaunualueet ja Otwayn leirit samalla kartalla.",
+    "south-west-wa-camping-loop": "Löydä <a>AussieCamps-sovelluksesta</a> puistoleirit ja kunkin lähellä oleva sähköllinen varapaikka.",
+    "camping-packing-list-australia": "Katso <a>AussieCamps-sovelluksesta</a>, millä leirintäalueilla on juomavettä ja sähköä, niin voit pakata vähemmän."
   },
   "pitchUi": {
     "eyebrow": "AussieCamps iPhonelle",
@@ -1001,321 +1006,739 @@
   },
   "articles": {
     "great-ocean-road-camping-guide": {
-      "title": "Great Ocean Roadin leirintäopas: 3 päivän reitti",
-      "description": "Surffirantoja, sademetsämutkia ja viimeinen auringonlasku Twelve Apostlesin yllä. Kolme päivää Torquaysta, missä oikeasti voi leiriytyä ja milloin nähdä Apostolit.",
-      "region": "Victoria Coast",
-      "imageAlt": "Great Ocean Roadin rannikko Victoriassa",
-      "intro": "Kolme päivää antaa Great Ocean Roadille tarpeeksi hengitystilaa majakkakävelyille, metsäkiertoteille ja illalle Southern Oceanin vieressä. Aja länteen Torquaysta ja pidä viimeinen yö Port Campbellin tai Warrnamboolin lähellä.",
+      "title": "Great Ocean Road leirintä: 3 päivän reitti vuodelle 2027",
+      "description": "Kolme päivää Great Ocean Roadilla leirialue joka yölle: Twelve Apostlesin uusi varauskäytäntö, Otwayn leirit, asuntovaunualueiden hinnat ja tiesulut 2027.",
+      "region": "Victorian rannikko",
+      "imageAlt": "Great Ocean Roadin rannikkoa Victoriassa",
+      "intro": "Kolmessa päivässä ehtii ajaa Great Ocean Roadin Melbournesta Warrnambooliin ja nähdä Otwayn kunnolla. Suurin muutos koskee Twelve Apostlesia: 16. lokakuuta 2026 alkaen sinne on varattava aika ennen saapumista. Hoida se ensin ja sitten leirintäalueet.",
       "sections": [
         {
-          "heading": "Päivä 1: Torquaysta Apollo Bayhin",
+          "heading": "Kolme päivää",
           "body": [
-            "Lähde Melbournesta aikaisin ja tee Torquaysta ensimmäinen kunnon pysäkki. Bells Beach, Point Addis ja kallion reunalla kulkeva tie Aireys Inletin ympärillä ovat nautittavampia ennen iltapäivän liikenteen kasvua.",
-            "Apollo Bay toimii hyvin ensimmäiselle yölle. Lomapuisto antaa suihkut, sähkön ja helpon täydennyksen, kun taas lähellä olevat kansallispuiston leirit tarjoavat hiljaisemman tukikohdan. Varaa kesän viikonloput hyvissä ajoin."
+            "Aja idästä länteen. Silloin kuljet meren puolella, ja jokaiselle näköalapaikalle on helppo kääntyä vasemmalle. Rannikkotietä on Melbournesta Warrnambooliin Cape Otwayn koukkauksen kanssa noin 390 km, ja se on hidasta: suuren osan matkaa nopeus on 50-60 km tunnissa.",
+            "Aja kotiin sisämaan valtatietä, jolloin matka Warrnamboolista kestää noin kolme ja puoli tuntia. Jos sinulla on vain kaksi päivää, käänny takaisin Port Campbellissa."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Ajo autolla ilman pysähdyksiä. OSRM-reititys OpenStreetMap-aineistolla, laskettu 28.12.2026, pyöristetty.",
+            "head": [
+              "Päivä",
+              "Reitti",
+              "Matka",
+              "Ajoaika",
+              "Yöpaikka"
+            ],
+            "rows": [
+              [
+                "1",
+                "Melbourne, Torquay, Lorne, Apollo Bay",
+                "196 km",
+                "3 h 10 min",
+                "Apollo Bay"
+              ],
+              [
+                "2",
+                "Apollo Bay, Cape Otway, Johanna Beach",
+                "69 km",
+                "1 h 20 min",
+                "Johanna Beach tai Aire River East"
+              ],
+              [
+                "3",
+                "Twelve Apostles, Port Campbell, Warrnambool",
+                "125 km",
+                "2 h",
+                "Warrnambool"
+              ],
+              [
+                "4",
+                "Warrnambool, Melbourne, sisämaan kautta",
+                "256 km",
+                "3 h 25 min",
+                "Koti"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Päivä 2: Cape Otway ja metsä",
+          "heading": "Twelve Apostles vaatii nyt varauksen",
           "body": [
-            "Käänny Great Otway National Parkiin korkean metsän, putousten ja Cape Otwayn rannikon vuoksi. Aire River East ja Aire River West ovat hyödyllisiä tukikohtia, kun pääsyolosuhteet sopivat ajoneuvollesi. Johanna Beach on altis mutta mieleenpainuva vakaassa säässä.",
-            "Odota heikkoa kuuluvuutta kaupunkien ulkopuolella. Kanna vettä, tarkista tulirajoitukset äläkä luota pieneen leirintäalueelle myöhään saapumiseen. Rannikon tuuli voi saada leudon ennusteen tuntumaan paljon kylmemmältä auringonlaskun jälkeen."
+            "Uusi vierailukeskus Keerray Woorroong avattiin lokakuussa 2026, ja käyntiaika varataan osoitteesta twelveapostles.org.au. Sisäänpääsy on ilmainen 12. huhtikuuta 2027 asti. Sen jälkeistä hintaa ei ollut ilmoitettu, kun tarkistimme asian. Ilman varausta voi päästä sisään, jos on tilaa, mutta tammikuussa sen varaan ei kannata laskea.",
+            "Vierailukeskus on auki kello 8-20, ja viimeinen sisäänpääsy on kello 19. Parkkipaikka on auki kello 6-21. Keskikesällä aurinko laskee muutama minuutti ennen kello yhdeksää illalla, joten ehdit nähdä valon muuttuvan, mutta sen jälkeen on lähdettävä heti. Loch Ard Gorge ja Gibson Steps ovat lähellä, ja niille pysähdytään erikseen."
           ],
           "tips": [
-            "Aire River East Campground",
-            "Johanna Beach Campground",
-            "Apollo Bay Holiday Park"
+            "Varaa aika ennen leiripaikkaa",
+            "Ilmainen 12.4.2027 asti",
+            "Parkista pois klo 21 mennessä"
           ]
         },
         {
-          "heading": "Päivä 3: Port Campbell ja läntiset kalliot",
+          "heading": "Leiriytyminen Great Otwayn kansallispuistossa",
           "body": [
-            "Saavu Twelve Apostlesille aikaisin ja jatka sitten Loch Ard Gorgelle ja hiljaisemmille näköalapaikoille Port Campbellin jälkeen. Maisema paranee, kun jätät aikaa kävellä sen sijaan, että keräisit näköalapaikkoja tuulilasin läpi.",
-            "Päätä Port Campbellissa tai jatka Warrnamboolin, jossa on laajempi valikoima <a data-guide=\"caravan-park-vs-holiday-park\">asuntovaunupuistoja</a>, ruokaostoksia ja polttoainetta. Jos palaat Melbourneen, sisämaan valtatie on nopeampi kuin rannikon takaisin seuraaminen."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Aja se länteen päin",
-          "body": [
-            "Matkustaminen Melbournesta Warrnamboolin suuntaan asettaa sinut tien meren puolelle, mikä on tärkeää reitillä, jossa näköalapaikat ovat lähes kaikki rannikolla. Itään päin vietät matkan ylittäen liikennettä päästäksesi jokaiselle pysäkille.",
-            "Tie on kapea, mutkainen ja vilkas retkibussien kanssa, ja sillä on huono onnettomuushistoria vierailevien kuljettajien kanssa. Ohitusmahdollisuuksia on harvoin ja sivuun vetäytymispaikat ovat pieniä, joten suunnittele hidas keskinopeus ja päästä nopeampi liikenne ohi.",
-            "Varaa vähintään kolme päivää. Yhdessä päivässä tehtynä se muuttuu neljäksi tunniksi keskittymistä asioiden ohi, joissa et pysähtynyt, mikä on yleisin yksittäinen katumus tällä reitillä."
+            "Seitsemän autolla saavutettavaa leiriä ovat Allenvale, Jamieson Creek, Blanket Bay, Parker Hill, Aire River East, Aire River West ja Johanna Beach. Kaikki varataan Great Ocean Roadin viranomaisen kautta, eikä missään ole sähköä. Valitset numeroidun paikan, joten pidä ajoneuvon pituus ja rekisterinumero valmiina.",
+            "Johanna Beachilla ja Blanket Bayssa on erityiset kesäsäännöt: 19. joulukuuta - 23. tammikuuta on varattava kokonainen viikko ja Australia Day -viikonloppuna kolme yötä. Muilla viidellä voi aina yöpyä yhden yön. Tuona aikana tee Aire River Eastista toinen yöpaikkasi. Siellä on 20 paikkaa."
           ],
           "tips": [
-            "Aja länteen päin näköalapaikkoja varten",
-            "Kolme päivää vähintään",
-            "Retkibussiliikennettä ja vähän ohituspaikkoja"
+            "Johannassa kesällä vähintään 7 yötä",
+            "Yhdeksi yöksi Aire River",
+            "Ei sähköä, ota vettä"
           ]
         },
         {
-          "heading": "Missä leirintä oikeasti on",
+          "heading": "Asuntovaunualueet: kesäkuu vai tammikuu",
           "body": [
-            "Aire River ja Johanna Beach ovat erottuvat edulliset vaihtoehdot Great Otway National Parkin sisällä, kumpikin vaatii varauksen Parks <a data-guide=\"camping-rules-victoria\">Victorian</a> kautta ja kumpikin täyttyy kesällä ja koulujen lomien aikaan. Kummallakaan ei ole sähköpaikkoja.",
-            "Apollo Bayssa ja Port Campbellissa on kaupalliset puistot suihkuineen, pyykinpesuineen ja sähköineen, ja ne ovat käytännölliset nollauspisteet kolmen päivän matkalla. Varaa nämä hyvissä ajoin joulukuun ja tammikuun välillä.",
-            "<a data-guide=\"is-free-camping-legal-australia\">Ilmainen leirintä</a> itse tien varrella on käytännössä olematonta ja tiukasti valvottua. Kohtele käytävää varatun majoituksen reittinä eikä sellaisena, jonka läpi voi improvisoida."
+            "Suihkut ja sähkö löytyvät kaupunkien alueilta. Sesonkien välinen ero on valtava, ja joulukuun lopussa tammikuun viikonloppuja myytiin jo loppuun. Arkiyö koulujen lomien ulkopuolella maksaa paljon vähemmän kuin lauantai tammikuussa.",
+            "Tällä rannikolla <a data-guide=\"sleeping-in-car-australia\">autossa ei saa nukkua</a>. Kunnat ja rannikkoviranomainen kieltävät sen merkittyjen leirintäalueiden ulkopuolella ja sakottavat sesonkiaikaan."
           ],
           "tips": [
-            "Varaa Parks Victorian paikat etukäteen",
-            "Ei realistista ilmaista leirintää tiellä",
-            "Apollo Bay ja Port Campbell palveluja varten"
+            "Arkiyö on edullisempi",
+            "Varaa tammikuu lokakuussa",
+            "Autossa ei saa nukkua"
+          ],
+          "table": {
+            "caption": "Halvin sähköpaikka kahdelle yhdeksi yöksi alueiden varaussivuilta, tarkistettu 22.12.2026: arkiyö kesäkuussa 2027 ja lauantai 16. tammikuuta 2027.",
+            "head": [
+              "Alue",
+              "Kesäkuu",
+              "Tammikuu"
+            ],
+            "rows": [
+              [
+                "Torquay",
+                "62 AUD",
+                "150 AUD"
+              ],
+              [
+                "Anglesea",
+                "62 AUD",
+                "139 AUD"
+              ],
+              [
+                "Lorne",
+                "47 AUD",
+                "126 AUD"
+              ],
+              [
+                "Apollo Bay",
+                "48 AUD",
+                "Loppuunmyyty"
+              ],
+              [
+                "Marengo",
+                "54 AUD",
+                "148 AUD"
+              ],
+              [
+                "Port Campbell",
+                "37 AUD",
+                "60 AUD"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Päivä 2 on paras: Otway",
+          "body": [
+            "Useimmat kiirehtivät Apollo Baysta Twelve Apostlesille ja ohittavat metsän. Anna sille päivä. Kävele puusaniaisten keskellä Maits Restissä, käy Cape Otwayn majakalla ja tähystä koaloja tien varren eukalyptuksista, mutta älä pysäköi autoa mutkaan.",
+            "Sateella vesiputoukset ovat parhaimmillaan. Hopetoun ja Triplet Falls ovat sisämaassa kapeiden teiden päässä. Pimeän tultua kiiltomadot loistavat Melba Gullyssa: käytä punaista valoa ja pysy pitkospuilla."
+          ],
+          "tips": [
+            "Putoukset sateen jälkeen",
+            "Kiiltomadoille punainen valo"
           ]
         },
         {
-          "heading": "Twelve Apostlesin ajoitus",
+          "heading": "Tiesulut, tuuli ja talvi",
           "body": [
-            "Auringonlasku on klassinen aika ja myös silloin pysäköintialue on täynnä, retkibussien saapuessa lohkona. Auringonnousu antaa vertailukelpoisen valon murto-osalla ihmisistä, ja kävely alas Gibson Stepsille on paljon miellyttävämpää aikaisin.",
-            "Helikopterilennot lähtevät kävijäalueen vierestä ja antavat ainoan näkymän, joka näyttää koko kalliomuodostelman. Ne riippuvat säästä ja kannattaa varata aamulle, jotta peruutuksen voi siirtää.",
-            "Loch Ard Gorge, muutaman minuutin päässä länteen, on hiljaisempi kuin Apostles ja kiistatta parempi pysäkki. Haaksirikkotarina ja rannalle pääsy tekevät siitä enemmän arvoisen kuin ne kymmenen minuuttia, jotka useimmat sille antavat."
+            "Tie Lornen ja Skenes Creekin välillä suljetaan 16. toukokuuta 2027 juoksutapahtuman takia. Maanvyörymät ja maastopalot sulkevat muita osuuksia lyhyellä varoitusajalla, joten tarkista VicTraffic ennen kuin lähdet Melbournesta.",
+            "Talvi on rauhallista ja edullista aikaa, ja etelänmustavalaita käy lähellä Warrnamboolin Logans Beachia kesäkuusta syyskuuhun. Silloin on myös tuulista. Johanna on täysin tuulille altis, joten valitse Aire Riverin laakso, kun säärintama on tulossa."
           ],
           "tips": [
-            "Auringonnousu voittaa auringonlaskun väkijoukkojen suhteen",
-            "Loch Ard Gorge on hiljaisempi",
-            "Varaa lennot aamulle"
+            "Vältä 16.5.2027",
+            "Valaita kesä-syyskuussa",
+            "Tuulella Aire River"
           ]
         },
         {
-          "heading": "Otwayt ja villieläimet",
+          "heading": "Suunnittele Great Ocean Road AussieCampsissa",
           "body": [
-            "Käännös sisämaahan Otwaysiin antaa korkean märän metsän, Hopetoun Fallsin, Triplet Fallsin ja Otway Fly -latvakävelyn, kaikki lyhyen ajomatkan päässä rannikkotiestä. Se on täysin erilainen maisema ja hyvä sadesään vaihtoehto.",
-            "Cape Otway on luotettava paikka nähdä villejä koaloja tien varrella manna-kumipuiden läpi, vaikka määrät ovat vaihdelleet puiden terveyden mukaan. Katso niitä ajoneuvosta sen sijaan, että lähestyisit, äläkä koskaan ruoki niitä.",
-            "Hehkumadot ilmestyvät Melba Gullyn alueella pimeän jälkeen, ja kävely on lyhyt ja helppo. Ota punainen valo ja anna silmien tottua sen sijaan, että pyyhkäisisit taskulampulla ympäriinsä."
+            "Avaa rannikko AussieCampsissa, niin näet <a data-guide=\"caravan-park-vs-holiday-park\">asuntovaunualueet</a> ja Otwayn leirit samalla kartalla palveluineen ja sääennusteineen. Silloin valinta Johannan ja Aire Riverin välillä on samana päivänä helppo.",
+            "Tallenna molemmat, sillä metsässä kenttä on heikko ja tiedot avautuvat ilman sitä. Sovellus on iPhonelle."
           ],
           "tips": [
-            "Otwayt ovat sadesään vaihtoehto",
-            "Koaloita Cape Otwayn tien varrella",
-            "Punainen valo hehkumadoille"
-          ]
-        },
-        {
-          "heading": "Twelve Apostlesin jälkeen",
-          "body": [
-            "Suurin osa liikenteestä kääntyy Apostlesilla takaisin, mikä tarkoittaa, että rannikko länteen Warrnamboolille Bay of Islandsin ja Bay of Martyrsin kautta on hiljaisempi ja kiistatta yhtä hyvä. Se on ylimääräisen tunnin arvoinen.",
-            "Warrnamboolissa itsessään on Logans Beachin valaspoikasten kasvatuspaikka toukokuun ja lokakuun välillä, ja se toimii viimeisenä yönä ennen sisämaahan kääntymistä tai jatkamista <a data-guide=\"camping-rules-south-australia\">South Australiaan</a>.",
-            "Port Fairy läntisessä päässä on säilytetty kalastajakaupunki, jossa on hyvä leirintä ja paljon vähemmän kävijöitä kuin reitin itäpuoliskolla, mikä tekee siitä rauhallisen viimeisen yön.",
-            "Tarkista Parks <a data-guide=\"camping-rules-victoria\">Victorian</a> sivusto nykyisen leirintäalueen tilan osalta ennen kuin lähdet Melbournesta, koska myrskyvauriot ja paloista toipumistyöt sulkevat yksittäisiä paikkoja lyhyellä varoitusajalla tällä rannikolla."
-          ],
-          "tips": [
-            "Liikenne harvenee Apostlesin länsipuolella",
-            "Bay of Islands on hiljaisempi",
-            "Valaat Warrnamboolissa toukokuusta lokakuuhun"
+            "Tallenna Johanna ja Aire River",
+            "Tarkista ensin tuuli"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Pitääkö Twelve Apostlesin näkemiseen tehdä varaus?",
+          "Pitää. 16. lokakuuta 2026 alkaen käyntiaika on varattava osoitteesta twelveapostles.org.au. Sisäänpääsy on ilmainen 12. huhtikuuta 2027 asti. Ilman varausta voi päästä sisään, jos on tilaa."
+        ],
+        [
+          "Missä Great Ocean Roadilla voi leiriytyä?",
+          "Asuntovaunualueilla Torquayssa, Angleseassa, Lornessa, Apollo Bayssa ja Port Campbellissa tai seitsemällä autolla saavutettavalla leirillä Great Otwayn kansallispuistossa, muun muassa Aire Riverillä ja Johanna Beachilla. Kaikkiin tarvitaan varaus."
+        ],
+        [
+          "Montako päivää Great Ocean Roadiin tarvitaan?",
+          "Kolme päivää Melbournesta Warrnambooliin, yöt Apollo Bayssa ja Otwayssa. Kaksikin päivää riittää, jos käännyt takaisin Port Campbellissa."
+        ],
+        [
+          "Saako Great Ocean Roadilla nukkua autossa?",
+          "Ei. Kunnat ja rannikkoviranomainen kieltävät ajoneuvoissa nukkumisen merkittyjen leirintäalueiden ulkopuolella ja sakottavat sesonkiaikaan."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OSRM-reititys OpenStreetMap-aineistolla (laskettu 28.12.2026)"
+        },
+        {
+          "label": "Twelve Apostles: suunnittele käyntisi"
+        },
+        {
+          "label": "Great Ocean Road Coast and Parks Authority: autolla saavutettavat leirintäalueet"
+        },
+        {
+          "label": "Victorian osavaltion pääministeri: Twelve Apostlesin uusi vierailukeskus"
+        }
+      ],
       "priceTable": null
     },
     "east-coast-road-trip-sydney-cairns": {
-      "title": "Sydneystä Cairnsiin: 14 päivän leirintä-road trip",
-      "description": "Kaksi viikkoa rantaleirejä, vihreää sisämaata ja lämpimiä pohjoisia aamuja. Reitti kolmessa osassa, missä viipyä kaksi yötä, meduusat, krokotiilit ja polttoaine.",
-      "region": "East Coast",
-      "imageAlt": "Trooppinen itärannikon tie Queenslandissa",
-      "intro": "Sydneystä Cairnsiin on noin 2500 kilometriä ennen kiertoteitä. Neljätoista päivää on nopea, joten valitse muutama pitkä pysähdys sen sijaan, että nukkuisit joka yö eri kaupungissa.",
+      "title": "Sydneystä Cairnsiin: 14 päivän leirintäreitti 2027",
+      "description": "Sydneystä Cairnsiin 14 päivässä: yöpaikka joka illalle, ajoajat, leirihinnat alkaen 15,50 AUD kahdelta, meduusa- ja krokotiiliohjeet sekä sadekausi.",
+      "region": "Itärannikko",
+      "imageAlt": "Trooppinen rannikkotie Queenslandissa",
+      "intro": "Neljäntoista päivän matka Sydneystä Cairnsiin onnistuu, kunhan hyväksyt yhden asian: ajat noin kolme tuntia lähes joka päivä. Rannikkoreitti alla olevine pysähdyksineen on noin 3 050 km, kun suora reitti on 2 410 km. Suunnitelmassa on yksi kokonainen ajoton päivä Airlie Beachilla Whitsunday-saaria varten. Jos haluat enemmän rantaelämää, varaa kolme tai neljä viikkoa.",
       "sections": [
         {
-          "heading": "Sydneystä Mid North Coastille",
+          "heading": "Neljätoista päivää, pysähdys joka yö",
           "body": [
-            "Katkaise ensimmäinen ajo Myall Lakesin tai Port Macquarien ympärillä. Myall Lakes tuo hiljaista vettä ja kansallispuiston leirintää, kun taas Port Macquarie tekee ruoasta, pyykinpesusta ja sähköpaikasta helppoja.",
-            "Käänny sisämaahan Dorrigoa kohti, jos sademetsäkävelyt ovat tärkeämpiä kuin vielä yksi rantayö. Tasanko on viileämpi, tie nousee jyrkästi ja pilvi voi laskeutua nopeasti vuorten ympärille."
+            "Päivät 4, 5 ja 9 ovat pitkiä. Jos jäät jälkeen aikataulusta, jätä Dorrigo tai Agnes Water pois ennen kuin luovut Airlie Beachin päivästä, sillä se päivä jää mieleen.",
+            "Useimmat vuokraamot perivät tällä matkalla yhdensuuntaisen vuokrauksen maksun. Vertaa myös hintaa Cairnsista Sydneyhin: suunnitelma toimii toisin päin."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Ajo autolla ilman pysähdyksiä. OSRM-reititys OpenStreetMap-aineistolla, laskettu 28.12.2026, pyöristetty. Matkailuautolla varaa enemmän aikaa.",
+            "head": [
+              "Päivä",
+              "Reitti",
+              "Matka",
+              "Ajoaika"
+            ],
+            "rows": [
+              [
+                "1",
+                "Sydney, Mungo Brush",
+                "240 km",
+                "3 h 10 min"
+              ],
+              [
+                "2",
+                "Mungo Brush, Port Macquarie",
+                "170 km",
+                "2 h 25 min"
+              ],
+              [
+                "3",
+                "Port Macquarie, Dorrigo",
+                "172 km",
+                "2 h 15 min"
+              ],
+              [
+                "4",
+                "Dorrigo, Yamba, Byron Bay",
+                "302 km",
+                "4 h 10 min"
+              ],
+              [
+                "5",
+                "Byron Bay, Noosa",
+                "302 km",
+                "3 h 50 min"
+              ],
+              [
+                "6",
+                "Noosa, Hervey Bay",
+                "181 km",
+                "2 h 35 min"
+              ],
+              [
+                "7",
+                "Hervey Bay, Agnes Water",
+                "235 km",
+                "3 h 5 min"
+              ],
+              [
+                "8",
+                "Agnes Water, Yeppoon",
+                "269 km",
+                "3 h 45 min"
+              ],
+              [
+                "9",
+                "Yeppoon, Cape Hillsborough",
+                "401 km",
+                "5 h 20 min"
+              ],
+              [
+                "10",
+                "Cape Hillsborough, Airlie Beach",
+                "130 km",
+                "1 h 55 min"
+              ],
+              [
+                "11",
+                "Whitsunday-saaret",
+                "0 km",
+                "0 min"
+              ],
+              [
+                "12",
+                "Airlie Beach, Townsville",
+                "276 km",
+                "3 h 40 min"
+              ],
+              [
+                "13",
+                "Townsville, Mission Beach",
+                "234 km",
+                "3 h 10 min"
+              ],
+              [
+                "14",
+                "Mission Beach, Cairns",
+                "139 km",
+                "2 h"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Pohjois-NSW ja Kaakkois-Queensland",
+          "heading": "Missä yöpyä ja mitä se maksaa",
           "body": [
-            "Byron Bay on suosittu syystä, mutta lähellä olevat <a data-guide=\"caravan-park-vs-holiday-park\">asuntovaunupuistot</a> täyttyvät ajoissa ja liikenne on hidasta lomien aikana. Brunswick Heads, Lennox Head ja Tweed voivat tarjota rauhallisemman tukikohdan.",
-            "<a data-guide=\"camping-rules-queensland\">Queenslandiin</a> ylittäessäsi valitse Gold Coastin sisämaan ja rannikon välillä. Springbrook National Park lisää putouksia ja viileämpiä öitä. K'gari vaatii erillistä suunnittelua vuorovesien, ajoneuvolupien ja hiekalla ajamisen osalta."
+            "Kaksi yötä vietetään kansallispuistoissa. Mungo Brushissa on 77 sähkötöntä paikkaa järven ja meren välissä. Siellä on käymälät mutta ei <a data-guide=\"camping-water-planning\">juomavettä</a>, ja puiston sisäänpääsy maksetaan paikan hinnan päälle. Cape Hillsboroughin Smalleys Beachilla on varjoisat paikat hiekkarannan takana. Tulen saa tehdä nuotiorenkaisiin, mutta generaattorit on kielletty.",
+            "Muut yöt ollaan lomapuistoissa. Taulukossa on niiden halvimmat ilmoitetut hinnat, joten koulujen lomien aikaan hinnat ovat korkeammat, etenkin Byron Bayssa ja Noosassa. Dorrigon hintaa kysy puistosta."
           ],
           "tips": [
-            "Tarkista koulujen lomapäivät",
-            "Varmista K'garin ajoneuvosäännöt",
-            "Älä aja väsyneenä rantapäivän jälkeen"
+            "Täytä vesi ennen Mungo Brushia",
+            "Smalleys Beachilla ei generaattoreita",
+            "Varaa Byron Bay ensin"
+          ],
+          "table": {
+            "caption": "Halvin ilmoitettu hinta kahdelta hengeltä yöltä, tarkistettu joulukuussa 2026.",
+            "head": [
+              "Pysähdys",
+              "Leiri",
+              "Alkaen"
+            ],
+            "rows": [
+              [
+                "Port Macquarie",
+                "Ingenia Holidays Bonny Hills",
+                "50 AUD"
+              ],
+              [
+                "Byron Bay",
+                "Ingenia Holidays Byron Bay",
+                "34 AUD"
+              ],
+              [
+                "Noosa",
+                "Ingenia Holidays Noosa",
+                "43 AUD"
+              ],
+              [
+                "Hervey Bay",
+                "Ingenia Holidays Hervey Bay",
+                "35 AUD"
+              ],
+              [
+                "Agnes Water",
+                "1770 Southern Cross",
+                "39 AUD"
+              ],
+              [
+                "Yeppoon",
+                "NRMA Capricorn Yeppoon",
+                "47 AUD"
+              ],
+              [
+                "Cape Hillsborough",
+                "Smalleys Beach, kansallispuisto",
+                "15,50 AUD"
+              ],
+              [
+                "Airlie Beach",
+                "NRMA Airlie Beach",
+                "54 AUD"
+              ],
+              [
+                "Townsville",
+                "BIG4 Townsville Gateway",
+                "29 AUD"
+              ],
+              [
+                "Mission Beach",
+                "Mission Beach Hideaway",
+                "55 AUD"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Päivät 1-4: järviä, sademetsää ja Byron Bay",
+          "body": [
+            "Lähde Sydneystä aamuruuhkan jälkeen, niin ehdit uimaan Mungo Brushiin. Kolmantena päivänä nouse Dorrigoon ja kävele Wonga Walk, 5,8 km:n lenkki kahden vesiputouksen ohi. Siihen menee kahdesta kolmeen tuntia. Lähde aamulla, sillä kesän ukkoset kehittyvät lounaan jälkeen.",
+            "Neljäntenä päivänä palataan rannikolle. Syö lounas Yambassa ja ehdi Byron Bayhin majakalle auringonlaskun aikaan. Byronissa ei saa yöpyä autossa kadun varressa, ja valvojat todella sakottavat."
+          ],
+          "tips": [
+            "Wonga Walk ennen lounasta",
+            "Lounas Yambassa",
+            "Ei yöpymistä kadulla Byron Bayssa"
           ]
         },
         {
-          "heading": "Pitkä ajo Cairnsiin",
+          "heading": "Päivät 5-9: Noosasta Capricorn Coastille",
           "body": [
-            "Sunshine Coastin ja Airlie Beachin välinen matka on suurempi kuin miltä näyttää. Jaa se Agnes Waterin, Rockhamptonin tai Cape Hillsboroughin ympärille ja anna sitten Airlie Beachille lepopäivä.",
-            "Mission Beach on lempeämpi viimeinen pysäkki ennen Cairnsia. Tässä vaiheessa ilmasto on trooppinen, kasuaarivaroitukset merkitsevät ja uintineuvot muuttuvat kauden mukaan. Tarkista paikalliset kyltit ennen veteen menoa."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Neljätoista päivää on tiukka tälle matkalle",
-          "body": [
-            "Sydneystä Cairnsiin on karkeasti 2400 kilometriä suoraa sisämaareittiä ja huomattavasti enemmän, jos seuraat rannikkoa kunnolla. Kaksi viikkoa tarkoittaa keskimäärin noin 200 kilometriä päivässä pysähdyksineen, mikä on mukavaa vain, jos vastustat kiertoteiden lisäämistä.",
-            "Yleinen virhe on yrittää sisällyttää Whitsundays, Fraser Island, Daintree ja Great Barrier Reef -retki samaan kahteen viikkoon. Jokainen niistä haluaa vähintään kaksi päivää, ja yhdessä ne kuluttavat koko matkan.",
-            "Valitse kolme kohokohtaa ja kohtele loppua ajopäivinä uintitauolla. Kaiken tekemisen yrittäminen tuottaa matkan, jossa olit jatkuvasti ajoneuvossa."
+            "Ylitä raja <a data-guide=\"camping-rules-queensland\">Queenslandiin</a> ja pysähdy Noosassa niemen kävelypolulle. Hervey Baysta pääsee päiväretkelle K'garille. Saarella tarvitaan neliveto, lautta ja ajoneuvolupa. Retki vie koko päivän, joten jätä sen vuoksi yö Agnes Waterissa väliin.",
+            "Ryhävalaat lepäilevät Hervey Bayn edustalla suunnilleen heinäkuusta lokakuuhun. Agnes Waterissa on viimeinen surffiranta ennen kuin riutta katkaisee maininkien tulon. Yhdeksäs päivä on suunnitelman pisin ajomatka: tankkaa ennen kuin lähdet Yeppoonista ja uudelleen Mackayssa."
           ],
           "tips": [
-            "Noin 2400 km suoraan",
-            "Valitse kolme kohokohtaa, ei kuutta",
-            "200 km päivässä on realistinen tahti"
+            "K'gari retkellä, ei matkailuautolla",
+            "Valaita heinä-lokakuussa",
+            "Pitkä päivä: Yeppoon-Cape Hillsborough"
           ]
         },
         {
-          "heading": "Pysäkit, jotka oikeuttavat toisen yön",
+          "heading": "Päivät 10-14: tropiikki",
           "body": [
-            "Byron Bay, Noosa, Airlie Beach ja Port Douglas ovat paikkoja, joissa yksi yö jättää sinut pakkaamaan, ennen kuin olet ehtinyt tehdä mitään. Kussakin on kävelyjä, rantoja ja venematkoja, jotka vaativat kokonaisen päivän.",
-            "Niiden välillä Coffs Harbour, Hervey Bay, Rockhampton ja Townsville toimivat yhden yön läpikulkupysäkkeinä palveluineen, polttoaineineen ja <a data-guide=\"caravan-park-vs-holiday-park\">asuntovaunupuistoineen</a>. Näitä ei tarvitse tehdä kiinnostaviksi.",
-            "Jos suuntaat riutalle, Cairns ja Port Douglas ovat kaksi lähtöpistettä ja molemmat tarvitsevat ylimääräisen päivän säälle. Riuttaretkiä peruutetaan niin usein, että samana päivänä saapumisen varaus on uhkapeliä."
+            "Cape Hillsboroughissa ole rannalla heti aamun valjetessa wallabeja varten. Aja sitten lyhyt matka Airlie Beachille ja varaa veneretki seuraavalle päivälle. Jos tuuli peruu sen, jäljelle jää vielä laguuniallas, joka on ilmainen.",
+            "Katkaise ajo pohjoiseen Townsvillessä. Mission Beach on kasuaarien seutua, joten hidasta keltaisten kylttien kohdalla äläkä koskaan ruoki niitä. Cairns on kahden tunnin päässä. Jos haluat riutalle tai Daintreeseen, lisää sinne kaksi yötä äläkä yritä puristaa niitä mukaan."
           ],
           "tips": [
-            "Kaksi yötä: Byron, Noosa, Airlie, Port Douglas",
-            "Varapäivä riutan säälle",
-            "Läpikulkukaupungit eivät tarvitse mitään erityistä"
+            "Auringonnousu Cape Hillsboroughissa",
+            "Veneretki 1. kokonaisena päivänä",
+            "Hidasta kasuaarien takia"
           ]
         },
         {
-          "heading": "Kuutiomeduusat, krokotiilit ja uiminen",
+          "heading": "Polttavat meduusat, krokotiilit ja sadekausi",
           "body": [
-            "Noin Gladstonen pohjoispuolella merikuutiomeduusat (stingers) tekevät suojaamattoman meriuinnin vaaralliseksi karkeasti marraskuusta toukokuuhun. Meduusaverkot ja koko vartalon puvut ovat vakiovarotoimi ja kyltit ovat luotettavia, joten noudata niitä sen sijaan, että arvioisit sen mukaan, kuinka tyyneltä vesi näyttää.",
-            "Suistokrokotiileja on vesistöissä noin Rockhamptonista pohjoiseen, ja se sisältää joet, purot ja rannat, jotka näyttävät täysin vaarattomilta. Älä koskaan ui, perkaa kalaa tai leiriydy veden äärellä krokotiilimaassa, ja noudata jokaista varoituskylttiä.",
-            "Turvalliset uintivaihtoehdot pohjoisessa ovat valvotut rannat meduusaverkkojen sisällä, makean veden altaat, joissa kyltit vahvistavat sen, ja monet kaupunkien laguunit. Cairnsissa ja Airlie Beachilla on kummassakin erinomaiset ilmaiset julkiset laguunit juuri tästä syystä."
+            "Vaarallisia meduusoja on trooppisessa <a data-guide=\"camping-rules-queensland\">Queenslandissa</a> eniten marraskuusta toukokuuhun. Turvallisinta on uida kaupungin laguunialtaassa. Meressä pysy meduusaverkon sisäpuolella ja käytä koko kehon peittävää uimapukua, koska pienimmät meduusat pääsevät verkon silmien läpi. Pohjoisessa krokotiileja elää joissa, puroissa ja hiekkarannoilla ympäri vuoden. Vaikka kylttiä ei ole, krokotiileja voi silti olla, joten leiriydy kauas vedestä.",
+            "Syklonikausi kestää 1. marraskuuta - 30. huhtikuuta. Rankkasade voi sulkea Bruce Highwayn päiväkausiksi, useimmiten Inghamin ja Innisfailin väliltä. Toukokuusta lokakuuhun tämä matka on helppo tehdä. Tarkista QLDTraffic ennen jokaista osuutta."
           ],
           "tips": [
-            "Meduusakausi karkeasti marraskuusta toukokuuhun",
-            "Krokotiilejä Rockhamptonista pohjoiseen",
-            "Kaupunkien laguunit ovat turvallinen uintipaikka"
+            "Ui verkon takana tai laguunissa",
+            "Leiriydy kauas rantapenkasta",
+            "Parasta aikaa touko-lokakuu"
           ]
         },
         {
-          "heading": "Polttoaine, etäisyydet ja sisämaavaihtoehto",
+          "heading": "Suunnittele matka AussieCampsissa",
           "body": [
-            "Bruce Highway on rannikon selkäranka ja kantaa raskasta rekkaliikennettä, tietöitä ja tulvasulkuja <a data-guide=\"best-time-camping-australia\">sadekaudella</a>. Se ei ole maisematie suurimmalla osalla pituuttaan, mikä yllättää ihmiset, jotka odottavat merinäkymiä.",
-            "Polttoainetta on saatavilla säännöllisesti tällä reitillä, toisin kuin suurimmassa osassa Australiaa, joten suunnitteluongelma on aika eikä toimintamatka. Tienvarsiravintoloiden hinnat Townsvillen pohjoispuolella nousevat huomattavasti.",
-            "Sadekaudella, karkeasti marraskuusta huhtikuuhun, Brucen osuuksia suljetaan tulvien vuoksi ja trooppinen pohjoinen saa vakavaa sadetta. Kuiva kausi toukokuusta lokakuuhun on suoraviivainen aika ajaa tämä matka."
+            "Kokoa kolmetoista yötä matkaksi AussieCampsiin, niin näet jokaisen osuuden pituuden ja joka pysähdyksen sään. Kun siirrät yhtä yötä, näet, venyykö seuraava päivä kuuden tunnin ajoksi.",
+            "Tallenna Byron Bayn ja Noosan läheltä toinen leiripaikka, koska ensimmäinen vaihtoehto on usein täynnä. Sovellus on iPhonelle."
           ],
           "tips": [
-            "Kuiva kausi on toukokuusta lokakuuhun",
-            "Bruce Highway tulvii sadekaudella",
-            "Polttoaine ei ole täällä rajoite"
-          ]
-        },
-        {
-          "heading": "Saarikiertotiet, jotka ovat ajan arvoisia",
-          "body": [
-            "K'gari, Whitsundays ja Magnetic Island ovat tämän reitin kolme saarikiertotietä, ja kukin vaatii vähintään kaksi päivää siirtymät mukaan lukien. Kaikkien kolmen lisääminen kahteen viikkoon on se, mikä rikkoo aikataulun.",
-            "K'gari vaatii nelivedon ja ajoneuvoluvan tai retken, ja siellä on tiukat dingojen turvallisuussäännöt, joita on noudatettava. Valitse yksi saari ja tee se kunnolla sen sijaan, että kiirehtisit kaikkien kolmen läpi.",
-            "Mitkä tahansa saaret valitsetkin, varaa venematka varhain oleskelusi aikana kyseisessä kaupungissa, jotta sääperuutuksen voi siirtää eikä se mene kokonaan hukkaan.",
-            "Syklonikausi trooppisessa pohjoisessa kestää marraskuusta huhtikuuhun, ja järjestelmä voi sulkea Bruce Highwayn ja maadoittaa riuttaretket useiksi päiviksi kerrallaan."
-          ],
-          "tips": [
-            "Jokainen saari vaatii vähintään kaksi päivää",
-            "K'gari vaatii 4WD:n ja luvan",
-            "Valitse yksi, ei kolmea"
+            "Tarkista osuuksien pituudet",
+            "Varavaihtoehto Byron Bayhin ja Noosaan"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Ehtiikö Sydneystä Cairnsiin ajaa kahdessa viikossa?",
+          "Ehtii. Rannikkoa pitkin matkaa on noin 3 050 km eli noin kolme tuntia ajoa päivässä, ja Airlie Beachilla on yksi kokonainen vapaapäivä. Kolmessa tai neljässä viikossa matka on leppoisampi."
+        ],
+        [
+          "Kuinka pitkä matka Sydneystä Cairnsiin on maanteitse?",
+          "Suorinta reittiä noin 2 410 km ja 31 tuntia ajoa, tai tämän suunnitelman rannikkopysähdyksineen noin 3 050 km."
+        ],
+        [
+          "Milloin Sydneystä Cairnsiin on paras ajaa?",
+          "Toukokuusta lokakuuhun. Pohjoisessa on silloin kuivaa, ja polttavien meduusojen riski on pienempi. Syklonikausi kestää 1. marraskuuta - 30. huhtikuuta."
+        ],
+        [
+          "Voiko Pohjois-Queenslandissa uida meressä?",
+          "Marraskuusta toukokuuhun vain meduusaverkon sisäpuolella ja koko kehon peittävässä uimapuvussa. Pohjoisessa krokotiilit ovat riski ympäri vuoden, joten noudata kylttejä tai käytä Airlie Beachin ja Cairnsin ilmaisia laguunialtaita."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OSRM-reititys OpenStreetMap-aineistolla (laskettu 28.12.2026)"
+        },
+        {
+          "label": "NSW National Parks: Mungo Brush campground"
+        },
+        {
+          "label": "NSW National Parks: Wonga walk"
+        },
+        {
+          "label": "Queensland Parks: Smalleys Beach"
+        },
+        {
+          "label": "Queensland Parks: ajoneuvoluvat"
+        },
+        {
+          "label": "Queenslandin osavaltio: vaaralliset merieläimet"
+        }
+      ],
       "priceTable": null
     },
     "perth-to-broome-road-trip": {
-      "title": "Perthistä Broomeen: leirintä-road trip",
-      "description": "Valkoisia dyynejä, koralliriuttoja, punaisia rotkoja ja pitkä kirkas tie pohjoiseen. Shark Bay, Ningaloo ja Karijini matkan varrella, etäisyydet, kausi ja sadekausi.",
-      "region": "Western Australia",
-      "imageAlt": "Punaisia kallioita ja rannikkoa Western Australiassa",
-      "intro": "Länsirannikko vaihtaa väriä, kun ajat pohjoiseen Perthistä. Kalkkikivi väistyy punaisten jokirotkojen, Ningaloon veden ja Pilbaran pitkien osuuksien tieltä ennen Broomea.",
+      "title": "Perthistä Broomeen: 15 päivän automatka ja leirintä 2027",
+      "description": "Perthistä Broomeen 15 päivässä Kalbarrin, Shark Bayn, Ningaloon ja Karijinin kautta: ajoajat osuuksittain, puistoleirien maksut, tankkausvälit ja suljetut kohteet.",
+      "region": "Länsi-Australia",
+      "imageAlt": "Punaisia kallioita ja rannikkoa Länsi-Australiassa",
+      "intro": "Suoraan valtatietä pitkin Perthistä Broomeen on noin 2 215 km. Kalbarrin, Shark Bayn, Ningaloon ja Karijinin kanssa matka venyy noin 3 300 kilometriin ja 41 ajotuntiin, joten varaa 15 päivää ja matkusta toukokuun ja syyskuun välillä. Sykloni sulki Ningaloon leirit vuonna 2026, ja useat ovat yhä kiinni.",
       "sections": [
         {
-          "heading": "Perthistä Shark Bayhin",
+          "heading": "15 päivää osuus osuudelta",
           "body": [
-            "Käytä Cervantesia tai Jurien Bayta ensimmäiseen yöhön ja vieraile Pinnaclesilla päivän kuumimman osan ulkopuolella. Jatka Geraldtonin kautta Kalbarriin, jättäen aikaa sekä rannikon kallioille että sisämaan rotkonäköalapaikoille.",
-            "Shark Bay on kiertotie eikä nopea tienvarsipysähdys. Aseta tukikohta Denhamin tai lähellä olevan <a data-guide=\"caravan-park-vs-holiday-park\">asuntovaunupuiston</a> ympärille vähintään kahdeksi yöksi, jos haluat Monkey Mian, Shell Beachin ja Francois Peronin maan."
+            "Kolmena päivänä ei olla tien päällä: yksi Kalbarrissa, yksi Shark Bayssa ja yksi Ningaloossa. Neljäntenä, Karijinissa, ajetaan vain lyhyitä matkoja. Raskain päivä on Exmouthista Tom Priceen, lähes kahdeksan tuntia ratissa, joten lähde heti päivän valjettua.",
+            "Onko aikaa vähän? Jätä Karijini pois ja aja Exmouthista Port Hedlandiin rannikkoa pitkin kahdessa päivässä. Säästät kaksi päivää, mutta osavaltion hienoimmat rotkot jäävät näkemättä."
+          ],
+          "tips": [],
+          "table": {
+            "caption": "Ajo autolla ilman pysähdyksiä. OSRM-reititys OpenStreetMap-aineistolla, laskettu 28.12.2026, pyöristetty. Matkailuautolla tai perävaunun kanssa varaa enemmän aikaa.",
+            "head": [
+              "Päivä",
+              "Reitti",
+              "Matka",
+              "Ajoaika"
+            ],
+            "rows": [
+              [
+                "1",
+                "Perth, Cervantes",
+                "198 km",
+                "2 h 30 min"
+              ],
+              [
+                "2",
+                "Cervantes, Geraldton, Kalbarri",
+                "375 km",
+                "4 h 40 min"
+              ],
+              [
+                "3",
+                "Kalbarri",
+                "0 km",
+                "0 min"
+              ],
+              [
+                "4",
+                "Kalbarri, Denham",
+                "375 km",
+                "4 h 20 min"
+              ],
+              [
+                "5",
+                "Shark Bay",
+                "0 km",
+                "0 min"
+              ],
+              [
+                "6",
+                "Denham, Carnarvon",
+                "326 km",
+                "3 h 45 min"
+              ],
+              [
+                "7",
+                "Carnarvon, Coral Bay",
+                "237 km",
+                "2 h 50 min"
+              ],
+              [
+                "8",
+                "Coral Bay, Exmouth",
+                "152 km",
+                "1 h 50 min"
+              ],
+              [
+                "9",
+                "Cape Range",
+                "0 km",
+                "0 min"
+              ],
+              [
+                "10",
+                "Exmouth, Tom Price",
+                "570 km",
+                "7 h 55 min"
+              ],
+              [
+                "11",
+                "Tom Price, Karijini",
+                "109 km",
+                "1 h 30 min"
+              ],
+              [
+                "12",
+                "Karijini",
+                "0 km",
+                "0 min"
+              ],
+              [
+                "13",
+                "Karijini, Port Hedland",
+                "333 km",
+                "4 h"
+              ],
+              [
+                "14",
+                "Port Hedland, Eighty Mile Beach",
+                "246 km",
+                "3 h 15 min"
+              ],
+              [
+                "15",
+                "Eighty Mile Beach, Broome",
+                "375 km",
+                "4 h 40 min"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Mitä puistoleirit maksavat",
+          "body": [
+            "Tämän rannikon kansallispuistoleireillä maksetaan henkilöä kohti, ja paikat varataan osavaltion ParkStay-sivustolta enintään 180 päivää etukäteen Visa- tai Mastercard-kortilla. Heinäkuun matkaa varten se tarkoittaa tammikuuta. Sisäänpääsy maksaa 18 AUD ajoneuvolta ja kattaa useita puistoja saman päivän aikana. Monkey Mia veloittaa erikseen.",
+            "Kaupungeissa on <a data-guide=\"caravan-park-vs-holiday-park\">asuntovaunualueita</a> sähköpaikoilla, ja sellaista kaipaat joka kolmas yö pyykinpesun ja ilmastoinnin takia. Broome, Exmouth ja Coral Bay täyttyvät ensimmäisinä."
           ],
           "tips": [
-            "Cervantes",
-            "Kalbarri National Park",
-            "Denham"
+            "Varaa 180 päivää ennen",
+            "Maksu Visalla tai Mastercardilla",
+            "Sähköpaikka joka kolmas yö"
+          ],
+          "table": {
+            "caption": "Länsi-Australian puistoleirien maksut henkilöä kohti yöltä, tarkistettu 28.12.2026. Alle 6-vuotiaat yöpyvät ilmaiseksi.",
+            "head": [
+              "Palvelut",
+              "Aikuinen",
+              "Alennus",
+              "6-15-vuotias"
+            ],
+            "rows": [
+              [
+                "Ei palveluja",
+                "10,50 AUD",
+                "7 AUD",
+                "5 AUD"
+              ],
+              [
+                "Käymälät, pöydät tai grillit",
+                "16 AUD",
+                "10 AUD",
+                "5 AUD"
+              ],
+              [
+                "Suihkut tai katokset",
+                "21 AUD",
+                "15 AUD",
+                "5 AUD"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Ningaloo vuoden 2026 syklonin jälkeen",
+          "body": [
+            "Sykloni Narelle runteli tätä rannikkoa vuonna 2026. Tiet ja useimmat Cape Rangen leirit on avattu uudelleen. Kaikki viisi Nyinggularan kansallispuiston leiriä olivat yhä kiinni, kun tarkistimme asian 28.12.2026: Janes Bay, North Lefroy, South Lefroy Bay, Point Billie ja Winderabandi. Warrooran 14 Mile -leiri suljetaan kokonaan korjausten ajaksi 1. tammikuuta 2027 alkaen.",
+            "Osprey Bayssa on 46 paikkaa hintaan 16 AUD aikuiselta, ja Kurrajongissa on 35. Kummassakaan ei ole <a data-guide=\"camping-water-planning\">juomavettä</a>. Turquoise Bayssa virtaus kulkee etelästä pohjoiseen: kävele rantaa etelään, ajelehdi takaisin korallien yli ja nouse vedestä ennen pohjoispään hiekkakärkeä."
+          ],
+          "tips": [
+            "Tarkista ParkStay ennen lähtöä",
+            "Kaikki vesi mukaan",
+            "Nouse vedestä ennen pohjoiskärkeä"
           ]
         },
         {
-          "heading": "Ningaloo ja Karijini",
+          "heading": "Kalbarri ja Shark Bay",
           "body": [
-            "Cape Range National Park ja Exmouth ansaitsevat useita öitä. Varaa kansallispuiston leirit aikaisin kuivalla kaudella ja varmista vesi, varjo ja generaattoriolosuhteet. Coral Bay on pienempi ja usein vilkas.",
-            "Sisämaan käännös Karijinille lisää vakavasti matkaa. Tiet, kuumuus ja rotkoille pääsy muuttuvat olosuhteiden mukaan. Yövy valtuutetulla leirintäalueella ja kanna enemmän vettä kuin rannikkopäivä antaisi ymmärtää."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Pilbarasta Broomeen",
-          "body": [
-            "Katkaise viimeinen osuus Port Hedlandin tai Eighty Mile Beachin ympärillä sen sijaan, että pakottaisit hyvin pitkän päivän. Tienvarsiravintoloilla voi olla rajalliset aukioloajat, joten tankkaa ennen kuin tarvitset.",
-            "Broomessa on helppo pysäyttää liike hetkeksi. <a data-guide=\"caravan-park-vs-holiday-park\">Asuntovaunupuistot</a> varataan loppuun kuivalla kaudella, erityisesti koulujen lomien ja suurten tapahtumien aikaan. Varaa ennen kuin lähdet Pilbarasta."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Etäisyydet muuttavat suunnittelua",
-          "body": [
-            "Perthistä Broomeen on karkeasti 2200 kilometriä ja kaupungit ovat kaukana toisistaan, pitkillä osuuksilla, joilla seuraava polttoaine on useiden satojen kilometrien päässä. Tämä on matka, jolla toimintamatkan suunnittelu lakkaa olemasta teoreettista.",
-            "Kymmenen päivää on vähimmäismäärä, joka sallii pysähdykset Kalbarrissa, Shark Bayssa, Coral Bayssa ja Exmouthissa. Kaksi viikkoa antaa lisätä Karijinin, joka on reitin paras yksittäinen kiertotie ja lisää noin 600 kilometriä.",
-            "Varaa majoitus Exmouthissa, Coral Bayssa ja Broomessa kuivalla kaudella, koska ne täyttyvät etelän matkaajista, jotka pakenevat talvea, eikä ylikapasiteettia ole."
+            "Käy Kalbarrissa Nature's Windowlla ja jokirotkolla aikaisin. Marraskuusta maaliskuuhun Loop Trail on suljettu kello 7:n jälkeen kuumuuden takia. Geraldtonin ja Carnarvonin välillä on Northamptonin jälkeen vain tienvarsiasemia, joten tankkaa Geraldtonissa.",
+            "Shark Bay on kaukana valtatieltä, ja siksi siellä ollaan kaksi yötä. Katso Hamelin Poolin stromatoliitit ja Shell Beach menomatkalla ja Monkey Mia seuraavana aamuna."
           ],
           "tips": [
-            "Karkeasti 2200 km",
-            "Kymmenen päivää vähintään, kaksi viikkoa parempi",
-            "Kuiva kausi varataan loppuun pohjoisessa"
+            "Kesällä Loop Trail ennen klo 7",
+            "Tankkaa Geraldtonissa",
+            "Kaksi yötä Denhamissa"
           ]
         },
         {
-          "heading": "Ningaloo on syy mennä",
+          "heading": "Karijini: vesi, kylmyys ja äkkitulvat",
           "body": [
-            "Ningaloo Reef tulee muutaman metrin päähän rannasta Coral Bayssa ja Turquoise Bayssa, mikä tekee siitä maan helppopääsyisimmän suuren riutan. Voit snorklata suoraan hiekalta ilman venettä.",
-            "Valashairetket kulkevat karkeasti maaliskuusta heinäkuuhun ja ryhävalasuinnit myöhemmin kaudella. Molemmat varataan loppuun ja molemmat riippuvat säästä, joten varaa ylimääräinen päivä ja varaa aikaisin oleskelusi aikana eikä lopussa.",
-            "Turquoise Baylla on virran mukana kulkeva snorklausreitti, jossa virta kantaa sinut riutan mukana. Nouse ylös ennen eteläpäässä olevaa hiekkasärkkää, koska virta jatkuu sen ohi ja takaisin uiminen sitä vastaan on aidosti vaikeaa."
+            "Dales Campgroundilla on 153 sähkötöntä paikkaa, ei <a data-guide=\"campfires-camping-australia\">nuotioita</a> eikä juomavettä. Lähimmät suihkut ovat 12 km:n päässä vierailukeskuksessa, joka on kiinni joulukuusta helmikuuhun. Puiston toisella puolella olevassa Karijini Eco Retreatissa on sähköpaikkoja. Tankkaa Tom Pricessa, sillä puistossa ei saa polttoainetta.",
+            "Näissä rotkoissa on kuollut ihmisiä. Älä koskaan mene rotkoon, jos missään lähistöllä sataa. Jouluna 2026 sattuneiden rankkasateiden jälkeen Weanon, Hancockin ja Dalesin rotkot suljettiin. Altaat pysyvät hyvin kylminä huhtikuusta syyskuuhun, joten ota märkäpuvun yläosa."
           ],
           "tips": [
-            "Snorklaa suoraan rannalta",
-            "Valashait karkeasti maaliskuusta heinäkuuhun",
-            "Poistu Turquoise Bayn virrasta ajoissa"
+            "Polttoaine ja ruoka Tom Pricesta",
+            "Jos sataa, ei rotkoon",
+            "Uimiseen jotain lämmintä päälle"
           ]
         },
         {
-          "heading": "Karijini ja rotkot",
+          "heading": "Kuumuus, sadekausi ja viimeinen osuus pohjoiseen",
           "body": [
-            "Karijini National Park sijaitsee sisämaassa rannikolta ja sisältää <a data-guide=\"camping-rules-western-australia\">Western Australian</a> parhaan rotkomaan, Dales Gorge, Hancock Gorge ja Weano kaikki tarjoavat uintia syvissä altaissa. Puisto on syrjäinen ja sinne johtavat tiet sisältävät päällystämättömiä osuuksia.",
-            "Rotkokävelyt on luokiteltu ja jotkin ovat aidosti vakavia, sisältäen kiipeämistä, kylmää vettä ja ahtaita tiloja. Ihmisiä on kuollut näissä rotkoissa, ja salamatulva sateen jälkeen on erityinen vaara. Älä mene rotkoon, jos sadetta ennustetaan missä tahansa ylävirrassa.",
-            "Puiston sisällä ei ole polttoainetta ja lähimmät palvelut ovat Tom Pricessä tai Auskissa. Saavu täydellä tankilla, runsaalla vedellä ja riittävällä ruoalla, koska leirintäalueet ovat perustasoa eikä kauppaa ole."
+            "Kuiva kausi kestää toukokuusta lokakuuhun. Marraskuusta huhtikuuhun syklonit ja tulvat sulkevat teitä koko Pilbaran alueella, ja kuumuus tekee leiriytymisestä tuskallista. Ota mukaan kymmenen litraa vettä henkeä kohti jokaiselle päivälle, jonka olet poissa kaupungeista, ja vähän vielä varalle.",
+            "Tie Port Hedlandista Broomeen on pitkä, tasainen ja autio. Pardoon ja Sandfiren tienvarsiasemat ovat tärkeimmät tankkauspaikat. Katkaise matka Eighty Mile Beachilla ja lisää loppuun yö tai pari Broomessa."
           ],
           "tips": [
-            "Ei polttoainetta Karijinin sisällä",
-            "Rotkot tulvivat äkillisesti sateen jälkeen",
-            "Jotkin kävelyt ovat aidosti vakavia"
+            "Parasta aikaa touko-syyskuu",
+            "10 litraa henkeä kohti päivässä",
+            "Älä aja hämärässä"
           ]
         },
         {
-          "heading": "Kausi, kuumuus ja sadekausi",
+          "heading": "Suunnittele matka AussieCampsissa",
           "body": [
-            "Tämä reitti toimii kuivalla kaudella, karkeasti toukokuusta lokakuuhun, kun pohjoinen on lämmin ja kuiva ja tiet auki. <a data-guide=\"best-time-camping-australia\">Sadekausi</a> tuo äärimmäisen kuumuuden, kosteuden, syklonit ja tiesulut kautta Pilbaran ja Kimberleyn.",
-            "Kuivallakin kaudella päivälämpötilat Carnarvonin pohjoispuolella ovat korkeita ja aurinko on ankara. Kanna paljon enemmän vettä kuin tuntuu tarpeelliselta, aloita kävelyt aikaisin ja kohtele keskipäivää aikana olla jossakin varjossa.",
-            "Syklonikausi kestää karkeasti marraskuusta huhtikuuhun luoteessa. Jos matkustat tuossa ikkunassa, seuraa varoituksia päivittäin ja ymmärrä, että sykloni sulkee teitä ja kaupunkeja vähäisellä varoituksella."
+            "Lisää neljätoista yöpymistä matkaksi AussieCampsiin, niin se näyttää kunkin osuuden pituuden. Näin näet 570 km:n päivän tulossa.",
+            "Tallenna jokaisen puistoleirin pariksi <a data-guide=\"caravan-park-vs-holiday-park\">asuntovaunualue</a> siltä varalta, että ParkStay ilmoittaa sulkemisesta. Paikkojen tiedot avautuvat ilman verkkoyhteyttä, jota ei suurimmalla osalla tästä tiestä ole. Sovellus on iPhonelle."
           ],
           "tips": [
-            "Kuiva kausi on toukokuusta lokakuuhun",
-            "Syklonit marraskuusta huhtikuuhun",
-            "Kävele aikaisin, lepää keskipäivän yli"
-          ]
-        },
-        {
-          "heading": "Shark Bay ja välipysäkit",
-          "body": [
-            "Shark Bay on maailmanperintöalue, jossa on Monkey Mian delfiinit, Hamelin Poolin stromatoliitit ja Shell Beach, joka on kokonaan simpukankuorista metrien syvyyteen. Se on merkittävä kiertotie valtatieltä ja koko päivän arvoinen.",
-            "Kalbarri sijaitsee Perthin ja Shark Bayn välillä rannikon kallioineen ja sisämaan rotkoineen, Nature's Window mukaan lukien. Puisto sulkee polkuja äärimmäisessä kuumuudessa, joten kesävierailut vaativat aikaisen aloituksen.",
-            "Broome itse ansaitsee kaksi yötä Cable Beachia, Staircase to the Moonia oikeina päivämäärinä ja helmenkalastushistoriaa museossa.",
-            "Karijini ja Ningaloo sijaitsevat molemmat kaukana valtatieltä, joten päätä, kumman sisällytät, ennen kuin lähdet Perthistä, sen sijaan että yrittäisit mahduttaa molemmat tiukkaan aikatauluun."
-          ],
-          "tips": [
-            "Shark Bay on koko päivän kiertotie",
-            "Kalbarri sulkee polkuja kuumuudessa",
-            "Stromatoliitit ovat nähtävyys"
+            "Jokaiselle puistoleirille varapaikka",
+            "Tallenna kaikki ennen Geraldtonia"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Kauanko ajomatka Perthistä Broomeen kestää?",
+          "Suora reitti on noin 2 215 km ja 26 tuntia ratissa, eli kolmesta neljään päivää. Kalbarrin, Shark Bayn, Ningaloon ja Karijinin kanssa varaa 15 päivää noin 3 300 kilometriin."
+        ],
+        [
+          "Milloin Perthistä Broomeen on paras ajaa?",
+          "Toukokuusta syyskuuhun. Silloin on kuivaa ja päivät ovat lämpimiä. Marraskuusta huhtikuuhun syklonit ja tulvat voivat sulkea teitä, ja kuumuus on äärimmäistä."
+        ],
+        [
+          "Ovatko Ningaloon leirintäalueet auki sykloni Narellen jälkeen?",
+          "Useimmat Cape Rangen kansallispuiston leirit ovat taas auki. Kaikki viisi Nyinggularan kansallispuiston leiriä olivat yhä kiinni 28.12.2026, ja 14 Mile suljetaan 1. tammikuuta 2027 alkaen. Tarkista ParkStay ennen lähtöä."
+        ],
+        [
+          "Tarvitaanko Perthistä Broomeen 4WD-nelivetoa?",
+          "Ei. Päätie on päällystetty, ja matkailuautolla pääsee Kalbarriin, Exmouthiin ja Cape Rangeen. Karijinissa on jonkin verran sorateitä, joten kysy niiden kunnosta sateen jälkeen ja tarkista vuokrasopimuksesi."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OSRM-reititys OpenStreetMap-aineistolla (laskettu 28.12.2026)"
+        },
+        {
+          "label": "Explore Parks WA: leirintämaksut"
+        },
+        {
+          "label": "Explore Parks WA: Cape Rangen kansallispuisto"
+        },
+        {
+          "label": "Explore Parks WA: Karijinin kansallispuisto"
+        },
+        {
+          "label": "Explore Parks WA: Kalbarrin kansallispuisto"
+        }
+      ],
       "priceTable": null
     },
     "brisbane-to-cape-tribulation": {
@@ -2194,109 +2617,274 @@
       "priceTable": null
     },
     "south-west-wa-camping-loop": {
-      "title": "South West WA:n leirintäkierros Perthistä",
-      "description": "Viinitiloja, jättiläismäisiä karri-metsiä ja graniittilahtia Western Australian vihreällä reunalla. Margaret River, karrimetsät, Albany, Esperance ja luonnonkukkien kausi.",
-      "region": "Western Australia Coast",
-      "imageAlt": "Turkoosi lahti Lounais-Western Australiassa",
-      "intro": "Perthistä Esperanceen -kierros voi viedä kymmenen päivää, mutta kaksi viikkoa antaa Margaret Riverin, karri-metsien ja etelärannikon tuntua paikoilta eikä polttoainepysäkeiltä.",
+      "title": "Lounais-Australian automatka: 12 päivän leirireitti 2027",
+      "description": "12 päivän rengasmatka Perthistä: Margaret River, karrimetsä, Albany, Esperance ja Wave Rock. Päivämatkat, puistoleirit, hinnat ja kiipeilypuut.",
+      "region": "Länsi-Australian rannikko",
+      "imageAlt": "Turkoosi lahti Lounais-Australiassa",
+      "intro": "Tämä rengasreitti kiertää Margaret Riverin, karrimetsän, Albanyn ja Esperancen valkoiset hiekat ja oikaisee kotiin Wave Rockin ohi. Matkaa on 12 päivässä noin 2 150 km, ja sen voi tehdä kokonaan tavallisella henkilöautolla tai matkailuautolla. Tule syys- tai lokakuussa villikukkien ja valaiden takia, tai maaliskuussa lämpimän veden takia ilman ruuhkia.",
       "sections": [
         {
-          "heading": "Perthistä niemille",
+          "heading": "Rengasreitti 12 päivässä",
           "body": [
-            "Suuntaa etelään Bunburyn kautta kohti Busseltonia ja Margaret Riveria. <a data-guide=\"caravan-park-vs-holiday-park\">Asuntovaunupuistoja</a> on runsaasti, kun taas kansallispuiston leirit vaativat tarkempaa huomiota varaukseen, veteen ja paloolosuhteisiin.",
-            "Hamelin Bay ja niemet ovat alttiita vaihtuvalle tuulelle. Valitse rannikon puoli, joka sopii ennusteeseen, sen sijaan että lukitsisit jokaisen yön kuukausia etukäteen."
+            "Kolmessa paikassa ollaan kaksi yötä: Margaret Riverissä, Albanyssa ja Lucky Bayssa. Ainoa puurtaminen on paluu, yli viisi tuntia Hydeniin, ja päivän päätteeksi Wave Rock korvaa vaivan.",
+            "Jos sinulla on kymmenen päivää, käänny kotiin Albanyssa ja aja Albany Highwayta Perthiin, 426 km. Silloin Esperance jää pois, joten tee näin vain, jos on pakko."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Ajo autolla ilman pysähdyksiä. OSRM-reititys OpenStreetMap-aineistolla, laskettu 28.12.2026, pyöristetty.",
+            "head": [
+              "Päivä",
+              "Reitti",
+              "Matka",
+              "Ajoaika"
+            ],
+            "rows": [
+              [
+                "1",
+                "Perth, Busselton, Margaret River",
+                "274 km",
+                "3 h 25 min"
+              ],
+              [
+                "2",
+                "Margaret River",
+                "0 km",
+                "0 min"
+              ],
+              [
+                "3",
+                "Margaret River, Augusta, Pemberton",
+                "168 km",
+                "2 h 5 min"
+              ],
+              [
+                "4",
+                "Pemberton, Walpole",
+                "120 km",
+                "1 h 35 min"
+              ],
+              [
+                "5",
+                "Walpole, Denmark, Albany",
+                "120 km",
+                "1 h 40 min"
+              ],
+              [
+                "6",
+                "Albany",
+                "0 km",
+                "0 min"
+              ],
+              [
+                "7",
+                "Albany, Bremer Bay",
+                "181 km",
+                "2 h 15 min"
+              ],
+              [
+                "8",
+                "Bremer Bay, Hopetoun",
+                "261 km",
+                "3 h 5 min"
+              ],
+              [
+                "9",
+                "Hopetoun, Esperance, Lucky Bay",
+                "251 km",
+                "3 h 15 min"
+              ],
+              [
+                "10",
+                "Lucky Bay",
+                "0 km",
+                "0 min"
+              ],
+              [
+                "11",
+                "Lucky Bay, Esperance, Hyden",
+                "446 km",
+                "5 h 25 min"
+              ],
+              [
+                "12",
+                "Hyden, Perth",
+                "331 km",
+                "4 h 5 min"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Karri-maasta Albanyyn",
+          "heading": "Leirit ja hinnat matkan varrella",
           "body": [
-            "Pemberton ja Walpole vaihtavat surffin korkeaan metsään, viileämpiin öihin ja mutkaisiin teihin. Anna märille varusteille aikaa kuivua ja katso villieläimiä varjoisilla osuuksilla.",
-            "Albany on erinomainen kahden yön nollaus historialla, rannikkokävelyillä, ruoalla ja korjauksilla. Kesä pysyy palokautena silloinkin, kun metsä tuntuu vihreältä."
+            "Kansallispuistojen leirit ovat syy tehdä tämä reitti, ja parhaat on varattava verkossa, enintään 180 päivää etukäteen. Kukin voi varata vain yhden paikan, joten ystävien pitää tehdä oma varauksensa. Millään leirillä ei ole sähköä.",
+            "Sisäänpääsy maksaa useimmissa puistoissa 18 AUD ajoneuvolta. Se maksetaan kerran koko oleskelulta ja kattaa useita puistoja saman päivän aikana. Leeuwin-Naturalisteen, jossa Conto sijaitsee, ei ole pääsymaksua."
           ],
           "tips": [
-            "Pemberton",
-            "Walpole",
-            "Albany"
+            "Varaa Lucky Bay ensin",
+            "Yksi paikka henkilöä kohti",
+            "Täytä vesisäiliö kaupungeissa"
+          ],
+          "table": {
+            "caption": "Hinta kahdelta aikuiselta yöltä. Puistoleirit: osavaltion maksut palvelutason mukaan, tarkistettu 28.12.2026. Asuntovaunualueet: keskiviikko 17. helmikuuta 2027.",
+            "head": [
+              "Leiri",
+              "Lähellä",
+              "Kahdelta",
+              "Sähkö"
+            ],
+            "rows": [
+              [
+                "Conto",
+                "Margaret River",
+                "Alk. 32 AUD",
+                "Ei"
+              ],
+              [
+                "Warren",
+                "Pemberton",
+                "Alk. 32 AUD + sisäänpääsy",
+                "Ei"
+              ],
+              [
+                "Shannon",
+                "Pembertonista Walpoleen",
+                "Alk. 32 AUD + sisäänpääsy",
+                "Ei"
+              ],
+              [
+                "Bettys Beach",
+                "Albany",
+                "Ilmainen",
+                "Ei"
+              ],
+              [
+                "Bremer Bay Caravan Park",
+                "Bremer Bay",
+                "45 AUD",
+                "Kyllä"
+              ],
+              [
+                "Hopetoun Beachside",
+                "Hopetoun",
+                "45 AUD",
+                "Kyllä"
+              ],
+              [
+                "Lucky Bay",
+                "Esperance",
+                "42 AUD + sisäänpääsy",
+                "Ei"
+              ],
+              [
+                "Pink Lake Holiday Park",
+                "Esperance",
+                "54 AUD",
+                "Kyllä"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Margaret River ilman turistibussia",
+          "body": [
+            "Conto on suuri leiri puiden keskellä, 4 km rannalta. Siellä ei ole <a data-guide=\"camping-water-planning\">juomavettä</a>. Sieltä käsin ehtii yhdessä päivässä kävellä pätkän Cape to Cape Trackia, käydä Lake Cave -luolassa ja ajaa Boranupin karripuiden läpi.",
+            "Valitse yksi luola, älä kolmea, ja tuulen mukaan yksi rannikon pätkä. Jos haluat maistella viinejä, varaa kuljettaja. Viinitilojen maistelutuvat ovat liian kaukana toisistaan kävellen kierrettäviksi."
+          ],
+          "tips": [
+            "Vesi mukaan ennen Contoa",
+            "Yksi luola riittää"
           ]
         },
         {
-          "heading": "Esperance ja Cape Le Grand",
+          "heading": "Karrimetsä ja kiipeilypuut",
           "body": [
-            "Ajo Albanysta Esperanceen on tarpeeksi pitkä ansaitakseen tauon. Saavu Cape Le Grandille ruoan, veden ja vahvistetun leirintäalueen kanssa, jos yövyt puiston sisällä.",
-            "Rannalle pääsy ei ole lupaus siitä, että jokainen ajoneuvo kuuluu hiekalle. Tarkista paikalliset olosuhteet, rengasneuvot ja vuokrauksen poikkeukset ennen päällystettyjen teiden jättämistä."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Luonnonkukat ja kausi",
-          "body": [
-            "<a data-guide=\"camping-rules-western-australia\">Western Australian</a> luonnonkukkakausi kestää karkeasti elokuusta marraskuuhun, siirtyen etelään vuoden edetessä, ja lounaisosa on parhaimmillaan syys- ja lokakuussa. Se on yksi planeetan suurimmista luonnonkukkanäytöksistä.",
-            "Kevät on myös silloin, kun valaat ohittavat ja sää on leuto, mikä tekee siitä yksittäisen parhaan ikkunan tälle kierrokselle. Kesä on kuuma ja kuiva sisämaassa, vaikka rannikko pysyy miellyttävänä.",
-            "Talvi tuo sadetta ja kylmää lounaiseen, ja vaikka metsät ovat siinä kauniita, leirintä on huomattavasti vähemmän mukavaa ja jotkin päällystämättömät polut muuttuvat vaikeiksi."
+            "Pembertonin lähellä oleva Gloucester Tree avattiin uudelleen kesäkuussa 2026. Siinä kiivetään metallitappeja pitkin ilman valjaita näköalatasanteelle 37 metrin korkeuteen. Bicentennial Tree on kunnostettavana, ja toistaiseksi sinne voi kiivetä vain ensimmäiselle tasanteelle 20 metriin. Kumpikaan ei sovi lapsille, ja molemmat ovat tuulella tai sateella kurjia.",
+            "Warrenissa on joen rannalla vain kuusi paikkaa. Jos se on täynnä, Shannon on suurempi. Walpolen lähellä Tree Top Walk vie tingle-puiden latvojen tasolle ramppia pitkin, eikä kiivetä tarvitse lainkaan."
           ],
           "tips": [
-            "Luonnonkukat elokuusta marraskuuhun",
-            "Syys- ja lokakuu ovat huippu",
-            "Kevät yhdistää kukat ja valaat"
+            "Gloucester Tree: 37 m, ei valjaita",
+            "Bicentennial Tree: nyt 20 m",
+            "Muille Tree Top Walk"
           ]
         },
         {
-          "heading": "Karri-metsät ja kiipeiltävät puut",
+          "heading": "Albanysta Lucky Bayhin",
           "body": [
-            "Pembertonin ja Walpolen ympärillä olevat karri-metsät sisältävät joitakin maailman korkeimmista lehtipuista. Valley of the Giants Tree Top Walk lähellä Walpolea on ripustettu kävelysilta neljäkymmentä metriä ylhäällä latvuston halki.",
-            "Gloucester Tree ja Dave Evans Bicentennial Tree ovat kiivettäviä palotorneja, joiden runkoon on ajettu metallipiikkejä ilman turvavaljaita. Ne ovat aidosti alttiita eivätkä sovi kenellekään, joka on epävarma korkeuksista.",
-            "Beedelup Falls ja Karri Forest Explorer -ajoreitti yhdistävät metsämaan parhaat paikat, ja siinä on useita leirintäalueita. Varaa WA:n puistojärjestelmän kautta huippusesongilla."
+            "Käy Albanyssa National Anzac Centressä sekä Gapilla ja Natural Bridgellä. Sen jälkeen rannikko autioituu. Bremer Bay ja Hopetoun sijaitsevat Fitzgerald Riverin kansallispuiston kummassakin päässä, ja puistossa on keväällä parhaat villikukat.",
+            "Lucky Bayssa on 56 sorapaikkaa, suihkut, joiden vesi voi olla kylmää, ja kenguruita rannalla. Tiettyä paikkaa ei voi varata, joten saavu lounasaikaan mennessä. Ei nuotioita, ei koiria eikä <a data-guide=\"camping-water-planning\">juomavettä</a>. Hanki vesi, polttoaine ja ruoka Esperancesta."
           ],
           "tips": [
-            "Tree Top Walk Walpolessa",
-            "Kiipeilypuissa ei ole valjaita",
-            "Varaa WA:n puistojen paikat keväällä"
+            "Lucky Bayhin lounasaikaan mennessä",
+            "Ostokset Esperancessa",
+            "Älä ruoki kenguruita"
           ]
         },
         {
-          "heading": "Margaret River ja rannikko",
+          "heading": "Vuodenajat, aallokko ja tulet",
           "body": [
-            "Margaret River on viinialue, mutta rannikko on syy leiriytyä täällä, surffipaikkojen, kalkkikiviluolien ja Cape to Cape -polun jonolla, joka kulkee 123 kilometriä kahden majakan välillä.",
-            "Jewel-, Lake- ja Mammoth-luolat ovat erikseen lipullisia ja kannattaa valita niiden välillä kaikkien tekemisen sijaan. Ngilgi Cave lähellä Yallingupia on helpoimmin saavutettava.",
-            "Viinitilojen maistelut perivät usein maksun, joka hyvitetään ostoksen yhteydessä, ja pyöräily niiden välillä ei ole täällä käytännöllistä, koska etäisyydet ovat suurempia kuin miltä näyttävät. Käytä retkeä, jos haluat maistella kunnolla."
+            "Villikukat etenevät etelään elokuusta marraskuuhun. Syys- ja lokakuu ovat täällä parhaat kuukaudet, ja valaat ovat vielä lähellä rantaa. Talvi on märkä ja viileä. Joulukuusta maaliskuuhun on kuivaa, joulun aikaan on ruuhkaa, ja <a data-guide=\"campfires-camping-australia\">tulentekokiellot</a> ovat yleisiä sielläkin, missä metsä näyttää vihreältä.",
+            "Monilla näistä rannoista ei ole rantavahteja, mutta on voimakkaita merivirtoja ja joskus haita. Ui Greens Poolissa Denmarkin lähellä, missä graniittilohkareet pitävät avomeren loitolla. Pysy poissa märiltä kallioilta tällä rannikolla: aallot ovat huuhtoneet ihmisiä niiltä mereen."
           ],
           "tips": [
-            "Cape to Cape -polku on 123 km",
-            "Valitse yksi tai kaksi luolaa",
-            "Viinitilat ovat liian hajallaan pyöräiltäviksi"
+            "Kukat syys-lokakuussa",
+            "Ui Greens Poolissa",
+            "Ei märille kallioille"
           ]
         },
         {
-          "heading": "Hait, virrat ja turvallinen uiminen",
+          "heading": "Suunnittele reitti AussieCampsissa",
           "body": [
-            "Lounaisrannikolla on aitoa surffia ja voimakkaita virtauksia, ja monet rannat ovat valvomattomia. Ui lippujen välissä siellä, missä niitä on, ja missä ei ole, ole varovainen veteen menon suhteen lainkaan.",
-            "Valkohaita on tällä rannikolla ja tapauksia on ollut. Käytännön vastaus on välttää aamunkoitto, iltahämärä ja sameaa vettä, välttää uimista yksin ja noudattaa kaikkia rannan sulkemisia kiistelemättä.",
-            "Rip-virrat aiheuttavat paljon enemmän vaivaa kuin hait. Jos jäät sellaiseen, älä ui sitä vastaan: ui rannan suuntaisesti, kunnes olet vedon ulkopuolella, tai kellu ja merkitse apua."
+            "Lisää yksitoista yötä AussieCamps-matkaksi, niin näet kunkin osuuden pituuden ja Esperancen sään jo ollessasi Margaret Riverissä.",
+            "Tallenna jokaisen puistoleirin pariksi <a data-guide=\"caravan-park-vs-holiday-park\">asuntovaunualue</a>. Tiedot avautuvat ilman kenttää, jonka menetät metsässä ja taas Albanyn itäpuolella. Sovellus on iPhonelle."
           ],
           "tips": [
-            "Monet rannat ovat valvomattomia",
-            "Vältä aamunkoittoa, iltahämärää ja samea vesi",
-            "Ui rinnakkain ulos rip-virrasta"
-          ]
-        },
-        {
-          "heading": "Albany ja etelärannikko",
-          "body": [
-            "Albanyssa on National Anzac Centre, yksi maan parhaista museoista, sekä Gap ja Natural Bridge graniittirannikolla lähellä. Torndirrup-niemimaa on altis ja henkeäsalpaava.",
-            "Denmark ja Walpole Albanyn ja Pembertonin välillä sisältävät Valley of the Giantsin ja Greens Poolin, jossa graniittilohkareet suojaavat tyyntä uima-aluetta. Tämä rannikko on viileämpi ja märempi kuin Margaret Riverin puoli.",
-            "Fremantle ja Rottnest Island sulkevat kierroksen Perthin päässä, ja Rottnest on autottomien päiväretki, johon pääsee lautalla.",
-            "Luonnonkukkien ajoitus muuttuu vuosittain sateen mukaan, joten tarkista ajantasaiset raportit sen sijaan, että olettaisit kiinteän päivämäärävälin suunnitellessasi kevätmatkaa."
-          ],
-          "tips": [
-            "National Anzac Centre Albanyssa",
-            "Greens Pool on suojaisa uimapaikka",
-            "Etelärannikko on viileämpi ja märempi"
+            "Puistoleiri ja varapaikka kaupungissa",
+            "Tallenna ennen Pembertonia"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Kauanko Lounais-Australian automatkaan kannattaa varata?",
+          "Koko rengasreittiin Margaret Riverin, Albanyn ja Esperancen kautta 12 päivää, matkaa on noin 2 150 km. Kymmenen päivää riittää, jos käännyt takaisin Albanyssa."
+        ],
+        [
+          "Voiko Pembertonin lähellä yhä kiivetä puihin?",
+          "Voi. Gloucester Tree avattiin uudelleen kesäkuussa 2026, ja siinä pääsee 37 metriin. Bicentennial Tree on kunnostuksen ajan auki vain ensimmäiselle tasanteelle 20 metriin."
+        ],
+        [
+          "Paljonko leiriytyminen Lucky Bayssa maksaa?",
+          "21 AUD aikuiselta ja 5 AUD 6-15-vuotiaalta lapselta yöltä sekä 18 AUD puiston sisäänpääsy ajoneuvoa kohti. Varaus on tehtävä verkossa, enintään 180 päivää etukäteen."
+        ],
+        [
+          "Milloin Lounais-Australiassa on villikukka-aika?",
+          "Elokuusta marraskuuhun, ja kukinta etenee etelään kuukausien mittaan. Margaret Riverin ja Esperancen välillä syys- ja lokakuu ovat parhaat."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OSRM-reititys OpenStreetMap-aineistolla (laskettu 28.12.2026)"
+        },
+        {
+          "label": "Explore Parks WA: leirintämaksut"
+        },
+        {
+          "label": "Explore Parks WA: Conto Campground"
+        },
+        {
+          "label": "Explore Parks WA: Warren Campground"
+        },
+        {
+          "label": "Explore Parks WA: Lucky Bay Campground"
+        },
+        {
+          "label": "Explore Parks WA: Gloucester Tree"
+        },
+        {
+          "label": "Explore Parks WA: Dave Evans Bicentennial Tree"
+        }
+      ],
       "priceTable": null
     },
     "victoria-high-country-camping": {
@@ -6148,120 +6736,228 @@
       "priceTable": null
     },
     "camping-packing-list-australia": {
-      "title": "Australian leirintäpakkauslista",
-      "description": "Pakkaa kuumuutta, kylmää, hyönteisiä, pitkiä ajomatkoja, yksinkertaisia aterioita ja kuuluvuuden ulkopuolella olevia öitä varten. Suoja, ruoanlaitto, ensiapu, talteenottovarusteet ja mitä jättää kotiin.",
+      "title": "Australian leirintä: pakkauslista 2027 matkatyypin mukaan",
+      "description": "Leirintä Australiassa, pakkauslista kahdelle: paljonko vettä mukaan, mitä rannikko, outback ja pohjoinen muuttavat ja mitä kannattaa ostaa perillä.",
       "region": "Australia",
       "imageAlt": "Leirintävarusteita pakattuna ajoneuvon viereen",
-      "intro": "Paras pakkauslista sopii reittiin ja ajoneuvoon. Aloita turvallisuudesta ja unesta ja lisää mukavuutta vain niin kauan kuin tilaa ja hyötykuormaa on.",
+      "intro": "Kaikki, mitä kaksi ihmistä tarvitsee leirintään Australiassa, mahtuu yhteen pieneen autoon, ja useimmin unohtuvat vesiastiat, varjo ja kaksi leveää sidettä. Ensimmäisessä taulukossa on perusvarustus auto- ja telttaretkelle. Toisessa näkyy, mitä rannikko, outback, tropiikki ja vuoristo vaativat lisää. Jos vuokraat matkailuauton, ohita vuodevaatteiden ja keittiön rivit.",
       "sections": [
         {
-          "heading": "Uni ja suoja",
+          "heading": "Perusluettelo kahdelle",
           "body": [
-            "Pakkaa tuulelle ja sateelle sopiva suoja, maakerros, eristys ja makuupussi kylmintä odotettua yötä varten. Testaa jokainen sauva, venttiili ja vetoketju ennen lähtöä.",
-            "Kanna otsalamppua jokaiselle henkilölle ja pidä yksi saatavilla ennen kuin leiri on pystytetty."
+            "Kaikki tässä mahtuu pieneen autoon, kun takapenkki on kaadettu. Pakkaa auto taulukon viimeisestä rivistä alkaen, niin suoja ja valo tulevat ensimmäisinä esiin, kun saavut pimeällä.",
+            "Pystytä teltta kerran kotona. Niin huomaat helpoimmin puuttuvan kaaren tai vuotavan makuualustan."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Mitä kaksi ihmistä tarvitsee minkä tahansa pituiselle auto- ja telttaretkelle.",
+            "head": [
+              "Ryhmä",
+              "Pakkaa",
+              "Määrä"
+            ],
+            "rows": [
+              [
+                "Suoja",
+                "Teltta, varakiilat, pohjakangas",
+                "1"
+              ],
+              [
+                "Varjo",
+                "Tarppi tai markiisi, tolpat ja narut",
+                "1"
+              ],
+              [
+                "Nukkuminen",
+                "Makuualusta, makuupussi, tyyny",
+                "2 kpl kutakin"
+              ],
+              [
+                "Valo",
+                "Otsalamppu ja varaparistot",
+                "2"
+              ],
+              [
+                "Vesi",
+                "10 litran hanallinen vesiastia",
+                "2 tai enemmän"
+              ],
+              [
+                "Keittiö",
+                "Keitin, kaasu, kattila, pannu, veitsi, sytytin",
+                "1 setti"
+              ],
+              [
+                "Ruoka",
+                "Kylmälaukku tai jääkaappi, tiivis ruokalaatikko",
+                "1 kumpaakin"
+              ],
+              [
+                "Pesu",
+                "Vati, saippua, roskapussit, vessapaperi",
+                "1 setti"
+              ],
+              [
+                "Aurinko",
+                "Leveälierinen hattu, aurinkovoide SK 50, aurinkolasit",
+                "2 kpl kutakin"
+              ],
+              [
+                "Hyönteiset",
+                "Karkote, hyttyspäähine",
+                "2 kpl kutakin"
+              ],
+              [
+                "Ensiapu",
+                "Ensiapulaukku ja leveät joustositeet",
+                "2 sidettä tai enemmän"
+              ],
+              [
+                "Vaatteet",
+                "Fleece, sadetakki, umpikengät",
+                "2 kpl kutakin"
+              ],
+              [
+                "Virta",
+                "12 voltin laturi ja varavirtalähde",
+                "1 kumpaakin"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Vesi, ruoka ja ruoanlaitto",
+          "heading": "Mikä muuttuu matkan mukaan",
           "body": [
-            "Käytä elintarvikekelpoisia vesiastioita, yksinkertaista keitintä siellä missä se on sallittu ja aterioita, jotka pysyvät hyödyllisinä, jos sää viivästyttää matkaa. Säilytä ruoka poissa villieläimiltä.",
-            "Tarkista tuli- ja kaasurajoitukset. Älä koskaan kokkaa tai käytä polttoainelaitetta suljetussa nukkumatilassa."
+            "Australiassa on monta ilmastoa. Aavikolla heinäkuun yö voi 20 asteen päivän jälkeen painua pakkaselle, kun taas Darwinissa yö ei viilene lainkaan. Tarkista yöpymispaikkojesi alimmat lämpötilat, älä vain ylimpiä."
+          ],
+          "tips": [],
+          "table": {
+            "caption": "Lisää nämä perusluetteloon.",
+            "head": [
+              "Matka",
+              "Lisää",
+              "Jätä pois"
+            ],
+            "rows": [
+              [
+                "Itä- ja etelärannikko",
+                "Hiekkakiilat, rantavarjo, uima-asu",
+                "Irrotusvarusteet"
+              ],
+              [
+                "Outback ja aavikko",
+                "Satelliittihätälähetin, toinen vararengas, kompressori, lämmin makuupussi",
+                "Paksu puuvilla"
+              ],
+              [
+                "Trooppinen pohjoinen",
+                "Hyttysverkkoteltta, tuuletin, meduusapuku marras-toukokuussa",
+                "Paksu makuupussi"
+              ],
+              [
+                "Vuoristo ja Tasmania",
+                "Pakkaseen sopiva makuupussi, käsineet, vedenpitävät housut",
+                "Rantavarjo"
+              ],
+              [
+                "Vuokrattu matkailuauto",
+                "Oma tyyny, tuolit jos eivät kuulu vuokraan, pistorasia-adapteri",
+                "Vuodevaatteet ja keittiö"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Paljonko vettä mukaan",
+          "body": [
+            "<a data-guide=\"camping-rules-south-australia\">South Australian</a> puistopalvelu neuvoo varaamaan 6 litraa henkeä kohti päivässä leudolla säällä ja 10 litraa helteellä sekä syrjäseuduilla kolmen tai neljän päivän varaveden. Kun kaksi ihmistä ylittää outbackia lämpimänä vuodenaikana, kaksi matkapäivää ja kolme varapäivää tekee 100 litraa.",
+            "Rannikolla tarvitset paljon vähemmän, koska joka kaupungissa on vesihana. Ota silti 20 litraa mukaan, sillä monilla kansallispuistoleireillä ei ole vettä. Jaa se useaan astiaan, niin yksi vuoto ei tyhjennä kaikkea."
           ],
           "tips": [
-            "Vesivara",
-            "Ensiapupakkaus",
-            "Otsalamput",
-            "Sääkerrokset",
-            "Jätepussit"
+            "Leutona päivänä 6 l/henkilö",
+            "Helteellä 10 l/henkilö",
+            "Monta astiaa, ei yhtä"
           ]
         },
         {
-          "heading": "Ajoneuvo ja viestintä",
+          "heading": "Ensiapu: käärmeet, aurinko ja kuumuus",
           "body": [
-            "Ota mukaan oikea vararengas, tunkki, pyöräavain, rengasmittari ja perusnesteet. Syrjäiset reitit voivat vaatia pelastusvarusteita ja satelliittiviestintää.",
-            "Lataa varaukset, hätäyhteystiedot ja reittimuistiinpanot. Kerro jollekulle, milloin odottaa seuraavaa ilmoittautumista."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Aurinko- ja kuumuusvarusteet eivät ole valinnaisia",
-          "body": [
-            "Australiassa on yksi maailman korkeimmista UV-tasoista, ja palaminen vie minuutteja eikä tunteja, pilvisinäkin päivinä. Leveälierinen hattu, korkean suojakertoimen aurinkorasva, aurinkolasit ja pitkät kevyet hihat kuuluvat päiväreppuun eivätkä takakonttiin.",
-            "Kanna enemmän vesikapasiteettia kuin matka näyttää vaativan, plus erillinen varasäiliö. Vesi on esine, jonka puuttuminen muuttaa hajoamisen hätätilanteeksi, ja se ei paina mitään, ennen kuin tarvitset sitä.",
-            "Varjo on varuste. Pressu tai markiisi muuttaa leiripaikan pohjoisessa ja sisämaassa, jossa ero auringon ja varjon välillä on ero käyttökelpoisen ja sietämättömän välillä."
+            "Käärmeenpuremat ovat harvinaisia, mutta hoitoon tarvitaan välineet, jotka pitää olla jo mukana. Soita 000, pidä potilas liikkumatta, sido leveä joustoside tiukasti pureman päälle, sido sitten koko raaja ja lastoita se. Älä pese, viillä tai ime puremaa. Pidä side paikallaan sairaalaan asti.",
+            "Auringonpolttamat ja kuumuuden aiheuttamat vaivat ovat paljon yleisempiä. Käytä hihallista paitaa, hakeudu varjoon yhdestätoista kolmeen ja lisää ensiapulaukkuun nesteytysjauhetta. Ota käyttämiäsi lääkkeitä riittävästi mukaan reseptin kanssa, sillä outbackin apteekit ovat kaukana toisistaan."
           ],
           "tips": [
-            "UV polttaa täällä minuuteissa",
-            "Erillinen varavesisäiliö",
-            "Pressu on aidosti välttämätön"
+            "Kaksi leveää joustosidettä",
+            "Älä pese puremaa",
+            "Nesteytysjauhe"
           ]
         },
         {
-          "heading": "Hyönteiset, käärmeet ja ensiapu",
+          "heading": "Lentäen maahan: mitä tuoda ja mitä ostaa",
           "body": [
-            "Karkote DEET:llä tai pikaridiinillä, hyönteisverkot ja päänverkko kattavat hyttyset, kärpäset ja polttiaiset. Bush-kärpäset sisämaassa kesällä ovat niin säälimättömiä, että päänverkko lakkaa olemasta hauska päivässä.",
-            "Kanna puristussiteitä käärmeenpuremaa varten, vähintään kaksi, ja tunne paineimmobilisaatiotekniikka. Vasta-aine on olemassa kaikille australialaisille käärmeille, mutta sen luokse pääseminen on ongelma, joten side on se, joka ostaa aikaa.",
-            "Kunnollinen ensiapupakkaus, henkilökohtaiset lääkkeet riittävänä määränä ja allergioita ja sairauksia kirjaava kortti ovat kaikki tärkeämpiä, kun lähin sairaala on tuntien päässä."
+            "Puhdista kengät, teltta ja kiilat ennen lentoa. Australiassa leirintävarusteet tarkastetaan mullan ja siementen varalta, ja ne on ilmoitettava saavuttaessa. <a data-guide=\"camping-rules-tasmania\">Tasmaniassa</a> on omat sääntönsä, jotka koskevat mantereeltakin tulevia: teltat ja kengät on ilmoitettava, eikä niissä saa olla multaa tai kasviainesta.",
+            "Kaasupatruunoita ei saa viedä lentokoneeseen, joten osta ne perillä. Teltat, tuolit ja kylmälaukut ovat edullisia BCF:ssä, Anacondassa, Kmartissa ja Bunningsissa. Tuo oma makuupussi ja otsalamppu, sillä niissä laadulla on väliä."
           ],
           "tips": [
-            "Päänverkko sisämaan bush-kärpäsiä varten",
-            "Vähintään kaksi puristussidettä",
-            "Opettele paineimmobilisaatio"
-          ]
-        },
-        {
-          "heading": "Ajoneuvo- ja pelastusvarusteet",
-          "body": [
-            "Varmista, että vararengas, tunkki ja pyöräavain ovat paikalla ja että tiedät nostokohdat ennen lähtöä, koska vuokra-autoista puuttuu usein yksi. Soratiereiteillä kaksi vararengasta on vakio eikä varovainen vaihtoehto.",
-            "Rengaskorjaussarja, kompressori ja rengasmittari kattavat yleisimmän ongelman päällystämättömillä teillä. Paineiden laskeminen aaltopeltiä varten ja täyttäminen uudelleen jälkeenpäin on outbackin perustapa.",
-            "Syrjäiselle matkalle lisää pelastuslaudat, vetohihna luokitelluilla pelastuspisteillä, käynnistyskaapelit ja perustyökalut. Mikään niistä ei auta ilman tietoa, miten niitä käytetään, joten harjoittele ennen kuin tarvitset niitä."
-          ],
-          "tips": [
-            "Kaksi vararengasta soratiereiteillä",
-            "Kompressori ja mittari paineille",
-            "Harjoittele pelastusta ennen kuin tarvitset sitä"
-          ]
-        },
-        {
-          "heading": "Viestintä ja navigointi",
-          "body": [
-            "Matkapuhelinkuuluvuus katoaa suurimmassa osassa sisämaan Australiaa ja suuressa osassa rannikkoa kaupunkien välillä. Henkilökohtainen hätälähetin tai <a data-guide=\"camping-without-phone-signal\">satelliittiviestin</a> on vakiovaruste syrjäiselle matkalle ja halpa vuokrata.",
-            "Kanna offline-karttoja ja aidosti syrjäisille reiteille paperikarttoja varalle. Puhelinnavigointi ilman ladattua dataa ja ilman signaalia on huonompi kuin hyödytön, koska se kutsuu väärää itseluottamusta.",
-            "Kerro jollekulle reittisi ja odotettu saapuminen ja päivitä heille, kun se muuttuu. Tuo yksittäinen tapa laukaisee etsinnän oikeaan aikaan eikä päiviä myöhemmin."
-          ],
-          "tips": [
-            "Vuokraa PLB syrjäisille osuuksille",
-            "Lataa offline-kartat etukäteen",
-            "Kerro jollekulle reittisi"
+            "Puhdista ja ilmoita varusteet",
+            "Osta kaasu perillä",
+            "Tuo hyvä makuupussi"
           ]
         },
         {
           "heading": "Mitä jättää kotiin",
           "body": [
-            "Liialliset vaatteet, päällekkäiset keittoastiat ja spekulatiiviset varusteet ovat kolme asiaa, jotka täyttävät ajoneuvon ansaitsematta tilaansa. Useimmat matkat käyttävät murto-osan siitä, mitä on pakattu.",
-            "Painolla on väliä polttoaineelle ja ajettavuudelle, erityisesti matkailuautossa. Kevyempi pakkaaminen parantaa kulutusta, vakautta ja aikaa, joka kuluu tavaroiden siirtelyyn toisen tavoittamiseksi.",
-            "Tee harjoitusyö lähellä kotia ennen pitkää matkaa, jos voit, koska se paljastaa puuttuvat esineet, kun ne ovat vielä helppoja ostaa.",
-            "Puristussiteet käärmeenpuremaa varten ovat yksittäinen tärkein esine, jonka useimmat matkaajat jättävät pois, ja kaksi niistä painaa lähes mitään."
+            "Jätä kotiin kirves, toinen kattilasetti, hiustenkuivaaja ja puolet vaatteista. Kesällä tulta ei ehkä saa tehdä lainkaan. <a data-guide=\"campfires-camping-australia\">Täydellisen tulentekokiellon</a> päivänä jopa kaasukeittimen käyttöä voidaan rajoittaa, joten ota mukaan myös ruokaa, jota ei tarvitse kypsentää.",
+            "Paino merkitsee autossakin. Jokainen ylimääräinen kassi kuluttaa polttoainetta ja pitää siirtää ennen kuin pääset nukkumaan. Kolmen yön jälkeen kaiken, mihin et ole koskenut, voi lähettää kotiin."
           ],
           "tips": [
-            "Useimmat matkat käyttävät murto-osan varusteista",
-            "Paino maksaa polttoainetta ja ajettavuutta",
-            "Päällekkäiset keittoastiat ovat tavallinen syyllinen"
+            "Yksi kattila, yksi pannu",
+            "2 päivän kylmä ruoka"
+          ]
+        },
+        {
+          "heading": "Pakkaa leirin mukaan AussieCampsin avulla",
+          "body": [
+            "Tarpeesi riippuvat siitä, mitä leirillä on. AussieCamps kertoo jokaisesta paikasta juomaveden, suihkut, sähkön, grillit ja <a data-guide=\"dump-points-australia-guide\">tyhjennyspisteet</a>, joten tiedät jo ennen kaupungista lähtöä, pitääkö vesiastiat täyttää.",
+            "Tallenna pysähdyksesi ja tarkista kunkin yön alin lämpötila. Tiedot avautuvat ilman verkkoyhteyttä. Sovellus on iPhonelle."
+          ],
+          "tips": [
+            "Suodata juomaveden mukaan",
+            "Katso yön alin, älä päivän ylin"
           ]
         }
       ],
       "faq": [
         [
-          "Mitä pitää pakata leirintään Australiassa?",
-          "Paljon enemmän vettä kuin tuntuu tarpeelliselta, oikea aurinkosuoja, hyönteiskarkote, ensiapupakkaus ja lämpimiä kerroksia, koska sisämaan yöt ovat kylmiä kuumankin päivän jälkeen. Opas jakaa listan sen mukaan, minkälaista matkaa teet."
+          "Mitä leirintämatkalle Australiaan pitää pakata?",
+          "Teltta, varjoksi tarppi, lämpimät vuodevaatteet, otsalamput, keitin, astiat vähintään 20 vesilitralle, aurinkosuoja, hyönteiskarkote ja ensiapulaukku, jossa on kaksi leveää joustosidettä. Oppaassa on koko taulukko kahdelle."
         ],
         [
-          "Mitä ihmiset unohtavat useimmin Australian leirintämatkalla?",
-          "Lämpimät vaatteet, tavan ladata asioita sähkön ulkopuolella ja tarpeeksi vettä. Sen jälkeen paperikartta tai offline-data, koska kuuluvuus katoaa kauan ennen kuin mielenkiintoinen maa alkaa."
+          "Paljonko vettä leirintämatkalle Australiassa pitää ottaa?",
+          "South Australian puistopalvelu neuvoo varaamaan 6 litraa henkeä kohti päivässä leudolla säällä ja 10 litraa helteellä sekä syrjäseuduilla kolmen tai neljän päivän varaveden."
+        ],
+        [
+          "Saako Australiaan tuoda leirintävarusteita?",
+          "Saa, jos ne ovat puhtaita. Poista kaikki multa ja siemenet kengistä, teltoista ja kiiloista ja ilmoita varusteet saavuttaessa. Kaasupatruunoita ei saa viedä lentokoneeseen, joten osta ne perillä."
+        ],
+        [
+          "Mitä Australian leirintämatkalta useimmin unohtuu?",
+          "Lämpimät vaatteet kylmiin sisämaan öihin, tarppi varjoksi ja riittävästi vesiastioita. Seuraavana tulee 12 voltin laturi, koska monilla puistoleireillä ei ole sähköä."
         ]
       ],
-      "sources": [],
+      "sources": [
+        {
+          "label": "South Australian Arid Lands: turvallisuus outbackissa"
+        },
+        {
+          "label": "NSW Poisons Information Centre: painesidos"
+        },
+        {
+          "label": "Biosecurity Tasmania: vapaa-ajan varusteet"
+        },
+        {
+          "label": "Queenslandin osavaltio: vaaralliset merieläimet"
+        }
+      ],
       "priceTable": null
     },
     "campervan-road-trip-budget-australia": {

@@ -684,7 +684,12 @@
     "bcf-vs-anaconda": "Khi đồ đạc đã xếp xong, <a>ứng dụng AussieCamps</a> cho biết khu cắm trại nào có nước, nhà vệ sinh hoặc điện, để bạn biết cần mang gì.",
     "does-aussiecamps-work-offline": "Nếu bạn chưa thử ngoài vùng phủ sóng, hãy <a>tải AussieCamps cho iPhone</a>, tải miễn phí, và xem tìm kiếm, bộ lọc và các địa điểm đã lưu vẫn hoạt động khi không có sóng.",
     "aussiecamps-weather-street-view": "Để chạy những kiểm tra này trên danh sách rút gọn của riêng bạn, hãy <a>tải AussieCamps cho iPhone</a> và mở bất kỳ địa điểm nào để xem thời tiết, Street View, ảnh, mức phí và cảnh báo của nó.",
-    "aussiecamps-costs-in-your-currency": "Để xem mức phí bằng tiền của bạn, hãy <a>tải AussieCamps cho iPhone</a>, rồi chọn đơn vị tiền tệ trong phần cài đặt và đặt tỷ giá quy đổi một lần."
+    "aussiecamps-costs-in-your-currency": "Để xem mức phí bằng tiền của bạn, hãy <a>tải AussieCamps cho iPhone</a>, rồi chọn đơn vị tiền tệ trong phần cài đặt và đặt tỷ giá quy đổi một lần.",
+    "perth-to-broome-road-trip": "Đưa các điểm nghỉ đêm vào <a>ứng dụng AussieCamps</a> để xem quãng đường từng chặng và chỗ dự phòng cho mỗi khu trong vườn quốc gia.",
+    "east-coast-road-trip-sydney-cairns": "Dựng lộ trình trong <a>ứng dụng AussieCamps</a> để xem từng chặng và các khu cắm trại gần đó.",
+    "great-ocean-road-camping-guide": "<a>Ứng dụng AussieCamps</a> hiển thị các công viên caravan ven biển và khu cắm Otway trên cùng một bản đồ.",
+    "south-west-wa-camping-loop": "Tìm các khu cắm trong công viên và chỗ dự phòng có điện gần mỗi khu trong <a>ứng dụng AussieCamps</a>.",
+    "camping-packing-list-australia": "Tra khu cắm trại nào có nước uống và điện trong <a>ứng dụng AussieCamps</a>, bạn sẽ mang được ít đồ hơn."
   },
   "pitchUi": {
     "eyebrow": "AussieCamps cho iPhone",
@@ -1001,321 +1006,739 @@
   },
   "articles": {
     "great-ocean-road-camping-guide": {
-      "title": "Hướng dẫn cắm trại Great Ocean Road: lộ trình 3 ngày",
-      "description": "Những bãi biển lướt sóng, khúc cua rừng mưa và hoàng hôn cuối cùng trên Twelve Apostles. Ba ngày từ Torquay, nơi thật sự cắm trại được và lúc nào ngắm Mười hai Tông đồ.",
+      "title": "Cắm trại Great Ocean Road: lịch trình 3 ngày cho năm 2027",
+      "description": "Ba ngày trên Great Ocean Road, mỗi đêm một khu cắm: quy định đặt chỗ Twelve Apostles mới, khu cắm Otway, giá công viên caravan và đường đóng năm 2027.",
       "region": "Bờ biển Victoria",
       "imageAlt": "Bờ biển Great Ocean Road ở Victoria",
-      "intro": "Ba ngày cho Great Ocean Road đủ chỗ thở cho các đường đi bộ đến hải đăng, các đường vòng vào rừng và một buổi tối bên Nam Đại Dương. Hãy lái về phía tây từ Torquay và giữ đêm cuối cùng gần Port Campbell hoặc Warrnambool.",
+      "intro": "Ba ngày đủ để lái Great Ocean Road từ Melbourne đến Warrnambool và khám phá Otways cho ra trò. Thay đổi lớn là ở Twelve Apostles: từ ngày 16 tháng 10 năm 2026, bạn phải đặt khung giờ trước khi đến. Lo việc này trước, rồi mới đến chỗ cắm trại.",
       "sections": [
         {
-          "heading": "Ngày 1: Torquay đến Apollo Bay",
+          "heading": "Lịch ba ngày",
           "body": [
-            "Hãy rời Melbourne sớm và coi Torquay là điểm dừng đúng nghĩa đầu tiên. Bells Beach, Point Addis và con đường trên vách đá quanh Aireys Inlet được tận hưởng tốt hơn trước khi xe cộ buổi chiều đông lên.",
-            "Apollo Bay phù hợp cho đêm đầu tiên. Một công viên nghỉ dưỡng cho bạn vòi tắm, điện và việc tiếp tế dễ dàng, trong khi các điểm cắm trại trong vườn quốc gia gần đó cho một căn cứ yên tĩnh hơn. Hãy đặt các cuối tuần mùa hè từ sớm."
+            "Hãy lái từ đông sang tây. Bạn đi ở phía sát biển, nên điểm ngắm nào cũng chỉ cần rẽ trái là vào. Đường ven biển từ Melbourne đến Warrnambool, kể cả đoạn vòng ra Cape Otway, dài khoảng 390 km và đi chậm: phần lớn đường chỉ đạt 50 đến 60 km/giờ.",
+            "Về bằng đường cao tốc trong đất liền, mất khoảng ba tiếng rưỡi từ Warrnambool. Nếu chỉ có hai ngày, hãy quay lại ở Port Campbell."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Lái ô tô không dừng nghỉ, theo định tuyến OSRM trên dữ liệu OpenStreetMap tính ngày 28 tháng 12 năm 2026, đã làm tròn.",
+            "head": [
+              "Ngày",
+              "Lộ trình",
+              "Quãng đường",
+              "Giờ lái",
+              "Nghỉ đêm"
+            ],
+            "rows": [
+              [
+                "1",
+                "Melbourne, Torquay, Lorne, Apollo Bay",
+                "196 km",
+                "3 giờ 10 phút",
+                "Apollo Bay"
+              ],
+              [
+                "2",
+                "Apollo Bay, Cape Otway, Johanna Beach",
+                "69 km",
+                "1 giờ 20 phút",
+                "Johanna Beach hoặc Aire River East"
+              ],
+              [
+                "3",
+                "Twelve Apostles, Port Campbell, Warrnambool",
+                "125 km",
+                "2 giờ",
+                "Warrnambool"
+              ],
+              [
+                "4",
+                "Warrnambool, Melbourne, đường trong đất liền",
+                "256 km",
+                "3 giờ 25 phút",
+                "Về nhà"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Ngày 2: Cape Otway và khu rừng",
+          "heading": "Twelve Apostles giờ phải đặt chỗ",
           "body": [
-            "Hãy rẽ vào Great Otway National Park để thấy rừng cao, thác nước và bờ biển Cape Otway. Aire River East và Aire River West là các căn cứ hữu ích khi điều kiện lối vào phù hợp với xe của bạn. Johanna Beach trống trải nhưng đáng nhớ khi thời tiết ổn định.",
-            "Hãy chuẩn bị sóng yếu ở xa thị trấn. Mang nước, kiểm tra các hạn chế về lửa và đừng trông cậy vào việc đến muộn một khu cắm trại nhỏ. Gió ven biển có thể khiến một dự báo ôn hòa cảm giác lạnh hơn nhiều sau khi mặt trời lặn."
+            "Trung tâm du khách mới, Keerray Woorroong, mở cửa vào tháng 10 năm 2026, và bạn đặt giờ tham quan trên twelveapostles.org.au. Vào cửa miễn phí đến ngày 12 tháng 4 năm 2027. Khi chúng tôi kiểm tra, giá sau đó chưa được công bố. Nếu còn chỗ, bạn có thể vào mà không cần đặt trước, nhưng tháng 1 thì đừng trông vào điều đó.",
+            "Trung tâm du khách mở từ 8 giờ sáng đến 8 giờ tối, lượt vào cuối lúc 7 giờ tối. Bãi đỗ xe mở từ 6 giờ sáng đến 9 giờ tối. Giữa hè, mặt trời lặn vài phút trước 9 giờ tối, nên bạn vẫn xem được ánh sáng đổi màu nhưng phải rời đi ngay sau đó. Loch Ard Gorge và Gibson Steps ở gần đó và là các điểm dừng riêng."
           ],
           "tips": [
-            "Aire River East Campground",
-            "Johanna Beach Campground",
-            "Apollo Bay Holiday Park"
+            "Đặt khung giờ trước, chỗ cắm sau",
+            "Miễn phí đến 12 tháng 4 năm 2027",
+            "Rời bãi xe trước 9 giờ tối"
           ]
         },
         {
-          "heading": "Ngày 3: Port Campbell và các vách đá phía tây",
+          "heading": "Cắm trại trong Great Otway National Park",
           "body": [
-            "Hãy đến Twelve Apostles sớm, rồi tiếp tục đến Loch Ard Gorge và các điểm ngắm cảnh yên tĩnh hơn phía sau Port Campbell. Phong cảnh đẹp hơn khi bạn dành thời gian đi bộ thay vì gom các điểm ngắm cảnh qua kính chắn gió.",
-            "Hãy kết thúc ở Port Campbell hoặc tiếp tục đến Warrnambool để có nhiều lựa chọn <a data-guide=\"caravan-park-vs-holiday-park\">công viên caravan</a>, thực phẩm và xăng hơn. Nếu bạn quay về Melbourne, xa lộ nội địa nhanh hơn việc quay lại theo bờ biển."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Hãy lái theo hướng tây",
-          "body": [
-            "Đi từ Melbourne đến Warrnambool đặt bạn ở phía đại dương của con đường, điều quan trọng trên một lộ trình mà các điểm ngắm cảnh gần như đều ở phía bờ biển. Đi hướng đông bạn phải băng ngang dòng xe suốt chuyến đi để đến từng điểm dừng.",
-            "Con đường hẹp, quanh co và đông xe khách du lịch, và có hồ sơ tai nạn xấu liên quan đến các tài xế là du khách. Cơ hội vượt xe hiếm và các chỗ tấp vào nhỏ, vì vậy hãy chuẩn bị tốc độ trung bình chậm và nhường xe nhanh hơn đi qua.",
-            "Hãy dành tối thiểu ba ngày. Làm trong một ngày nó trở thành bốn giờ tập trung đi qua những thứ bạn không dừng lại, đó là điều hối tiếc phổ biến nhất trên lộ trình này."
+            "Bảy khu cắm lái xe vào tận nơi là Allenvale, Jamieson Creek, Blanket Bay, Parker Hill, Aire River East, Aire River West và Johanna Beach. Tất cả đều phải đặt qua cơ quan quản lý Great Ocean Road, và không khu nào có điện. Bạn chọn một chỗ có đánh số, nên hãy chuẩn bị sẵn chiều dài và biển số xe.",
+            "Johanna Beach và Blanket Bay có quy định riêng cho mùa hè: từ 19 tháng 12 đến 23 tháng 1 bạn phải đặt trọn một tuần, còn cuối tuần Australia Day thì ba đêm. Năm khu còn lại lúc nào cũng nhận một đêm. Trong mùa đó, hãy chọn Aire River East cho đêm thứ hai. Khu này có 20 chỗ."
           ],
           "tips": [
-            "Lái theo hướng tây để ngắm cảnh",
-            "Tối thiểu ba ngày",
-            "Xe khách đông và ít chỗ vượt xe"
+            "Mùa hè Johanna tối thiểu bảy đêm",
+            "Ở một đêm thì chọn Aire River",
+            "Không có điện, mang theo nước"
           ]
         },
         {
-          "heading": "Nơi cắm trại thực sự ở đâu",
+          "heading": "Công viên caravan: tháng 6 so với tháng 1",
           "body": [
-            "Aire River và Johanna Beach là hai lựa chọn chi phí thấp nổi bật trong Great Otway National Park, cả hai đều yêu cầu đặt chỗ qua Parks <a data-guide=\"camping-rules-victoria\">Victoria</a> và cả hai kín chỗ vào mùa hè và các kỳ nghỉ học. Không nơi nào có chỗ có điện.",
-            "Apollo Bay và Port Campbell có các công viên thương mại với vòi tắm, giặt giũ và điện, và là những điểm đặt lại thực tế trong một chuyến ba ngày. Hãy đặt những nơi này thật sớm giữa tháng 12 và tháng 1.",
-            "<a data-guide=\"is-free-camping-legal-australia\">Cắm trại miễn phí</a> dọc chính con đường về cơ bản là không tồn tại và bị tuần tra dày. Hãy coi hành lang này là tuyến đã đặt chỗ ở trước chứ không phải nơi bạn có thể ứng biến."
+            "Muốn tắm và dùng điện thì công viên nằm trong các thị trấn. Giá giữa hai mùa chênh rất lớn, và đến cuối tháng 12 các cuối tuần tháng 1 đã bắt đầu hết chỗ. Một đêm giữa tuần ngoài kỳ nghỉ học sinh rẻ hơn nhiều so với một tối thứ Bảy tháng 1.",
+            "Trên bờ biển này bạn không được <a data-guide=\"sleeping-in-car-australia\">ngủ trong ô tô</a>. Các hội đồng và cơ quan quản lý bờ biển cấm ngủ ngoài các khu cắm được đánh dấu và có phạt vào mùa cao điểm."
           ],
           "tips": [
-            "Đặt các điểm của Parks Victoria từ sớm",
-            "Không có cắm trại miễn phí thực tế trên đường",
-            "Apollo Bay và Port Campbell có dịch vụ"
+            "Giữa tuần lợi hơn cuối tuần",
+            "Tháng 1: đặt từ tháng 10",
+            "Cấm ngủ trong ô tô"
+          ],
+          "table": {
+            "caption": "Chỗ có điện rẻ nhất cho hai người một đêm, theo trang đặt chỗ của các công viên, xem ngày 22 tháng 12 năm 2026: một đêm giữa tuần tháng 6 năm 2027 và thứ Bảy ngày 16 tháng 1 năm 2027.",
+            "head": [
+              "Công viên",
+              "Tháng 6",
+              "Tháng 1"
+            ],
+            "rows": [
+              [
+                "Torquay",
+                "$62",
+                "$150"
+              ],
+              [
+                "Anglesea",
+                "$62",
+                "$139"
+              ],
+              [
+                "Lorne",
+                "$47",
+                "$126"
+              ],
+              [
+                "Apollo Bay",
+                "$48",
+                "Hết chỗ"
+              ],
+              [
+                "Marengo",
+                "$54",
+                "$148"
+              ],
+              [
+                "Port Campbell",
+                "$37",
+                "$60"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Ngày 2 là hay nhất: Otways",
+          "body": [
+            "Phần lớn mọi người phóng thẳng từ Apollo Bay đến Apostles và bỏ lỡ khu rừng. Hãy dành cho nó một ngày. Đi bộ giữa những cây dương xỉ thân gỗ ở Maits Rest, xuống ngọn hải đăng ở Cape Otway, và tìm gấu koala trên những cây bạch đàn dọc con đường đó, nhưng đừng dừng xe rồi bước ra ở khúc cua.",
+            "Trời mưa thì thác nước càng đẹp. Hopetoun và Triplet Falls nằm sâu trong đất liền, đường hẹp. Sau khi trời tối, đom đóm phát sáng ở Melba Gully: hãy dùng đèn đỏ và đi trên lối ván gỗ."
+          ],
+          "tips": [
+            "Đi thác sau mưa",
+            "Đèn đỏ khi xem đom đóm"
           ]
         },
         {
-          "heading": "Canh giờ cho Twelve Apostles",
+          "heading": "Đường đóng, gió và mùa đông",
           "body": [
-            "Hoàng hôn là thời điểm kinh điển và cũng là lúc bãi đỗ xe đông nhất, với xe khách đến cùng một lượt. Bình minh cho bạn ánh sáng tương đương với một phần nhỏ số người, và đường đi bộ xuống Gibson Steps dễ chịu hơn nhiều khi còn sớm.",
-            "Các chuyến bay trực thăng cất cánh từ cạnh khu vực du khách và cho góc nhìn duy nhất thấy toàn bộ cấu trúc các cột đá. Chúng phụ thuộc thời tiết và đáng đặt cho buổi sáng để một lần hủy có thể được chuyển lịch.",
-            "Loch Ard Gorge, cách vài phút về phía tây, yên tĩnh hơn Apostles và có thể là điểm dừng tốt hơn. Câu chuyện đắm tàu và lối ra bãi biển khiến nó đáng hơn mười phút mà hầu hết mọi người dành cho nó."
+            "Đoạn đường giữa Lorne và Skenes Creek đóng ngày 16 tháng 5 năm 2027 cho lễ hội chạy bộ. Sạt lở và cháy rừng có thể làm đóng các đoạn khác mà không báo trước nhiều, nên hãy xem VicTraffic trước khi rời Melbourne.",
+            "Mùa đông vắng và rẻ, và từ tháng 6 đến tháng 9 cá voi đầu bò phương nam vào sát Logans Beach ở Warrnambool. Trời cũng nhiều gió. Johanna hoàn toàn trống trải, nên khi sắp có đợt gió lạnh hãy chọn thung lũng Aire River."
           ],
           "tips": [
-            "Bình minh ít đông hơn hoàng hôn",
-            "Loch Ard Gorge yên tĩnh hơn",
-            "Đặt chuyến bay cho buổi sáng"
+            "Tránh ngày 16 tháng 5 năm 2027",
+            "Cá voi từ tháng 6 đến tháng 9",
+            "Gió lớn thì về Aire River"
           ]
         },
         {
-          "heading": "Otways và động vật hoang dã",
+          "heading": "Lên kế hoạch Great Ocean Road bằng AussieCamps",
           "body": [
-            "Rẽ vào nội địa đến Otways cho bạn rừng ẩm cao, Hopetoun Falls, Triplet Falls và lối đi trên ngọn cây Otway Fly, tất cả trong tầm lái xe ngắn từ đường ven biển. Đó là một cảnh quan hoàn toàn khác và là lựa chọn tốt khi thời tiết ẩm ướt.",
-            "Cape Otway là nơi đáng tin cậy để thấy gấu koala hoang dã dọc con đường xuyên qua những cây bạch đàn manna, dù số lượng đã dao động theo sức khỏe của cây. Hãy quan sát chúng từ trong xe thay vì lại gần, và không bao giờ cho chúng ăn.",
-            "Đom đóm xuất hiện ở khu vực Melba Gully sau khi trời tối, và đường đi bộ ngắn và dễ. Hãy mang đèn đỏ và để mắt thích nghi thay vì quét đèn pin khắp nơi."
+            "Mở dải bờ biển trong AussieCamps để xem các <a data-guide=\"caravan-park-vs-holiday-park\">công viên caravan</a> và khu cắm Otway trên cùng một bản đồ, kèm tiện nghi và dự báo. Nhờ vậy, đến ngày đi bạn chọn giữa Johanna và Aire River rất dễ.",
+            "Hãy lưu cả hai, vì trong rừng sóng yếu, mà thông tin vẫn mở được khi không có sóng. Ứng dụng dành cho iPhone."
           ],
           "tips": [
-            "Otways là lựa chọn khi thời tiết ẩm ướt",
-            "Koala dọc đường Cape Otway",
-            "Đèn đỏ cho đom đóm"
-          ]
-        },
-        {
-          "heading": "Xa hơn Twelve Apostles",
-          "body": [
-            "Phần lớn xe cộ quay đầu tại Apostles, nghĩa là bờ biển phía tây đến Warrnambool qua Bay of Islands và Bay of Martyrs yên tĩnh hơn và có thể đẹp không kém. Nó đáng thêm một giờ.",
-            "Chính Warrnambool có nơi cá voi sinh sản ở Logans Beach từ tháng 5 đến tháng 10 và dùng được làm đêm cuối trước khi rẽ vào nội địa hoặc tiếp tục đến <a data-guide=\"camping-rules-south-australia\">South Australia</a>.",
-            "Port Fairy ở đầu phía tây là một thị trấn đánh cá được bảo tồn với điểm cắm trại tốt và ít du khách hơn nhiều so với nửa phía đông của lộ trình, khiến nó là một đêm cuối yên bình.",
-            "Hãy kiểm tra trang Parks <a data-guide=\"camping-rules-victoria\">Victoria</a> để biết tình trạng hiện hành của khu cắm trại trước khi rời Melbourne, vì hư hại do bão và công việc phục hồi sau cháy đóng cửa từng điểm trong thời gian ngắn dọc bờ biển này."
-          ],
-          "tips": [
-            "Xe cộ thưa dần phía tây Apostles",
-            "Bay of Islands yên tĩnh hơn",
-            "Cá voi ở Warrnambool từ tháng 5 đến tháng 10"
+            "Lưu Johanna và Aire River",
+            "Xem gió trước đã"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Đi xem Twelve Apostles có phải đặt trước không?",
+          "Có. Từ ngày 16 tháng 10 năm 2026, bạn đặt khung giờ tham quan trên twelveapostles.org.au. Vào cửa miễn phí đến ngày 12 tháng 4 năm 2027. Nếu còn chỗ, bạn có thể vào mà không cần đặt."
+        ],
+        [
+          "Cắm trại ở đâu trên Great Ocean Road?",
+          "Ở các công viên caravan tại Torquay, Anglesea, Lorne, Apollo Bay và Port Campbell, hoặc ở bảy khu cắm lái xe vào tận nơi trong Great Otway National Park, gồm Aire River và Johanna Beach. Tất cả đều phải đặt trước."
+        ],
+        [
+          "Đi Great Ocean Road cần mấy ngày?",
+          "Ba ngày từ Melbourne đến Warrnambool, ngủ đêm ở Apollo Bay và trong Otways. Hai ngày cũng được nếu quay lại ở Port Campbell."
+        ],
+        [
+          "Có được ngủ trong ô tô trên Great Ocean Road không?",
+          "Không. Các hội đồng và cơ quan quản lý bờ biển cấm ngủ trong xe ngoài các khu cắm được đánh dấu, và có phạt vào mùa cao điểm."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Định tuyến OSRM trên dữ liệu OpenStreetMap (tính ngày 28 tháng 12 năm 2026)"
+        },
+        {
+          "label": "Twelve Apostles: lên kế hoạch tham quan"
+        },
+        {
+          "label": "Great Ocean Road Coast and Parks Authority: khu cắm trại lái xe vào được"
+        },
+        {
+          "label": "Premier of Victoria: trung tâm du khách Twelve Apostles mới"
+        }
+      ],
       "priceTable": null
     },
     "east-coast-road-trip-sydney-cairns": {
-      "title": "Sydney đến Cairns: chuyến đi cắm trại đường bộ 14 ngày",
-      "description": "Hai tuần với các điểm cắm trại ven biển, vùng nội địa xanh mướt và những buổi sáng ấm áp ở phía bắc. Lộ trình chia ba chặng, nơi nên ở hai đêm, sứa độc, cá sấu và nhiên liệu.",
-      "region": "Bờ biển phía đông",
-      "imageAlt": "Con đường ven biển nhiệt đới ở phía đông Queensland",
-      "intro": "Sydney đến Cairns khoảng 2,500 kilômét chưa kể các đường vòng. Mười bốn ngày là nhanh, vì vậy hãy chọn một vài điểm dừng dài thay vì ngủ ở một thị trấn khác nhau mỗi đêm.",
+      "title": "Road trip Sydney đến Cairns: lịch cắm trại 14 ngày 2027",
+      "description": "Sydney đến Cairns 14 ngày: điểm dừng mỗi đêm, giờ lái, giá chỗ cắm từ $15.50 cho hai người, quy tắc về sứa độc, cá sấu và mùa mưa.",
+      "region": "Bờ Đông",
+      "imageAlt": "Con đường ven biển nhiệt đới ở Queensland",
+      "intro": "Đi Sydney đến Cairns trong mười bốn ngày là được, miễn bạn chấp nhận một điều: gần như ngày nào cũng lái khoảng ba tiếng. Đường ven biển qua các điểm dừng dưới đây dài khoảng 3,050 km, so với 2,410 km nếu đi thẳng. Lịch có một ngày trọn vẹn không lái xe, ở Airlie Beach để đi Whitsundays. Muốn ở biển lâu hơn, hãy đi ba hoặc bốn tuần.",
       "sections": [
         {
-          "heading": "Từ Sydney đến Mid North Coast",
+          "heading": "Mười bốn ngày, mỗi đêm một điểm dừng",
           "body": [
-            "Hãy chia chặng lái đầu tiên quanh Myall Lakes hoặc Port Macquarie. Myall Lakes mang đến mặt nước yên tĩnh và cắm trại trong vườn quốc gia, trong khi Port Macquarie giúp việc ăn uống, giặt giũ và có chỗ có điện trở nên dễ dàng.",
-            "Hãy rẽ vào nội địa đến Dorrigo nếu đi bộ trong rừng mưa quan trọng hơn thêm một đêm ở bãi biển. Cao nguyên mát hơn, đường lên dốc gắt và mây có thể phủ nhanh quanh các dãy núi."
+            "Ngày 4, 5 và 9 là những ngày dài. Nếu bị chậm, hãy bỏ Dorrigo hoặc Agnes Water trước khi nghĩ đến chuyện bỏ ngày ở Airlie Beach, vì đó là ngày người ta nhớ mãi.",
+            "Hầu hết hãng cho thuê xe thu phí trả xe một chiều cho chuyến này. Hãy so cả giá chiều Cairns đến Sydney: lịch này đi ngược cũng được."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Lái ô tô không dừng nghỉ, theo định tuyến OSRM trên dữ liệu OpenStreetMap tính ngày 28 tháng 12 năm 2026, đã làm tròn. Đi campervan thì nên tính thêm giờ.",
+            "head": [
+              "Ngày",
+              "Lộ trình",
+              "Quãng đường",
+              "Giờ lái"
+            ],
+            "rows": [
+              [
+                "1",
+                "Sydney, Mungo Brush",
+                "240 km",
+                "3 giờ 10 phút"
+              ],
+              [
+                "2",
+                "Mungo Brush, Port Macquarie",
+                "170 km",
+                "2 giờ 25 phút"
+              ],
+              [
+                "3",
+                "Port Macquarie, Dorrigo",
+                "172 km",
+                "2 giờ 15 phút"
+              ],
+              [
+                "4",
+                "Dorrigo, Yamba, Byron Bay",
+                "302 km",
+                "4 giờ 10 phút"
+              ],
+              [
+                "5",
+                "Byron Bay, Noosa",
+                "302 km",
+                "3 giờ 50 phút"
+              ],
+              [
+                "6",
+                "Noosa, Hervey Bay",
+                "181 km",
+                "2 giờ 35 phút"
+              ],
+              [
+                "7",
+                "Hervey Bay, Agnes Water",
+                "235 km",
+                "3 giờ 5 phút"
+              ],
+              [
+                "8",
+                "Agnes Water, Yeppoon",
+                "269 km",
+                "3 giờ 45 phút"
+              ],
+              [
+                "9",
+                "Yeppoon, Cape Hillsborough",
+                "401 km",
+                "5 giờ 20 phút"
+              ],
+              [
+                "10",
+                "Cape Hillsborough, Airlie Beach",
+                "130 km",
+                "1 giờ 55 phút"
+              ],
+              [
+                "11",
+                "Whitsundays",
+                "0 km",
+                "0 phút"
+              ],
+              [
+                "12",
+                "Airlie Beach, Townsville",
+                "276 km",
+                "3 giờ 40 phút"
+              ],
+              [
+                "13",
+                "Townsville, Mission Beach",
+                "234 km",
+                "3 giờ 10 phút"
+              ],
+              [
+                "14",
+                "Mission Beach, Cairns",
+                "139 km",
+                "2 giờ"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Northern NSW và đông nam Queensland",
+          "heading": "Ngủ ở đâu và giá bao nhiêu",
           "body": [
-            "Byron Bay được ưa chuộng có lý do, nhưng các <a data-guide=\"caravan-park-vs-holiday-park\">công viên caravan</a> gần đó kín chỗ sớm và giao thông chậm vào kỳ nghỉ. Brunswick Heads, Lennox Head và Tweed có thể là căn cứ yên tĩnh hơn.",
-            "Khi vào <a data-guide=\"camping-rules-queensland\">Queensland</a>, hãy chọn giữa vùng nội địa Gold Coast và bờ biển. Springbrook National Park thêm thác nước và những đêm mát hơn. K'gari cần lên kế hoạch riêng về thủy triều, giấy phép cho xe và lái xe trên cát."
+            "Có hai đêm trong vườn quốc gia. Mungo Brush có 77 chỗ không điện giữa hồ và biển, có nhà vệ sinh nhưng không có <a data-guide=\"camping-water-planning\">nước uống</a>, và ngoài phí chỗ bạn còn trả phí vào vườn. Smalleys Beach ở Cape Hillsborough có các chỗ râm mát sau bãi cát, được đốt lửa trong vòng lửa có sẵn nhưng cấm máy phát điện.",
+            "Các đêm còn lại ở công viên nghỉ dưỡng. Bảng dưới là giá thấp nhất họ niêm yết, nên kỳ nghỉ học sinh sẽ đắt hơn, nhất là ở Byron Bay và Noosa. Với Dorrigo, hãy hỏi trực tiếp công viên."
           ],
           "tips": [
-            "Kiểm tra ngày nghỉ học",
-            "Xác nhận quy định về xe ở K'gari",
-            "Đừng lái xe khi mệt sau một ngày ở bãi biển"
+            "Lấy đủ nước trước Mungo Brush",
+            "Smalleys Beach cấm máy phát điện",
+            "Đặt Byron Bay trước"
+          ],
+          "table": {
+            "caption": "Giá niêm yết thấp nhất cho hai người một đêm, xem vào tháng 12 năm 2026.",
+            "head": [
+              "Điểm dừng",
+              "Khu cắm",
+              "Giá từ"
+            ],
+            "rows": [
+              [
+                "Port Macquarie",
+                "Ingenia Holidays Bonny Hills",
+                "$50"
+              ],
+              [
+                "Byron Bay",
+                "Ingenia Holidays Byron Bay",
+                "$34"
+              ],
+              [
+                "Noosa",
+                "Ingenia Holidays Noosa",
+                "$43"
+              ],
+              [
+                "Hervey Bay",
+                "Ingenia Holidays Hervey Bay",
+                "$35"
+              ],
+              [
+                "Agnes Water",
+                "1770 Southern Cross",
+                "$39"
+              ],
+              [
+                "Yeppoon",
+                "NRMA Capricorn Yeppoon",
+                "$47"
+              ],
+              [
+                "Cape Hillsborough",
+                "Smalleys Beach, vườn quốc gia",
+                "$15.50"
+              ],
+              [
+                "Airlie Beach",
+                "NRMA Airlie Beach",
+                "$54"
+              ],
+              [
+                "Townsville",
+                "BIG4 Townsville Gateway",
+                "$29"
+              ],
+              [
+                "Mission Beach",
+                "Mission Beach Hideaway",
+                "$55"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Ngày 1 đến 4: hồ, rừng mưa và Byron Bay",
+          "body": [
+            "Hãy rời Sydney sau giờ cao điểm sáng để kịp tắm ở Mungo Brush. Ngày thứ ba, leo lên Dorrigo đi Wonga Walk, vòng 5.8 km qua hai thác nước, mất hai đến ba tiếng. Nên đi buổi sáng vì dông mùa hè thường kéo đến sau bữa trưa.",
+            "Ngày thứ tư xuống lại bờ biển. Ăn trưa ở Yamba rồi đến Byron Bay kịp ngắm hoàng hôn ở ngọn hải đăng. Ở Byron bạn không được ngủ trong xe van ngoài đường, và nhân viên tuần tra có phạt thật."
+          ],
+          "tips": [
+            "Đi Wonga Walk trước bữa trưa",
+            "Ăn trưa ở Yamba",
+            "Byron Bay cấm ngủ ngoài phố"
           ]
         },
         {
-          "heading": "Chặng dài đến Cairns",
+          "heading": "Ngày 5 đến 9: từ Noosa đến Capricorn Coast",
           "body": [
-            "Khoảng cách giữa Sunshine Coast và Airlie Beach lớn hơn vẻ ngoài của nó. Hãy chia quanh Agnes Water, Rockhampton hoặc Cape Hillsborough, rồi cho Airlie Beach một ngày nghỉ.",
-            "Mission Beach là điểm dừng cuối nhẹ nhàng hơn trước Cairns. Đến lúc này khí hậu đã là nhiệt đới, cảnh báo về chim cassowary quan trọng và lời khuyên về bơi lội thay đổi theo mùa. Hãy xem biển báo tại địa phương trước khi xuống bất kỳ vùng nước nào."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Mười bốn ngày là gấp cho quãng đường này",
-          "body": [
-            "Sydney đến Cairns khoảng 2,400 kilômét theo đường nội địa thẳng và nhiều hơn đáng kể nếu bạn đi dọc bờ biển đúng nghĩa. Hai tuần nghĩa là trung bình khoảng 200 kilômét mỗi ngày kèm các điểm dừng, chỉ thoải mái nếu bạn kiềm chế việc thêm các đường vòng.",
-            "Sai lầm phổ biến là cố đưa Whitsundays, Fraser Island, Daintree và một chuyến đi Great Barrier Reef vào cùng một hai tuần. Mỗi nơi đó cần tối thiểu hai ngày, và cộng lại chúng nuốt trọn chuyến đi.",
-            "Hãy chọn ba điểm nhấn và coi phần còn lại là những ngày lái xe có bơi một chút. Cố làm mọi thứ tạo ra một chuyến đi mà bạn lúc nào cũng ở trong xe."
+            "Sang <a data-guide=\"camping-rules-queensland\">Queensland</a> và dừng ở Noosa để đi bộ trên mũi đất. Từ Hervey Bay, bạn có thể đi tour trong ngày ra K'gari, nơi phải đi bằng xe dẫn động bốn bánh, đi sà lan và có giấy phép xe. Tour mất trọn một ngày, nên hãy bỏ đêm ở Agnes Water để có chỗ cho nó.",
+            "Cá voi lưng gù nghỉ ngoài khơi Hervey Bay từ khoảng tháng 7 đến tháng 10. Agnes Water có bãi lướt sóng cuối cùng trước khi rạn san hô chắn mất sóng lừng. Ngày thứ chín là chặng lái dài nhất trong lịch: hãy đổ xăng trước khi rời Yeppoon và đổ thêm ở Mackay."
           ],
           "tips": [
-            "Khoảng 2,400 km đường thẳng",
-            "Chọn ba điểm nhấn, không phải sáu",
-            "200 km mỗi ngày là nhịp độ thực tế"
+            "Ra K'gari theo tour, đừng đi campervan",
+            "Mùa cá voi: tháng 7 đến 10",
+            "Ngày dài: Yeppoon–Cape Hillsborough"
           ]
         },
         {
-          "heading": "Những điểm dừng đáng một đêm thứ hai",
+          "heading": "Ngày 10 đến 14: miền nhiệt đới",
           "body": [
-            "Byron Bay, Noosa, Airlie Beach và Port Douglas là những nơi mà chỉ một đêm khiến bạn phải thu dọn trước khi làm được gì. Mỗi nơi có các đường đi bộ, bãi biển và chuyến đi thuyền cần trọn một ngày.",
-            "Ở giữa, Coffs Harbour, Hervey Bay, Rockhampton và Townsville hoạt động như các điểm dừng quá cảnh một đêm có dịch vụ, xăng và một <a data-guide=\"caravan-park-vs-holiday-park\">công viên caravan</a>. Không cần làm cho những nơi này thú vị.",
-            "Nếu bạn hướng đến rạn san hô, Cairns và Port Douglas là hai điểm khởi hành và cả hai đều cần một ngày dự phòng cho thời tiết. Các chuyến đi rạn san hô bị hủy đủ thường xuyên để việc đặt chuyến cùng ngày đến là một canh bạc."
+            "Ở Cape Hillsborough, hãy ra bãi biển lúc trời vừa sáng để xem wallaby. Sau đó lái một đoạn ngắn đến Airlie Beach và đặt thuyền cho ngày hôm sau. Nếu gió làm hủy chuyến, bạn vẫn còn hồ bơi lagoon miễn phí.",
+            "Trên đường lên bắc, hãy nghỉ một đêm ở Townsville. Mission Beach là xứ của đà điểu đầu mào (cassowary), nên hãy chạy chậm khi thấy biển báo vàng và đừng bao giờ cho chúng ăn. Cairns cách thêm hai tiếng. Nếu muốn đi rạn san hô hoặc Daintree, hãy thêm hai đêm ở đó, đừng cố nhét vào."
           ],
           "tips": [
-            "Hai đêm: Byron, Noosa, Airlie, Port Douglas",
-            "Một ngày dự phòng cho thời tiết ở rạn san hô",
-            "Các thị trấn quá cảnh không cần gì đặc biệt"
+            "Bình minh ở Cape Hillsborough",
+            "Đi thuyền ngày trọn đầu tiên",
+            "Chạy chậm vì đà điểu đầu mào"
           ]
         },
         {
-          "heading": "Sứa hộp, cá sấu và bơi lội",
+          "heading": "Sứa độc, cá sấu và mùa mưa",
           "body": [
-            "Ở phía bắc Gladstone, sứa biển (marine stinger) khiến việc bơi ngoài biển không có bảo vệ trở nên không an toàn khoảng từ tháng 11 đến tháng 5. Lưới chắn sứa và bộ đồ bơi kín người là biện pháp phòng ngừa tiêu chuẩn và biển báo đáng tin, vì vậy hãy làm theo thay vì đánh giá qua việc nước có vẻ lặng đến đâu.",
-            "Cá sấu nước mặn có mặt ở các đường thủy từ khoảng Rockhampton trở lên phía bắc, bao gồm cả sông, lạch và bãi biển trông hoàn toàn lành. Không bao giờ bơi, làm cá hay cắm trại ở mép nước ở vùng có cá sấu, và tuân theo mọi biển cảnh báo.",
-            "Các lựa chọn bơi an toàn ở phía bắc là bãi biển có nhân viên cứu hộ bên trong lưới chắn sứa, hồ nước ngọt nơi biển báo xác nhận, và nhiều hồ bơi công cộng trong thị trấn. Cairns và Airlie Beach đều có các hồ bơi công cộng miễn phí tuyệt vời vì chính lý do này."
+            "Sứa nguy hiểm nhiều nhất ở vùng <a data-guide=\"camping-rules-queensland\">Queensland</a> nhiệt đới từ tháng 11 đến tháng 5. Chỗ bơi an toàn nhất là hồ lagoon trong thị trấn. Nếu tắm biển, hãy ở trong lưới chắn sứa và mặc đồ bơi kín toàn thân, vì loài sứa nhỏ nhất vẫn lọt qua mắt lưới. Ở miền bắc, cá sấu sống quanh năm ở sông, lạch và trên bãi biển. Không có biển báo không có nghĩa là không có cá sấu, nên hãy cắm trại thật xa mép nước.",
+            "Mùa bão kéo dài từ 1 tháng 11 đến 30 tháng 4. Mưa lớn có thể làm đóng Bruce Highway nhiều ngày, hay gặp nhất là đoạn giữa Ingham và Innisfail. Tháng 5 đến tháng 10 là thời gian dễ đi nhất cho chuyến này. Hãy xem QLDTraffic trước mỗi chặng."
           ],
           "tips": [
-            "Mùa sứa khoảng tháng 11 đến tháng 5",
-            "Cá sấu từ Rockhampton trở lên phía bắc",
-            "Hồ bơi trong thị trấn là chỗ bơi an toàn"
+            "Chỉ bơi trong lưới hoặc lagoon",
+            "Cắm xa bờ nước",
+            "Tháng 5 đến tháng 10 là đẹp nhất"
           ]
         },
         {
-          "heading": "Xăng, khoảng cách và lựa chọn đường nội địa",
+          "heading": "Lên kế hoạch Sydney đến Cairns bằng AussieCamps",
           "body": [
-            "Bruce Highway là trục chính ven biển và có nhiều xe tải, công trình đường và đóng đường do lũ vào <a data-guide=\"best-time-camping-australia\">mùa mưa</a>. Đó không phải con đường đẹp trên phần lớn chiều dài, điều làm ngạc nhiên những người mong đợi cảnh biển.",
-            "Xăng có đều đặn dọc tuyến này, khác với phần lớn nước Úc, nên vấn đề lên kế hoạch là thời gian chứ không phải tầm chạy. Giá ở các trạm dừng chân phía bắc Townsville tăng rõ rệt.",
-            "Vào mùa mưa, từ khoảng tháng 11 đến tháng 4, các đoạn của Bruce đóng vì lũ và vùng nhiệt đới phía bắc có mưa lớn. Mùa khô từ tháng 5 đến tháng 10 là thời điểm thuận lợi để đi chuyến này."
+            "Xếp mười ba đêm thành một chuyến đi trong AussieCamps, bạn sẽ thấy quãng đường từng chặng và thời tiết ở mọi điểm dừng. Dời một đêm là biết ngay hôm sau có thành chặng lái sáu tiếng hay không.",
+            "Hãy lưu thêm một khu cắm thứ hai gần Byron Bay và Noosa, nơi lựa chọn đầu thường kín. Ứng dụng dành cho iPhone."
           ],
           "tips": [
-            "Mùa khô là tháng 5 đến tháng 10",
-            "Bruce Highway ngập vào mùa mưa",
-            "Xăng không phải là ràng buộc ở đây"
-          ]
-        },
-        {
-          "heading": "Những đường vòng ra đảo đáng thời gian",
-          "body": [
-            "K'gari, Whitsundays và Magnetic Island là ba đường vòng ra đảo trên tuyến này, và mỗi nơi cần ít nhất hai ngày kể cả di chuyển. Thêm cả ba vào một hai tuần là điều làm vỡ lịch trình.",
-            "K'gari yêu cầu xe dẫn động bốn bánh và giấy phép cho xe hoặc một tour, và có quy định an toàn nghiêm ngặt về chó dingo phải tuân theo. Hãy chọn một đảo và làm cho đàng hoàng thay vì vội vã đi cả ba.",
-            "Bạn chọn đảo nào, hãy đặt chuyến thuyền sớm trong thời gian ở thị trấn đó để một lần hủy do thời tiết có thể được xếp lại thay vì mất hẳn.",
-            "Mùa bão nhiệt đới ở phía bắc kéo dài từ tháng 11 đến tháng 4, và một cơn bão có thể đóng Bruce Highway và đình chỉ các chuyến đi rạn san hô trong vài ngày liên tục."
-          ],
-          "tips": [
-            "Mỗi đảo cần tối thiểu hai ngày",
-            "K'gari cần 4WD và giấy phép",
-            "Chọn một, không phải ba"
+            "Xem quãng đường từng chặng",
+            "Phương án hai cho Byron Bay và Noosa"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Lái từ Sydney đến Cairns trong hai tuần được không?",
+          "Được. Đường ven biển dài khoảng 3,050 km, tức mỗi ngày lái chừng ba tiếng, có một ngày nghỉ trọn ở Airlie Beach. Đi ba hoặc bốn tuần thì thong thả hơn."
+        ],
+        [
+          "Đường bộ từ Sydney đến Cairns dài bao nhiêu?",
+          "Khoảng 2,410 km và 31 giờ lái theo đường thẳng nhất, hoặc khoảng 3,050 km nếu đi qua các điểm ven biển trong lịch này."
+        ],
+        [
+          "Lái từ Sydney đến Cairns vào lúc nào là tốt nhất?",
+          "Tháng 5 đến tháng 10. Miền bắc khô ráo và nguy cơ bị sứa đốt thấp hơn. Mùa bão kéo dài từ 1 tháng 11 đến 30 tháng 4."
+        ],
+        [
+          "Có tắm biển được ở bắc Queensland không?",
+          "Từ tháng 11 đến tháng 5, chỉ tắm trong lưới chắn sứa và mặc đồ kín toàn thân. Ở miền bắc, cá sấu là mối nguy quanh năm, nên hãy làm theo biển báo hoặc dùng các hồ lagoon miễn phí ở Airlie Beach và Cairns."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Định tuyến OSRM trên dữ liệu OpenStreetMap (tính ngày 28 tháng 12 năm 2026)"
+        },
+        {
+          "label": "NSW National Parks: khu cắm trại Mungo Brush"
+        },
+        {
+          "label": "NSW National Parks: Wonga walk"
+        },
+        {
+          "label": "Queensland Parks: Smalleys Beach"
+        },
+        {
+          "label": "Queensland Parks: giấy phép xe"
+        },
+        {
+          "label": "Queensland Government: sinh vật biển nguy hiểm"
+        }
+      ],
       "priceTable": null
     },
     "perth-to-broome-road-trip": {
-      "title": "Chuyến đi đường bộ cắm trại từ Perth đến Broome",
-      "description": "Những cồn cát trắng, rạn san hô, hẻm núi đỏ và con đường dài rực sáng lên phía bắc. Shark Bay, Ningaloo và Karijini trên đường đi, kèm khoảng cách, mùa đẹp và mùa mưa.",
+      "title": "Road trip Perth đến Broome: lịch cắm trại 15 ngày 2027",
+      "description": "Perth đến Broome 15 ngày qua Kalbarri, Shark Bay, Ningaloo, Karijini: giờ lái từng chặng, phí cắm trại trong vườn quốc gia, đoạn thiếu xăng và nơi còn đóng.",
       "region": "Western Australia",
       "imageAlt": "Vách đá đỏ và bờ biển ở Western Australia",
-      "intro": "Bờ biển phía tây đổi màu khi bạn lái xe lên phía bắc từ Perth. Đá vôi nhường chỗ cho các hẻm núi sông đỏ, nước Ningaloo và những đoạn Pilbara dài trước Broome.",
+      "intro": "Đi thẳng theo đường cao tốc, Perth đến Broome dài khoảng 2,215 km. Thêm Kalbarri, Shark Bay, Ningaloo và Karijini thì thành khoảng 3,300 km và 41 giờ lái, nên hãy dành 15 ngày và đi trong khoảng tháng 5 đến tháng 9. Một cơn bão đã làm các khu cắm trại Ningaloo đóng cửa trong năm 2026, và vài khu vẫn chưa mở lại.",
       "sections": [
         {
-          "heading": "Perth đến Shark Bay",
+          "heading": "15 ngày, từng chặng một",
           "body": [
-            "Hãy dùng Cervantes hoặc Jurien Bay cho đêm đầu tiên và thăm Pinnacles ngoài lúc nóng nhất trong ngày. Tiếp tục qua Geraldton đến Kalbarri, dành thời gian cho cả các vách đá ven biển lẫn các điểm ngắm hẻm núi nội địa.",
-            "Shark Bay là một đường vòng, không phải một điểm dừng nhanh ven đường. Hãy lấy Denham hoặc một <a data-guide=\"caravan-park-vs-holiday-park\">công viên caravan</a> gần đó làm căn cứ ít nhất hai đêm nếu bạn muốn Monkey Mia, Shell Beach và vùng Francois Peron."
+            "Có ba ngày không phải lên đường: mỗi nơi một ngày ở Kalbarri, Shark Bay và Ningaloo. Ngày thứ tư kiểu này, ở Karijini, chỉ lái những đoạn ngắn. Ngày vất vả nhất là từ Exmouth đến Tom Price, gần tám tiếng cầm lái, nên hãy đi từ lúc trời vừa sáng.",
+            "Không đủ thời gian? Hãy bỏ Karijini và lái từ Exmouth đến Port Hedland dọc bờ biển trong hai ngày. Cách này tiết kiệm được hai ngày, nhưng bạn sẽ lỡ những hẻm núi đẹp nhất bang."
+          ],
+          "tips": [],
+          "table": {
+            "caption": "Lái ô tô không dừng nghỉ, theo định tuyến OSRM trên dữ liệu OpenStreetMap tính ngày 28 tháng 12 năm 2026, đã làm tròn. Đi campervan hoặc kéo rơ-moóc thì nên tính thêm giờ.",
+            "head": [
+              "Ngày",
+              "Lộ trình",
+              "Quãng đường",
+              "Giờ lái"
+            ],
+            "rows": [
+              [
+                "1",
+                "Perth, Cervantes",
+                "198 km",
+                "2 giờ 30 phút"
+              ],
+              [
+                "2",
+                "Cervantes, Geraldton, Kalbarri",
+                "375 km",
+                "4 giờ 40 phút"
+              ],
+              [
+                "3",
+                "Kalbarri",
+                "0 km",
+                "0 phút"
+              ],
+              [
+                "4",
+                "Kalbarri, Denham",
+                "375 km",
+                "4 giờ 20 phút"
+              ],
+              [
+                "5",
+                "Shark Bay",
+                "0 km",
+                "0 phút"
+              ],
+              [
+                "6",
+                "Denham, Carnarvon",
+                "326 km",
+                "3 giờ 45 phút"
+              ],
+              [
+                "7",
+                "Carnarvon, Coral Bay",
+                "237 km",
+                "2 giờ 50 phút"
+              ],
+              [
+                "8",
+                "Coral Bay, Exmouth",
+                "152 km",
+                "1 giờ 50 phút"
+              ],
+              [
+                "9",
+                "Cape Range",
+                "0 km",
+                "0 phút"
+              ],
+              [
+                "10",
+                "Exmouth, Tom Price",
+                "570 km",
+                "7 giờ 55 phút"
+              ],
+              [
+                "11",
+                "Tom Price, Karijini",
+                "109 km",
+                "1 giờ 30 phút"
+              ],
+              [
+                "12",
+                "Karijini",
+                "0 km",
+                "0 phút"
+              ],
+              [
+                "13",
+                "Karijini, Port Hedland",
+                "333 km",
+                "4 giờ"
+              ],
+              [
+                "14",
+                "Port Hedland, Eighty Mile Beach",
+                "246 km",
+                "3 giờ 15 phút"
+              ],
+              [
+                "15",
+                "Eighty Mile Beach, Broome",
+                "375 km",
+                "4 giờ 40 phút"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Phí cắm trại trong vườn quốc gia",
+          "body": [
+            "Khu cắm trại vườn quốc gia ở bờ biển này tính phí theo đầu người. Bạn đặt chỗ trên trang ParkStay của bang trước tối đa 180 ngày và trả bằng Visa hoặc Mastercard. Đi vào tháng 7 thì nghĩa là đặt từ tháng 1. Vé vào cửa là $18 một xe, dùng được cho nhiều công viên trong cùng một ngày. Monkey Mia thu phí riêng.",
+            "Các thị trấn có <a data-guide=\"caravan-park-vs-holiday-park\">công viên caravan</a> có điện, và cứ đến đêm thứ ba bạn sẽ muốn ghé một nơi như vậy để giặt đồ và bật máy lạnh. Broome, Exmouth và Coral Bay kín chỗ sớm nhất."
           ],
           "tips": [
-            "Cervantes",
-            "Kalbarri National Park",
-            "Denham"
+            "Đặt trước 180 ngày",
+            "Trả bằng Visa hoặc Mastercard",
+            "Đêm thứ ba ngủ chỗ có điện"
+          ],
+          "table": {
+            "caption": "Phí cắm trại trong công viên ở Western Australia, mỗi người mỗi đêm, xem ngày 28 tháng 12 năm 2026. Trẻ dưới 6 tuổi được ở miễn phí.",
+            "head": [
+              "Tiện nghi",
+              "Người lớn",
+              "Diện ưu đãi",
+              "Trẻ 6 đến 15"
+            ],
+            "rows": [
+              [
+                "Không có",
+                "$10.50",
+                "$7",
+                "$5"
+              ],
+              [
+                "Nhà vệ sinh, bàn hoặc bếp nướng",
+                "$16",
+                "$10",
+                "$5"
+              ],
+              [
+                "Vòi tắm hoặc mái che",
+                "$21",
+                "$15",
+                "$5"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Ningaloo sau cơn bão 2026",
+          "body": [
+            "Bão Narelle đã tàn phá bờ biển này trong năm 2026. Đường sá và phần lớn khu cắm trại Cape Range đã mở lại. Cả năm khu trong Nyinggulara National Park vẫn đóng khi chúng tôi kiểm tra ngày 28 tháng 12 năm 2026: Janes Bay, North Lefroy, South Lefroy Bay, Point Billie và Winderabandi. Khu 14 Mile ở Warroora đóng hoàn toàn từ ngày 1 tháng 1 năm 2027 để sửa chữa.",
+            "Osprey Bay có 46 chỗ giá $16 một người lớn, còn Kurrajong có 35 chỗ. Cả hai đều không có <a data-guide=\"camping-water-planning\">nước uống</a>. Ở Turquoise Bay, dòng chảy đi từ nam lên bắc: hãy đi bộ dọc bãi về phía nam, thả trôi ngược về trên rạn san hô và lên bờ trước mũi cát ở đầu phía bắc."
+          ],
+          "tips": [
+            "Xem ParkStay trước khi đi",
+            "Tự mang đủ nước",
+            "Lên bờ trước mũi phía bắc"
           ]
         },
         {
-          "heading": "Ningaloo và Karijini",
+          "heading": "Kalbarri và Shark Bay",
           "body": [
-            "Cape Range National Park và Exmouth xứng đáng vài đêm. Hãy đặt các điểm cắm trại trong vườn quốc gia sớm vào mùa khô và xác nhận điều kiện về nước, bóng râm và máy phát điện. Coral Bay nhỏ hơn và thường đông.",
-            "Chỗ rẽ vào nội địa đến Karijini thêm quãng đường đáng kể. Đường, nhiệt độ và lối vào hẻm núi thay đổi theo điều kiện. Hãy ở một khu cắm trại được cho phép và mang nhiều nước hơn một ngày ven biển gợi ý."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Pilbara đến Broome",
-          "body": [
-            "Hãy chia chặng cuối quanh Port Hedland hoặc Eighty Mile Beach thay vì ép một ngày rất dài. Các trạm dừng chân có thể có giờ mở cửa hạn chế, vì vậy hãy đổ xăng trước khi bạn cần.",
-            "Broome là nơi dễ để ngừng di chuyển một thời gian. <a data-guide=\"caravan-park-vs-holiday-park\">Công viên caravan</a> kín chỗ vào mùa khô, đặc biệt quanh các kỳ nghỉ học và sự kiện lớn. Hãy đặt trước khi rời Pilbara."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Khoảng cách làm thay đổi cách bạn lên kế hoạch",
-          "body": [
-            "Perth đến Broome khoảng 2,200 kilômét và các thị trấn cách nhau xa, với những đoạn dài nơi trạm xăng tiếp theo cách vài trăm kilômét. Đây là chuyến đi mà việc lên kế hoạch tầm chạy thôi không còn là lý thuyết.",
-            "Mười ngày là mức tối thiểu cho phép dừng ở Kalbarri, Shark Bay, Coral Bay và Exmouth. Hai tuần cho phép thêm Karijini, đường vòng hay nhất trên lộ trình và thêm khoảng 600 kilômét.",
-            "Hãy đặt chỗ ở Exmouth, Coral Bay và Broome vào mùa khô, vì chúng đầy du khách từ miền nam trốn mùa đông và không có sức chứa dự phòng."
+            "Ở Kalbarri, hãy đi xem Nature's Window và hẻm sông từ sớm. Từ tháng 11 đến tháng 3, Loop Trail đóng sau 7 giờ sáng vì nắng nóng. Giữa Geraldton và Carnarvon, qua khỏi Northampton chỉ còn các trạm dừng ven đường, nên hãy đổ xăng ở Geraldton.",
+            "Shark Bay nằm cách đường cao tốc rất xa, vì vậy nơi này được hai đêm. Trên đường vào, hãy xem stromatolite ở Hamelin Pool và Shell Beach, rồi sáng hôm sau đến Monkey Mia."
           ],
           "tips": [
-            "Khoảng 2,200 km",
-            "Tối thiểu mười ngày, hai tuần tốt hơn",
-            "Mùa khô kín chỗ ở phía bắc"
+            "Mùa hè đi Loop Trail trước 7 giờ",
+            "Đổ xăng ở Geraldton",
+            "Hai đêm ở Denham"
           ]
         },
         {
-          "heading": "Ningaloo là lý do để đi",
+          "heading": "Karijini: nước, cái lạnh và lũ quét",
           "body": [
-            "Rạn san hô Ningaloo cách bãi biển chỉ vài mét tại Coral Bay và Turquoise Bay, khiến nó là rạn san hô lớn dễ tiếp cận nhất cả nước. Bạn có thể lặn ống thở ngay từ bãi cát mà không cần thuyền.",
-            "Các tour xem cá mập voi chạy khoảng từ tháng 3 đến tháng 7 và bơi cùng cá voi lưng gù muộn hơn trong mùa. Cả hai đều kín chỗ và đều phụ thuộc thời tiết, vì vậy hãy dành một ngày dự phòng và đặt sớm trong thời gian ở thay vì vào cuối.",
-            "Turquoise Bay có một đường lặn ống thở trôi theo dòng nơi dòng nước đưa bạn dọc theo rạn. Hãy lên trước bãi cát ở đầu phía nam, vì dòng chảy tiếp tục vượt qua đó và bơi ngược lại thực sự khó."
+            "Dales Campground có 153 chỗ không điện, cấm <a data-guide=\"campfires-camping-australia\">đốt lửa trại</a> và không có nước uống. Vòi tắm gần nhất ở trung tâm du khách cách 12 km, mà trung tâm lại đóng từ tháng 12 đến tháng 2. Karijini Eco Retreat, ở phía bên kia công viên, có chỗ có điện. Hãy đổ xăng ở Tom Price vì trong công viên không có.",
+            "Đã có người chết trong những hẻm núi này. Tuyệt đối không xuống nếu quanh vùng có mưa. Sau trận mưa lớn dịp Giáng sinh 2026, các hẻm Weano, Hancock và Dales đã đóng cửa. Các hố nước rất lạnh từ tháng 4 đến tháng 9, nên hãy mang theo áo lặn giữ nhiệt."
           ],
           "tips": [
-            "Lặn ống thở ngay từ bãi biển",
-            "Cá mập voi khoảng tháng 3 đến tháng 7",
-            "Lên sớm khỏi dòng trôi ở Turquoise Bay"
+            "Xăng và đồ ăn ở Tom Price",
+            "Có mưa thì không xuống hẻm",
+            "Mang đồ giữ ấm khi bơi"
           ]
         },
         {
-          "heading": "Karijini và các hẻm núi",
+          "heading": "Nắng nóng, mùa mưa và chặng cuối lên bắc",
           "body": [
-            "Karijini National Park nằm sâu trong nội địa từ bờ biển và có vùng hẻm núi đẹp nhất ở <a data-guide=\"camping-rules-western-australia\">Western Australia</a>, với Dales Gorge, Hancock Gorge và Weano đều cho bơi trong các hồ sâu. Công viên hẻo lánh và các đường vào có những đoạn chưa trải nhựa.",
-            "Các đường đi bộ hẻm núi được phân cấp và một số thực sự nghiêm trọng, liên quan đến việc leo trèo, nước lạnh và không gian hẹp. Đã có người chết trong các hẻm núi này, và lũ quét sau mưa là mối nguy cụ thể. Đừng vào hẻm núi nếu dự báo có mưa ở bất cứ đâu thượng nguồn.",
-            "Không có xăng bên trong công viên và các dịch vụ gần nhất ở Tom Price hoặc Auski. Hãy đến với bình xăng đầy, nhiều nước và đủ thức ăn, vì các khu cắm trại cơ bản và không có cửa hàng."
+            "Mùa khô kéo dài từ tháng 5 đến tháng 10. Từ tháng 11 đến tháng 4, bão và lũ làm đóng đường khắp Pilbara, còn nắng nóng khiến việc cắm trại rất khổ sở. Hãy mang mười lít nước mỗi người cho mỗi ngày ở xa thị trấn, cộng thêm phần dự trữ.",
+            "Từ Port Hedland đến Broome, đường dài, bằng phẳng và vắng vẻ. Trạm dừng Pardoo và Sandfire là nơi đổ xăng chính. Hãy nghỉ giữa chặng ở Eighty Mile Beach, rồi thêm một hai đêm ở Broome lúc cuối chuyến."
           ],
           "tips": [
-            "Không có xăng bên trong Karijini",
-            "Hẻm núi bị lũ quét sau mưa",
-            "Một số đường đi bộ thực sự nghiêm trọng"
+            "Tháng 5 đến tháng 9 là đẹp nhất",
+            "Mỗi người mười lít một ngày",
+            "Đừng lái lúc chạng vạng"
           ]
         },
         {
-          "heading": "Mùa, nhiệt độ và mùa mưa",
+          "heading": "Lên kế hoạch Perth đến Broome bằng AussieCamps",
           "body": [
-            "Lộ trình này hợp với mùa khô, khoảng tháng 5 đến tháng 10, khi phía bắc ấm và khô và đường mở. <a data-guide=\"best-time-camping-australia\">Mùa mưa</a> mang đến nóng cực độ, độ ẩm, bão nhiệt đới và đóng đường khắp Pilbara và Kimberley.",
-            "Ngay cả vào mùa khô, nhiệt độ ban ngày ở phía bắc Carnarvon cao và nắng gay gắt. Hãy mang nhiều nước hơn nhiều so với cảm giác cần thiết, bắt đầu các chuyến đi bộ sớm và coi giữa ngày là lúc ở một nơi có bóng râm.",
-            "Mùa bão nhiệt đới kéo dài khoảng tháng 11 đến tháng 4 ở tây bắc. Nếu bạn đi trong khoảng đó, hãy theo dõi cảnh báo hàng ngày và hiểu rằng một cơn bão sẽ đóng đường và thị trấn mà gần như không báo trước."
+            "Thêm mười bốn điểm nghỉ đêm vào một chuyến đi trong AussieCamps, ứng dụng sẽ hiện quãng đường từng chặng. Nhờ vậy bạn thấy trước ngày nào phải lái 570 km.",
+            "Bên cạnh mỗi khu trong vườn quốc gia, hãy lưu một <a data-guide=\"caravan-park-vs-holiday-park\">công viên caravan</a>, phòng khi ParkStay báo đóng cửa. Thông tin địa điểm vẫn mở được khi không có sóng, mà phần lớn con đường này là vậy. Ứng dụng dành cho iPhone."
           ],
           "tips": [
-            "Mùa khô là tháng 5 đến tháng 10",
-            "Bão nhiệt đới từ tháng 11 đến tháng 4",
-            "Đi bộ sớm, nghỉ giữa ngày"
-          ]
-        },
-        {
-          "heading": "Shark Bay và các điểm dừng ở giữa",
-          "body": [
-            "Shark Bay là một khu Di sản Thế giới với cá heo ở Monkey Mia, các stromatolite ở Hamelin Pool và Shell Beach, được tạo hoàn toàn từ vỏ sò dày hàng mét. Đó là một đường vòng đáng kể khỏi xa lộ và đáng một ngày trọn vẹn.",
-            "Kalbarri nằm giữa Perth và Shark Bay với các vách đá ven biển và các hẻm núi nội địa bao gồm Nature's Window. Công viên đóng các đường mòn khi nóng cực độ, vì vậy các chuyến thăm mùa hè cần khởi hành sớm.",
-            "Chính Broome xứng đáng hai đêm cho Cable Beach, Staircase to the Moon vào đúng ngày và lịch sử khai thác ngọc trai ở bảo tàng.",
-            "Karijini và Ningaloo đều nằm rất xa xa lộ, vì vậy hãy quyết định bạn đưa cái nào vào trước khi rời Perth thay vì cố nhét cả hai vào một lịch trình chật."
-          ],
-          "tips": [
-            "Shark Bay là đường vòng cả ngày",
-            "Kalbarri đóng các đường mòn khi nóng",
-            "Stromatolite đáng xem"
+            "Mỗi khu công viên kèm một thị trấn",
+            "Lưu hết trước Geraldton"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Lái từ Perth đến Broome mất bao lâu?",
+          "Đường thẳng dài khoảng 2,215 km, lái 26 giờ, tức ba đến bốn ngày. Nếu đi cả Kalbarri, Shark Bay, Ningaloo và Karijini, hãy dành 15 ngày cho khoảng 3,300 km."
+        ],
+        [
+          "Lái từ Perth đến Broome vào lúc nào là tốt nhất?",
+          "Tháng 5 đến tháng 9. Trời khô và ban ngày ấm áp. Từ tháng 11 đến tháng 4, bão và lũ có thể làm đóng đường, và nắng nóng rất khắc nghiệt."
+        ],
+        [
+          "Sau bão Narelle, các khu cắm trại Ningaloo đã mở chưa?",
+          "Phần lớn khu trong Cape Range National Park đã mở lại. Cả năm khu ở Nyinggulara National Park vẫn đóng vào ngày 28 tháng 12 năm 2026, còn 14 Mile đóng từ ngày 1 tháng 1 năm 2027. Hãy xem ParkStay trước khi đi."
+        ],
+        [
+          "Đi từ Perth đến Broome có cần xe 4WD không?",
+          "Không. Đường chính trải nhựa và campervan đến được Kalbarri, Exmouth và Cape Range. Karijini có vài đoạn đường sỏi, nên sau mưa hãy hỏi tình hình và xem lại hợp đồng thuê xe."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Định tuyến OSRM trên dữ liệu OpenStreetMap (tính ngày 28 tháng 12 năm 2026)"
+        },
+        {
+          "label": "Explore Parks WA: phí cắm trại"
+        },
+        {
+          "label": "Explore Parks WA: Cape Range National Park"
+        },
+        {
+          "label": "Explore Parks WA: Karijini National Park"
+        },
+        {
+          "label": "Explore Parks WA: Kalbarri National Park"
+        }
+      ],
       "priceTable": null
     },
     "brisbane-to-cape-tribulation": {
@@ -2194,109 +2617,274 @@
       "priceTable": null
     },
     "south-west-wa-camping-loop": {
-      "title": "Vòng cắm trại South West WA từ Perth",
-      "description": "Vườn nho, rừng karri khổng lồ và những vịnh đá granite ở rìa xanh của Western Australia. Margaret River, rừng karri, Albany, Esperance và mùa hoa dại.",
+      "title": "Road trip Tây Nam WA: vòng cắm trại 12 ngày từ Perth 2027",
+      "description": "Vòng 12 ngày từ Perth qua Margaret River, rừng karri, Albany, Esperance, về qua Wave Rock: chặng lái, khu cắm trong công viên, giá và cây để leo.",
       "region": "Bờ biển Western Australia",
       "imageAlt": "Vịnh nước xanh ngọc ở tây nam Western Australia",
-      "intro": "Một vòng từ Perth đến Esperance có thể mất mười ngày, nhưng hai tuần cho phép Margaret River, các khu rừng karri và bờ biển phía nam có cảm giác như những nơi chốn chứ không phải chỉ là các điểm đổ xăng.",
+      "intro": "Vòng này đi qua Margaret River, rừng karri, Albany và những bãi cát trắng gần Esperance, rồi cắt về nhà qua Wave Rock. Tổng cộng khoảng 2,150 km trong 12 ngày, ô tô thường hay campervan đều đi hết được. Hãy đến vào tháng 9 hoặc tháng 10 để ngắm hoa dại và cá voi, hoặc tháng 3 để có nước ấm mà vắng người.",
       "sections": [
         {
-          "heading": "Perth đến các mũi đất",
+          "heading": "Vòng 12 ngày",
           "body": [
-            "Hãy đi về phía nam qua Bunbury hướng đến Busselton và Margaret River. <a data-guide=\"caravan-park-vs-holiday-park\">Công viên caravan</a> có nhiều, trong khi các điểm cắm trại trong vườn quốc gia cần chú ý hơn về đặt chỗ, nước và điều kiện về lửa.",
-            "Hamelin Bay và các mũi đất chịu gió thay đổi. Hãy chọn phía bờ biển phù hợp với dự báo thay vì khóa mọi đêm từ nhiều tháng trước."
+            "Ba nơi được ở hai đêm: Margaret River, Albany và Lucky Bay. Chỉ lượt về là cực, hơn năm tiếng đến Hyden, bù lại cuối ngày có Wave Rock.",
+            "Nếu chỉ có mười ngày, hãy quay về từ Albany và đi Albany Highway đến Perth, 426 km. Bạn sẽ mất phần Esperance, nên chỉ làm vậy khi bất đắc dĩ."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Lái ô tô không dừng nghỉ, theo định tuyến OSRM trên dữ liệu OpenStreetMap tính ngày 28 tháng 12 năm 2026, đã làm tròn.",
+            "head": [
+              "Ngày",
+              "Lộ trình",
+              "Quãng đường",
+              "Giờ lái"
+            ],
+            "rows": [
+              [
+                "1",
+                "Perth, Busselton, Margaret River",
+                "274 km",
+                "3 giờ 25 phút"
+              ],
+              [
+                "2",
+                "Margaret River",
+                "0 km",
+                "0 phút"
+              ],
+              [
+                "3",
+                "Margaret River, Augusta, Pemberton",
+                "168 km",
+                "2 giờ 5 phút"
+              ],
+              [
+                "4",
+                "Pemberton, Walpole",
+                "120 km",
+                "1 giờ 35 phút"
+              ],
+              [
+                "5",
+                "Walpole, Denmark, Albany",
+                "120 km",
+                "1 giờ 40 phút"
+              ],
+              [
+                "6",
+                "Albany",
+                "0 km",
+                "0 phút"
+              ],
+              [
+                "7",
+                "Albany, Bremer Bay",
+                "181 km",
+                "2 giờ 15 phút"
+              ],
+              [
+                "8",
+                "Bremer Bay, Hopetoun",
+                "261 km",
+                "3 giờ 5 phút"
+              ],
+              [
+                "9",
+                "Hopetoun, Esperance, Lucky Bay",
+                "251 km",
+                "3 giờ 15 phút"
+              ],
+              [
+                "10",
+                "Lucky Bay",
+                "0 km",
+                "0 phút"
+              ],
+              [
+                "11",
+                "Lucky Bay, Esperance, Hyden",
+                "446 km",
+                "5 giờ 25 phút"
+              ],
+              [
+                "12",
+                "Hyden, Perth",
+                "331 km",
+                "4 giờ 5 phút"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Vùng karri đến Albany",
+          "heading": "Khu cắm và giá dọc đường",
           "body": [
-            "Pemberton và Walpole đổi sóng biển lấy rừng cao, đêm mát hơn và những con đường quanh co. Hãy cho đồ ướt thời gian khô và chú ý động vật hoang dã qua các đoạn bóng râm.",
-            "Albany là một điểm đặt lại tuyệt vời hai đêm với lịch sử, đường đi bộ ven biển, đồ ăn và sửa chữa. Mùa hè vẫn là mùa cháy ngay cả khi khu rừng có vẻ xanh."
+            "Các khu cắm trong vườn quốc gia là lý do để đi vòng này, và những khu tốt phải đặt trực tuyến, trước tối đa 180 ngày. Mỗi người chỉ được đặt một chỗ, nên bạn bè đi cùng phải tự đặt. Không khu nào có điện.",
+            "Vé vào cửa ở phần lớn công viên là $18 một xe, trả một lần cho cả thời gian lưu lại, và dùng được cho nhiều công viên trong cùng một ngày. Leeuwin-Naturaliste, nơi có Conto, không thu vé vào cửa."
           ],
           "tips": [
-            "Pemberton",
-            "Walpole",
-            "Albany"
-          ]
-        },
-        {
-          "heading": "Esperance và Cape Le Grand",
-          "body": [
-            "Chặng lái từ Albany đến Esperance đủ dài để xứng đáng một lần nghỉ. Hãy đến Cape Le Grand với thức ăn, nước và một khu cắm trại đã được xác nhận nếu ở bên trong công viên.",
-            "Lối ra bãi biển không phải lời hứa rằng mọi xe đều thuộc về bãi cát. Hãy kiểm tra điều kiện địa phương, lời khuyên về lốp và các loại trừ khi thuê xe trước khi rời đường nhựa."
+            "Đặt Lucky Bay trước",
+            "Mỗi người đặt một chỗ",
+            "Đổ đầy bình nước ở thị trấn"
           ],
-          "tips": []
+          "table": {
+            "caption": "Giá một đêm cho hai người lớn. Khu trong công viên: phí của bang theo loại tiện nghi, xem ngày 28 tháng 12 năm 2026. Công viên caravan: thứ Tư ngày 17 tháng 2 năm 2027.",
+            "head": [
+              "Khu cắm",
+              "Gần",
+              "Cho hai người",
+              "Điện"
+            ],
+            "rows": [
+              [
+                "Conto",
+                "Margaret River",
+                "Từ $32",
+                "Không"
+              ],
+              [
+                "Warren",
+                "Pemberton",
+                "Từ $32 cộng vé vào",
+                "Không"
+              ],
+              [
+                "Shannon",
+                "Pemberton đến Walpole",
+                "Từ $32 cộng vé vào",
+                "Không"
+              ],
+              [
+                "Bettys Beach",
+                "Albany",
+                "Miễn phí",
+                "Không"
+              ],
+              [
+                "Bremer Bay Caravan Park",
+                "Bremer Bay",
+                "$45",
+                "Có"
+              ],
+              [
+                "Hopetoun Beachside",
+                "Hopetoun",
+                "$45",
+                "Có"
+              ],
+              [
+                "Lucky Bay",
+                "Esperance",
+                "$42 cộng vé vào",
+                "Không"
+              ],
+              [
+                "Pink Lake Holiday Park",
+                "Esperance",
+                "$54",
+                "Có"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Hoa dại và mùa",
+          "heading": "Margaret River, không cần xe tour",
           "body": [
-            "Mùa hoa dại của <a data-guide=\"camping-rules-western-australia\">Western Australia</a> kéo dài khoảng tháng 8 đến tháng 11, di chuyển về phía nam khi năm trôi qua, và tây nam đẹp nhất vào tháng 9 và tháng 10. Đó là một trong những màn trình diễn hoa dại lớn nhất hành tinh.",
-            "Mùa xuân cũng là lúc cá voi đi qua và thời tiết ôn hòa, khiến nó là khoảng thời gian tốt nhất cho vòng này. Mùa hè nóng và khô ở nội địa, dù bờ biển vẫn dễ chịu.",
-            "Mùa đông mang mưa và lạnh đến tây nam, và dù các khu rừng đẹp trong mùa đó, cắm trại kém thoải mái đáng kể và một số đường mòn chưa trải nhựa trở nên khó đi."
+            "Conto là khu cắm rộng giữa rừng cây, cách biển 4 km. Ở đây không có <a data-guide=\"camping-water-planning\">nước uống</a>. Từ khu này, trong một ngày bạn có thể đi một đoạn Cape to Cape Track, thăm Lake Cave và lái qua rừng karri Boranup.",
+            "Hãy chọn một hang thôi, đừng ba, và một đoạn bờ biển hợp với hướng gió hôm đó. Nếu muốn nếm vang, hãy thuê tài xế. Các hầm rượu cách nhau quá xa để đi bộ."
           ],
           "tips": [
-            "Hoa dại từ tháng 8 đến tháng 11",
-            "Tháng 9 và tháng 10 là cao điểm",
-            "Mùa xuân kết hợp hoa và cá voi"
+            "Lấy nước trước khi đến Conto",
+            "Một hang là đủ"
           ]
         },
         {
           "heading": "Rừng karri và những cây leo được",
           "body": [
-            "Các khu rừng karri quanh Pemberton và Walpole có một số cây gỗ cứng cao nhất thế giới. Valley of the Giants Tree Top Walk gần Walpole là một lối đi treo cao bốn mươi mét xuyên qua tán cây.",
-            "Gloucester Tree và Dave Evans Bicentennial Tree là các tháp canh lửa leo được với đinh kim loại đóng vào thân cây và không có dây an toàn. Chúng thực sự trống trải và không dành cho ai không chắc về độ cao.",
-            "Beedelup Falls và chặng lái Karri Forest Explorer nối những điểm hay nhất của vùng rừng, và có vài khu cắm trại bên trong. Hãy đặt qua hệ thống công viên của WA vào mùa cao điểm."
+            "Gloucester Tree gần Pemberton đã mở lại vào tháng 6 năm 2026. Bạn leo theo các cọc kim loại, không có dây đai, lên đài quan sát cao 37 m. Bicentennial Tree đang được nâng cấp, hiện chỉ leo được đến sàn đầu tiên ở độ cao 20 m. Cả hai đều không hợp với trẻ em, và trời gió hay mưa thì leo rất khổ.",
+            "Warren chỉ có sáu chỗ bên sông. Nếu kín, Shannon rộng hơn. Gần Walpole, Tree Top Walk đưa bạn đi giữa những cây tingle trên một lối dốc thoai thoải, không phải leo trèo gì."
           ],
           "tips": [
-            "Tree Top Walk ở Walpole",
-            "Cây leo được không có dây an toàn",
-            "Đặt các điểm của công viên WA vào mùa xuân"
+            "Gloucester Tree: 37 m, không dây",
+            "Bicentennial Tree: tạm lên 20 m",
+            "Ngại leo thì đi Tree Top Walk"
           ]
         },
         {
-          "heading": "Margaret River và bờ biển",
+          "heading": "Từ Albany đến Lucky Bay",
           "body": [
-            "Margaret River là vùng rượu vang nhưng bờ biển mới là lý do để cắm trại ở đây, với một chuỗi các điểm lướt sóng, hang đá vôi và đường mòn Cape to Cape dài 123 kilômét giữa hai ngọn hải đăng.",
-            "Các hang Jewel, Lake và Mammoth bán vé riêng và đáng chọn giữa chúng thay vì đi cả ba. Ngilgi Cave gần Yallingup là dễ tiếp cận nhất.",
-            "Các buổi nếm thử ở cellar door thường thu phí được trừ vào khi mua hàng, và đạp xe giữa chúng không thực tế ở đây vì khoảng cách lớn hơn vẻ ngoài. Hãy dùng một tour nếu bạn muốn nếm cho đàng hoàng."
+            "Ở Albany, hãy thăm National Anzac Centre, Gap và Natural Bridge. Sau đó bờ biển vắng hẳn. Bremer Bay và Hopetoun nằm ở hai đầu Fitzgerald River National Park, nơi có hoa dại mùa xuân đẹp nhất.",
+            "Lucky Bay có 56 chỗ nền sỏi, vòi tắm có khi chỉ có nước lạnh và kangaroo trên bãi biển. Bạn không giữ trước được một chỗ cụ thể, nên hãy đến trước giờ trưa. Cấm lửa, cấm chó và không có <a data-guide=\"camping-water-planning\">nước uống</a>. Hãy lấy nước, đổ xăng và mua đồ ăn ở Esperance."
           ],
           "tips": [
-            "Đường mòn Cape to Cape dài 123 km",
-            "Chọn một hoặc hai hang",
-            "Các nhà máy rượu vang quá rải rác để đạp xe"
+            "Đến Lucky Bay trước giờ trưa",
+            "Mua đồ ở Esperance",
+            "Đừng cho kangaroo ăn"
           ]
         },
         {
-          "heading": "Cá mập, dòng chảy ngầm và bơi an toàn",
+          "heading": "Mùa, sóng và lửa",
           "body": [
-            "Bờ biển tây nam có sóng thực sự và dòng chảy ngầm mạnh, và nhiều bãi biển không có nhân viên cứu hộ. Hãy bơi giữa các lá cờ ở nơi có, và ở nơi không có, hãy thận trọng về việc xuống nước.",
-            "Cá mập trắng có mặt dọc bờ biển này và đã có các sự cố. Phản ứng thực tế là tránh bình minh, hoàng hôn và nước đục, tránh bơi một mình, và tuân theo mọi lệnh đóng bãi biển mà không tranh cãi.",
-            "Dòng chảy ngầm gây nhiều rắc rối hơn cá mập nhiều. Nếu bị cuốn vào một dòng, đừng bơi ngược lại: hãy bơi song song với bãi biển cho đến khi ra khỏi lực kéo, hoặc nổi và ra hiệu cầu cứu."
+            "Mùa hoa dại lan dần về phía nam từ tháng 8 đến tháng 11. Tháng 9 và tháng 10 là hai tháng đẹp nhất ở đây, lúc cá voi vẫn còn gần bờ. Mùa đông ẩm và mát. Từ tháng 12 đến tháng 3 trời khô, đông đúc dịp Giáng sinh, và <a data-guide=\"campfires-camping-australia\">lệnh cấm lửa</a> rất thường gặp ngay cả khi rừng trông vẫn xanh.",
+            "Nhiều bãi biển ở đây không có cứu hộ, có dòng rút mạnh và thỉnh thoảng có cá mập. Hãy tắm ở Greens Pool gần Denmark, nơi những tảng đá granite chắn sóng biển. Đừng đứng lên đá ướt ở bờ biển này: sóng từng cuốn người ta khỏi đó."
           ],
           "tips": [
-            "Nhiều bãi biển không có nhân viên cứu hộ",
-            "Tránh bình minh, hoàng hôn và nước đục",
-            "Bơi song song để thoát khỏi dòng chảy ngầm"
+            "Ngắm hoa: tháng 9 và 10",
+            "Tắm ở Greens Pool",
+            "Tránh xa đá ướt"
           ]
         },
         {
-          "heading": "Albany và bờ biển phía nam",
+          "heading": "Lên kế hoạch cả vòng bằng AussieCamps",
           "body": [
-            "Albany có National Anzac Centre, một trong những bảo tàng hay hơn của cả nước, và The Gap cùng Natural Bridge trên bờ biển granite gần đó. Bán đảo Torndirrup trống trải và ngoạn mục.",
-            "Denmark và Walpole giữa Albany và Pemberton có Valley of the Giants và Greens Pool, nơi các tảng đá granite che chắn một khu bơi lặng. Bờ biển này mát hơn và ẩm hơn phía Margaret River.",
-            "Fremantle và Rottnest Island nằm hai đầu của vòng đi ở phía Perth, và Rottnest là một chuyến đi trong ngày không có xe, đến bằng phà.",
-            "Thời điểm hoa dại dịch chuyển mỗi năm theo lượng mưa, vì vậy hãy xem các báo cáo hiện hành thay vì cho rằng một khoảng ngày cố định khi lên kế hoạch cho một chuyến đi mùa xuân."
+            "Xếp mười một đêm vào một chuyến đi trong AussieCamps, bạn sẽ thấy mỗi chặng dài bao nhiêu và thời tiết ở Esperance ra sao khi còn đang ở Margaret River.",
+            "Bên cạnh mỗi khu trong công viên, hãy lưu một <a data-guide=\"caravan-park-vs-holiday-park\">công viên caravan</a>. Thông tin vẫn mở được khi không có sóng, mà bạn sẽ mất sóng trong rừng và cả ở phía đông Albany. Ứng dụng dành cho iPhone."
           ],
           "tips": [
-            "National Anzac Centre ở Albany",
-            "Greens Pool là nơi bơi có che chắn",
-            "Bờ biển phía nam mát hơn và ẩm hơn"
+            "Khu công viên kèm chỗ ở thị trấn",
+            "Lưu trước Pemberton"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Đi road trip Tây Nam WA cần bao lâu?",
+          "Mười hai ngày cho cả vòng qua Margaret River, Albany và Esperance, khoảng 2,150 km. Mười ngày là đủ nếu quay về từ Albany."
+        ],
+        [
+          "Giờ còn leo được cây gần Pemberton không?",
+          "Được. Gloucester Tree đã mở lại vào tháng 6 năm 2026 và lên cao đến 37 m. Bicentennial Tree chỉ mở đến sàn đầu tiên ở 20 m trong khi đang nâng cấp."
+        ],
+        [
+          "Cắm trại ở Lucky Bay giá bao nhiêu?",
+          "Mỗi đêm $21 một người lớn và $5 cho trẻ từ 6 đến 15 tuổi, cộng vé vào công viên $18 mỗi xe. Phải đặt trực tuyến, trước tối đa 180 ngày."
+        ],
+        [
+          "Mùa hoa dại ở Tây Nam WA là khi nào?",
+          "Từ tháng 8 đến tháng 11, lan dần về phía nam theo thời gian. Đoạn từ Margaret River đến Esperance đẹp nhất vào tháng 9 và tháng 10."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Định tuyến OSRM trên dữ liệu OpenStreetMap (tính ngày 28 tháng 12 năm 2026)"
+        },
+        {
+          "label": "Explore Parks WA: phí cắm trại"
+        },
+        {
+          "label": "Explore Parks WA: Conto Campground"
+        },
+        {
+          "label": "Explore Parks WA: Warren Campground"
+        },
+        {
+          "label": "Explore Parks WA: Lucky Bay Campground"
+        },
+        {
+          "label": "Explore Parks WA: Gloucester Tree"
+        },
+        {
+          "label": "Explore Parks WA: Dave Evans Bicentennial Tree"
+        }
+      ],
       "priceTable": null
     },
     "victoria-high-country-camping": {
@@ -6148,120 +6736,228 @@
       "priceTable": null
     },
     "camping-packing-list-australia": {
-      "title": "Danh sách đồ cần mang khi cắm trại ở Úc",
-      "description": "Chuẩn bị cho nóng, lạnh, côn trùng, những chặng lái dài, bữa ăn đơn giản và những đêm ngoài vùng có sóng. Chỗ trú, nấu ăn, sơ cứu, đồ cứu hộ xe và những gì nên để ở nhà.",
+      "title": "Danh sách đồ cắm trại ở Úc 2027: chuẩn bị theo từng chuyến",
+      "description": "Checklist đồ cắm trại ở Úc: hai người cần mang gì, bao nhiêu nước, đi biển, outback hay miền bắc thì thêm gì, và những thứ nên mua tại chỗ.",
       "region": "Úc",
       "imageAlt": "Đồ cắm trại được xếp cạnh một chiếc xe",
-      "intro": "Danh sách đồ tốt nhất khớp với lộ trình và chiếc xe. Hãy bắt đầu với an toàn và giấc ngủ, rồi mới thêm sự thoải mái khi còn chỗ và tải trọng cho phép.",
+      "intro": "Mọi thứ hai người cần để cắm trại ở Úc đều nhét vừa một chiếc ô tô nhỏ, còn những món hay bị quên là can đựng nước, đồ che nắng và hai cuộn băng bản rộng. Bảng đầu là danh sách cơ bản cho chuyến đi ô tô, ngủ lều. Bảng thứ hai là những thứ cần thêm khi đi biển, outback, miền nhiệt đới và miền núi. Nếu thuê campervan, bạn bỏ qua các dòng chăn gối và đồ bếp.",
       "sections": [
         {
-          "heading": "Giấc ngủ và chỗ trú",
+          "heading": "Checklist cơ bản cho hai người",
           "body": [
-            "Hãy mang một chỗ trú phù hợp với gió và mưa, một lớp lót dưới đất, lớp cách nhiệt và túi ngủ cho đêm lạnh nhất dự kiến. Hãy thử mọi cột, van và khóa kéo trước khi đi.",
-            "Hãy mang một đèn đội đầu cho mỗi người và để một chiếc ở nơi dễ lấy trước khi dựng xong trại."
+            "Tất cả đều để vừa trong một chiếc xe nhỏ đã gập ghế sau. Hãy xếp đồ lên xe từ dòng cuối bảng trở lên, để khi đến nơi lúc trời tối, lều và đèn được lấy ra trước.",
+            "Hãy dựng thử lều ở nhà một lần. Đó là cách dễ nhất để phát hiện thiếu cọc hay đệm bị xì."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Những thứ hai người cần cho chuyến đi dài ngắn bất kỳ bằng ô tô và lều.",
+            "head": [
+              "Nhóm",
+              "Mang theo",
+              "Số lượng"
+            ],
+            "rows": [
+              [
+                "Chỗ ở",
+                "Lều, cọc dự phòng, tấm lót sàn",
+                "1"
+              ],
+              [
+                "Che nắng",
+                "Bạt hoặc mái hiên, kèm cọc và dây",
+                "1"
+              ],
+              [
+                "Ngủ",
+                "Đệm, túi ngủ, gối",
+                "Mỗi thứ 2"
+              ],
+              [
+                "Ánh sáng",
+                "Đèn đội đầu và pin dự phòng",
+                "2"
+              ],
+              [
+                "Nước",
+                "Can 10 lít có vòi",
+                "2 trở lên"
+              ],
+              [
+                "Bếp",
+                "Bếp, gas, nồi, chảo, dao, bật lửa",
+                "1 bộ"
+              ],
+              [
+                "Thực phẩm",
+                "Thùng giữ lạnh hoặc tủ lạnh, hộp kín đựng đồ ăn",
+                "Mỗi thứ 1"
+              ],
+              [
+                "Vệ sinh",
+                "Chậu, xà phòng, túi rác, giấy vệ sinh",
+                "1 bộ"
+              ],
+              [
+                "Chống nắng",
+                "Mũ rộng vành, kem chống nắng SPF 50, kính râm",
+                "Mỗi thứ 2"
+              ],
+              [
+                "Côn trùng",
+                "Thuốc chống côn trùng, lưới trùm đầu",
+                "Mỗi thứ 2"
+              ],
+              [
+                "Sơ cứu",
+                "Túi sơ cứu và băng thun bản rộng",
+                "Ít nhất 2 cuộn"
+              ],
+              [
+                "Quần áo",
+                "Áo nỉ, áo mưa, giày kín mũi",
+                "Mỗi thứ 2"
+              ],
+              [
+                "Điện",
+                "Sạc 12 volt và pin dự phòng",
+                "Mỗi thứ 1"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Nước, thức ăn và nấu nướng",
+          "heading": "Mỗi kiểu chuyến đi cần khác nhau",
           "body": [
-            "Hãy dùng bình đựng nước an toàn cho thực phẩm, một chiếc bếp đơn giản ở nơi được phép và những bữa ăn vẫn dùng được nếu thời tiết làm chuyến đi chậm lại. Cất thức ăn xa khỏi động vật hoang dã.",
-            "Hãy kiểm tra các hạn chế về lửa và gas. Không bao giờ nấu ăn hay chạy thiết bị dùng nhiên liệu trong không gian ngủ kín."
+            "Úc có nhiều kiểu khí hậu. Đêm sa mạc tháng 7 có thể xuống dưới 0 sau một ngày 20 độ, còn đêm ở Darwin thì chẳng hề mát. Hãy xem cả nhiệt độ thấp nhất, đừng chỉ xem cao nhất, ở những nơi bạn sẽ ngủ."
+          ],
+          "tips": [],
+          "table": {
+            "caption": "Thêm những món này vào danh sách cơ bản.",
+            "head": [
+              "Chuyến đi",
+              "Thêm",
+              "Bỏ bớt"
+            ],
+            "rows": [
+              [
+                "Bờ biển phía đông và nam",
+                "Cọc cắm cát, đồ che nắng bãi biển, đồ bơi",
+                "Đồ cứu xe sa lầy"
+              ],
+              [
+                "Outback và sa mạc",
+                "Thiết bị phát tín hiệu khẩn cấp qua vệ tinh, lốp dự phòng thứ hai, máy bơm lốp, túi ngủ ấm",
+                "Đồ cotton dày"
+              ],
+              [
+                "Miền bắc nhiệt đới",
+                "Lều lưới, quạt, đồ bơi chống sứa từ tháng 11 đến tháng 5",
+                "Túi ngủ dày"
+              ],
+              [
+                "Miền núi và Tasmania",
+                "Túi ngủ chịu được dưới 0 độ, găng tay, quần chống nước",
+                "Đồ che nắng bãi biển"
+              ],
+              [
+                "Thuê campervan",
+                "Gối riêng, ghế nếu xe không kèm, bộ chuyển đổi ổ điện",
+                "Chăn gối và đồ bếp"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Mang bao nhiêu nước",
+          "body": [
+            "Cơ quan quản lý công viên của <a data-guide=\"camping-rules-south-australia\">South Australia</a> khuyên mỗi người 6 lít một ngày khi trời mát và 10 lít khi trời nóng, cộng phần dự trữ cho ba đến bốn ngày ở vùng hẻo lánh. Hai người băng qua outback vào mùa nóng, đi hai ngày cộng ba ngày dự trữ, cần 100 lít.",
+            "Ở ven biển bạn cần ít hơn nhiều, vì thị trấn nào cũng có vòi nước. Dù vậy vẫn nên mang 20 lít, vì nhiều khu cắm trại trong vườn quốc gia không có nước. Hãy chia ra nhiều can, để một can rò rỉ cũng không mất sạch."
           ],
           "tips": [
-            "Nước dự trữ",
-            "Bộ sơ cứu",
-            "Đèn đội đầu",
-            "Quần áo theo thời tiết",
-            "Túi đựng rác"
+            "Ngày mát: mỗi người 6 lít",
+            "Ngày nóng: mỗi người 10 lít",
+            "Chia nhiều can, đừng dồn một"
           ]
         },
         {
-          "heading": "Xe và liên lạc",
+          "heading": "Sơ cứu rắn cắn, cháy nắng và say nóng",
           "body": [
-            "Hãy mang đúng lốp dự phòng, kích, dụng cụ tháo bánh, đồng hồ đo áp suất lốp và các chất lỏng cơ bản. Các tuyến vùng xa có thể cần dụng cụ cứu hộ và liên lạc vệ tinh.",
-            "Hãy tải đặt chỗ, số khẩn cấp và ghi chú lộ trình. Cho ai đó biết khi nào nên chờ lần báo tin tiếp theo."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Đồ chống nắng và nóng không phải tùy chọn",
-          "body": [
-            "Úc có mức UV thuộc hàng cao nhất bất cứ đâu và cháy nắng chỉ mất vài phút chứ không phải vài giờ, kể cả những ngày nhiều mây. Một chiếc mũ rộng vành, kem chống nắng chỉ số cao, kính râm và áo dài tay nhẹ thuộc về túi dùng trong ngày chứ không phải cốp xe.",
-            "Hãy mang dung tích nước nhiều hơn chuyến đi có vẻ cần, cộng một bình dự trữ riêng. Nước là thứ mà việc thiếu nó biến một vụ hỏng xe thành tình huống khẩn cấp, và nó nhẹ như không cho đến khi bạn cần.",
-            "Bóng râm là trang thiết bị. Một tấm bạt hay mái hiên làm thay đổi một điểm cắm trại ở phía bắc và nội địa, nơi khác biệt giữa nắng và bóng râm là khác biệt giữa dùng được và không chịu nổi."
+            "Bị rắn cắn là chuyện hiếm, nhưng việc xử trí cần dụng cụ bạn phải có sẵn. Gọi 000, giữ nạn nhân nằm yên, quấn chặt băng thun bản rộng lên chỗ bị cắn, rồi băng toàn bộ tay hoặc chân đó và nẹp cố định. Không rửa, không rạch, không hút vết cắn. Giữ nguyên băng cho đến khi vào bệnh viện.",
+            "Cháy nắng và say nóng phổ biến hơn nhiều. Hãy mặc áo có tay, ở trong bóng râm từ mười một giờ đến ba giờ chiều, và thêm muối bù nước vào túi sơ cứu. Mang đủ thuốc bạn đang dùng, kèm đơn thuốc, vì các hiệu thuốc ở outback cách nhau rất xa."
           ],
           "tips": [
-            "UV ở đây gây cháy nắng trong vài phút",
-            "Bình nước dự trữ riêng",
-            "Một tấm bạt thực sự thiết yếu"
+            "Hai cuộn băng thun bản rộng",
+            "Không rửa vết cắn",
+            "Muối bù nước"
           ]
         },
         {
-          "heading": "Côn trùng, rắn và sơ cứu",
+          "heading": "Bay đến Úc: nên mang gì, mua gì",
           "body": [
-            "Thuốc chống côn trùng chứa DEET hoặc picaridin, màn chống côn trùng và lưới trùm đầu bao gồm muỗi, ruồi và mòng. Ruồi bụi ở nội địa vào mùa hè dai dẳng đến mức lưới trùm đầu thôi không còn buồn cười chỉ sau một ngày.",
-            "Hãy mang băng ép để sơ cứu rắn cắn, ít nhất hai cuộn, và biết kỹ thuật cố định bằng áp lực (pressure immobilisation). Có huyết thanh kháng nọc cho mọi loài rắn Úc nhưng việc đến được nơi có nó mới là vấn đề, nên chiếc băng là thứ mua thời gian.",
-            "Một bộ sơ cứu đúng nghĩa, mọi loại thuốc cá nhân với số lượng đủ, và một tấm thẻ ghi dị ứng và bệnh lý đều quan trọng hơn khi bệnh viện gần nhất cách vài giờ."
+            "Hãy làm sạch giày, lều và cọc trước khi bay. Úc kiểm tra đồ cắm trại để tìm đất và hạt giống, và bạn phải khai báo khi nhập cảnh. <a data-guide=\"camping-rules-tasmania\">Tasmania</a> có quy định riêng, kể cả khi bạn đến từ đất liền Úc: lều và giày phải được khai báo, không dính đất hay mảnh cây cỏ.",
+            "Bình gas không được mang lên máy bay, nên hãy mua sau khi hạ cánh. Lều, ghế và thùng giữ lạnh bán rẻ ở BCF, Anaconda, Kmart và Bunnings. Hãy tự mang túi ngủ và đèn đội đầu, vì với hai món này chất lượng rất quan trọng."
           ],
           "tips": [
-            "Lưới trùm đầu cho ruồi bụi ở nội địa",
-            "Tối thiểu hai băng ép",
-            "Học cách cố định bằng áp lực"
+            "Làm sạch và khai báo đồ",
+            "Hạ cánh rồi mới mua gas",
+            "Mang theo túi ngủ tốt"
           ]
         },
         {
-          "heading": "Xe và dụng cụ cứu hộ",
+          "heading": "Những thứ nên để ở nhà",
           "body": [
-            "Hãy xác nhận lốp dự phòng, kích và cờ-lê tháo bánh có đủ và bạn biết các điểm kê kích trước khi đi, vì xe thuê thường được giao thiếu một món. Trên các tuyến đường sỏi, hai lốp dự phòng là tiêu chuẩn chứ không phải lựa chọn thận trọng.",
-            "Một bộ vá lốp, máy nén khí và đồng hồ đo áp suất lốp bao gồm vấn đề phổ biến nhất trên đường chưa trải nhựa. Giảm áp suất cho mặt đường gợn sóng và bơm lại sau đó là thực hành cơ bản ở outback.",
-            "Với chuyến đi vùng xa, hãy thêm tấm kê cứu hộ, dây kéo xe với các điểm móc cứu hộ định mức, dây câu bình và dụng cụ cơ bản. Không thứ nào giúp được nếu không biết cách dùng, vì vậy hãy tập trước khi bạn cần."
+            "Hãy bỏ lại rìu, bộ nồi thứ hai, máy sấy tóc và một nửa số quần áo. Mùa hè có khi bạn không được đốt lửa chút nào. Vào ngày có <a data-guide=\"campfires-camping-australia\">lệnh cấm lửa toàn phần</a>, ngay cả bếp gas cũng có thể bị hạn chế, nên hãy mang ít đồ ăn không cần nấu.",
+            "Đi ô tô thì trọng lượng cũng đáng kể. Mỗi túi thừa đều tốn thêm xăng và phải dọn ra thì mới ngủ được. Sau ba đêm, thứ gì chưa đụng đến thì có thể cho về nhà."
           ],
           "tips": [
-            "Hai lốp dự phòng trên các tuyến đường sỏi",
-            "Máy nén khí và đồng hồ cho áp suất lốp",
-            "Tập cứu hộ trước khi bạn cần đến"
+            "Một nồi, một chảo",
+            "Đồ ăn không cần nấu cho hai ngày"
           ]
         },
         {
-          "heading": "Liên lạc và định hướng",
+          "heading": "Chuẩn bị đồ theo khu cắm với AussieCamps",
           "body": [
-            "Sóng di động biến mất trên phần lớn nội địa nước Úc và nhiều đoạn bờ biển giữa các thị trấn. Một thiết bị báo hiệu cá nhân hoặc <a data-guide=\"camping-without-phone-signal\">thiết bị nhắn tin vệ tinh</a> là trang thiết bị tiêu chuẩn cho chuyến đi vùng xa và rẻ để thuê.",
-            "Hãy mang bản đồ ngoại tuyến và, với các tuyến thực sự hẻo lánh, bản đồ giấy làm dự phòng. Dẫn đường bằng điện thoại không có dữ liệu tải sẵn và không có sóng còn tệ hơn vô dụng vì nó gây ra sự tự tin sai lầm.",
-            "Hãy cho ai đó biết lộ trình và giờ dự kiến đến, và cập nhật khi nó thay đổi. Thói quen đơn giản đó là điều kích hoạt một cuộc tìm kiếm đúng thời điểm thay vì nhiều ngày sau."
+            "Bạn cần gì còn tùy khu cắm có gì. AussieCamps liệt kê nước uống, vòi tắm, điện, bếp nướng và <a data-guide=\"dump-points-australia-guide\">điểm xả thải</a> của từng nơi, nên trước khi rời thị trấn bạn đã biết có cần đổ đầy can hay không.",
+            "Hãy lưu các điểm dừng và xem nhiệt độ thấp nhất ban đêm ở từng nơi. Thông tin vẫn mở được khi không có sóng. Ứng dụng dành cho iPhone."
           ],
           "tips": [
-            "Thuê PLB cho các chặng vùng xa",
-            "Tải bản đồ ngoại tuyến từ trước",
-            "Cho ai đó biết lộ trình của bạn"
-          ]
-        },
-        {
-          "heading": "Những gì nên để ở nhà",
-          "body": [
-            "Quần áo quá nhiều, đồ nấu trùng lặp và đồ phòng xa là ba thứ lấp đầy một chiếc xe mà không xứng đáng với chỗ chiếm. Hầu hết các chuyến đi chỉ dùng một phần nhỏ những gì đã đóng gói.",
-            "Trọng lượng quan trọng với xăng và với khả năng điều khiển, đặc biệt trong một chiếc campervan. Đóng gói nhẹ hơn cải thiện mức tiêu thụ, độ ổn định và lượng thời gian bỏ ra dịch chuyển đồ để lấy một thứ khác.",
-            "Hãy thử một đêm chạy thử gần nhà trước một chuyến đi dài nếu có thể, vì nó phơi bày các món thiếu trong khi chúng vẫn còn dễ mua.",
-            "Băng ép để sơ cứu rắn cắn là món quan trọng nhất mà hầu hết du khách bỏ sót, và hai cuộn nặng gần như không đáng kể."
-          ],
-          "tips": [
-            "Hầu hết các chuyến đi chỉ dùng một phần nhỏ đồ",
-            "Trọng lượng tốn xăng và ảnh hưởng điều khiển",
-            "Đồ nấu trùng lặp thường là thủ phạm"
+            "Lọc theo nước uống",
+            "Xem nhiệt độ thấp nhất"
           ]
         }
       ],
       "faq": [
         [
-          "Bạn cần mang gì khi cắm trại ở Úc?",
-          "Nước nhiều hơn mức bạn thấy cần thiết, đồ chống nắng thực sự, thuốc chống côn trùng, bộ sơ cứu và quần áo ấm nhiều lớp, vì đêm ở nội địa lạnh ngay cả sau một ngày nóng. Bài hướng dẫn chia danh sách theo loại chuyến đi bạn đang thực hiện."
+          "Đi cắm trại ở Úc cần mang những gì?",
+          "Lều, bạt che nắng, chăn gối ấm, đèn đội đầu, bếp, can chứa được ít nhất 20 lít nước, đồ chống nắng, thuốc chống côn trùng và túi sơ cứu có hai cuộn băng thun bản rộng. Bài hướng dẫn có bảng đầy đủ cho hai người."
         ],
         [
-          "Người ta thường quên gì nhất trong một chuyến cắm trại ở Úc?",
-          "Quần áo ấm, cách sạc đồ khi xa nguồn điện và đủ nước. Sau đó là bản đồ giấy hoặc dữ liệu ngoại tuyến, vì sóng biến mất rất lâu trước khi vùng đất thú vị bắt đầu."
+          "Cắm trại ở Úc nên mang bao nhiêu nước?",
+          "Cơ quan quản lý công viên của South Australia khuyên mỗi người 6 lít một ngày khi trời mát và 10 lít khi trời nóng, cộng phần dự trữ cho ba đến bốn ngày ở vùng hẻo lánh."
+        ],
+        [
+          "Có được mang đồ cắm trại vào Úc không?",
+          "Được, nếu đồ sạch. Hãy loại hết đất và hạt giống trên giày, lều và cọc, rồi khai báo khi nhập cảnh. Bình gas không được mang lên máy bay, nên hãy mua ở Úc."
+        ],
+        [
+          "Đi cắm trại ở Úc, người ta hay quên gì nhất?",
+          "Quần áo ấm cho những đêm lạnh sâu trong đất liền, bạt che nắng và đủ can đựng nước. Kế đến là sạc 12 volt, vì nhiều khu cắm trong công viên không có điện."
         ]
       ],
-      "sources": [],
+      "sources": [
+        {
+          "label": "South Australian Arid Lands: an toàn ở outback"
+        },
+        {
+          "label": "NSW Poisons Information Centre: kỹ thuật băng ép bất động"
+        },
+        {
+          "label": "Biosecurity Tasmania: đồ dùng giải trí ngoài trời"
+        },
+        {
+          "label": "Queensland Government: sinh vật biển nguy hiểm"
+        }
+      ],
       "priceTable": null
     },
     "campervan-road-trip-budget-australia": {

@@ -713,6 +713,11 @@ export const introCtaStrings = {
   "does-aussiecamps-work-offline": "If you have not tried it out of range yet, <a>get AussieCamps for iPhone</a>, free to download, and see search, filters and saved places keep working with no signal.",
   "aussiecamps-weather-street-view": "To run these checks on your own shortlist, <a>get AussieCamps for iPhone</a> and open any place to see its weather, Street View, photos, fees and alerts.",
   "aussiecamps-costs-in-your-currency": "To see the fees in your own money, <a>get AussieCamps for iPhone</a>, then choose your currency in settings and set the conversion rate once.",
+  "perth-to-broome-road-trip": "Put the overnight stops into the <a>AussieCamps app</a> to see the distance of each leg and a backup for every park camp.",
+  "east-coast-road-trip-sydney-cairns": "Build the route in the <a>AussieCamps app</a> to see each leg and the campsites close to it.",
+  "great-ocean-road-camping-guide": "The <a>AussieCamps app</a> shows the coast's caravan parks and the Otway camps on one map.",
+  "south-west-wa-camping-loop": "Find the park camps and a powered backup near each one in the <a>AussieCamps app</a>.",
+  "camping-packing-list-australia": "Look up which campsites have drinking water and power in the <a>AussieCamps app</a>, and you can pack less.",
 } satisfies Record<string, string>;
 export type IntroCtaSlug = keyof typeof introCtaStrings;
 
