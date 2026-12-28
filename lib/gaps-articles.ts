@@ -44,11 +44,30 @@ import travelInsuranceWithinAustralia, { faq as faqTravelInsuranceWithinAustrali
 import bringingMedicinesAustraliaPharmacy, { faq as faqBringingMedicinesAustraliaPharmacy } from "@/lib/costs/bringing-medicines-australia-pharmacy";
 import lostStolenPassportTheftCampingAustralia, { faq as faqLostStolenPassportTheftCampingAustralia } from "@/lib/costs/lost-stolen-passport-theft-camping-australia";
 import emergencyNumbersAustralia, { faq as faqEmergencyNumbersAustralia } from "@/lib/costs/emergency-numbers-australia";
+import freeCampingTamworthArmidale, { faq as faqFreeCampingTamworthArmidale } from "@/lib/costs/free-camping-tamworth-armidale";
+import sydneyToTamworthDrive, { faq as faqSydneyToTamworthDrive } from "@/lib/costs/sydney-to-tamworth-drive";
+import campingBallinaLennoxHead, { faq as faqCampingBallinaLennoxHead } from "@/lib/costs/camping-ballina-lennox-head";
+import campingWarrnamboolPortFairyPortland, { faq as faqCampingWarrnamboolPortFairyPortland } from "@/lib/costs/camping-warrnambool-port-fairy-portland";
+import campingJurienBayLancelin, { faq as faqCampingJurienBayLancelin } from "@/lib/costs/camping-jurien-bay-lancelin";
+import campingMandurahDwellingup, { faq as faqCampingMandurahDwellingup } from "@/lib/costs/camping-mandurah-dwellingup";
+import campingHerveyBayBundaberg, { faq as faqCampingHerveyBayBundaberg } from "@/lib/costs/camping-hervey-bay-bundaberg";
+import adelaideToPerthDrive, { faq as faqAdelaideToPerthDrive } from "@/lib/costs/adelaide-to-perth-drive";
+import restAreasNewSouthWalesHighways, { faq as faqRestAreasNewSouthWalesHighways } from "@/lib/costs/rest-areas-new-south-wales-highways";
+import restAreasQueenslandBruceHighway, { faq as faqRestAreasQueenslandBruceHighway } from "@/lib/costs/rest-areas-queensland-bruce-highway";
+import freeCampingDubboMudgeeBathurst, { faq as faqFreeCampingDubboMudgeeBathurst } from "@/lib/costs/free-camping-dubbo-mudgee-bathurst";
+import freeCampingBallaratBendigo, { faq as faqFreeCampingBallaratBendigo } from "@/lib/costs/free-camping-ballarat-bendigo";
+import freeCampingAlburyWodongaWagga, { faq as faqFreeCampingAlburyWodongaWagga } from "@/lib/costs/free-camping-albury-wodonga-wagga";
+import campingToowoombaStanthorpeWarwick, { faq as faqCampingToowoombaStanthorpeWarwick } from "@/lib/costs/camping-toowoomba-stanthorpe-warwick";
+import restAreasVictoriaTasmania, { faq as faqRestAreasVictoriaTasmania } from "@/lib/costs/rest-areas-victoria-tasmania";
+import campingRockhamptonYeppoonGladstone, { faq as faqCampingRockhamptonYeppoonGladstone } from "@/lib/costs/camping-rockhampton-yeppoon-gladstone";
+import campingAirlieBeachBowen, { faq as faqCampingAirlieBeachBowen } from "@/lib/costs/camping-airlie-beach-bowen";
+import restAreasStuartHighway, { faq as faqRestAreasStuartHighway } from "@/lib/costs/rest-areas-stuart-highway";
+import melbourneToDarwinDrive, { faq as faqMelbourneToDarwinDrive } from "@/lib/costs/melbourne-to-darwin-drive";
 
 /**
  * Gap guides added from the 22 December 2026 gaps job, in publish-date order.
  */
-export const gapsArticles: Article[] = [australiaInJanuaryFebruaryCamping, campingNoosaSunshineCoast, campingInYamba, bribieIslandCamping, campingSouthWestRocksCrescentHead, hotSpringsWithCampingAustralia, greatOceanRoadCaravanParksTorquayLorneApolloBay, campingForsterSealRocks, campingNaroomaMerimbulaEden, campingKiamaWollongong, eastGippslandCoastCamping, campingInverlochSouthGippsland, murrayRiverCampingNswVictoria, yorkePeninsulaCamping, sydneyToJervisBayDrive, melbourneToBrightDrive, albanyToEsperanceDrive, hobartToCradleMountainDrive, snakesCampingAustralia, swagCampingAustralia, caravanParkCabinsAustralia, farmStaysAustralia, petFriendlyAccommodationAustralia, carHireAustralia, esimSimCardPhoneCoverageAustraliaCamping, australiaInMarchAprilCamping, perthToKalgoorlieDrive, airlieBeachToCairnsDrive, rooftopTentsAustralia, fourWeeksAustraliaCampervanItinerary, australiaAndNewZealandOneTrip, travelAustraliaWithoutACar, electricCarRoadTripAustralia, australiaInJulyCamping, doYouNeedTravelInsuranceAustralia, hospitalDoctorCostsVisitorsAustralia, ambulanceCostAustraliaVisitors, carAccidentAustraliaVisitors, healthInsuranceWorkingHolidayVisaAustralia, caravanMotorhomeInsuranceAustralia, campervanBreakdownRoadsideAssistanceAustralia, travelInsuranceWithinAustralia, bringingMedicinesAustraliaPharmacy, lostStolenPassportTheftCampingAustralia, emergencyNumbersAustralia];
+export const gapsArticles: Article[] = [australiaInJanuaryFebruaryCamping, campingNoosaSunshineCoast, campingInYamba, bribieIslandCamping, campingSouthWestRocksCrescentHead, hotSpringsWithCampingAustralia, greatOceanRoadCaravanParksTorquayLorneApolloBay, campingForsterSealRocks, campingNaroomaMerimbulaEden, campingKiamaWollongong, eastGippslandCoastCamping, campingInverlochSouthGippsland, murrayRiverCampingNswVictoria, yorkePeninsulaCamping, sydneyToJervisBayDrive, melbourneToBrightDrive, albanyToEsperanceDrive, hobartToCradleMountainDrive, snakesCampingAustralia, swagCampingAustralia, caravanParkCabinsAustralia, farmStaysAustralia, petFriendlyAccommodationAustralia, carHireAustralia, esimSimCardPhoneCoverageAustraliaCamping, australiaInMarchAprilCamping, perthToKalgoorlieDrive, airlieBeachToCairnsDrive, rooftopTentsAustralia, fourWeeksAustraliaCampervanItinerary, australiaAndNewZealandOneTrip, travelAustraliaWithoutACar, electricCarRoadTripAustralia, australiaInJulyCamping, doYouNeedTravelInsuranceAustralia, hospitalDoctorCostsVisitorsAustralia, ambulanceCostAustraliaVisitors, carAccidentAustraliaVisitors, healthInsuranceWorkingHolidayVisaAustralia, caravanMotorhomeInsuranceAustralia, campervanBreakdownRoadsideAssistanceAustralia, travelInsuranceWithinAustralia, bringingMedicinesAustraliaPharmacy, lostStolenPassportTheftCampingAustralia, emergencyNumbersAustralia, freeCampingTamworthArmidale, sydneyToTamworthDrive, campingBallinaLennoxHead, campingWarrnamboolPortFairyPortland, campingJurienBayLancelin, campingMandurahDwellingup, campingHerveyBayBundaberg, adelaideToPerthDrive, restAreasNewSouthWalesHighways, restAreasQueenslandBruceHighway, freeCampingDubboMudgeeBathurst, freeCampingBallaratBendigo, freeCampingAlburyWodongaWagga, campingToowoombaStanthorpeWarwick, restAreasVictoriaTasmania, campingRockhamptonYeppoonGladstone, campingAirlieBeachBowen, restAreasStuartHighway, melbourneToDarwinDrive];
 export const gapsFaqs: Record<string, readonly (readonly [string, string])[]> = {
   [australiaInJanuaryFebruaryCamping.slug]: faqAustraliaInJanuaryFebruaryCamping,
   [campingNoosaSunshineCoast.slug]: faqCampingNoosaSunshineCoast,
@@ -95,4 +114,23 @@ export const gapsFaqs: Record<string, readonly (readonly [string, string])[]> = 
   [bringingMedicinesAustraliaPharmacy.slug]: faqBringingMedicinesAustraliaPharmacy,
   [lostStolenPassportTheftCampingAustralia.slug]: faqLostStolenPassportTheftCampingAustralia,
   [emergencyNumbersAustralia.slug]: faqEmergencyNumbersAustralia,
+  [freeCampingTamworthArmidale.slug]: faqFreeCampingTamworthArmidale,
+  [sydneyToTamworthDrive.slug]: faqSydneyToTamworthDrive,
+  [campingBallinaLennoxHead.slug]: faqCampingBallinaLennoxHead,
+  [campingWarrnamboolPortFairyPortland.slug]: faqCampingWarrnamboolPortFairyPortland,
+  [campingJurienBayLancelin.slug]: faqCampingJurienBayLancelin,
+  [campingMandurahDwellingup.slug]: faqCampingMandurahDwellingup,
+  [campingHerveyBayBundaberg.slug]: faqCampingHerveyBayBundaberg,
+  [adelaideToPerthDrive.slug]: faqAdelaideToPerthDrive,
+  [restAreasNewSouthWalesHighways.slug]: faqRestAreasNewSouthWalesHighways,
+  [restAreasQueenslandBruceHighway.slug]: faqRestAreasQueenslandBruceHighway,
+  [freeCampingDubboMudgeeBathurst.slug]: faqFreeCampingDubboMudgeeBathurst,
+  [freeCampingBallaratBendigo.slug]: faqFreeCampingBallaratBendigo,
+  [freeCampingAlburyWodongaWagga.slug]: faqFreeCampingAlburyWodongaWagga,
+  [campingToowoombaStanthorpeWarwick.slug]: faqCampingToowoombaStanthorpeWarwick,
+  [restAreasVictoriaTasmania.slug]: faqRestAreasVictoriaTasmania,
+  [campingRockhamptonYeppoonGladstone.slug]: faqCampingRockhamptonYeppoonGladstone,
+  [campingAirlieBeachBowen.slug]: faqCampingAirlieBeachBowen,
+  [restAreasStuartHighway.slug]: faqRestAreasStuartHighway,
+  [melbourneToDarwinDrive.slug]: faqMelbourneToDarwinDrive,
 };

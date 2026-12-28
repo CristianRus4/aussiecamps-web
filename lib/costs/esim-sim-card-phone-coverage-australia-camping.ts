@@ -10,7 +10,7 @@ export const faq = [
 ] as const;
 
 export default article({
-  slug: "esim-sim-card-phone-coverage-australia-camping", publishAt: "2027-01-29",
+  slug: "esim-sim-card-phone-coverage-australia-camping", publishAt: "2027-03-22",
   title: "eSIM and SIM Cards in Australia 2027: Coverage for Camping",
   description: "Which network to pick for camping in Australia, what 28 day prepaid SIM and eSIM plans cost ($40 to $74), and why some overseas phones are blocked on arrival.",
   category: "Trip planning", region: "Australia",

@@ -10,7 +10,7 @@ export const faq = [
 ] as const;
 
 export default article({
-  slug: "caravan-park-cabins-australia", publishAt: "2027-01-25",
+  slug: "caravan-park-cabins-australia", publishAt: "2027-03-18",
   title: "Caravan Park Cabins in Australia: 2027 Prices and What's Included",
   description: "Cabins with a bathroom start at $111 to $228 a night at 16 holiday parks. Which cabin to book, linen, extra person fees, deposits, cancellation and dogs.",
   category: "Costs & budget", region: "Australia",

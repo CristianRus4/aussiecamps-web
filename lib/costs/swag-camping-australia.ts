@@ -9,7 +9,7 @@ export const faq = [
 ] as const;
 
 export default article({
-  slug: "swag-camping-australia", publishAt: "2027-01-24",
+  slug: "swag-camping-australia", publishAt: "2027-03-17",
   title: "Swag Camping in Australia: Types, Set-Up and Where You Can (2027)",
   description: "Single or double swag, what they cost (from about $215 new), how to set one up and season it, swag against tent, and where you can legally roll one out.",
   category: "Camping guides", region: "Australia",

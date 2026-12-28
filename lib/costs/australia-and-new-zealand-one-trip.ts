@@ -9,7 +9,7 @@ export const faq = [
 ] as const;
 
 export default article({
-  slug: "australia-and-new-zealand-one-trip", publishAt: "2027-02-04",
+  slug: "australia-and-new-zealand-one-trip", publishAt: "2027-03-28",
   title: "Australia and New Zealand in One Trip 2027: Days, Visas and Order",
   description: "Planning Australia and New Zealand in one trip: how to split 2 to 6 weeks, the best months, both entry permits and the NZ$100 visitor levy most visitors pay.",
   category: "Trip planning", region: "Australia and New Zealand",

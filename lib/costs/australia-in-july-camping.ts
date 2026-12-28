@@ -9,7 +9,7 @@ export const faq = [
 ] as const;
 
 export default article({
-  slug: "australia-in-july-camping", publishAt: "2027-02-07",
+  slug: "australia-in-july-camping", publishAt: "2027-03-31",
   title: "Australia in July: Where to Camp, Weather and Swimming",
   description: "Camp north in July: Darwin averages 31°C by day and 1 mm of rain, while Melbourne averages 14°C. July weather for 10 places, swimming, school holidays and fees.",
   category: "Trip planning", region: "Australia",

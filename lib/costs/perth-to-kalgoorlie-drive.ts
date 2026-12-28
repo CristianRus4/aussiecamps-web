@@ -9,7 +9,7 @@ export const faq = [
 ] as const;
 
 export default article({
-  slug: "perth-to-kalgoorlie-drive", publishAt: "2027-01-31",
+  slug: "perth-to-kalgoorlie-drive", publishAt: "2027-03-24",
   title: "Perth to Kalgoorlie Drive 2027: 593 km, Stops and Camps",
   description: "Perth to Kalgoorlie is 593 km, about seven hours on Great Eastern Highway. Where to stop, powered sites from $33 a night for two, and free camps.",
   category: "Road trips", region: "Western Australia",

@@ -10,7 +10,7 @@ export const faq = [
 ] as const;
 
 export default article({
-  slug: "hot-springs-with-camping-australia", publishAt: "2027-01-10",
+  slug: "hot-springs-with-camping-australia", publishAt: "2027-03-15",
   title: "Hot Springs in Australia with Camping 2027: Free and Paid Springs by State",
   description: "Australian hot springs you can camp near, by state: free soaks at Katherine, Lightning Ridge and Pilliga, Mataranka from $39 a night for two, and paid pools in most states.",
   category: "Camping guides", region: "Australia",

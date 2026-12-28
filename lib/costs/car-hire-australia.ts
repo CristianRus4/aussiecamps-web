@@ -9,7 +9,7 @@ export const faq = [
 ] as const;
 
 export default article({
-  slug: "car-hire-australia", publishAt: "2027-01-28",
+  slug: "car-hire-australia", publishAt: "2027-03-21",
   title: "Car Hire in Australia 2027: Costs, Age Limits and Road Rules",
   description: "Car hire in Australia from $28 a day on a 28 day Sydney or Perth hire. Age limits, under 25 fees, excess, one-way hire and unsealed road rules.",
   category: "Costs & budget", region: "Australia",

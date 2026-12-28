@@ -346,7 +346,7 @@ To preview a site as it will be on a given day: `BUILD_DATE=2026-11-05 npm run b
 | 2026-12-28 | cooloola-teewah-beach-camping | scheduled |
 | 2026-12-29 | best-offline-map-navigation-apps-australia | scheduled |
 | 2026-12-30 | best-campervan-hire-apps-australia | scheduled |
-| 2026-12-31 | hema-vs-exploroz | scheduled |
+| 2027-03-14 | hema-vs-exploroz | scheduled (moved from 2026-12-31 on 28 Dec) |
 | 2027-01-01 | big4-vs-discovery-parks-vs-nrma | scheduled |
 | 2027-01-02 | do-you-need-travel-insurance-australia | scheduled (moved from 2027-03-03 on 26 Dec) |
 | 2027-01-03 | australia-in-january-february-camping | scheduled |
@@ -354,9 +354,9 @@ To preview a site as it will be on a given day: `BUILD_DATE=2026-11-05 npm run b
 | 2027-01-05 | hospital-doctor-costs-visitors-australia | scheduled (moved from 2027-03-04 on 26 Dec) |
 | 2027-01-06 | ambulance-cost-australia-visitors | scheduled (moved from 2027-03-05 on 26 Dec) |
 | 2027-01-07 | camping-in-yamba | scheduled |
-| 2027-01-08 | bribie-island-camping | scheduled |
+| 2027-01-10 | bribie-island-camping | scheduled (moved from 2027-01-08 on 28 Dec) |
 | 2027-01-09 | camping-south-west-rocks-crescent-head | scheduled |
-| 2027-01-10 | hot-springs-with-camping-australia | scheduled |
+| 2027-03-15 | hot-springs-with-camping-australia | scheduled (moved from 2027-01-10 on 28 Dec) |
 | 2027-01-11 | great-ocean-road-caravan-parks-torquay-lorne-apollo-bay | scheduled |
 | 2027-01-12 | camping-forster-seal-rocks | scheduled |
 | 2027-01-13 | camping-narooma-merimbula-eden | scheduled |
@@ -366,26 +366,26 @@ To preview a site as it will be on a given day: `BUILD_DATE=2026-11-05 npm run b
 | 2027-01-17 | murray-river-camping-nsw-victoria | scheduled |
 | 2027-01-18 | yorke-peninsula-camping | scheduled |
 | 2027-01-19 | sydney-to-jervis-bay-drive | scheduled |
-| 2027-01-20 | melbourne-to-bright-drive | scheduled |
-| 2027-01-21 | albany-to-esperance-drive | scheduled |
+| 2027-03-16 | melbourne-to-bright-drive | scheduled (moved from 2027-01-20 on 28 Dec) |
+| 2027-03-23 | albany-to-esperance-drive | scheduled (moved from 2027-01-21 on 28 Dec) |
 | 2027-01-22 | hobart-to-cradle-mountain-drive | scheduled |
 | 2027-01-23 | snakes-camping-australia | scheduled |
-| 2027-01-24 | swag-camping-australia | scheduled |
-| 2027-01-25 | caravan-park-cabins-australia | scheduled |
-| 2027-01-26 | farm-stays-australia | scheduled |
-| 2027-01-27 | pet-friendly-accommodation-australia | scheduled |
-| 2027-01-28 | car-hire-australia | scheduled |
-| 2027-01-29 | esim-sim-card-phone-coverage-australia-camping | scheduled |
+| 2027-03-17 | swag-camping-australia | scheduled (moved from 2027-01-24 on 28 Dec) |
+| 2027-03-18 | caravan-park-cabins-australia | scheduled (moved from 2027-01-25 on 28 Dec) |
+| 2027-03-19 | farm-stays-australia | scheduled (moved from 2027-01-26 on 28 Dec) |
+| 2027-03-20 | pet-friendly-accommodation-australia | scheduled (moved from 2027-01-27 on 28 Dec) |
+| 2027-03-21 | car-hire-australia | scheduled (moved from 2027-01-28 on 28 Dec) |
+| 2027-03-22 | esim-sim-card-phone-coverage-australia-camping | scheduled (moved from 2027-01-29 on 28 Dec) |
 | 2027-01-30 | australia-in-march-april-camping | scheduled |
-| 2027-01-31 | perth-to-kalgoorlie-drive | scheduled |
-| 2027-02-01 | airlie-beach-to-cairns-drive | scheduled |
-| 2027-02-02 | rooftop-tents-australia | scheduled |
-| 2027-02-03 | four-weeks-australia-campervan-itinerary | scheduled |
-| 2027-02-04 | australia-and-new-zealand-one-trip | scheduled |
-| 2027-02-05 | travel-australia-without-a-car | scheduled |
-| 2027-02-06 | electric-car-road-trip-australia | scheduled |
-| 2027-02-07 | australia-in-july-camping | scheduled |
-| 2027-02-08 | free-camping-near-townsville-mackay | scheduled |
+| 2027-03-24 | perth-to-kalgoorlie-drive | scheduled (moved from 2027-01-31 on 28 Dec) |
+| 2027-03-25 | airlie-beach-to-cairns-drive | scheduled (moved from 2027-02-01 on 28 Dec) |
+| 2027-03-26 | rooftop-tents-australia | scheduled (moved from 2027-02-02 on 28 Dec) |
+| 2027-03-27 | four-weeks-australia-campervan-itinerary | scheduled (moved from 2027-02-03 on 28 Dec) |
+| 2027-03-28 | australia-and-new-zealand-one-trip | scheduled (moved from 2027-02-04 on 28 Dec) |
+| 2027-03-29 | travel-australia-without-a-car | scheduled (moved from 2027-02-05 on 28 Dec) |
+| 2027-03-30 | electric-car-road-trip-australia | scheduled (moved from 2027-02-06 on 28 Dec) |
+| 2027-03-31 | australia-in-july-camping | scheduled (moved from 2027-02-07 on 28 Dec) |
+| 2027-04-01 | free-camping-near-townsville-mackay | scheduled (moved from 2027-02-08 on 28 Dec) |
 | 2027-02-09 | whale-watching-marine-wildlife-camping-australia | scheduled |
 | 2027-02-10 | free-camping-port-augusta-flinders-ranges | scheduled |
 | 2027-02-11 | adelaide-to-coober-pedy-drive | scheduled |
@@ -419,3 +419,22 @@ To preview a site as it will be on a given day: `BUILD_DATE=2026-11-05 npm run b
 | 2027-03-11 | bringing-medicines-australia-pharmacy | scheduled |
 | 2027-03-12 | lost-stolen-passport-theft-camping-australia | scheduled |
 | 2027-03-13 | emergency-numbers-australia | scheduled |
+| 2026-12-31 | free-camping-tamworth-armidale | scheduled |
+| 2027-01-08 | sydney-to-tamworth-drive | scheduled |
+| 2027-01-20 | camping-ballina-lennox-head | scheduled |
+| 2027-01-21 | camping-warrnambool-port-fairy-portland | scheduled |
+| 2027-01-24 | camping-jurien-bay-lancelin | scheduled |
+| 2027-01-25 | camping-mandurah-dwellingup | scheduled |
+| 2027-01-26 | camping-hervey-bay-bundaberg | scheduled |
+| 2027-01-27 | adelaide-to-perth-drive | scheduled |
+| 2027-01-28 | rest-areas-new-south-wales-highways | scheduled |
+| 2027-01-29 | rest-areas-queensland-bruce-highway | scheduled |
+| 2027-01-31 | free-camping-dubbo-mudgee-bathurst | scheduled |
+| 2027-02-01 | free-camping-ballarat-bendigo | scheduled |
+| 2027-02-02 | free-camping-albury-wodonga-wagga | scheduled |
+| 2027-02-03 | camping-toowoomba-stanthorpe-warwick | scheduled |
+| 2027-02-04 | rest-areas-victoria-tasmania | scheduled |
+| 2027-02-05 | camping-rockhampton-yeppoon-gladstone | scheduled |
+| 2027-02-06 | camping-airlie-beach-bowen | scheduled |
+| 2027-02-07 | rest-areas-stuart-highway | scheduled |
+| 2027-02-08 | melbourne-to-darwin-drive | scheduled |

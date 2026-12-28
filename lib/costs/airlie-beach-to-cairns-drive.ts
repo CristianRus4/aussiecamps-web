@@ -9,7 +9,7 @@ export const faq = [
 ] as const;
 
 export default article({
-  slug: "airlie-beach-to-cairns-drive", publishAt: "2027-02-01",
+  slug: "airlie-beach-to-cairns-drive", publishAt: "2027-03-25",
   title: "Airlie Beach to Cairns Drive 2027: 620 km, Stops and Camps",
   description: "Airlie Beach to Cairns is about 620 km and 8 to 9 hours on the Bruce Highway. Where to break it, park prices from $26 a night, free camps and wet season advice.",
   category: "Road trips", region: "Queensland",

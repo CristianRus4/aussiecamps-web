@@ -8,7 +8,7 @@ export const faq = [
 ] as const;
 
 export default article({
-  slug: "hema-vs-exploroz", publishAt: "2026-12-31",
+  slug: "hema-vs-exploroz", publishAt: "2027-03-14",
   title: "Hema vs ExplorOz 2027: Which 4WD Map App for Outback Trips?",
   description: "Hema 4WD Maps against ExplorOz Traveller for 4WD and outback trips in 2027: price over four years, offline maps, tracks and places, devices, GPX and which to choose.",
   category: "App guides", region: "Australia",
