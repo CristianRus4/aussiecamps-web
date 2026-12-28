@@ -11,7 +11,7 @@ export const faq = [
 
 export default article({
   slug: "free-camping-ballarat-bendigo",
-  publishAt: "2027-02-01",
+  publishAt: "2027-08-26",
   title: "Free Camping Near Ballarat and Bendigo 2027: Goldfields Sites",
   description: "Free camping near Ballarat and Bendigo: Lake Burrumbeet foreshore, Slaty Creek at Creswick, Notley near Bendigo, which sites have toilets and what big vans can use.",
   category: "Camping guides",

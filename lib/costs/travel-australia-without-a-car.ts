@@ -9,7 +9,7 @@ export const faq = [
 ] as const;
 
 export default article({
-  slug: "travel-australia-without-a-car", publishAt: "2027-03-29",
+  slug: "travel-australia-without-a-car", publishAt: "2027-10-21",
   title: "Travel Australia Without a Car in 2027: Buses, Trains and Passes",
   description: "Can you travel Australia without a car? Yes on the east coast. Greyhound passes from A$319, the long-distance trains, WA and Tasmania, and how to camp.",
   category: "Trip planning", region: "Australia",

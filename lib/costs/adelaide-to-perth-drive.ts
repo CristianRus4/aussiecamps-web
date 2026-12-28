@@ -11,7 +11,7 @@ export const faq = [
 
 export default article({
   slug: "adelaide-to-perth-drive",
-  publishAt: "2027-01-27",
+  publishAt: "2027-03-29",
   title: "Adelaide to Perth Drive 2027: 2,700 km Across the Nullarbor, Day by Day",
   description: "Adelaide to Perth by road: about 2,700 km and 31 hours of driving, a six-day plan with stops, fuel gaps, border fruit checks, rest areas and when to go.",
   category: "Road trips",

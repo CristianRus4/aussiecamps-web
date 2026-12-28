@@ -10,7 +10,7 @@ export const faq = [
 ] as const;
 
 export default article({
-  slug: "snakes-camping-australia", publishAt: "2027-01-23",
+  slug: "snakes-camping-australia", publishAt: "2027-10-11",
   title: "Snakes and Camping in Australia: Bite First Aid and Camp Habits (2027)",
   description: "How to keep snakes away from your tent, what to do if one turns up, and snake bite first aid: call 000, keep still and bandage the whole limb. What to pack.",
   category: "Rules & safety", region: "Australia",

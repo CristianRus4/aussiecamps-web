@@ -11,7 +11,7 @@ export const faq = [
 
 export default article({
   slug: "rest-areas-new-south-wales-highways",
-  publishAt: "2027-01-28",
+  publishAt: "2027-03-15",
   title: "Rest Areas in NSW 2027: Best Stops on the Hume, Pacific and Newell",
   description: "NSW rest areas by highway: where the toilets and barbecues are on the Pacific, Hume, New England and Newell, with distances and what the overnight signs mean.",
   category: "Road trips",

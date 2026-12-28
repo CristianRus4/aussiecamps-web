@@ -11,7 +11,7 @@ export const faq = [
 
 export default article({
   slug: "camping-jurien-bay-lancelin",
-  publishAt: "2027-01-24",
+  publishAt: "2027-02-18",
   title: "Camping in Jurien Bay and Lancelin 2027: Sandy Cape From $25",
   description: "Camping in Jurien Bay, Cervantes and Lancelin: Sandy Cape from $25 a night, the $20 transit park, no-camping zones with $100 fines and WA park fees.",
   category: "Camping guides",

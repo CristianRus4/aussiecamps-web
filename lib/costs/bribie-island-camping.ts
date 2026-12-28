@@ -10,7 +10,7 @@ export const faq = [
 ] as const;
 
 export default article({
-  slug: "bribie-island-camping", publishAt: "2027-01-10",
+  slug: "bribie-island-camping", publishAt: "2027-01-21",
   title: "Bribie Island Camping 2027: Areas, Permits and 4WD Access",
   description: "Bribie Island camping is 4WD or boat only inside the park: Ocean Beach has 62 sites ($7.75 a person a night plus a $59.30 weekly vehicle permit). No 4WD? Try Bongaree.",
   category: "Camping guides", region: "Queensland",

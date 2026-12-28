@@ -10,7 +10,7 @@ export const faq = [
 ] as const;
 
 export default article({
-  slug: "camping-forster-seal-rocks", publishAt: "2027-01-12",
+  slug: "camping-forster-seal-rocks", publishAt: "2027-01-28",
   title: "Camping at Forster and Seal Rocks 2027: Parks, Myall Lakes and Prices",
   description: "Where to camp around Forster, Pacific Palms and Seal Rocks: holiday parks from $59 a night, Treachery Camp from $44 for two, and national park camps from $17.",
   category: "Camping guides", region: "New South Wales",

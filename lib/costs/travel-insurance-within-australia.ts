@@ -10,7 +10,7 @@ export const faq = [
 
 export default article({
   slug: "travel-insurance-within-australia",
-  publishAt: "2027-03-10",
+  publishAt: "2027-11-11",
   title: "Do You Need Travel Insurance Within Australia? (2027)",
   description: "Domestic travel insurance costs about $90 for a week. When it is worth it for a road trip or camping holiday, what Medicare does not pay for, and when to skip it.",
   category: "Trip planning",

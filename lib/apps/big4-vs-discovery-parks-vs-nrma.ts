@@ -8,7 +8,7 @@ export const faq = [
 ] as const;
 
 export default article({
-  slug: "big4-vs-discovery-parks-vs-nrma", publishAt: "2027-01-01",
+  slug: "big4-vs-discovery-parks-vs-nrma", publishAt: "2027-08-16",
   title: "BIG4 vs Discovery Parks vs NRMA 2027: Which Holiday Park Chain Is Best?",
   description: "BIG4, Discovery Parks or NRMA Parks and Resorts in 2027: how many parks each has, family facilities, membership costs and discounts, cancellations, dogs and which chain suits your trip.",
   category: "Trip planning", region: "Australia",

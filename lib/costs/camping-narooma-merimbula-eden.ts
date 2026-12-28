@@ -9,7 +9,7 @@ export const faq = [
 ] as const;
 
 export default article({
-  slug: "camping-narooma-merimbula-eden", publishAt: "2027-01-13",
+  slug: "camping-narooma-merimbula-eden", publishAt: "2027-01-18",
   title: "Camping in Narooma, Merimbula and Eden 2027: Camps and Prices",
   description: "Where to camp between Narooma, Merimbula and Eden: beach camps in national parks from $24.60 a night for two, holiday parks in each town, and what is closed in 2027.",
   category: "Camping guides", region: "New South Wales",

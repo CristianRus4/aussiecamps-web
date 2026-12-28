@@ -8,7 +8,7 @@ export const faq = [
 ] as const;
 
 export default article({
-  slug: "best-offline-map-navigation-apps-australia", publishAt: "2026-12-29", listicle: true,
+  slug: "best-offline-map-navigation-apps-australia", publishAt: "2027-03-25", listicle: true,
   title: "7 Best Offline Map and Navigation Apps for Australia in 2027",
   description: "Offline maps and sat-nav for Australian road trips in 2027: Google Maps, Apple Maps, Organic Maps, Sygic and CoPilot caravan routing, Hema and ExplorOz compared on price and offline use.",
   category: "App guides", region: "Australia",

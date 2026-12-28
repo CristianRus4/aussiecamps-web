@@ -10,7 +10,7 @@ export const faq = [
 ] as const;
 
 export default article({
-  slug: "farm-stays-australia", publishAt: "2027-03-19",
+  slug: "farm-stays-australia", publishAt: "2027-10-04",
   title: "Farm Stays in Australia: 2027 Prices and Where to Go With Kids",
   description: "Farm cottages for two from about $220 a night, station camping from $35. Farm stays by state with animal feeding, horse rides, dogs, minimum stays and booking rules.",
   category: "Trip planning", region: "Australia",

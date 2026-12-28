@@ -11,7 +11,7 @@ export const faq = [
 
 export default article({
   slug: "camping-warrnambool-port-fairy-portland",
-  publishAt: "2027-01-21",
+  publishAt: "2027-02-08",
   title: "Camping in Warrnambool and Port Fairy 2027: Parks, Prices, Free Portland",
   description: "Camping in Warrnambool, Port Fairy and Portland: council park prices from $33, the free 48-hour stop in Portland, whale season and where you may not sleep.",
   category: "Camping guides",

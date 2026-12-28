@@ -11,7 +11,7 @@ export const faq = [
 
 export default article({
   slug: "camping-ballina-lennox-head",
-  publishAt: "2027-01-20",
+  publishAt: "2027-03-08",
   title: "Camping in Ballina and Lennox Head 2027: Tent Park, River and Showgrounds",
   description: "Camping in Ballina and Lennox Head: a tent and campervan park by the beach from $38, showgrounds at Nimbin and Lismore from $15, and why sleeping at the beach is risky.",
   category: "Camping guides",

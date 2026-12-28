@@ -11,7 +11,7 @@ export const faq = [
 
 export default article({
   slug: "camping-toowoomba-stanthorpe-warwick",
-  publishAt: "2027-02-03",
+  publishAt: "2027-08-23",
   title: "Camping in Toowoomba, Warwick and Stanthorpe 2027: Granite Belt Sites",
   description: "Camping in Toowoomba, Warwick and Stanthorpe: 24-hour free stops, 72 hours at Leyburn, showgrounds at $40, Girraween at $7.75 and how cold winter nights get.",
   category: "Camping guides",

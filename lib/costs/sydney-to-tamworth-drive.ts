@@ -11,7 +11,7 @@ export const faq = [
 
 export default article({
   slug: "sydney-to-tamworth-drive",
-  publishAt: "2027-01-08",
+  publishAt: "2027-01-07",
   title: "Sydney to Tamworth Drive 2027: Hunter Route, Stops and Festival Tips",
   description: "Sydney to Tamworth by road: about 407 km direct or 471 km through Newcastle, town-by-town distances, good rest stops, camps on the way and festival traffic.",
   category: "Road trips",

@@ -10,7 +10,7 @@ export const faq = [
 ] as const;
 
 export default article({
-  slug: "melbourne-to-bright-drive", publishAt: "2027-03-16",
+  slug: "melbourne-to-bright-drive", publishAt: "2027-03-11",
   title: "Melbourne to Bright Drive 2027: Route, Stops and Camping",
   description: "Melbourne to Bright is about 315 km and 4 hours by car. Where to stop, the V/Line train and coach, holiday parks, and camping from $30.20 on Mount Buffalo.",
   category: "Road trips", region: "Victoria",

@@ -11,7 +11,7 @@ export const faq = [
 
 export default article({
   slug: "camping-mandurah-dwellingup",
-  publishAt: "2027-01-25",
+  publishAt: "2027-09-20",
   title: "Camping in Mandurah and Dwellingup 2027: River, Lake and Forest",
   description: "Camping near Mandurah: Herron Point on the estuary at $27.50, Lane Poole Reserve on the Murray River, a free 24-hour RV stop in Pinjarra and the local fines.",
   category: "Camping guides",

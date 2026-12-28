@@ -9,7 +9,7 @@ export const faq = [
 ] as const;
 
 export default article({
-  slug: "camping-kiama-wollongong", publishAt: "2027-01-14",
+  slug: "camping-kiama-wollongong", publishAt: "2027-03-04",
   title: "Camping in Kiama and Wollongong 2027: Parks and Prices",
   description: "Where to camp near Kiama and Wollongong, from $34.85 a night at Killalea to beachfront holiday parks, plus what to stop for on the Grand Pacific Drive from Sydney.",
   category: "Camping guides", region: "New South Wales",

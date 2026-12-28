@@ -9,7 +9,7 @@ export const faq = [
 ] as const;
 
 export default article({
-  slug: "rooftop-tents-australia", publishAt: "2027-03-26",
+  slug: "rooftop-tents-australia", publishAt: "2027-10-18",
   title: "Rooftop Tents in Australia: Costs, Weight and Camping (2027)",
   description: "What rooftop tents cost in Australia (about $999 to $4,899 new), hard shell or soft shell, how much they weigh, what your roof can carry and where to camp.",
   category: "Camping guides", region: "Australia",

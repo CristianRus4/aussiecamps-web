@@ -10,7 +10,7 @@ export const faq = [
 ] as const;
 
 export default article({
-  slug: "hobart-to-cradle-mountain-drive", publishAt: "2027-01-22",
+  slug: "hobart-to-cradle-mountain-drive", publishAt: "2027-03-01",
   title: "Hobart to Cradle Mountain Drive 2027: Routes, Stops and Costs",
   description: "Hobart to Cradle Mountain is about 320 km and 4 to 4.5 hours by the Midland Highway. Compare three routes, where to stop and sleep, and what the park costs.",
   category: "Road trips", region: "Tasmania",

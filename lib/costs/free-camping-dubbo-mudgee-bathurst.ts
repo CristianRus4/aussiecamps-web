@@ -11,7 +11,7 @@ export const faq = [
 
 export default article({
   slug: "free-camping-dubbo-mudgee-bathurst",
-  publishAt: "2027-01-31",
+  publishAt: "2027-08-12",
   title: "Free Camping in Dubbo, Mudgee and Bathurst 2027: Central West Stops",
   description: "Free camping near Dubbo, Mudgee, Bathurst and Orange: river reserves, four nights at Chifley Dam, Macquarie Woods, Hill End and the free dump points between them.",
   category: "Camping guides",

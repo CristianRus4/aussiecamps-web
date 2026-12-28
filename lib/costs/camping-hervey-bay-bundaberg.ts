@@ -11,7 +11,7 @@ export const faq = [
 
 export default article({
   slug: "camping-hervey-bay-bundaberg",
-  publishAt: "2027-01-26",
+  publishAt: "2027-05-24",
   title: "Camping in Hervey Bay and Bundaberg 2027: Free Stops and Beach Parks",
   description: "Camping in Hervey Bay and Bundaberg: free 48-hour RV stops and who qualifies, council beachfront parks, fees at QPWS beach camps and why Agnes Water closed its free site.",
   category: "Camping guides",

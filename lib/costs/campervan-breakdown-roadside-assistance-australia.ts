@@ -10,7 +10,7 @@ export const faq = [
 
 export default article({
   slug: "campervan-breakdown-roadside-assistance-australia",
-  publishAt: "2027-03-09",
+  publishAt: "2027-11-08",
   title: "Campervan Breakdown in Australia: Roadside Help and What It Costs",
   description: "What to do when a campervan breaks down in Australia, what NRMA and RACQ roadside help costs, how far a free tow goes, and how to cope in the outback.",
   category: "Rules & safety",

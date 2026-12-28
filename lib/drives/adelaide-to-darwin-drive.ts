@@ -8,7 +8,7 @@ export const faq = [
 ] as const;
 
 export default article({
-  slug: "adelaide-to-darwin-drive", publishAt: "2027-02-25",
+  slug: "adelaide-to-darwin-drive", publishAt: "2027-04-19",
   title: "Adelaide to Darwin Drive 2027: Stuart Highway Route, Days, Fuel and Camping",
   description: "Adelaide to Darwin is about 3,030 km and 33 hours on the Stuart Highway. A six-day plan through Coober Pedy, Alice Springs and Katherine, fuel gaps, the Uluṟu detour, seasons and where to camp.",
   category: "Road trips", region: "South Australia and Northern Territory",

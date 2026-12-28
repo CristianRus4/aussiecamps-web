@@ -11,7 +11,7 @@ export const faq = [
 
 export default article({
   slug: "free-camping-albury-wodonga-wagga",
-  publishAt: "2027-02-02",
+  publishAt: "2027-08-19",
   title: "Free Camping in Albury, Wodonga and Wagga Wagga 2027: Hume Stops",
   description: "Free camping near Albury, Wodonga and Wagga Wagga: 24 hours by Lake Hume, 72 hours at Wilks Park, showgrounds from $22, tent options and free dump points.",
   category: "Camping guides",

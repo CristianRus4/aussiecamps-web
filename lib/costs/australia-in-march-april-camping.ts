@@ -10,7 +10,7 @@ export const faq = [
 ] as const;
 
 export default article({
-  slug: "australia-in-march-april-camping", publishAt: "2027-01-30",
+  slug: "australia-in-march-april-camping", publishAt: "2027-02-11",
   title: "Australia in March and April: Weather and Where to Camp",
   description: "March still swims in the south and April suits walking and the Red Centre: Sydney averages 25.5°C then 23.1°C, Alice Springs 28.4°C in April. Weather and where to camp.",
   category: "Trip planning", region: "Australia",

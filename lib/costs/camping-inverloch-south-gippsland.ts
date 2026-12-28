@@ -10,7 +10,7 @@ export const faq = [
 ] as const;
 
 export default article({
-  slug: "camping-inverloch-south-gippsland", publishAt: "2027-01-16",
+  slug: "camping-inverloch-south-gippsland", publishAt: "2027-02-25",
   title: "Camping in Inverloch and Venus Bay 2027: Parks and Prices",
   description: "Where to camp at Inverloch, Venus Bay, Walkerville and Waratah Bay, with prices from $17.80 a night at Bear Gully, dog rules and the patrolled beaches.",
   category: "Camping guides", region: "Victoria",

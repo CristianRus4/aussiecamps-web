@@ -11,7 +11,7 @@ export const faq = [
 
 export default article({
   slug: "camping-rockhampton-yeppoon-gladstone",
-  publishAt: "2027-02-05",
+  publishAt: "2027-08-05",
   title: "Camping in Rockhampton and Yeppoon 2027: Free Stops and Byfield",
   description: "Camping in Rockhampton, Yeppoon and Gladstone: the free 48-hour city stop and its rules, Calliope River, Byfield permits at $7.75 and what a 2WD can reach.",
   category: "Camping guides",

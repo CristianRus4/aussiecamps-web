@@ -11,7 +11,7 @@ export const faq = [
 
 export default article({
   slug: "caravan-motorhome-insurance-australia",
-  publishAt: "2027-03-08",
+  publishAt: "2027-11-04",
   title: "Caravan and Motorhome Insurance in Australia: What You Need (2027)",
   description: "Which insurance is compulsory for a caravan, campervan or motorhome in Australia, what a caravan policy covers, and how to insure a van you bought to travel in.",
   category: "Costs & budget",

@@ -8,7 +8,7 @@ export const faq = [
 ] as const;
 
 export default article({
-  slug: "best-campervan-hire-apps-australia", publishAt: "2026-12-30", listicle: true,
+  slug: "best-campervan-hire-apps-australia", publishAt: "2027-05-13", listicle: true,
   title: "Best Campervan Hire Apps and Sites in Australia 2027: 7 Compared",
   description: "Where to hire a campervan in Australia in 2027: Camplify, Imoova relocations from A$1 a day, Transfercar, DriveNow, Motorhome Republic and the big operators, with bond and excess basics.",
   category: "App guides", region: "Australia",

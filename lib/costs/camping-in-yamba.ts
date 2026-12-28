@@ -9,7 +9,7 @@ export const faq = [
 ] as const;
 
 export default article({
-  slug: "camping-in-yamba", publishAt: "2027-01-07",
+  slug: "camping-in-yamba", publishAt: "2027-01-14",
   title: "Camping in Yamba 2027: Angourie, Iluka and Yuraygir",
   description: "Camping in Yamba costs from $24 a night for two at Yuraygir National Park (plus $8 park entry) or from $49 at a holiday park. There is no free camping.",
   category: "Camping guides", region: "New South Wales",

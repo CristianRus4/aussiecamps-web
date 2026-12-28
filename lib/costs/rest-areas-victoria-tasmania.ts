@@ -11,7 +11,7 @@ export const faq = [
 
 export default article({
   slug: "rest-areas-victoria-tasmania",
-  publishAt: "2027-02-04",
+  publishAt: "2027-09-09",
   title: "Rest Areas in Victoria and Tasmania 2027: Toilets, Barbecues, Rules",
   description: "Rest areas in Victoria and Tasmania: the best stops with toilets and barbecues by highway, what councils allow overnight, and Tasmanian permits from free to $15.",
   category: "Road trips",

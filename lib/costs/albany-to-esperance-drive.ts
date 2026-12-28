@@ -10,7 +10,7 @@ export const faq = [
 ] as const;
 
 export default article({
-  slug: "albany-to-esperance-drive", publishAt: "2027-03-23",
+  slug: "albany-to-esperance-drive", publishAt: "2027-07-29",
   title: "Albany to Esperance Drive 2027: 480 km, Stops and Camping",
   description: "Albany to Esperance is about 480 km and 5 to 6 hours on South Coast Highway. Where to stop, the Bremer Bay and Hopetoun detours, and camp prices for two.",
   category: "Road trips", region: "Western Australia",

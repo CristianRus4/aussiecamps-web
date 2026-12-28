@@ -10,7 +10,7 @@ export const faq = [
 ] as const;
 
 export default article({
-  slug: "east-gippsland-coast-camping", publishAt: "2027-01-15",
+  slug: "east-gippsland-coast-camping", publishAt: "2027-02-22",
   title: "East Gippsland Camping 2027: Cape Conran to Mallacoota",
   description: "Where to camp on the East Gippsland coast, with prices: free beach camps at Cape Conran, Banksia Bluff from $24.70, Mallacoota, Croajingolong and Lakes Entrance.",
   category: "Camping guides", region: "Victoria",

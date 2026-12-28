@@ -11,7 +11,7 @@ export const faq = [
 
 export default article({
   slug: "melbourne-to-darwin-drive",
-  publishAt: "2027-02-08",
+  publishAt: "2027-05-10",
   title: "Melbourne to Darwin Drive 2027: 3,770 km Through the Red Centre",
   description: "Melbourne to Darwin by road: 3,770 km and about 42 hours of driving, two ways to Port Augusta, a ten-day plan, legal overnight stops and dry season timing.",
   category: "Road trips",

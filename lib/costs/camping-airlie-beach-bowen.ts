@@ -11,7 +11,7 @@ export const faq = [
 
 export default article({
   slug: "camping-airlie-beach-bowen",
-  publishAt: "2027-02-06",
+  publishAt: "2027-05-31",
   title: "Camping in Airlie Beach and Bowen 2027: Parks, RV Stops, Island Camps",
   description: "Camping in Airlie Beach and Bowen: why the free RV stops are inland, Proserpine's April to November rule, council parks from $30 and Whitsunday island camps at $7.75.",
   category: "Camping guides",

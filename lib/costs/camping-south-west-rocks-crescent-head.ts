@@ -10,7 +10,7 @@ export const faq = [
 ] as const;
 
 export default article({
-  slug: "camping-south-west-rocks-crescent-head", publishAt: "2027-01-09",
+  slug: "camping-south-west-rocks-crescent-head", publishAt: "2027-01-25",
   title: "Camping at South West Rocks and Crescent Head: Trial Bay, Hat Head and Point Plomer",
   description: "Which camp to book near South West Rocks and Crescent Head: Trial Bay Gaol from $57 a night for two, bush camps at Hat Head from $12, and the dog-friendly beach camp at Delicate.",
   category: "Camping guides", region: "New South Wales",

@@ -11,7 +11,7 @@ export const faq = [
 
 export default article({
   slug: "rest-areas-queensland-bruce-highway",
-  publishAt: "2027-01-29",
+  publishAt: "2027-06-17",
   title: "Bruce Highway Rest Areas 2027: Brisbane to Cairns, 20-Hour Stops",
   description: "Bruce Highway rest areas from Brisbane to Cairns: where the toilets and showers are, how the 20-hour rule works, generator hours and fines for truck bays.",
   category: "Road trips",

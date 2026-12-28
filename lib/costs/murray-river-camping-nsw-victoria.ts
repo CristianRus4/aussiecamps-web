@@ -9,7 +9,7 @@ export const faq = [
 ] as const;
 
 export default article({
-  slug: "murray-river-camping-nsw-victoria", publishAt: "2027-01-17",
+  slug: "murray-river-camping-nsw-victoria", publishAt: "2027-02-15",
   title: "Murray River Camping 2027: Free Camps in NSW and Victoria",
   description: "Free river red gum camps on both banks of the Murray from Yarrawonga to Mildura, the $6 NSW booking fee, summer campfire and dog rules, and caravan park prices.",
   category: "Camping guides", region: "Victoria",

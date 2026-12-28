@@ -10,7 +10,7 @@ export const faq = [
 
 export default article({
   slug: "health-insurance-working-holiday-visa-australia",
-  publishAt: "2027-03-07",
+  publishAt: "2027-10-25",
   title: "Working Holiday Visa Health Insurance in Australia (417 and 462)",
   description: "Health insurance is not a condition of the 417 or 462 visa, but you pay your own medical bills. Who gets Medicare, and what cover from $72.50 a month includes.",
   category: "Trip planning",

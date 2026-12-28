@@ -11,7 +11,7 @@ export const faq = [
 
 export default article({
   slug: "emergency-numbers-australia",
-  publishAt: "2027-03-13",
+  publishAt: "2027-11-22",
   title: "Emergency Numbers in Australia: 000, 112, 106 and 131 444",
   description: "Call 000 for police, fire or ambulance in Australia. When 112 and 106 work, who to call when it can wait, and how to get help from a campsite with no phone signal.",
   category: "Rules & safety",

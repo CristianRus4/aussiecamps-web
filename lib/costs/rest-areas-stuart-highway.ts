@@ -11,7 +11,7 @@ export const faq = [
 
 export default article({
   slug: "rest-areas-stuart-highway",
-  publishAt: "2027-02-07",
+  publishAt: "2027-05-03",
   title: "Stuart Highway Rest Areas 2027: Official 24-Hour Stops, NT and SA",
   description: "Stuart Highway rest areas from Darwin to Port Augusta: the NT's official list of 24-hour overnight stops with toilets and km, and what to expect in South Australia.",
   category: "Road trips",
