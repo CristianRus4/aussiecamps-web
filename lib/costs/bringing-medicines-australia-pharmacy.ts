@@ -11,7 +11,7 @@ export const faq = [
 
 export default article({
   slug: "bringing-medicines-australia-pharmacy",
-  publishAt: "2027-03-11",
+  publishAt: "2027-11-15",
   title: "Bringing Medicines to Australia and Using a Pharmacy (2027)",
   description: "You can bring up to three months of prescription medicine to Australia with a prescription or doctor's letter. What to declare, and how to get more when you run out.",
   category: "Rules & safety",

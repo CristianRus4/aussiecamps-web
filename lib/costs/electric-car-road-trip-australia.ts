@@ -9,7 +9,7 @@ export const faq = [
 ] as const;
 
 export default article({
-  slug: "electric-car-road-trip-australia", publishAt: "2027-02-06",
+  slug: "electric-car-road-trip-australia", publishAt: "2027-10-28",
   title: "Electric Car Road Trip Australia 2027: Charging and Costs",
   description: "EV road trips in Australia work on the main highways: fast charging runs about 69 to 89 cents a kWh at new NRMA sites, and many caravan parks limit plugging in.",
   category: "Trip planning", region: "Australia",

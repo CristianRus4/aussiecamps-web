@@ -9,7 +9,7 @@ export const faq = [
 ] as const;
 
 export default article({
-  slug: "pet-friendly-accommodation-australia", publishAt: "2027-01-27",
+  slug: "pet-friendly-accommodation-australia", publishAt: "2027-10-07",
   title: "Pet Friendly Accommodation in Australia 2027: Costs and Rules",
   description: "Dog friendly cabins start at $71 to $296 a night at 13 holiday parks. What hotels charge per dog, pet fees, national park bans and getting to Tasmania.",
   category: "Trip planning", region: "Australia",

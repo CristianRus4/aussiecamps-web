@@ -9,7 +9,7 @@ export const faq = [
 ] as const;
 
 export default article({
-  slug: "sydney-to-jervis-bay-drive", publishAt: "2027-01-19",
+  slug: "sydney-to-jervis-bay-drive", publishAt: "2027-09-06",
   title: "Sydney to Jervis Bay Drive 2027: 185 km, Stops and Camping",
   description: "Sydney to Jervis Bay is about 185 km and under 3 hours by car. The Grand Pacific Drive, stops on the way, train and bus, and Booderee camping from $30 a night.",
   category: "Road trips", region: "New South Wales",

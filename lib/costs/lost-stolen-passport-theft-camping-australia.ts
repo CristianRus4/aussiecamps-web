@@ -10,7 +10,7 @@ export const faq = [
 
 export default article({
   slug: "lost-stolen-passport-theft-camping-australia",
-  publishAt: "2027-03-12",
+  publishAt: "2027-11-18",
   title: "Lost Passport or Stolen Bags on a Road Trip in Australia",
   description: "What to do if your passport is lost or your van is broken into in Australia: the police report, your embassy, your visa, your cards and the insurance claim.",
   category: "Rules & safety",

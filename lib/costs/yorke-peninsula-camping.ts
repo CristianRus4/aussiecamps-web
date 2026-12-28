@@ -9,7 +9,7 @@ export const faq = [
 ] as const;
 
 export default article({
-  slug: "yorke-peninsula-camping", publishAt: "2027-01-18",
+  slug: "yorke-peninsula-camping", publishAt: "2027-02-04",
   title: "Yorke Peninsula Camping 2027: Innes, Beach Camps and Permits",
   description: "Yorke Peninsula camping: $20 a night council beach camp permits, $27.50 Innes National Park campsites plus vehicle entry, caravan park prices, dog and fire rules.",
   category: "Camping guides", region: "South Australia",

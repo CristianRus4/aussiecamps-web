@@ -67,6 +67,11 @@ const targets: LinkTarget[] = [
   // Snakes and swag camping guides (Jan 2027).
   { pattern: /\bcamping without phone signal\b/i, slug: "camping-without-phone-signal" },
   { pattern: /\bsnakes and camping guide\b/i, slug: "snakes-camping-australia" },
+  // Town, rest area and drive guides (Jan and Feb 2027): phrases only their own prose uses.
+  { pattern: /\bguide to camping on the Nullarbor\b/i, slug: "nullarbor-crossing-camping-guide" },
+  { pattern: /\bTamworth and Armidale guide\b/i, slug: "free-camping-tamworth-armidale" },
+  { pattern: /\bwhole Stuart Highway list\b/i, slug: "rest-areas-stuart-highway" },
+  { pattern: /\bOvernight stays at rest areas in each state\b/i, slug: "can-i-stay-overnight-at-a-rest-area-in-australia" },
   // Insurance, accident and medical cost guides (Feb and Mar 2027): phrases only their own prose uses.
   { pattern: /\bhospital and doctor costs guide\b/i, slug: "hospital-doctor-costs-visitors-australia" },
   { pattern: /\bambulance costs guide\b/i, slug: "ambulance-cost-australia-visitors" },

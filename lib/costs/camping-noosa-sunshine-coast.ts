@@ -9,7 +9,7 @@ export const faq = [
 ] as const;
 
 export default article({
-  slug: "camping-noosa-sunshine-coast", publishAt: "2027-01-04",
+  slug: "camping-noosa-sunshine-coast", publishAt: "2027-02-01",
   title: "Camping at Noosa and the Sunshine Coast: Parks, Prices and the Ferry",
   description: "Where to camp at Noosa and the Sunshine Coast: Habitat Noosa, Noosa River, Boreen Point and Noosa North Shore from $45 to $63 a night, six beachfront council parks from $77, and the ferry.",
   category: "Camping guides", region: "Queensland",

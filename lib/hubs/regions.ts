@@ -112,10 +112,15 @@ const sectionGuides: Record<HubSection, string[]> = {
   "dump-points": ["dump-points-australia-guide", "camping-water-planning"],
   "rest-areas": ["sleeping-in-car-australia", "australia-road-trip-fatigue-wildlife-safety"],
 };
+/** The guide to a state's rest areas by highway, which leads its rest areas hub. */
+const restAreaGuides: Record<string, string> = {
+  NSW: "rest-areas-new-south-wales-highways", QLD: "rest-areas-queensland-bruce-highway", VIC: "rest-areas-victoria-tasmania",
+  TAS: "rest-areas-victoria-tasmania", NT: "rest-areas-stuart-highway", SA: "rest-areas-stuart-highway", WA: "rest-areas-western-australia-south-australia",
+};
 
 const MAX_GUIDES = 6;
 const live = new Set(articles.map((article) => article.slug));
 /** The live guides a hub links to, never its rules guide (already linked under "Before you go"). */
 export const hubGuides = (state: string, section: HubSection, rulesGuide: string) =>
-  [...(stateGuides[state] ?? []).filter((slug) => live.has(slug)).slice(0, MAX_GUIDES - 2), ...sectionGuides[section].filter((slug) => live.has(slug))]
+  [...[...(section === "rest-areas" && restAreaGuides[state] ? [restAreaGuides[state]] : []), ...(stateGuides[state] ?? [])].filter((slug) => live.has(slug)).slice(0, MAX_GUIDES - 2), ...sectionGuides[section].filter((slug) => live.has(slug))]
     .filter((slug) => slug !== rulesGuide);

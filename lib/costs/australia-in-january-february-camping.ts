@@ -10,7 +10,7 @@ export const faq = [
 ] as const;
 
 export default article({
-  slug: "australia-in-january-february-camping", publishAt: "2027-01-03",
+  slug: "australia-in-january-february-camping", publishAt: "2027-01-04",
   title: "Australia in January and February: Where to Camp and What to Pack",
   description: "Camp in the south and on the cooler coasts: Sydney and Melbourne average 27°C in January, Hobart 22°C, while Darwin and Cairns get 400 mm of rain. Weather by region and what to pack.",
   category: "Trip planning", region: "Australia",

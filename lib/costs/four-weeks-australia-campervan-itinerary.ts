@@ -9,7 +9,7 @@ export const faq = [
 ] as const;
 
 export default article({
-  slug: "four-weeks-australia-campervan-itinerary", publishAt: "2027-02-03",
+  slug: "four-weeks-australia-campervan-itinerary", publishAt: "2027-09-02",
   title: "4 Weeks in Australia: Campervan Itinerary, Sydney to Cairns",
   description: "A 28 night campervan itinerary from Sydney to Cairns: about 3,100 km, 15 stops with a place to sleep at each, and camping for two from about $1,213.",
   category: "Road trips", region: "East Coast",

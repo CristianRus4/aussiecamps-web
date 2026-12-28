@@ -11,7 +11,7 @@ export const faq = [
 
 export default article({
   slug: "car-accident-australia-visitors",
-  publishAt: "2027-03-06",
+  publishAt: "2027-11-01",
   title: "Car or Campervan Accident in Australia: What to Do and Who Pays",
   description: "What to do after a crash in Australia: when to call 000 or 131 444, which details to swap, when police need a report, and who pays for injuries and damage.",
   category: "Rules & safety",
