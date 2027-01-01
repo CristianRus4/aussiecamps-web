@@ -26,9 +26,22 @@ export function buildDate(): string {
   return `${part("year")}-${part("month")}-${part("day")}`;
 }
 
-/** True when a guide is live on `date`: it has no publishAt, or that day has come. */
-export function isPublished(article: { publishAt?: string }, date: string = buildDate()): boolean {
-  return !article.publishAt || article.publishAt <= date;
+/**
+ * Publishing is paused (the owner's call, 2 January 2027): a guide dated after this day stays unpublished,
+ * whatever the date of the build. Guides already live are not affected.
+ *
+ * To resume: first give every waiting guide a new publishAt (two a week, docs/growth/publish-schedule.md),
+ * then set this to null. Setting it to null alone publishes every guide whose old date has passed, all at once.
+ */
+export const PUBLISHING_PAUSED_AFTER: string | null = "2027-01-02";
+
+/** The pause in force, or null. PUBLISH_PAUSE=off lifts it for the tests and audits that read waiting guides; never set it in a deploy. */
+const pausedAfter = (): string | null => (env("PUBLISH_PAUSE") === "off" ? null : PUBLISHING_PAUSED_AFTER);
+
+/** True when a guide is live on `date`: it has no publishAt, or that day has come and publishing was not paused before it. */
+export function isPublished(article: { publishAt?: string }, date: string = buildDate(), paused: string | null = pausedAfter()): boolean {
+  if (!article.publishAt) return true;
+  return article.publishAt <= date && (paused === null || article.publishAt <= paused);
 }
 
 /** Throws on a publishAt that is not a real YYYY-MM-DD date, so a typo fails the build rather than hiding a guide. */

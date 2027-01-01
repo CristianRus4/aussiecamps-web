@@ -19,6 +19,9 @@ today=$(TZ=Pacific/Auckland date +%F)
 finish() { print -r -- "$1"; [[ -z ${NO_PAUSE:-} ]] && read -r "?Press Return to close "; exit $2; }
 
 git fetch -q origin main || finish "$site: FAILED (git fetch)" 1
+# Publishing paused (PUBLISHING_PAUSED_AFTER in lib/publish.ts): nothing new can go live, so there is nothing to deploy.
+paused=$(git show origin/main:lib/publish.ts 2>/dev/null | sed -nE 's/^export const PUBLISHING_PAUSED_AFTER.*= "([0-9-]+)";.*/\1/p')
+[[ -n $paused ]] && finish "$site: publishing is paused since $paused, nothing deployed" 0
 schedule=$(git show origin/main:docs/growth/publish-schedule.md 2>/dev/null | grep -E '^\| 20[0-9]{2}-[0-9]{2}-[0-9]{2} \|')
 due=$(print -r -- "$schedule" | awk -F'|' -v t="$today" '{d=$2; s=$3; gsub(/ /,"",d); gsub(/ /,"",s); if (d==t) print s}' | paste -sd, - | sed 's/,/, /g')
 next=$(print -r -- "$schedule" | awk -F'|' -v t="$today" '{d=$2; s=$3; gsub(/ /,"",d); gsub(/ /,"",s); if (d>t) print d" "s}' | sort | head -1)

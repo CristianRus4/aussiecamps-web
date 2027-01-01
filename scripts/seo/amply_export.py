@@ -28,6 +28,13 @@ CALENDAR_FROM = "2026-12-15"
 NUMBERS = ("position", "impressions", "clicks", "volume", "difficulty", "cpc")
 
 
+def paused_after():
+    """The day publishing was paused (PUBLISHING_PAUSED_AFTER in lib/publish.ts), or None."""
+    with open(os.path.join(ROOT, "lib", "publish.ts"), encoding="utf-8") as f:
+        m = re.search(r'PUBLISHING_PAUSED_AFTER[^=]*=\s*"(\d{4}-\d{2}-\d{2})"', f.read())
+    return m.group(1) if m else None
+
+
 def keyword_rows():
     """docs/growth/keywords.csv as it is: the keyword map's targets plus the watched searches, with readings."""
     rows = []
@@ -56,6 +63,7 @@ def owners():
 def calendar_items():
     """Every guide with a publishAt from CALENDAR_FROM on: written and committed, it goes live by itself that morning."""
     by_path = owners()
+    paused = paused_after()
     items = []
     for path in glob.glob(os.path.join(ROOT, "lib", "**", "*.ts"), recursive=True):
         text = open(path, encoding="utf-8").read()
@@ -71,6 +79,7 @@ def calendar_items():
             title = re.search(r'title:\s*"((?:[^"\\]|\\.)*)"', text[slugs[-1].end():slugs[-1].end() + 3000])
             title = title.group(1).replace('\\"', '"') if title else None
             page = f"/guides/{slug}/"
+            on_hold = f"ON HOLD: publishing is paused since {paused}, so this guide does not open on its date. Do not publish it or request indexing. " if paused and day > paused else ""
             items.append({
                 "kind": "write",
                 "title": title or slug.replace("-", " "),
@@ -79,7 +88,7 @@ def calendar_items():
                 "keyword": by_path.get(page, ""),
                 "language": "en",
                 "state": "ready",
-                "note": f"Written and committed; goes live by its publishAt date ({os.path.relpath(path, ROOT)}) in the 07:15 NZ build, with every live translation. docs/growth/publish-schedule.md is the calendar.",
+                "note": on_hold + f"Written and committed; goes live by its publishAt date ({os.path.relpath(path, ROOT)}) in the 07:15 NZ build, with every live translation. docs/growth/publish-schedule.md is the calendar.",
             })
     return sorted(items, key=lambda i: (i["day"], i["url"]))
 

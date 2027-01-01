@@ -48,6 +48,7 @@ const routes = slugs.map((slug) => `/guides/${slug}`);
 // Every guide written, scheduled ones included (lib/publish.ts): a far-future publish day renders them
 // all, so a templated guide fails now rather than on the morning it goes live.
 process.env.BUILD_DATE = "9999-12-31";
+process.env.PUBLISH_PAUSE = "off";
 const { server, port } = await startProdServer({ port: 0, host: "127.0.0.1", outDir: "dist", noCompression: true, purpose: "prerender" });
 
 const plain = (value) => value.replace(/<[^>]+>/g, " ").replace(/&amp;/g, "&").replace(/&#x27;|&apos;/g, "'").replace(/&quot;/g, '"').replace(/&#x2F;/g, "/").replace(/\s+/g, " ").trim();

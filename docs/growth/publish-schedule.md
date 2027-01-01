@@ -1,5 +1,14 @@
 # Publish schedule
 
+**PAUSED since 2 January 2027 (the owner's call), until the owner says to resume.** No waiting guide opens, whatever
+its date below, and no one requests Google indexing for any page. Live pages stay live and indexed. The switch is
+`PUBLISHING_PAUSED_AFTER` in `lib/publish.ts`.
+
+To resume, in this order: give every waiting guide a new `publishAt` (two a week, in the order of the table, summer and
+dated guides moved to their next season), update the table, run `npm run translations:source` and
+`python3 scripts/seo/amply_export.py`, then set `PUBLISHING_PAUSED_AFTER` to `null`. Lifting the pause without new dates
+publishes every overdue guide in one day.
+
 New guides publish themselves on a set day. Add `publishAt: "YYYY-MM-DD"` (a New Zealand date) to
 the article in `lib/site.ts` or `lib/expanded-articles.ts`, merge it, and add a row below. GitHub
 Pages builds every day at 07:15 NZDT (06:15 NZST), and the first build on or after that day

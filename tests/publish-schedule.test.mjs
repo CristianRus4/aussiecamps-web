@@ -14,6 +14,8 @@ import { getArticle } from "../lib/site.ts";
  * Needs `npm run build` first, like the rest of `npm test`.
  */
 const root = resolve(import.meta.dirname, "..");
+// The fixture is dated after any pause (PUBLISHING_PAUSED_AFTER), so lift it here and in every script this starts.
+process.env.PUBLISH_PAUSE = "off";
 const tsx = resolve(root, "node_modules/.bin/tsx");
 const PUBLISH_AT = "2031-05-01";
 const SLUG = "scheduled-fixture-guide";
@@ -61,6 +63,14 @@ test("a guide is published from its publishAt day, and a guide without one alway
   assert.equal(isPublished({ publishAt: PUBLISH_AT }, PUBLISH_AT), true);
   assert.equal(isPublished({ publishAt: PUBLISH_AT }, "2031-05-02"), true);
   assert.match(buildDate(), /^\d{4}-\d{2}-\d{2}$/);
+});
+
+test("while publishing is paused, a guide dated after the pause stays unpublished and older ones stay live", () => {
+  const paused = "2027-01-02";
+  assert.equal(isPublished({ publishAt: "2027-01-03" }, "2031-01-01", paused), false);
+  assert.equal(isPublished({ publishAt: paused }, "2031-01-01", paused), true);
+  assert.equal(isPublished({}, "2031-01-01", paused), true);
+  assert.equal(isPublished({ publishAt: "2031-01-02" }, "2031-01-01", paused), false);
 });
 
 test("before its publishAt a guide exists nowhere in the export", async () => {
